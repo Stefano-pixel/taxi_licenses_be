@@ -1,264 +1,220 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+﻿# Taxi Licenses: backend e database
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+API NestJS/Fastify con PostgreSQL e Drizzle. Il portale consente consultazione pubblica, creazione e modifica dei propri annunci e gestione di fino a 10 veicoli per licenza. Targa, chilometraggio e foto sono tutti facoltativi, anche singolarmente.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+L'autenticazione usa il pattern BFF: Keycloak comunica i token soltanto al backend, che li conserva cifrati in PostgreSQL. Il browser riceve un identificatore di sessione casuale in un cookie HttpOnly; il database conserva soltanto l'hash di quell'identificatore. Il frontend mantiene in memoria il profilo pubblico e il token CSRF, senza access token o refresh token nel browser.
 
-## Description
+## Avvio locale
 
-Taxi Licenses Backend API built with NestJS and Drizzle ORM. This API provides CRUD operations for managing taxi licenses.
+Servono Node.js 22.13 o successivo e PostgreSQL. Docker Compose può avviare PostgreSQL e Keycloak locali con volumi persistenti; il backend e il frontend si avviano nei rispettivi terminali.
 
-## Project setup
+Dalla cartella principale:
 
-```bash
-$ npm install
+```powershell
+docker compose up -d postgres keycloak
 ```
 
-## Database Setup
+Dalla cartella `taxi_licenses_be`:
 
-1. Make sure you have PostgreSQL installed and running.
-
-2. Create a `.env` file in the root directory with the following variables:
-```env
-DB_HOST=localhost
-DB_PORT=5432
-DB_USER=postgres
-DB_PASSWORD=postgres
-DB_NAME=taxi_licenses
-PORT=3000
+```powershell
+npm ci
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+node -e "console.log(require('node:crypto').randomBytes(32).toString('base64'))"
 ```
 
-3. Create the database:
-```bash
-createdb taxi_licenses
+Copiare il valore generato in `AUTH_SESSION_ENCRYPTION_KEY` del proprio `.env`. Compilare `KEYCLOAK_CLIENT_SECRET` dopo la configurazione del client descritta sotto. Non sovrascrivere un `.env` esistente: confrontare le variabili con `.env.example`.
+
+```powershell
+npm run db:migrate
+npm run db:seed
+npm run start:dev
 ```
 
-4. Generate and run migrations:
-```bash
-# Generate migration files
-npm run db:generate
+`db:seed` inserisce le regioni e città greche mancanti e può essere ripetuto senza duplicarle o sostituire i record esistenti. Il backend ascolta su `http://localhost:3000`.
 
-# Push schema to database (or use migrations)
-npm run db:push
+## Docker
+
+Il `Dockerfile` contiene target distinti per sviluppo (`dev`), migrazioni (`migration`) e produzione (`prod`). Dalla cartella principale del repository:
+
+```sh
+docker compose up --build
 ```
 
-Alternatively, you can use Drizzle Studio to manage your database:
-```bash
-npm run db:studio
+Compose avvia PostgreSQL e Keycloak, applica le migrazioni e il seed con un container temporaneo, quindi avvia backend e frontend. Il sito è disponibile su `http://localhost:5173`, il backend su `http://localhost:3000` e Keycloak su `http://localhost:8080`. Il backend di sviluppo usa hot reload tramite il volume del sorgente.
+
+### Stack applicativo di produzione
+
+Il file `../docker-compose.prod.yml` usa i target Docker `prod` per backend e frontend, non monta il codice sorgente e non avvia processi di sviluppo. PostgreSQL è esterno e ospita due database con utenti distinti: uno per l'applicazione e uno per Keycloak. Keycloak viene costruito come immagine ottimizzata con tema e configurazione iniziale del realm inclusi.
+
+Creare `../.env.production` partendo da `../.env.production.example`, sostituire tutti i placeholder e avviare dalla directory principale:
+
+```powershell
+docker compose --env-file .env.production -f docker-compose.prod.yml up -d --build
 ```
 
-## Compile and run the project
+Per impostazione predefinita il frontend resta esposto soltanto su `127.0.0.1:8080` e Keycloak su `127.0.0.1:8081`, pronti per essere pubblicati da un reverse proxy TLS. Il backend è raggiungibile esclusivamente dalla rete Docker interna. Le migrazioni vengono completate prima dell'avvio del backend.
 
-```bash
-# development
-$ npm run start
+`KEYCLOAK_DB_URL` deve essere una URL JDBC PostgreSQL cifrata, preferibilmente con `sslmode=verify-full`. Il database e l'utente Keycloak devono essere separati da quelli applicativi. `KEYCLOAK_ADMIN_PASSWORD`, `KEYCLOAK_CLIENT_SECRET` e le password dei database sono segreti e non devono essere salvati nel repository. L'account bootstrap serve soltanto a creare il primo amministratore e va sostituito o disabilitato dopo la configurazione iniziale.
 
-# watch mode
-$ npm run start:dev
+Il backend usa `KEYCLOAK_BASE_URL` per redirect browser e issuer OIDC, mentre `KEYCLOAK_INTERNAL_BASE_URL` permette le chiamate server-to-server al servizio Keycloak nella rete Docker.
 
-# production mode
-$ npm run start:prod
+Per costruire la sola immagine di produzione:
+
+```sh
+docker build --target prod -t taxi-licenses-backend ./taxi_licenses_be
 ```
 
-## API Endpoints
+L'immagine finale contiene soltanto output compilato e dipendenze runtime, viene eseguita come utente non privilegiato ed espone un health check sulla porta 3000. Le migrazioni devono essere eseguite come passaggio separato prima dell'avvio della nuova versione.
 
-The API provides the following endpoints for managing taxi licenses:
+Dalla cartella `taxi_licenses_fe`, in un altro terminale:
 
-- `POST /licenses` - Create a new license
-- `GET /licenses` - Get all licenses
-- `GET /licenses/:id` - Get a specific license by ID
-- `PATCH /licenses/:id` - Update a license
-- `DELETE /licenses/:id` - Delete a license
-
-## Auth (production-ready for React SPA)
-
-This backend includes an `AuthModule` + `UsersModule` using **Passport JWT (RS256)**.
-
-- **Access token**: short-lived (default **15 minutes**) returned in JSON (store in memory in the SPA).
-- **Refresh token**: long-lived (default **30 days**) stored **only** in an **HttpOnly** cookie with rotation + reuse detection.
-- **CSRF protection for refresh**: double-submit token (a non-HttpOnly `csrf_token` cookie) + require `X-CSRF-Token` header match.
-- **Login brute-force protection**: rate limited with `@nestjs/throttler` on `POST /auth/login`.
-
-### Generate RS256 keys
-
-Using OpenSSL:
-
-```bash
-openssl genrsa -out jwtRS256.key 2048
-openssl rsa -in jwtRS256.key -pubout -out jwtRS256.key.pub
+```powershell
+npm ci
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+npm run dev
 ```
 
-### Required env vars
+Aprire `http://localhost:5173`. Vite inoltra `/api/*` al backend rimuovendo `/api`. Usare `localhost` coerentemente per frontend, API e Keycloak: alternarlo con `127.0.0.1` cambia l'host dei cookie. Le porte non fanno parte dell'host dei cookie, quindi il callback locale sulla porta 3000 può usare la stessa sessione del proxy sulla porta 5173.
 
-Add these to `.env` (example):
+Docker Compose legge eventuali variabili dal `.env` della cartella principale, mentre il backend legge `taxi_licenses_be/.env`: in caso di credenziali PostgreSQL personalizzate, i valori devono coincidere. Le credenziali admin/admin di Keycloak nel compose servono soltanto allo sviluppo locale.
 
-```env
-# DB
-DB_HOST=localhost
-DB_PORT=5432
-DB_USER=postgres
-DB_PASSWORD=postgres
-DB_NAME=taxi_licenses
-PORT=3000
+## Configurazione Keycloak
 
-# CORS
-FRONTEND_ORIGIN=http://localhost:5173
+Aprire `http://127.0.0.1:8080`, accedere alla console amministrativa e creare il realm `taxi-licenses`. In locale il backend usa esplicitamente IPv4 per evitare che Node risolva `localhost` come `::1`, mentre Docker ascolta su `127.0.0.1`. Creare un client OpenID Connect con queste impostazioni:
 
-# JWT (RS256) - paste PEMs with \n escapes (the app converts \\n -> newlines)
-JWT_ISSUER=taxi-licenses-api
-JWT_AUDIENCE=taxi-licenses-spa
-JWT_PRIVATE_KEY=-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n
-JWT_PUBLIC_KEY=-----BEGIN PUBLIC KEY-----\n...\n-----END PUBLIC KEY-----\n
+| Impostazione | Valore locale |
+| --- | --- |
+| Client ID | `taxi-licenses-bff` |
+| Client authentication | On: client confidential |
+| Standard flow | On |
+| Implicit flow, Direct access grants, Service accounts | Off |
+| Require DPoP bound tokens | Off |
+| Valid redirect URIs | `http://localhost:3000/auth/oidc/redirect` |
+| Proof Key for Code Exchange Code Challenge Method | `S256` nelle impostazioni avanzate |
+| Client scopes | `profile` ed `email` disponibili per il client |
 
-# Cookies
-NODE_ENV=development
-AUTH_COOKIE_SECURE=false
+Dalla scheda Credentials copiare il client secret in `KEYCLOAK_CLIENT_SECRET`. Non inserire questo valore nelle variabili `VITE_*`. Creare un utente di prova con email e password; verificare l'email nel provider se si deve collegare un account già esistente nel database locale. L'identità persistente è il subject Keycloak; un account legacy con la stessa email si collega soltanto se Keycloak la dichiara verificata.
+
+Il compose monta anche il tema di login `taxi-licenses`, allineato ai colori e ai componenti del frontend. Dopo il primo avvio, nel realm `taxi-licenses` aprire **Realm settings → Themes**, scegliere `taxi-licenses` come **Login theme** e salvare. Il tema eredita i template mantenuti da Keycloak e personalizza login, registrazione, recupero password, OTP ed errori senza duplicare i file FreeMarker.
+
+Il callback OIDC è sul **backend**. `/auth/callback` è invece la pagina del frontend raggiunta dopo che il backend ha completato il login. Non registrarla come redirect URI OIDC del client.
+
+Queste impostazioni usano le funzionalità descritte nella [guida amministrativa Keycloak](https://www.keycloak.org/docs/latest/server_admin/) e nella [guida ai container Keycloak](https://www.keycloak.org/server/containers).
+
+## Configurazione e distribuzione
+
+`.env.example` contiene tutte le variabili supportate. In particolare:
+
+- `FRONTEND_ORIGIN` è una singola origine esatta autorizzata per CORS e per le richieste che modificano dati.
+- `BACKEND_ORIGIN` è l'origine pubblica del backend; `KEYCLOAK_REDIRECT_URI` deve risolversi sulla stessa origine.
+- `AUTH_SESSION_ENCRYPTION_KEY` deve contenere 32 byte casuali in base64 e rimanere stabile fra riavvii e repliche. Il suo cambio invalida la possibilità di decifrare le sessioni esistenti; conservarla come segreto di distribuzione.
+- `AUTH_SESSION_TTL_SECONDS` è il limite assoluto della sessione BFF. La scadenza Keycloak può terminarla prima.
+- In produzione usare HTTPS e `AUTH_COOKIE_SECURE=true`; il nome predefinito diventa `__Host-taxi_session`, con `Path=/` e senza Domain.
+- `AUTH_COOKIE_SAMESITE=lax` è adatto a frontend e backend sullo stesso sito. Evitare una distribuzione che dipenda dai cookie di terze parti. `none` richiede Secure.
+- `TRUST_PROXY` vale `false` senza proxy. Dietro un proxy contiene soltanto i suoi IP o CIDR espliciti, separati da virgole, per esempio `127.0.0.1,::1`; `true` e le reti catch-all sono rifiutati perché renderebbero falsificabile l'indirizzo usato dal rate limiting.
+- In produzione `DB_HOST`, `DB_USER`, `DB_PASSWORD` e `DB_NAME` sono obbligatori; il ruolo amministrativo `postgres` e la password predefinita sono rifiutati. `DB_SSL` deve essere `true`; `DB_SSL_CA_FILE` può indicare la CA privata del server PostgreSQL.
+
+Per un frontend e BFF pubblicati insieme su `https://taxi.example`, mantenere `VITE_API_URL=/api` e configurare il reverse proxy affinché rimuova `/api` quando inoltra le richieste al backend:
+
+```dotenv
+NODE_ENV=production
+FRONTEND_ORIGIN=https://taxi.example
+BACKEND_ORIGIN=https://taxi.example
+KEYCLOAK_REDIRECT_URI=/api/auth/oidc/redirect
+KEYCLOAK_BASE_URL=https://login.example
+AUTH_COOKIE_SECURE=true
 AUTH_COOKIE_SAMESITE=lax
-AUTH_REFRESH_COOKIE_PATH=/auth
 ```
 
-### SPA usage (fetch examples)
+Registrare in Keycloak il redirect URI pubblico `https://taxi.example/api/auth/oidc/redirect`. Il proxy deve instradare `/api/*` prima del fallback SPA; il frontend deve poter servire direttamente `/auth/callback` e le pagine di modifica. Non registrare l'indirizzo interno del backend in Keycloak.
 
-All requests that need cookies must use `credentials: "include"`.
+Per API separate sullo stesso sito, ad esempio `https://api.taxi.example`, impostare quella origine in `BACKEND_ORIGIN` e `VITE_API_URL`, con callback pubblico `https://api.taxi.example/auth/oidc/redirect`. Il frontend invia sempre le credenziali cookie e l'origine configurata deve coincidere con quella effettivamente aperta nel browser.
 
-**Login**
+Eseguire `npm run build` e `npm run start:prod` per il backend compilato. Il reverse proxy deve consentire immagini fino a 5 MiB e non memorizzare in cache le risposte autenticate. Il server limita i JSON a 256 KiB e applica rate limiting globale e limiti più stretti a login/upload. Le foto sono salvate in PostgreSQL insieme ai metadati: includerle nella pianificazione di backup e spazio disco.
 
-```ts
-const res = await fetch("http://localhost:3000/auth/login", {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  credentials: "include",
-  body: JSON.stringify({ email, password }),
-});
-const { data } = await res.json();
-// data.accessToken -> keep in memory
-// data.csrfToken -> keep in memory OR read from csrf_token cookie
-```
+## Migrazioni e dati esistenti
 
-**Refresh access token**
+Usare le migrazioni versionate con `npm run db:migrate`. Non sostituirle con `db:push` su un database con dati da conservare. `db:generate` serve allo sviluppo quando cambia lo schema, non è un passo necessario per l'installazione.
 
-```ts
-const res = await fetch("http://localhost:3000/auth/refresh", {
-  method: "POST",
-  headers: {
-    "Content-Type": "application/json",
-    "X-CSRF-Token": csrfToken, // must match csrf_token cookie
-  },
-  credentials: "include",
-  body: "{}",
-});
-const { data } = await res.json();
-// data.accessToken -> replace in memory
-```
+`0000_initial_schema.sql` definisce direttamente lo schema completo usato dal primo rilascio in produzione. Lo storico delle migrazioni di sviluppo è stato consolidato prima del lancio, quando non esistevano ancora dati di produzione. Dopo il primo rilascio questa baseline non deve essere riscritta: ogni modifica successiva richiederà una nuova migrazione incrementale.
 
-**Call protected endpoint**
+Fare un backup prima dell'aggiornamento. Un database creato in passato soltanto con `db:push`, senza lo storico `drizzle.__drizzle_migrations`, richiede l'allineamento della baseline prima di eseguire le migrazioni: non eseguire alla cieca la migrazione iniziale su tabelle già presenti. Eventuali dati preesistenti incompatibili con i nuovi vincoli (prezzi negativi o proprietari non validi) devono essere corretti prima dell'aggiornamento.
 
-```ts
-await fetch("http://localhost:3000/auth/me", {
-  headers: { Authorization: `Bearer ${accessToken}` },
-});
-```
+Gli annunci legacy con `owner_user_id` nullo restano consultabili, ma non modificabili da un utente arbitrario. L'eventuale assegnazione a un account richiede una verifica esplicita del proprietario; il login non rivendica automaticamente annunci privi di proprietario.
 
-**Logout (single device)**
+## Contratto HTTP
 
-```ts
-await fetch("http://localhost:3000/auth/logout", {
-  method: "POST",
-  credentials: "include",
-});
-```
+| Metodo e percorso backend | Comportamento |
+| --- | --- |
+| `GET /auth/login` | Restituisce `{ loginUrl }` e imposta un cookie temporaneo OIDC HttpOnly |
+| `GET /auth/oidc/redirect` | Valida state/PKCE, crea la sessione e torna al frontend |
+| `GET /auth/me` | Restituisce `{ user, csrfToken }`; 401 senza sessione valida |
+| `POST /auth/logout` | Revoca la sessione corrente e cancella i cookie |
+| `POST /auth/logout-all` | Revoca le sessioni BFF dell'account autenticato |
+| `GET /cities?lang=en` | Città; lingua `en` oppure `el` |
+| `GET /licenses?page=1&limit=12` | Elenco pubblico `{ items, total, page, limit }`; massimo 100 per pagina |
+| `GET /licenses?mine=true` | Elenco dello stesso formato, filtrato sul proprietario autenticato |
+| `GET /licenses/:id` | Dettaglio pubblico con veicoli e URL delle foto |
+| `POST /licenses` | Crea un annuncio dell'utente autenticato |
+| `PATCH /licenses/:id` | Modifica i dati e/o veicoli del proprio annuncio |
+| `DELETE /licenses/:id` | Elimina il proprio annuncio, veicoli e foto; risposta 204 |
+| `PUT /licenses/:id/vehicles/:vehicleId/photo` | Carica o sostituisce una foto, solo per il proprietario |
+| `GET /licenses/:id/vehicles/:vehicleId/photo` | Foto WebP pubblica, con ETag e risposta 304 se invariata |
+| `DELETE /licenses/:id/vehicles/:vehicleId/photo` | Rimuove la foto del proprio veicolo; risposta 204 |
 
-### Example Request Bodies
+I percorsi della tabella sono quelli interni del backend. Il frontend li richiama sotto `/api` quando usa il proxy.
 
-**Create License:**
+Le richieste autenticate usano `credentials: 'include'`. Le modifiche richiedono l'header `X-CSRF-Token`, ottenuto da `/auth/me`, e un header Origin corrispondente a `FRONTEND_ORIGIN`. Il browser imposta Origin automaticamente; un client di test deve fornirlo. Il rinnovo dei token avviene nel backend quando necessario e serializza le richieste concorrenti sulla stessa sessione. Le risposte di autenticazione, compresi errori e redirect, hanno `Cache-Control: no-store`.
+
+Esempio di creazione:
+
 ```json
 {
-  "licenseNumber": "TL-12345",
-  "ownerName": "John Doe",
-  "city": "New York",
+  "cityCode": "F_HUyuU",
   "status": "active",
-  "issueDate": "2024-01-01",
-  "expiryDate": "2025-01-01",
-  "price": 5000.00,
-  "description": "Taxi license for city center",
-  "carImage": "https://example.com/car.jpg"
+  "email": "owner@example.com",
+  "vehicles": [
+    { "plate": "ABC 1234", "mileage": 125000 },
+    { "mileage": 0 }
+  ]
 }
 ```
 
-**Update License:**
-```json
-{
-  "status": "inactive",
-  "price": 5500.00
-}
+`cityCode` deve corrispondere a una città restituita da `/cities`. `status` ammette solo `active` (attiva) e `inactive` (non attiva). È richiesto almeno un contatto fra email, telefono o profili social. Prezzo, data, descrizione e veicoli sono facoltativi. Il chilometraggio è un intero non negativo; il prezzo ha al massimo due decimali. La data, se indicata, deve essere valida e non futura. Un valore `null` consente di cancellare un campo facoltativo in modifica.
+
+Eseguire `npm run db:migrate` prima di avviare una nuova versione del backend e aggiornare insieme il frontend. Dopo il primo rilascio, le migrazioni già applicate non devono essere modificate o eliminate.
+
+In `PATCH`, omettere `vehicles` lascia invariati i veicoli. Inviarlo sostituisce l'elenco: conservare gli `id` restituiti dal backend per i veicoli esistenti, omettere `id` per quelli nuovi, escludere dall'elenco quelli da eliminare. `vehicles: []` rimuove tutti i veicoli e le rispettive foto. Gli ID devono essere unici e appartenere a quell'annuncio; `ownerUserId`, URL foto arbitrari e altri campi estranei vengono rifiutati.
+
+Dopo il salvataggio JSON, usare gli ID restituiti per caricare le foto con una richiesta separata:
+
+```ts
+await fetch(`${apiBase}/licenses/${license.id}/vehicles/${vehicle.id}/photo`, {
+  method: 'PUT',
+  credentials: 'include',
+  headers: { 'Content-Type': file.type, 'X-CSRF-Token': csrfToken },
+  body: file,
+});
 ```
 
-## Run tests
+Il corpo contiene i byte del file, senza multipart o base64. Sono ammessi JPEG, PNG e WebP fino a 5 MiB e 40 megapixel, non animati. Il backend verifica e ricodifica l'immagine in WebP, rimuove i metadati EXIF/GPS e la ridimensiona entro 1600×1600. La foto rimane facoltativa: il frontend segnala separatamente eventuali upload falliti per consentire di riprovarli senza ricreare l'annuncio.
 
-```bash
-# unit tests
-$ npm run test
+## Verifiche
 
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
+```powershell
+npm run lint
+npm run build
+npm test -- --runInBand
+npm run test:e2e -- --runInBand
 ```
 
-## Deployment
+La suite HTTP usa Fastify `inject` con controller, guardie, validazione, CORS, cookie e decodifica immagini reali. I confini di persistenza/autenticazione esterna sono simulati: non richiede un server Keycloak o PostgreSQL.
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+Per le integrazioni PostgreSQL, creare un database dedicato il cui nome termini con `_test`, quindi:
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
-
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
+```powershell
+$env:TEST_DATABASE_URL = 'postgresql://postgres:postgres@localhost:5432/taxi_licenses_test'
+npm run test:db -- --runInBand
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
-
-## Resources
-
-Check out a few resources that may come in handy when working with NestJS:
-
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
-
-## Support
-
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
-
-## Stay in touch
-
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
-
-## License
-
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+La suite `test:db` applica le migrazioni e usa esclusivamente il database di test indicato; non usare il database dell'applicazione. Verifica transazioni, proprietà, veicoli/foto, rinnovi concorrenti e revoca delle sessioni. Il login interattivo richiede inoltre Keycloak configurato e raggiungibile dal browser e dal backend.

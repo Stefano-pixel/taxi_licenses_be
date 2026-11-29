@@ -1,0 +1,57 @@
+{
+  "realm": "taxi-licenses",
+  "displayName": "TaxiAgora.gr",
+  "enabled": true,
+  "registrationAllowed": true,
+  "registrationEmailAsUsername": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "rememberMe": true,
+  "internationalizationEnabled": true,
+  "supportedLocales": ["en", "it", "el"],
+  "defaultLocale": "en",
+  "verifyEmail": false,
+  "loginTheme": "taxi-licenses",
+  "clients": [
+    {
+      "clientId": "taxi-licenses-bff",
+      "name": "Taxi Licenses BFF",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "${KEYCLOAK_CLIENT_SECRET}",
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": false,
+      "frontchannelLogout": true,
+      "redirectUris": [
+        "${PUBLIC_APP_ORIGIN}/api/auth/oidc/redirect"
+      ],
+      "webOrigins": [
+        "${PUBLIC_APP_ORIGIN}"
+      ],
+      "attributes": {
+        "post.logout.redirect.uris": "${PUBLIC_APP_ORIGIN}/*",
+        "pkce.code.challenge.method": "S256"
+      },
+      "defaultClientScopes": [
+        "web-origins",
+        "acr",
+        "profile",
+        "roles",
+        "basic",
+        "email"
+      ],
+      "optionalClientScopes": [
+        "address",
+        "phone",
+        "offline_access",
+        "microprofile-jwt"
+      ]
+    }
+  ]
+}

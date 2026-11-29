@@ -1,0 +1,297 @@
+html { font-size: 112.5%; }
+:root {
+  --taxi-brand: #0d5eaf;
+  --taxi-brand-dark: #084c90;
+  --taxi-brand-soft: #dbeafe;
+  --taxi-background: #f5f8fc;
+  --taxi-text: #172b43;
+  --taxi-muted: #53657b;
+  --taxi-border: #dce4ee;
+  --taxi-danger: #8b2222;
+  --taxi-focus: #247ccc;
+  --taxi-font: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body,
+.login-pf,
+.login-pf body {
+  min-height: 100%;
+  font-family: var(--taxi-font);
+  font-size: 1rem;
+  line-height: 1.55;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--taxi-text);
+  background: var(--taxi-background) none;
+}
+
+/* PatternFly assigns its own typeface to several nested controls. Keep the
+   complete Keycloak flow aligned with the frontend's typography. */
+button,
+input,
+select,
+textarea,
+.login-pf-page,
+.card-pf,
+.pf-v5-c-login,
+.pf-v5-c-card,
+.pf-v5-c-form-control,
+.pf-v5-c-button,
+.pf-c-login,
+.pf-c-card,
+.pf-c-form-control,
+.pf-c-button {
+  font-family: var(--taxi-font) !important;
+}
+
+.login-pf body {
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.login-pf-page {
+  width: min(100%, 31rem);
+  padding: 0;
+}
+
+#kc-header {
+  margin: 0 0 1.25rem;
+  color: var(--taxi-text);
+  text-align: center;
+}
+
+#kc-header-wrapper {
+  padding: 0;
+  font-size: 0;
+  font-weight: 800;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--taxi-text);
+}
+
+#kc-header-wrapper::before {
+  display: block;
+  width: min(100%, 18rem);
+  aspect-ratio: 680 / 128;
+  margin: 0 auto;
+  content: "";
+  background: url("../img/taxiagora-logo.svg") center / contain no-repeat;
+}
+
+#kc-header-wrapper::after {
+  display: block;
+  margin-top: .35rem;
+  content: "Secure access to the taxi licence marketplace";
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: .01em;
+  color: var(--taxi-muted);
+}
+
+.card-pf,
+.pf-v5-c-login__main,
+.pf-v5-c-card,
+.pf-c-login__main,
+.pf-c-card {
+  margin: 0;
+  padding: clamp(1.35rem, 4vw, 2rem);
+  color: var(--taxi-text);
+  background: #fff;
+  border: 1px solid var(--taxi-border);
+  border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(17, 43, 73, .12);
+}
+
+#kc-page-title,
+.login-pf-page .login-pf-header h1 {
+  margin: 0 0 1.5rem;
+  color: var(--taxi-text);
+  font-size: clamp(1.65rem, 5vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  text-align: left;
+}
+
+label,
+.control-label,
+.pf-v5-c-form__label,
+.pf-c-form__label {
+  color: var(--taxi-text);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -.005em;
+}
+
+.form-control,
+.pf-v5-c-form-control,
+.pf-c-form-control,
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  min-height: 2.75rem;
+  padding: .65rem .75rem;
+  color: var(--taxi-text);
+  background-color: #fff;
+  background-repeat: no-repeat;
+  border: 1px solid #c4d3e2;
+  border-radius: 9px;
+  box-shadow: none;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+input[aria-invalid="true"],
+.form-control[aria-invalid="true"],
+.pf-v5-c-form-control[aria-invalid="true"],
+.pf-c-form-control[aria-invalid="true"] {
+  background-repeat: no-repeat !important;
+  background-position: right .75rem center !important;
+  background-size: 1rem 1rem !important;
+  border-color: #c83b3b;
+}
+
+.form-control:hover,
+.pf-v5-c-form-control:hover,
+.pf-c-form-control:hover {
+  border-color: #97b2ce;
+}
+
+.form-control:focus,
+.pf-v5-c-form-control:focus,
+.pf-c-form-control:focus,
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--taxi-focus);
+  outline-offset: 2px;
+  border-color: var(--taxi-brand);
+  box-shadow: none;
+}
+
+.btn,
+.pf-v5-c-button,
+.pf-c-button,
+input[type="submit"] {
+  min-height: 2.75rem;
+  padding: .65rem 1rem;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: .005em;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+
+.btn-primary,
+.pf-v5-c-button.pf-m-primary,
+.pf-c-button.pf-m-primary,
+input[type="submit"] {
+  color: #fff;
+  background: var(--taxi-brand);
+  border: 1px solid var(--taxi-brand);
+  background-image: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.pf-v5-c-button.pf-m-primary:hover,
+.pf-c-button.pf-m-primary:hover,
+input[type="submit"]:hover {
+  color: #fff;
+  background: var(--taxi-brand-dark);
+  border-color: var(--taxi-brand-dark);
+}
+
+a,
+.login-pf a,
+#kc-registration a,
+#kc-form-options a {
+  color: var(--taxi-brand);
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover,
+.login-pf a:hover {
+  color: var(--taxi-brand-dark);
+}
+
+#kc-form-options,
+#kc-registration,
+#kc-info,
+.instruction,
+.subtitle {
+  color: var(--taxi-muted);
+  font-size: 1rem;
+}
+
+#kc-registration,
+#kc-info {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background: #f7f9fc;
+  border: 1px solid var(--taxi-border);
+  border-radius: 9px;
+}
+
+#kc-info-wrapper {
+  padding: 0;
+  background: transparent;
+}
+
+.alert,
+.pf-v5-c-alert,
+.pf-c-alert {
+  margin-bottom: 1rem;
+  padding: .9rem 1rem;
+  border-radius: 9px;
+  box-shadow: none;
+}
+
+.alert-error,
+.pf-v5-c-alert.pf-m-danger,
+.pf-c-alert.pf-m-danger {
+  color: var(--taxi-danger);
+  background: #fff0f0;
+  border: 1px solid #ebc1c1;
+}
+
+.alert-success,
+.pf-v5-c-alert.pf-m-success,
+.pf-c-alert.pf-m-success {
+  color: #21603a;
+  background: #edfaf0;
+  border: 1px solid #b8ddc3;
+}
+
+.input-error,
+.kc-feedback-text,
+[aria-invalid="true"] + span {
+  color: var(--taxi-danger);
+}
+
+#kc-locale ul {
+  overflow: hidden;
+  border: 1px solid var(--taxi-border);
+  border-radius: 9px;
+  box-shadow: 0 10px 30px rgba(17, 43, 73, .14);
+}
+
+@media (max-width: 600px) {
+  .login-pf body { padding: .75rem; }
+  .card-pf,
+  .pf-v5-c-login__main,
+  .pf-v5-c-card,
+  .pf-c-login__main,
+  .pf-c-card { padding: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

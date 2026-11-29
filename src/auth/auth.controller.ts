@@ -1,9 +1,10 @@
 import {
-  Body,
   Controller,
   Get,
+  Header,
   HttpCode,
   HttpStatus,
+  Logger,
   Post,
   Query,
   Req,
@@ -11,21 +12,76 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
+import { Throttle } from '@nestjs/throttler';
 import type { FastifyReply, FastifyRequest } from 'fastify';
 import { AuthService } from './auth.service';
-import { JwtAuthGuard } from './guards/jwt-auth.guard';
-import { RefreshDto } from './dto/refresh.dto';
-import { UserRegisterDto } from './dto/user-register.dto';
+import { EmailVerificationRequiredException } from '../users/users.service';
+import type { AuthenticatedRequest } from './auth.types';
+import { BffAuthGuard } from './guards/bff-auth.guard';
 
 @Controller('auth')
 export class AuthController {
+  private readonly logger = new Logger(AuthController.name);
+
   constructor(
     private readonly authService: AuthService,
-    private readonly configService: ConfigService,
+    private readonly config: ConfigService,
   ) {}
+
+  @Get('me')
+  @UseGuards(BffAuthGuard)
+  @Header('Cache-Control', 'no-store')
+  me(@Req() req: AuthenticatedRequest) {
+    const { id, email, firstName, lastName } = req.user;
+    return {
+      user: { id, email, firstName, lastName },
+      csrfToken: req.authSession.csrfToken,
+    };
+  }
+
+  @Get('login')
+  @Throttle({ default: { limit: 15, ttl: 60_000 } })
+  @Header('Cache-Control', 'no-store')
+  login(
+    @Req() req: FastifyRequest,
+    @Res({ passthrough: true }) res: FastifyReply,
+    @Query('locale') locale?: string,
+  ) {
+    return { loginUrl: this.authService.getLoginURL(req, res, locale) };
+  }
+
+  @Get('oidc/redirect')
+  @Header('Cache-Control', 'no-store')
+  async handleKeycloakRedirect(
+    @Req() req: FastifyRequest,
+    @Res() res: FastifyReply,
+    @Query('code') code?: string,
+    @Query('state') state?: string,
+    @Query('iss') issuer?: string,
+  ) {
+    const callback = `${this.config.getOrThrow<string>('auth.frontendOrigin')}/auth/callback`;
+    res.header('Cache-Control', 'no-store');
+    res.header('Referrer-Policy', 'no-referrer');
+    try {
+      const authService: AuthService = this.authService;
+      await authService.completeLogin(req, res, code, state, issuer);
+      return res.redirect(callback, HttpStatus.FOUND);
+    } catch (error: unknown) {
+      if (error instanceof EmailVerificationRequiredException) {
+        return res.redirect(
+          `${callback}?error=email_verification_required`,
+          HttpStatus.FOUND,
+        );
+      }
+      // Do not leak provider responses, codes, tokens or personal data in logs.
+      this.logger.warn('OIDC callback failed');
+      return res.redirect(`${callback}?error=login_failed`, HttpStatus.FOUND);
+    }
+  }
 
   @Post('logout')
   @HttpCode(HttpStatus.OK)
+  @Header('Cache-Control', 'no-store')
   async logout(
     @Req() req: FastifyRequest,
     @Res({ passthrough: true }) res: FastifyReply,
@@ -36,74 +92,12 @@ export class AuthController {
 
   @Post('logout-all')
   @HttpCode(HttpStatus.OK)
-  @UseGuards(JwtAuthGuard)
+  @Header('Cache-Control', 'no-store')
   async logoutAll(
-    @Req() req: FastifyRequest & { user?: { id: string } },
+    @Req() req: FastifyRequest,
     @Res({ passthrough: true }) res: FastifyReply,
   ) {
-    await this.authService.logoutAll(req.user!.id, res);
+    await this.authService.logout(req, res, true);
     return { success: true };
-  }
-
-  @Post('register')
-  @UseGuards(JwtAuthGuard)
-  async register(@Req() req: { user: UserRegisterDto }) {
-    const user = await this.authService.register(req.user);
-    return { success: true, data: { user } };
-  }
-
-  @Get('me')
-  @UseGuards(JwtAuthGuard)
-  me(@Req() req: FastifyRequest) {
-    return {
-      success: true,
-      // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-member-access
-      data: { user: (req as any).user },
-    };
-  }
-
-  @Get('login')
-  login(@Res({ passthrough: true }) res: FastifyReply) {
-    // we need to pass the response because the service has to write the OIDC state cookie too
-    const loginUrl = this.authService.getLoginURL(res);
-    return {
-      success: true,
-      data: { loginUrl },
-    };
-  }
-
-  @Get('oidc/redirect')
-  async handleKeycloakRedirect(
-    @Req() req: FastifyRequest,
-    @Res() res: FastifyReply,
-    @Query('code') code: string,
-    @Query('state') state: string,
-  ) {
-    const frontendOrigin = this.configService.getOrThrow<string>(
-      'auth.frontendOrigin',
-    );
-
-    this.authService.validateOidcState(req, res, state);
-
-    await this.authService.exchangeAuthorizationCode(req, res, code);
-
-    return res.status(302).redirect(`${frontendOrigin}/auth/callback`);
-  }
-
-  @Post('refresh')
-  @HttpCode(HttpStatus.OK)
-  async refresh(
-    @Req() req: FastifyRequest,
-    @Res({ passthrough: true }) res: FastifyReply,
-    // kept for consistent validation; cookie carries the real token
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    @Body() _dto: RefreshDto,
-  ) {
-    const { accessToken, expiresIn, refreshExpiresIn, tokenType, scope } =
-      await this.authService.refresh(req, res);
-    return {
-      success: true,
-      data: { accessToken, expiresIn, refreshExpiresIn, tokenType, scope },
-    };
   }
 }

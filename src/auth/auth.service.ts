@@ -1,435 +1,587 @@
-/* eslint-disable @typescript-eslint/no-unsafe-assignment */
 import {
   BadGatewayException,
   ForbiddenException,
   Injectable,
+  Logger,
   UnauthorizedException,
 } from '@nestjs/common';
-// import * as bcrypt from 'bcrypt';
-import { JwtService } from '@nestjs/jwt';
 import { ConfigService } from '@nestjs/config';
-import { createHash, randomBytes, timingSafeEqual } from 'crypto';
-import { and, eq, isNull } from 'drizzle-orm';
+import { createHash, randomBytes } from 'node:crypto';
+import { eq, lt, or, sql } from 'drizzle-orm';
 import type { FastifyReply, FastifyRequest } from 'fastify';
-import { UsersService } from '../users/users.service';
 import { DatabaseService } from '../database/database.service';
-import { refreshTokens, users } from '../database/schema';
-import { UserRegisterDto } from './dto/user-register.dto';
+import { bffSessions, type BffSession } from '../database/schema';
+import { UsersService, type OidcIdentity } from '../users/users.service';
+import { SessionCrypto } from './session-crypto';
+import type { AuthSession } from './auth.types';
 
-function sha256Hex(value: string): string {
-  return createHash('sha256').update(value).digest('hex');
-}
+type CookiesConfig = {
+  sessionCookieName: string;
+  oidcCookieName: string;
+  sameSite: 'lax' | 'strict' | 'none';
+  secure: boolean;
+  path: string;
+};
 
-type TokenExchangeResult = {
+type KeycloakConfig = {
+  keycloakBaseUrl: string;
+  internalKeycloakBaseUrl?: string;
+  realm: string;
+  clientId: string;
+  clientSecret: string;
+  redirectUri: string;
+};
+
+type ProviderTokens = {
   accessToken: string;
-  expiresIn?: number;
+  refreshToken: string;
+  expiresIn: number;
   refreshExpiresIn?: number;
-  tokenType?: string;
-  scope?: string;
 };
 
-type KeycloakTokenResponse = {
-  access_token?: string;
-  refresh_token?: string;
-  expires_in?: number;
-  refresh_expires_in?: number;
-  token_type?: string;
-  scope?: string;
-  error?: string;
-  error_description?: string;
-};
+type OidcAttempt = { state: string; verifier: string; expiresAt: number };
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
 
 @Injectable()
 export class AuthService {
+  private readonly logger = new Logger(AuthService.name);
+  private nextCleanupAt = 0;
+
   constructor(
     private readonly usersService: UsersService,
-    private readonly jwtService: JwtService,
     private readonly config: ConfigService,
     private readonly databaseService: DatabaseService,
+    private readonly crypto: SessionCrypto,
   ) {}
 
-  private get cookieCfg() {
-    return this.config.get('auth.cookies') as {
-      refreshCookieName: string;
-      csrfCookieName: string;
-      oidcStateCookieName: string;
-      oidcCodeVerifierCookieName: string;
-      domain?: string;
-      sameSite: 'lax' | 'strict' | 'none';
-      path: string;
-      secure: boolean;
-    };
+  private get cookieCfg(): CookiesConfig {
+    return this.config.getOrThrow<CookiesConfig>('auth.cookies');
   }
 
-  private get jwtCfg() {
-    return this.config.get('auth.jwt') as {
-      issuer: string;
-      audience: string;
-      publicKey: string;
-      privateKey: string;
-      accessTtlSeconds: number;
-      refreshTtlSeconds: number;
-    };
+  private get keycloakCfg(): KeycloakConfig {
+    return this.config.getOrThrow<KeycloakConfig>('auth.keycloak');
   }
 
-  private setRefreshCookie(res: FastifyReply, token: string) {
-    const { refreshCookieName, domain, sameSite, path, secure } =
-      this.cookieCfg;
-    res.setCookie(refreshCookieName, token, {
-      httpOnly: true,
-      secure,
-      sameSite,
-      domain,
-      path,
-      maxAge: this.jwtCfg.refreshTtlSeconds,
+  private get issuer(): string {
+    const { keycloakBaseUrl, realm } = this.keycloakCfg;
+    return `${keycloakBaseUrl}/realms/${encodeURIComponent(realm)}`;
+  }
+
+  private endpoint(path: 'auth' | 'token' | 'userinfo' | 'logout'): string {
+    return `${this.issuer}/protocol/openid-connect/${path}`;
+  }
+
+  private internalEndpoint(path: 'token' | 'userinfo' | 'logout'): string {
+    const { keycloakBaseUrl, internalKeycloakBaseUrl, realm } =
+      this.keycloakCfg;
+    const baseUrl = internalKeycloakBaseUrl ?? keycloakBaseUrl;
+    return `${baseUrl}/realms/${encodeURIComponent(realm)}/protocol/openid-connect/${path}`;
+  }
+
+  private cookieOptions() {
+    const { secure, sameSite, path } = this.cookieCfg;
+    return { httpOnly: true, secure, sameSite, path };
+  }
+
+  private clearSessionCookie(res?: FastifyReply): void {
+    res?.clearCookie(this.cookieCfg.sessionCookieName, this.cookieOptions());
+  }
+
+  private clearOidcCookie(res: FastifyReply): void {
+    res.clearCookie(this.cookieCfg.oidcCookieName, {
+      ...this.cookieOptions(),
+      sameSite: 'lax',
     });
   }
 
-  private clearRefreshCookie(res: FastifyReply) {
-    const { refreshCookieName, domain, sameSite, path, secure } =
-      this.cookieCfg;
-    res.clearCookie(refreshCookieName, {
-      httpOnly: true,
-      secure,
-      sameSite,
-      domain,
-      path,
-    });
+  private sessionHash(req: FastifyRequest): string | null {
+    const value = req.cookies?.[this.cookieCfg.sessionCookieName];
+    return value && /^[A-Za-z0-9_-]{43}$/.test(value)
+      ? this.crypto.hash(value)
+      : null;
   }
 
-  private setCsrfCookie(res: FastifyReply, csrfToken: string) {
-    const { csrfCookieName, domain, sameSite, path, secure } = this.cookieCfg;
-    // Double-submit token: readable by JS so SPA can send it as X-CSRF-Token header.
-    res.setCookie(csrfCookieName, csrfToken, {
-      httpOnly: false,
-      secure,
-      sameSite,
-      domain,
-      path,
-      maxAge: this.jwtCfg.refreshTtlSeconds,
-    });
-  }
-
-  private clearCsrfCookie(res: FastifyReply) {
-    const { csrfCookieName, domain, sameSite, path, secure } = this.cookieCfg;
-    res.clearCookie(csrfCookieName, {
-      httpOnly: false,
-      secure,
-      sameSite,
-      domain,
-      path,
-    });
-  }
-
-  // OIDC state cookie is used to store the random state value during the OIDC flow to validate it later.
-  private setOidcStateCookie(res: FastifyReply, state: string) {
-    const { oidcStateCookieName, domain, sameSite, path, secure } =
-      this.cookieCfg;
-    res.setCookie(oidcStateCookieName, state, {
-      httpOnly: true,
-      secure,
-      sameSite,
-      domain,
-      path,
-      maxAge: 60 * 10,
-    });
-  }
-
-  // We start from the assumption that an attacker cannot read or forge
-  // HttpOnly cookies for our domain in the victim's browser. Under that
-  // assumption, "state" protects the OIDC callback (oidc/redirect) from login CSRF:
-  // an attacker may obtain their own valid authorization code from
-  // Keycloak, but they should not be able to make our backend accept that
-  // callback as if it belonged to the victim's login flow unless they also
-  // know the random state value that our backend generated earlier and
-  // stored in the victim's HttpOnly cookie.
-  private clearOidcStateCookie(res: FastifyReply) {
-    const { oidcStateCookieName, domain, sameSite, path, secure } =
-      this.cookieCfg;
-    res.clearCookie(oidcStateCookieName, {
-      httpOnly: true,
-      secure,
-      sameSite,
-      domain,
-      path,
-    });
-  }
-
-  // We start from the assumption that an attacker cannot read or forge
-  // HttpOnly cookies for our domain in the victim's browser. Under that
-  // assumption, PKCE stores the secret "code_verifier" only on our side,
-  // while the login URL sent to Keycloak contains only the derived
-  // "code_challenge". Later, when we exchange the authorization code for
-  // tokens, we send the original code_verifier to Keycloak so it can verify
-  // that the same party who started the login flow is also the one trying
-  // to redeem the code. This helps protect the authorization code from
-  // theft, replay, or misuse by an attacker who may somehow obtain the code
-  // itself but does not know the matching code_verifier stored in the
-  // victim's HttpOnly cookie.
-  private setOidcCodeVerifierCookie(res: FastifyReply, codeVerifier: string) {
-    const { oidcCodeVerifierCookieName, domain, sameSite, path, secure } =
-      this.cookieCfg;
-    res.setCookie(oidcCodeVerifierCookieName, codeVerifier, {
-      httpOnly: true,
-      secure,
-      sameSite,
-      domain,
-      path,
-      maxAge: 60 * 10,
-    });
-  }
-
-  private clearOidcCodeVerifierCookie(res: FastifyReply) {
-    const { oidcCodeVerifierCookieName, domain, sameSite, path, secure } =
-      this.cookieCfg;
-    res.clearCookie(oidcCodeVerifierCookieName, {
-      httpOnly: true,
-      secure,
-      sameSite,
-      domain,
-      path,
-    });
-  }
-
-  private getOidcCodeVerifier(req: FastifyRequest): string | undefined {
-    return req.cookies?.[this.cookieCfg.oidcCodeVerifierCookieName];
-  }
-
-  private get keycloakCfg() {
-    return this.config.get('auth.keycloak') as {
-      keycloakBaseUrl: string;
-      realm: string;
-      clientId: string;
-      clientSecret?: string;
-      redirectUri: string;
-    };
-  }
-
-  async logout(req: FastifyRequest, res: FastifyReply): Promise<void> {
-    const refreshTokenValue = req.cookies?.[this.cookieCfg.refreshCookieName];
-
-    if (refreshTokenValue) {
-      const tokenHash = sha256Hex(refreshTokenValue);
-      await this.databaseService.db
-        .update(refreshTokens)
-        .set({ revokedAt: new Date() })
-        .where(
-          and(
-            eq(refreshTokens.tokenHash, tokenHash),
-            isNull(refreshTokens.revokedAt),
-          ),
-        );
+  validateOrigin(req: FastifyRequest): void {
+    if (
+      req.headers.origin !==
+      this.config.getOrThrow<string>('auth.frontendOrigin')
+    ) {
+      throw new ForbiddenException('Request origin is not allowed');
     }
-
-    this.clearRefreshCookie(res);
-    this.clearCsrfCookie(res);
-    this.clearOidcStateCookie(res);
-    this.clearOidcCodeVerifierCookie(res);
   }
 
-  async logoutAll(userId: string, res: FastifyReply): Promise<void> {
-    await this.databaseService.db
-      .update(refreshTokens)
-      .set({ revokedAt: new Date() })
-      .where(
-        and(eq(refreshTokens.userId, userId), isNull(refreshTokens.revokedAt)),
-      );
-
-    this.clearRefreshCookie(res);
-    this.clearCsrfCookie(res);
-    this.clearOidcStateCookie(res);
-    this.clearOidcCodeVerifierCookie(res);
+  validateCsrf(req: FastifyRequest, expected: string): void {
+    const provided = req.headers['x-csrf-token'];
+    if (
+      typeof provided !== 'string' ||
+      provided.length > 128 ||
+      !this.crypto.equals(provided, expected)
+    ) {
+      throw new ForbiddenException('Invalid CSRF token');
+    }
   }
 
-  async register(dto: UserRegisterDto) {
-    const { email } = dto;
-    const existing = await this.usersService.findByEmail(email);
-    if (existing) throw new ForbiddenException('Email already in use');
-
-    const [user] = await this.databaseService.db
-      .insert(users)
-      .values({
-        ...dto,
-      })
-      .returning();
-
-    return this.usersService.toPublicUser(user);
-  }
-
-  getLoginURL(res: FastifyReply): string {
-    const { keycloakBaseUrl, realm, clientId, redirectUri } = this.keycloakCfg;
-    // Generate a random state and store it in a cookie to validate later
-    const state = randomBytes(32).toString('hex');
-    const codeVerifier = randomBytes(32).toString('base64url');
-    const codeChallenge = createHash('sha256')
-      .update(codeVerifier)
-      .digest('base64url');
-    this.setOidcStateCookie(res, state);
-    this.setOidcCodeVerifierCookie(res, codeVerifier);
+  getLoginURL(
+    req: FastifyRequest,
+    res: FastifyReply,
+    requestedLocale?: string,
+  ): string {
+    // Prevent another site resetting a login attempt. Top-level same-site
+    // navigation without an Origin header remains supported.
+    if (req.headers.origin !== undefined) this.validateOrigin(req);
+    else if (req.headers['sec-fetch-site'] === 'cross-site')
+      throw new ForbiddenException('Request origin is not allowed');
+    const state = randomBytes(32).toString('base64url');
+    const verifier = randomBytes(32).toString('base64url');
+    const attempt: OidcAttempt = {
+      state,
+      verifier,
+      expiresAt: Date.now() + 600_000,
+    };
+    res.setCookie(
+      this.cookieCfg.oidcCookieName,
+      this.crypto.encrypt(JSON.stringify(attempt), 'oidc-attempt'),
+      {
+        ...this.cookieOptions(),
+        sameSite: 'lax',
+        maxAge: 600,
+      },
+    );
     const params = new URLSearchParams({
-      client_id: clientId,
-      redirect_uri: redirectUri,
+      client_id: this.keycloakCfg.clientId,
+      redirect_uri: this.keycloakCfg.redirectUri,
       response_type: 'code',
       scope: 'openid profile email',
       state,
-      code_challenge: codeChallenge,
+      code_challenge: createHash('sha256').update(verifier).digest('base64url'),
       code_challenge_method: 'S256',
+      ui_locales: requestedLocale === 'el' ? 'el' : 'en',
     });
-    return `${keycloakBaseUrl}/realms/${realm}/protocol/openid-connect/auth?${params.toString()}`;
+    return `${this.endpoint('auth')}?${params.toString()}`;
   }
 
-  async exchangeAuthorizationCode(
+  private readOidcAttempt(req: FastifyRequest, state?: string): OidcAttempt {
+    const cookie = req.cookies?.[this.cookieCfg.oidcCookieName];
+    if (!cookie || typeof state !== 'string' || state.length > 128)
+      throw new UnauthorizedException('Missing OIDC state');
+    let attempt: unknown;
+    try {
+      attempt = JSON.parse(this.crypto.decrypt(cookie, 'oidc-attempt'));
+    } catch {
+      throw new UnauthorizedException('Invalid OIDC attempt');
+    }
+    if (
+      !isRecord(attempt) ||
+      typeof attempt.state !== 'string' ||
+      typeof attempt.verifier !== 'string' ||
+      typeof attempt.expiresAt !== 'number' ||
+      attempt.expiresAt <= Date.now() ||
+      !this.crypto.equals(attempt.state, state)
+    ) {
+      throw new UnauthorizedException('Invalid or expired OIDC state');
+    }
+    return attempt as OidcAttempt;
+  }
+
+  async completeLogin(
     req: FastifyRequest,
     res: FastifyReply,
     code?: string,
-  ): Promise<TokenExchangeResult> {
-    const codeVerifier = this.getOidcCodeVerifier(req);
-    this.clearOidcCodeVerifierCookie(res);
-
-    if (!code) throw new UnauthorizedException('Missing authorization code');
-
-    if (!codeVerifier)
-      throw new UnauthorizedException('Missing PKCE code verifier');
-
-    const { keycloakBaseUrl, realm, clientId, clientSecret, redirectUri } =
-      this.keycloakCfg;
-    const tokenEndpoint = `${keycloakBaseUrl}/realms/${realm}/protocol/openid-connect/token`;
-
-    const body = new URLSearchParams({
+    state?: string,
+    issuer?: string,
+  ): Promise<void> {
+    this.clearOidcCookie(res);
+    const attempt = this.readOidcAttempt(req, state);
+    if (
+      typeof code !== 'string' ||
+      !code ||
+      code.length > 4096 ||
+      (issuer !== undefined && issuer !== this.issuer)
+    ) {
+      throw new UnauthorizedException('Invalid authorization response');
+    }
+    const tokens = await this.exchangeTokens({
       grant_type: 'authorization_code',
-      client_id: clientId,
       code,
-      redirect_uri: redirectUri,
-      code_verifier: codeVerifier,
+      redirect_uri: this.keycloakCfg.redirectUri,
+      code_verifier: attempt.verifier,
     });
-
-    if (clientSecret) body.set('client_secret', clientSecret);
-
-    const response = await fetch(tokenEndpoint, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/x-www-form-urlencoded',
-        Accept: 'application/json',
-      },
-      body,
-    });
-
-    const status = response.status;
-    const isOk = response.ok;
-    const contentType = response.headers.get('content-type');
-
-    let payload: KeycloakTokenResponse;
     try {
-      payload = await response.json();
-      console.log('Keycloak token response body read successfully');
-    } catch (error: unknown) {
-      console.error('Failed to read Keycloak token response body', {
-        error,
-        status,
-        contentType,
-        bodyUsed: response.bodyUsed,
+      // Userinfo is read from the configured issuer over a server connection;
+      // identity is never taken from an unverified JWT payload or browser input.
+      const identity = await this.fetchIdentity(tokens.accessToken);
+      const user = await this.usersService.upsertOidcUser(identity);
+      const now = Date.now();
+      const hardExpiry = new Date(
+        now + this.config.getOrThrow<number>('auth.session.ttlSeconds') * 1000,
+      );
+      const refreshExpiresAt = this.refreshExpiry(
+        tokens.refreshExpiresIn,
+        hardExpiry,
+        now,
+      );
+      const secret = randomBytes(32).toString('base64url');
+      const sessionHash = this.crypto.hash(secret);
+      const previousHash = this.sessionHash(req);
+      await this.databaseService.db.transaction(async (tx) => {
+        await tx.insert(bffSessions).values({
+          userId: user.id,
+          sessionHash,
+          accessTokenEncrypted: this.crypto.encrypt(
+            tokens.accessToken,
+            `${sessionHash}:access`,
+          ),
+          refreshTokenEncrypted: this.crypto.encrypt(
+            tokens.refreshToken,
+            `${sessionHash}:refresh`,
+          ),
+          accessExpiresAt: new Date(now + tokens.expiresIn * 1000),
+          refreshExpiresAt,
+          expiresAt: hardExpiry,
+        });
+        if (previousHash)
+          await tx
+            .delete(bffSessions)
+            .where(eq(bffSessions.sessionHash, previousHash));
       });
+      res.setCookie(this.cookieCfg.sessionCookieName, secret, {
+        ...this.cookieOptions(),
+        maxAge: Math.floor((hardExpiry.getTime() - now) / 1000),
+      });
+    } catch (error: unknown) {
+      await this.revokeProviderToken(tokens.refreshToken);
       throw error;
     }
+    await this.cleanupExpiredSessions();
+  }
 
-    const accessToken = payload?.access_token;
-    const refreshToken = payload?.refresh_token;
-
-    if (!isOk || !accessToken || !refreshToken) {
-      throw new BadGatewayException(
-        payload?.error_description ??
-          payload?.error ??
-          'Failed to exchange authorization code with Keycloak',
-      );
+  async authenticate(
+    req: FastifyRequest,
+    res?: FastifyReply,
+  ): Promise<AuthSession> {
+    const hash = this.sessionHash(req);
+    if (!hash) {
+      this.clearSessionCookie(res);
+      throw new UnauthorizedException('Authentication required');
     }
-
-    this.setRefreshCookie(res, refreshToken);
-
+    const session = await this.databaseService.db.transaction(async (tx) => {
+      // A row lock is essential with Keycloak refresh-token rotation: a second
+      // request must read the committed replacement instead of reusing a token.
+      const [current] = await tx
+        .select()
+        .from(bffSessions)
+        .where(eq(bffSessions.sessionHash, hash))
+        .for('update');
+      if (!current) return null;
+      const now = Date.now();
+      if (
+        current.expiresAt.getTime() <= now ||
+        current.refreshExpiresAt.getTime() <= now
+      ) {
+        await tx.delete(bffSessions).where(eq(bffSessions.id, current.id));
+        return null;
+      }
+      if (current.accessExpiresAt.getTime() > now + 30_000) return current;
+      let refreshToken: string;
+      try {
+        refreshToken = this.crypto.decrypt(
+          current.refreshTokenEncrypted,
+          `${hash}:refresh`,
+        );
+      } catch {
+        await tx.delete(bffSessions).where(eq(bffSessions.id, current.id));
+        return null;
+      }
+      let tokens: ProviderTokens;
+      try {
+        tokens = await this.exchangeTokens({
+          grant_type: 'refresh_token',
+          refresh_token: refreshToken,
+        });
+      } catch (error: unknown) {
+        if (!(error instanceof UnauthorizedException)) throw error;
+        // Return rather than throw here so the revocation is committed.
+        await tx.delete(bffSessions).where(eq(bffSessions.id, current.id));
+        return null;
+      }
+      const refreshedAt = Date.now();
+      const [refreshed] = await tx
+        .update(bffSessions)
+        .set({
+          accessTokenEncrypted: this.crypto.encrypt(
+            tokens.accessToken,
+            `${hash}:access`,
+          ),
+          refreshTokenEncrypted: this.crypto.encrypt(
+            tokens.refreshToken,
+            `${hash}:refresh`,
+          ),
+          accessExpiresAt: new Date(refreshedAt + tokens.expiresIn * 1000),
+          refreshExpiresAt: this.refreshExpiry(
+            tokens.refreshExpiresIn,
+            current.expiresAt,
+            refreshedAt,
+            current.refreshExpiresAt,
+          ),
+        })
+        .where(eq(bffSessions.id, current.id))
+        .returning();
+      return refreshed;
+    });
+    if (!session) {
+      this.clearSessionCookie(res);
+      throw new UnauthorizedException('Session expired; sign in again');
+    }
+    const user = await this.usersService.findById(session.userId);
+    if (!user?.keycloakSubject) {
+      this.clearSessionCookie(res);
+      throw new UnauthorizedException('Account unavailable');
+    }
     return {
-      accessToken,
-      expiresIn: payload.expires_in,
-      refreshExpiresIn: payload.refresh_expires_in,
-      tokenType: payload.token_type,
-      scope: payload.scope,
+      id: session.id,
+      user: {
+        ...this.usersService.toPublicUser(user),
+        keycloakSubject: user.keycloakSubject,
+      },
+      csrfToken: this.crypto.csrfToken(hash),
     };
   }
 
-  async refresh(
+  async logout(
     req: FastifyRequest,
     res: FastifyReply,
-  ): Promise<TokenExchangeResult> {
-    const refreshToken = req.cookies?.[this.cookieCfg.refreshCookieName];
+    all = false,
+  ): Promise<void> {
+    this.validateOrigin(req);
+    const hash = this.sessionHash(req);
+    let revoked: BffSession[] = [];
+    if (hash) {
+      // Serialize logout-all per account before locking individual rows. Two
+      // devices logging out together otherwise risk locking each other's row.
+      const [candidate] = all
+        ? await this.databaseService.db
+            .select({ userId: bffSessions.userId })
+            .from(bffSessions)
+            .where(eq(bffSessions.sessionHash, hash))
+            .limit(1)
+        : [];
+      revoked = await this.databaseService.db.transaction(async (tx) => {
+        if (candidate)
+          await tx.execute(
+            sql`select pg_advisory_xact_lock(hashtextextended(${candidate.userId}, 0))`,
+          );
+        const [current] = await tx
+          .select()
+          .from(bffSessions)
+          .where(eq(bffSessions.sessionHash, hash))
+          .for('update');
+        if (!current) return [];
+        this.validateCsrf(req, this.crypto.csrfToken(hash));
+        // An expired cookie must never be sufficient to revoke other sessions.
+        const revokeAll =
+          all &&
+          current.expiresAt > new Date() &&
+          current.refreshExpiresAt > new Date();
+        return tx
+          .delete(bffSessions)
+          .where(
+            revokeAll
+              ? eq(bffSessions.userId, current.userId)
+              : eq(bffSessions.id, current.id),
+          )
+          .returning();
+      });
+    }
+    this.clearSessionCookie(res);
+    this.clearOidcCookie(res);
+    // Local revocation succeeds even when the identity provider is unavailable.
+    // A small batch bounds simultaneous connections for logout-all.
+    for (let i = 0; i < revoked.length; i += 5) {
+      await Promise.all(
+        revoked.slice(i, i + 5).map(async (session) => {
+          try {
+            const token = this.crypto.decrypt(
+              session.refreshTokenEncrypted,
+              `${session.sessionHash}:refresh`,
+            );
+            await this.revokeProviderToken(token);
+          } catch {
+            this.logger.warn(
+              'A revoked session contained unreadable provider credentials',
+            );
+          }
+        }),
+      );
+    }
+  }
 
-    if (!refreshToken) throw new UnauthorizedException('Missing refresh token');
+  private refreshExpiry(
+    seconds: number | undefined,
+    hardExpiry: Date,
+    now: number,
+    fallback = hardExpiry,
+  ): Date {
+    // Keycloak uses zero when refresh expiry is unlimited. Our hard cap applies.
+    const providerExpiry =
+      seconds === 0
+        ? hardExpiry.getTime()
+        : seconds === undefined
+          ? fallback.getTime()
+          : now + seconds * 1000;
+    return new Date(Math.min(hardExpiry.getTime(), providerExpiry));
+  }
 
-    const { keycloakBaseUrl, realm, clientId, clientSecret } = this.keycloakCfg;
-    const tokenEndpoint = `${keycloakBaseUrl}/realms/${realm}/protocol/openid-connect/token`;
+  private async providerFetch(
+    path: 'token' | 'userinfo' | 'logout',
+    init: RequestInit,
+  ): Promise<Response> {
+    try {
+      return await fetch(this.internalEndpoint(path), {
+        ...init,
+        redirect: 'error',
+        signal: AbortSignal.timeout(10_000),
+      });
+    } catch {
+      throw new BadGatewayException(
+        'Identity provider is temporarily unavailable',
+      );
+    }
+  }
 
-    const body = new URLSearchParams({
-      grant_type: 'refresh_token',
-      client_id: clientId,
-      refresh_token: refreshToken,
-    });
-
-    if (clientSecret) body.set('client_secret', clientSecret);
-
-    const response = await fetch(tokenEndpoint, {
+  private async exchangeTokens(
+    parameters: Record<string, string>,
+  ): Promise<ProviderTokens> {
+    const response = await this.providerFetch('token', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/x-www-form-urlencoded',
         Accept: 'application/json',
       },
-      body,
+      body: new URLSearchParams({
+        ...parameters,
+        client_id: this.keycloakCfg.clientId,
+        client_secret: this.keycloakCfg.clientSecret,
+      }),
     });
-
-    const payload = (await response
-      .json()
-      .catch(() => null)) as KeycloakTokenResponse | null;
-
-    const accessToken = payload?.access_token;
-    const nextRefreshToken = payload?.refresh_token;
-
-    if (!response.ok || !accessToken) {
-      this.clearRefreshCookie(res);
-      this.clearCsrfCookie(res);
-      throw new UnauthorizedException(
-        payload?.error_description ??
-          payload?.error ??
-          'Failed to refresh access token',
+    const payload: unknown = await response.json().catch(() => null);
+    if (!response.ok) {
+      if (
+        response.status === 400 &&
+        isRecord(payload) &&
+        payload.error === 'invalid_grant'
+      ) {
+        throw new UnauthorizedException(
+          'The identity provider session has expired',
+        );
+      }
+      throw new BadGatewayException(
+        'Identity provider could not complete authentication',
       );
     }
-
-    if (nextRefreshToken) {
-      this.setRefreshCookie(res, nextRefreshToken);
+    if (
+      !isRecord(payload) ||
+      typeof payload.access_token !== 'string' ||
+      !payload.access_token ||
+      typeof payload.refresh_token !== 'string' ||
+      !payload.refresh_token ||
+      typeof payload.expires_in !== 'number' ||
+      !Number.isFinite(payload.expires_in) ||
+      payload.expires_in <= 0 ||
+      (payload.refresh_expires_in !== undefined &&
+        (typeof payload.refresh_expires_in !== 'number' ||
+          !Number.isFinite(payload.refresh_expires_in) ||
+          payload.refresh_expires_in < 0))
+    ) {
+      throw new BadGatewayException(
+        'Identity provider returned an invalid token response',
+      );
     }
-
     return {
-      accessToken,
-      expiresIn: payload?.expires_in,
-      refreshExpiresIn: payload?.refresh_expires_in,
-      tokenType: payload?.token_type,
-      scope: payload?.scope,
+      accessToken: payload.access_token,
+      refreshToken: payload.refresh_token,
+      expiresIn: payload.expires_in,
+      refreshExpiresIn: payload.refresh_expires_in,
     };
   }
 
-  validateOidcState(
-    req: FastifyRequest,
-    res: FastifyReply,
-    receivedState?: string,
-  ): void {
-    const expectedState = req.cookies?.[this.cookieCfg.oidcStateCookieName];
-    this.clearOidcStateCookie(res);
-
-    if (!receivedState || !expectedState)
-      throw new UnauthorizedException('Missing OIDC state');
-
-    const received = Buffer.from(receivedState);
-    const expected = Buffer.from(expectedState);
-
+  private async fetchIdentity(accessToken: string): Promise<OidcIdentity> {
+    const response = await this.providerFetch('userinfo', {
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        Accept: 'application/json',
+      },
+    });
+    const identity: unknown = await response.json().catch(() => null);
     if (
-      received.length !== expected.length ||
-      !timingSafeEqual(received, expected)
-    )
-      throw new UnauthorizedException('Invalid OIDC state');
+      !response.ok ||
+      !isRecord(identity) ||
+      typeof identity.sub !== 'string' ||
+      !identity.sub ||
+      identity.sub.length > 255 ||
+      typeof identity.email !== 'string' ||
+      identity.email.length > 320 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(identity.email)
+    ) {
+      throw new UnauthorizedException(
+        'The identity provider must supply a subject and email',
+      );
+    }
+    return {
+      subject: identity.sub,
+      email: identity.email,
+      emailVerified: identity.email_verified === true,
+      firstName:
+        typeof identity.given_name === 'string'
+          ? identity.given_name.slice(0, 100)
+          : null,
+      lastName:
+        typeof identity.family_name === 'string'
+          ? identity.family_name.slice(0, 100)
+          : null,
+    };
+  }
+
+  private async revokeProviderToken(refreshToken: string): Promise<void> {
+    try {
+      const response = await this.providerFetch('logout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({
+          client_id: this.keycloakCfg.clientId,
+          client_secret: this.keycloakCfg.clientSecret,
+          refresh_token: refreshToken,
+        }),
+      });
+      if (!response.ok)
+        this.logger.warn(
+          'Identity provider logout failed after local session revocation',
+        );
+    } catch {
+      this.logger.warn(
+        'Identity provider unavailable during logout; local session revoked',
+      );
+    }
+  }
+
+  private async cleanupExpiredSessions(): Promise<void> {
+    if (Date.now() < this.nextCleanupAt) return;
+    this.nextCleanupAt = Date.now() + 3_600_000;
+    try {
+      await this.databaseService.db
+        .delete(bffSessions)
+        .where(
+          or(
+            lt(bffSessions.expiresAt, new Date()),
+            lt(bffSessions.refreshExpiresAt, new Date()),
+          ),
+        );
+    } catch {
+      this.logger.warn(
+        'Expired session cleanup failed; a later login will retry',
+      );
+    }
   }
 }

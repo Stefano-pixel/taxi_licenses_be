@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 140" role="img" aria-labelledby="title">
+  <title id="title">TaxiAgora.gr</title>
+  <g transform="translate(8 14)" fill="none" stroke="#f5b400" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 58h92l-12-28a12 12 0 0 0-11-7H43a12 12 0 0 0-11 7z"/>
+    <rect x="12" y="56" width="108" height="43" rx="12"/>
+    <path d="M31 99v12M101 99v12M50 23V11h32v12"/>
+    <circle cx="36" cy="77" r="8" fill="#f5b400" stroke="none"/>
+    <circle cx="96" cy="77" r="8" fill="#f5b400" stroke="none"/>
+  </g>
+  <text x="145" y="96" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">
+    <tspan fill="#f5b400">Taxi</tspan><tspan fill="#071a38">Agora.gr</tspan>
+  </text>
+</svg>

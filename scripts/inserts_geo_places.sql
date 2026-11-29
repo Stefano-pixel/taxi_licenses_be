@@ -1,59 +1,68 @@
-INSERT INTO regions (id, code, name_el, name_en)
+-- Idempotent seed: preserve existing records and resolve relationships by stable codes.
+BEGIN;
+
+INSERT INTO regions (code, name_el, name_en)
 VALUES
-  (1, 'attica', 'Αττική', 'Attica'),
-  (2, 'central_macedonia', 'Κεντρική Μακεδονία', 'Central Macedonia'),
-  (3, 'western_macedonia', 'Δυτική Μακεδονία', 'Western Macedonia'),
-  (4, 'epirus', 'Ήπειρος', 'Epirus'),
-  (5, 'thessaly', 'Θεσσαλία', 'Thessaly'),
-  (6, 'western_greece', 'Δυτική Ελλάδα', 'Western Greece'),
-  (7, 'central_greece', 'Στερεά Ελλάδα', 'Central Greece'),
-  (8, 'peloponnese', 'Πελοπόννησος', 'Peloponnese'),
-  (9, 'north_aegean', 'Βόρειο Αιγαίο', 'North Aegean'),
-  (10, 'south_aegean', 'Νότιο Αιγαίο', 'South Aegean'),
-  (11, 'crete', 'Κρήτη', 'Crete'),
-  (12, 'ionian_islands', 'Ιόνια Νησιά', 'Ionian Islands'),
-  (13, 'eastern_macedonia_and_thrace', 'Ανατολική Μακεδονία και Θράκη', 'Eastern Macedonia and Thrace');
+  ('attica', 'Αττική', 'Attica'),
+  ('central_macedonia', 'Κεντρική Μακεδονία', 'Central Macedonia'),
+  ('western_macedonia', 'Δυτική Μακεδονία', 'Western Macedonia'),
+  ('epirus', 'Ήπειρος', 'Epirus'),
+  ('thessaly', 'Θεσσαλία', 'Thessaly'),
+  ('western_greece', 'Δυτική Ελλάδα', 'Western Greece'),
+  ('central_greece', 'Στερεά Ελλάδα', 'Central Greece'),
+  ('peloponnese', 'Πελοπόννησος', 'Peloponnese'),
+  ('north_aegean', 'Βόρειο Αιγαίο', 'North Aegean'),
+  ('south_aegean', 'Νότιο Αιγαίο', 'South Aegean'),
+  ('crete', 'Κρήτη', 'Crete'),
+  ('ionian_islands', 'Ιόνια Νησιά', 'Ionian Islands'),
+  ('eastern_macedonia_and_thrace', 'Ανατολική Μακεδονία και Θράκη', 'Eastern Macedonia and Thrace')
+ON CONFLICT (code) DO NOTHING;
 
-SELECT setval('regions_id_seq', (SELECT MAX(id) FROM regions));
-
+WITH seed_cities(region_code, code, name_el, name_en) AS (
+  VALUES
+  ('attica', 'F_HUyuU', 'Αθήνα', 'Athens'),
+  ('attica', 'ReB7Cpi', 'Πειραιάς', 'Piraeus'),
+  ('attica', 'eXf2tZ9', 'Περιστέρι', 'Peristeri'),
+  ('central_macedonia', 'YdDyGin', 'Θεσσαλονίκη', 'Thessaloniki'),
+  ('central_macedonia', 'xFX7UPa', 'Σέρρες', 'Serres'),
+  ('central_macedonia', 'wvk3zzD', 'Κατερίνη', 'Katerini'),
+  ('western_macedonia', 'ES-KxOg', 'Κοζάνη', 'Kozani'),
+  ('western_macedonia', 'gfKvqC0', 'Φλώρινα', 'Florina'),
+  ('western_macedonia', 'XTDmO8e', 'Γρεβενά', 'Grevena'),
+  ('epirus', '3DmcPz-', 'Ιωάννινα', 'Ioannina'),
+  ('epirus', 'zVsoY04', 'Άρτα', 'Arta'),
+  ('epirus', '6PmhjVN', 'Πρέβεζα', 'Preveza'),
+  ('thessaly', 'OJ_UiiV', 'Λάρισα', 'Larissa'),
+  ('thessaly', '5EVOMEQ', 'Βόλος', 'Volos'),
+  ('thessaly', 'qoJHlmL', 'Τρίκαλα', 'Trikala'),
+  ('western_greece', '_CBhPV-', 'Πάτρα', 'Patras'),
+  ('western_greece', 'quWqNxD', 'Αγρίνιο', 'Agrinio'),
+  ('western_greece', '7ayxoFf', 'Μεσολόγγι', 'Messolonghi'),
+  ('central_greece', 'A63EDuc', 'Λαμία', 'Lamia'),
+  ('central_greece', 'YzeRsnB', 'Λιβαδειά', 'Livadeia'),
+  ('central_greece', 'irMEHaD', 'Χαλκίδα', 'Chalcis'),
+  ('peloponnese', 'MQn6y6D', 'Τρίπολη', 'Tripoli'),
+  ('peloponnese', 'KSgCO2-', 'Καλαμάτα', 'Kalamata'),
+  ('peloponnese', '0P_GZi2', 'Σπάρτη', 'Sparta'),
+  ('north_aegean', 'UvM6dba', 'Μυτιλήνη', 'Mytilene'),
+  ('north_aegean', 'bsefThy', 'Χίος', 'Chios'),
+  ('north_aegean', 'o6xNmKP', 'Σάμος', 'Samos'),
+  ('south_aegean', 'WpmM_wq', 'Ερμούπολη', 'Ermoupoli'),
+  ('south_aegean', '2FCpxuA', 'Ρόδος', 'Rhodes'),
+  ('south_aegean', '1opunl0', 'Κως', 'Kos'),
+  ('crete', 'iCH5GLD', 'Ηράκλειο', 'Heraklion'),
+  ('crete', 'h_xrFWg', 'Χανιά', 'Chania'),
+  ('crete', 'jevlbYN', 'Ρέθυμνο', 'Rethymno'),
+  ('ionian_islands', 'gzDbTeo', 'Κέρκυρα', 'Corfu'),
+  ('ionian_islands', 'G8aOYAO', 'Ζάκυνθος', 'Zakynthos'),
+  ('ionian_islands', 'XLMDARj', 'Αργοστόλι', 'Argostoli'),
+  ('eastern_macedonia_and_thrace', 'QCiVa9M', 'Καβάλα', 'Kavala'),
+  ('eastern_macedonia_and_thrace', 'J4HrTkR', 'Αλεξανδρούπολη', 'Alexandroupoli'),
+  ('eastern_macedonia_and_thrace', 'g2hXIWX', 'Κομοτηνή', 'Komotini')
+)
 INSERT INTO cities (region_id, code, name_el, name_en)
-VALUES
-  (1, 'F_HUyuU', 'Αθήνα', 'Athens'),
-  (1, 'ReB7Cpi', 'Πειραιάς', 'Piraeus'),
-  (1, 'eXf2tZ9', 'Περιστέρι', 'Peristeri'),
-  (2, 'YdDyGin', 'Θεσσαλονίκη', 'Thessaloniki'),
-  (2, 'xFX7UPa', 'Σέρρες', 'Serres'),
-  (2, 'wvk3zzD', 'Κατερίνη', 'Katerini'),
-  (3, 'ES-KxOg', 'Κοζάνη', 'Kozani'),
-  (3, 'gfKvqC0', 'Φλώρινα', 'Florina'),
-  (3, 'XTDmO8e', 'Γρεβενά', 'Grevena'),
-  (4, '3DmcPz-', 'Ιωάννινα', 'Ioannina'),
-  (4, 'zVsoY04', 'Άρτα', 'Arta'),
-  (4, '6PmhjVN', 'Πρέβεζα', 'Preveza'),
-  (5, 'OJ_UiiV', 'Λάρισα', 'Larissa'),
-  (5, '5EVOMEQ', 'Βόλος', 'Volos'),
-  (5, 'qoJHlmL', 'Τρίκαλα', 'Trikala'),
-  (6, '_CBhPV-', 'Πάτρα', 'Patras'),
-  (6, 'quWqNxD', 'Αγρίνιο', 'Agrinio'),
-  (6, '7ayxoFf', 'Μεσολόγγι', 'Messolonghi'),
-  (7, 'A63EDuc', 'Λαμία', 'Lamia'),
-  (7, 'YzeRsnB', 'Λιβαδειά', 'Livadeia'),
-  (7, 'irMEHaD', 'Χαλκίδα', 'Chalcis'),
-  (8, 'MQn6y6D', 'Τρίπολη', 'Tripoli'),
-  (8, 'KSgCO2-', 'Καλαμάτα', 'Kalamata'),
-  (8, '0P_GZi2', 'Σπάρτη', 'Sparta'),
-  (9, 'UvM6dba', 'Μυτιλήνη', 'Mytilene'),
-  (9, 'bsefThy', 'Χίος', 'Chios'),
-  (9, 'o6xNmKP', 'Σάμος', 'Samos'),
-  (10, 'WpmM_wq', 'Ερμούπολη', 'Ermoupoli'),
-  (10, '2FCpxuA', 'Ρόδος', 'Rhodes'),
-  (10, '1opunl0', 'Κως', 'Kos'),
-  (11, 'iCH5GLD', 'Ηράκλειο', 'Heraklion'),
-  (11, 'h_xrFWg', 'Χανιά', 'Chania'),
-  (11, 'jevlbYN', 'Ρέθυμνο', 'Rethymno'),
-  (12, 'gzDbTeo', 'Κέρκυρα', 'Corfu'),
-  (12, 'G8aOYAO', 'Ζάκυνθος', 'Zakynthos'),
-  (12, 'XLMDARj', 'Αργοστόλι', 'Argostoli'),
-  (13, 'QCiVa9M', 'Καβάλα', 'Kavala'),
-  (13, 'J4HrTkR', 'Αλεξανδρούπολη', 'Alexandroupoli'),
-  (13, 'g2hXIWX', 'Κομοτηνή', 'Komotini');
+SELECT regions.id, seed_cities.code, seed_cities.name_el, seed_cities.name_en
+FROM seed_cities JOIN regions ON regions.code = seed_cities.region_code
+ON CONFLICT (code) DO NOTHING;
+
+COMMIT;

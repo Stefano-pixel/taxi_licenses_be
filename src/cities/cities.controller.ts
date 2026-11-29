@@ -1,15 +1,14 @@
-import { Controller, Get, Query, UseGuards } from '@nestjs/common';
-import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { Controller, Get, Query } from '@nestjs/common';
 import { CitiesService } from './cities.service';
 import { GetCitiesQueryDto } from './dto/get-cities-query.dto';
 import { CityResponseDto } from './dto/city-response.dto';
 
-@Controller('cities')
+// `/cities` remains as a compatibility alias for older frontend builds.
+@Controller(['license-seats', 'cities'])
 export class CitiesController {
   constructor(private readonly citiesService: CitiesService) {}
 
   @Get()
-  @UseGuards(JwtAuthGuard)
   findAll(@Query() query: GetCitiesQueryDto): Promise<CityResponseDto[]> {
     return this.citiesService.findAll(query.lang ?? 'en');
   }

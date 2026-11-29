@@ -1,11 +1,11 @@
 {
-  "id": "5eb6f3bc-8663-4a00-add9-f92ce01d9470",
+  "id": "b1c30654-5971-4eee-b3d5-d5b84c01ed36",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "version": "7",
   "dialect": "postgresql",
   "tables": {
-    "public.refresh_tokens": {
-      "name": "refresh_tokens",
+    "public.bff_sessions": {
+      "name": "bff_sessions",
       "schema": "",
       "columns": {
         "id": {
@@ -21,21 +21,33 @@
           "primaryKey": false,
           "notNull": true
         },
-        "jti": {
-          "name": "jti",
+        "session_hash": {
+          "name": "session_hash",
           "type": "varchar(64)",
           "primaryKey": false,
           "notNull": true
         },
-        "token_hash": {
-          "name": "token_hash",
-          "type": "varchar(128)",
+        "access_token_encrypted": {
+          "name": "access_token_encrypted",
+          "type": "text",
           "primaryKey": false,
           "notNull": true
         },
-        "family_id": {
-          "name": "family_id",
-          "type": "uuid",
+        "refresh_token_encrypted": {
+          "name": "refresh_token_encrypted",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "access_expires_at": {
+          "name": "access_expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "refresh_expires_at": {
+          "name": "refresh_expires_at",
+          "type": "timestamp with time zone",
           "primaryKey": false,
           "notNull": true
         },
@@ -51,26 +63,14 @@
           "primaryKey": false,
           "notNull": true,
           "default": "now()"
-        },
-        "revoked_at": {
-          "name": "revoked_at",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "replaced_by_token_id": {
-          "name": "replaced_by_token_id",
-          "type": "uuid",
-          "primaryKey": false,
-          "notNull": false
         }
       },
       "indexes": {
-        "refresh_tokens_jti_unique": {
-          "name": "refresh_tokens_jti_unique",
+        "bff_sessions_hash_unique": {
+          "name": "bff_sessions_hash_unique",
           "columns": [
             {
-              "expression": "jti",
+              "expression": "session_hash",
               "isExpression": false,
               "asc": true,
               "nulls": "last"
@@ -80,12 +80,42 @@
           "concurrently": false,
           "method": "btree",
           "with": {}
+        },
+        "bff_sessions_user_idx": {
+          "name": "bff_sessions_user_idx",
+          "columns": [
+            {
+              "expression": "user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "bff_sessions_expires_idx": {
+          "name": "bff_sessions_expires_idx",
+          "columns": [
+            {
+              "expression": "expires_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
         }
       },
       "foreignKeys": {
-        "refresh_tokens_user_id_users_id_fk": {
-          "name": "refresh_tokens_user_id_users_id_fk",
-          "tableFrom": "refresh_tokens",
+        "bff_sessions_user_id_users_id_fk": {
+          "name": "bff_sessions_user_id_users_id_fk",
+          "tableFrom": "bff_sessions",
           "tableTo": "users",
           "columnsFrom": [
             "user_id"
@@ -119,9 +149,132 @@
           "primaryKey": false,
           "notNull": true
         },
+        "regional_unit_id": {
+          "name": "regional_unit_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
         "code": {
           "name": "code",
           "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name_el": {
+          "name": "name_el",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name_en": {
+          "name": "name_en",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "official_code": {
+          "name": "official_code",
+          "type": "varchar(20)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source_url": {
+          "name": "source_url",
+          "type": "varchar(1000)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source_reference": {
+          "name": "source_reference",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "cities_region_id_regions_id_fk": {
+          "name": "cities_region_id_regions_id_fk",
+          "tableFrom": "cities",
+          "tableTo": "regions",
+          "columnsFrom": [
+            "region_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "cities_regional_unit_id_regional_units_id_fk": {
+          "name": "cities_regional_unit_id_regional_units_id_fk",
+          "tableFrom": "cities",
+          "tableTo": "regional_units",
+          "columnsFrom": [
+            "regional_unit_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "cities_code_unique": {
+          "name": "cities_code_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "code"
+          ]
+        },
+        "cities_official_code_unique": {
+          "name": "cities_official_code_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "official_code"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.regional_units": {
+      "name": "regional_units",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "region_id": {
+          "name": "region_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "code": {
+          "name": "code",
+          "type": "varchar(20)",
           "primaryKey": false,
           "notNull": true
         },
@@ -154,9 +307,9 @@
       },
       "indexes": {},
       "foreignKeys": {
-        "cities_region_id_regions_id_fk": {
-          "name": "cities_region_id_regions_id_fk",
-          "tableFrom": "cities",
+        "regional_units_region_id_regions_id_fk": {
+          "name": "regional_units_region_id_regions_id_fk",
+          "tableFrom": "regional_units",
           "tableTo": "regions",
           "columnsFrom": [
             "region_id"
@@ -170,8 +323,8 @@
       },
       "compositePrimaryKeys": {},
       "uniqueConstraints": {
-        "cities_code_unique": {
-          "name": "cities_code_unique",
+        "regional_units_code_unique": {
+          "name": "regional_units_code_unique",
           "nullsNotDistinct": false,
           "columns": [
             "code"
@@ -239,6 +392,114 @@
       },
       "policies": {},
       "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.license_vehicles": {
+      "name": "license_vehicles",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "license_id": {
+          "name": "license_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "plate": {
+          "name": "plate",
+          "type": "varchar(20)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "brand": {
+          "name": "brand",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "price": {
+          "name": "price",
+          "type": "numeric(10, 2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "price_includes_tax": {
+          "name": "price_includes_tax",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "mileage": {
+          "name": "mileage",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "position": {
+          "name": "position",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        }
+      },
+      "indexes": {
+        "license_vehicles_license_idx": {
+          "name": "license_vehicles_license_idx",
+          "columns": [
+            {
+              "expression": "license_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "position",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "license_vehicles_license_id_taxi_licenses_id_fk": {
+          "name": "license_vehicles_license_id_taxi_licenses_id_fk",
+          "tableFrom": "license_vehicles",
+          "tableTo": "taxi_licenses",
+          "columnsFrom": [
+            "license_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "license_vehicles_mileage_nonnegative": {
+          "name": "license_vehicles_mileage_nonnegative",
+          "value": "\"license_vehicles\".\"mileage\" >= 0"
+        },
+        "license_vehicles_price_nonnegative": {
+          "name": "license_vehicles_price_nonnegative",
+          "value": "\"license_vehicles\".\"price\" >= 0"
+        }
+      },
       "isRLSEnabled": false
     },
     "public.taxi_licenses": {
@@ -311,11 +572,17 @@
           "name": "issue_date",
           "type": "date",
           "primaryKey": false,
-          "notNull": true
+          "notNull": false
         },
         "price": {
           "name": "price",
           "type": "numeric(10, 2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "price_includes_tax": {
+          "name": "price_includes_tax",
+          "type": "boolean",
           "primaryKey": false,
           "notNull": false
         },
@@ -324,9 +591,72 @@
           "type": "text",
           "primaryKey": false,
           "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
         }
       },
-      "indexes": {},
+      "indexes": {
+        "taxi_licenses_owner_created_idx": {
+          "name": "taxi_licenses_owner_created_idx",
+          "columns": [
+            {
+              "expression": "owner_user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "created_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "taxi_licenses_created_idx": {
+          "name": "taxi_licenses_created_idx",
+          "columns": [
+            {
+              "expression": "created_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
       "foreignKeys": {
         "taxi_licenses_city_id_cities_id_fk": {
           "name": "taxi_licenses_city_id_cities_id_fk",
@@ -340,12 +670,95 @@
           ],
           "onDelete": "no action",
           "onUpdate": "no action"
+        },
+        "taxi_licenses_owner_user_id_users_id_fk": {
+          "name": "taxi_licenses_owner_user_id_users_id_fk",
+          "tableFrom": "taxi_licenses",
+          "tableTo": "users",
+          "columnsFrom": [
+            "owner_user_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "set null",
+          "onUpdate": "no action"
         }
       },
       "compositePrimaryKeys": {},
       "uniqueConstraints": {},
       "policies": {},
-      "checkConstraints": {},
+      "checkConstraints": {
+        "taxi_licenses_price_nonnegative": {
+          "name": "taxi_licenses_price_nonnegative",
+          "value": "\"taxi_licenses\".\"price\" >= 0"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.vehicle_photos": {
+      "name": "vehicle_photos",
+      "schema": "",
+      "columns": {
+        "vehicle_id": {
+          "name": "vehicle_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "slot": {
+          "name": "slot",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "data": {
+          "name": "data",
+          "type": "bytea",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "hash": {
+          "name": "hash",
+          "type": "varchar(64)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "vehicle_photos_vehicle_id_license_vehicles_id_fk": {
+          "name": "vehicle_photos_vehicle_id_license_vehicles_id_fk",
+          "tableFrom": "vehicle_photos",
+          "tableTo": "license_vehicles",
+          "columnsFrom": [
+            "vehicle_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "vehicle_photos_vehicle_id_slot_pk": {
+          "name": "vehicle_photos_vehicle_id_slot_pk",
+          "columns": [
+            "vehicle_id",
+            "slot"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "vehicle_photos_slot_range": {
+          "name": "vehicle_photos_slot_range",
+          "value": "\"vehicle_photos\".\"slot\" >= 0 AND \"vehicle_photos\".\"slot\" < 10"
+        }
+      },
       "isRLSEnabled": false
     },
     "public.users": {
@@ -358,6 +771,12 @@
           "primaryKey": true,
           "notNull": true,
           "default": "gen_random_uuid()"
+        },
+        "keycloak_subject": {
+          "name": "keycloak_subject",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
         },
         "first_name": {
           "name": "first_name",
@@ -402,6 +821,13 @@
       "foreignKeys": {},
       "compositePrimaryKeys": {},
       "uniqueConstraints": {
+        "users_keycloak_subject_unique": {
+          "name": "users_keycloak_subject_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "keycloak_subject"
+          ]
+        },
         "users_email_unique": {
           "name": "users_email_unique",
           "nullsNotDistinct": false,
@@ -421,8 +847,7 @@
       "schema": "public",
       "values": [
         "active",
-        "suspended",
-        "transferring"
+        "inactive"
       ]
     }
   },

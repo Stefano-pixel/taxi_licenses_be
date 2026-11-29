@@ -1,66 +1,138 @@
+import { Transform, Type } from 'class-transformer';
 import {
+  ArrayMaxSize,
+  IsArray,
+  IsBoolean,
   IsEmail,
+  IsIn,
+  IsInt,
   IsNotEmpty,
-  IsPhoneNumber,
-  IsDateString,
-  IsOptional,
-  IsEnum,
   IsNumber,
-  Min,
-  MaxLength,
+  IsOptional,
   IsString,
+  IsUUID,
+  Matches,
+  Max,
+  MaxLength,
+  Min,
+  ValidateIf,
+  ValidateNested,
 } from 'class-validator';
 
-export enum LicenseStatus {
-  ACTIVE = 'ACTIVE',
-  SUSPENDED = 'SUSPENDED',
-  TRANSFERRING = 'TRANSFERRING',
+export const LICENSE_STATUSES = ['active', 'inactive'] as const;
+export type LicenseStatus = (typeof LICENSE_STATUSES)[number];
+export const optionalText = ({ value }: { value: unknown }) =>
+  typeof value === 'string' ? value.trim() || null : value;
+
+export class VehicleDto {
+  @ValidateIf((_object, value: unknown) => value !== undefined)
+  @IsUUID()
+  id?: string;
+
+  @Transform(optionalText)
+  @IsOptional()
+  @IsString()
+  @MaxLength(20)
+  plate?: string | null;
+
+  @Transform(optionalText)
+  @IsOptional()
+  @IsString()
+  @MaxLength(100)
+  brand?: string | null;
+
+  @IsOptional()
+  @IsNumber({ maxDecimalPlaces: 2 })
+  @Min(0)
+  @Max(99999999.99)
+  price?: number | null;
+
+  @IsOptional()
+  @IsBoolean()
+  priceIncludesTax?: boolean | null;
+
+  @IsOptional()
+  @IsInt()
+  @Min(0)
+  @Max(2147483647)
+  mileage?: number | null;
 }
 
 export class CreateLicenseDto {
+  @Transform(optionalText)
+  @IsOptional()
   @IsEmail()
-  @IsOptional()
-  email: string;
+  @MaxLength(320)
+  email?: string | null;
 
-  @IsPhoneNumber()
+  @Transform(optionalText)
   @IsOptional()
-  phone: string;
-
   @IsString()
-  @IsOptional()
-  facebook: string;
+  @Matches(/^\+?[0-9][0-9\s().-]{4,28}[0-9]$/, {
+    message: 'phone must contain 6–30 characters with a valid phone format',
+  })
+  @MaxLength(30)
+  phone?: string | null;
 
+  @Transform(optionalText)
+  @IsOptional()
   @IsString()
-  @IsOptional()
-  instagram: string;
+  @MaxLength(255)
+  facebook?: string | null;
 
+  @Transform(optionalText)
+  @IsOptional()
   @IsString()
-  @IsOptional()
-  telegram: string;
+  @MaxLength(255)
+  instagram?: string | null;
 
+  @Transform(optionalText)
+  @IsOptional()
   @IsString()
-  @IsOptional()
-  x: string;
+  @MaxLength(255)
+  telegram?: string | null;
 
+  @Transform(optionalText)
+  @IsOptional()
+  @IsString()
+  @MaxLength(255)
+  x?: string | null;
+
+  @Transform(optionalText)
   @IsString()
   @IsNotEmpty()
-  cityCode: string;
+  @MaxLength(100)
+  cityCode!: string;
 
+  @Transform(optionalText)
   @IsOptional()
-  @IsDateString()
-  issueDate: string;
-
-  @IsEnum(LicenseStatus)
-  @IsNotEmpty()
-  status: LicenseStatus;
-
   @IsString()
+  @Matches(/^\d{4}-\d{2}-\d{2}$/)
+  issueDate?: string | null;
+
+  @IsIn(LICENSE_STATUSES)
+  status!: LicenseStatus;
+
+  @Transform(optionalText)
   @IsOptional()
+  @IsString()
   @MaxLength(5000)
-  description: string;
+  description?: string | null;
 
-  @IsNumber()
   @IsOptional()
+  @IsNumber({ maxDecimalPlaces: 2, allowNaN: false, allowInfinity: false })
   @Min(0)
-  price: number;
+  @Max(99999999.99)
+  price?: number | null;
+
+  @IsOptional()
+  @IsBoolean()
+  priceIncludesTax?: boolean | null;
+
+  @ValidateIf((_object, value: unknown) => value !== undefined)
+  @IsArray()
+  @ArrayMaxSize(1)
+  @ValidateNested({ each: true })
+  @Type(() => VehicleDto)
+  vehicles?: VehicleDto[];
 }

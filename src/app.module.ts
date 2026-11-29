@@ -20,7 +20,7 @@ import { CitiesModule } from './cities/cities.module';
     ThrottlerModule.forRoot({
       throttlers: [
         // Global baseline (login overrides with stricter per-route throttling)
-        { name: 'default', ttl: 60, limit: 100 },
+        { name: 'default', ttl: 60_000, limit: 100 },
       ],
     }),
     DatabaseModule,
