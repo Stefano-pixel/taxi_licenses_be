@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Pool } from 'pg';
 
@@ -150,15 +150,59 @@ export function loadReferenceData(
   directory: string,
   environment: string | undefined,
 ) {
+  const manifestBytes = readFileSync(join(directory, 'manifest.json'));
   const manifest = JSON.parse(
-    readFileSync(join(directory, 'manifest.json'), 'utf8'),
+    manifestBytes.toString('utf8'),
   ) as ReferenceManifest;
-  // This package derives exclusively from existing local-development approvals.
-  // A production release requires a separate reviewed authorization workflow.
-  assert(
-    environment !== 'production',
-    'Reference data approved for local development only; production approval required',
-  );
+  // Keep the original development approval unchanged. Production additionally
+  // requires explicit authorization of both the data and its documentary manifest.
+  if (environment === 'production') {
+    const approvalPath = join(directory, 'production-approval.json');
+    assert(
+      existsSync(approvalPath),
+      'Reference data production approval required',
+    );
+    const approval = JSON.parse(readFileSync(approvalPath, 'utf8')) as {
+      format: number;
+      scope: string;
+      approved_by: string;
+      approved_at: string;
+      dataset_sha256: string;
+      manifest_sha256: string;
+      documentary_status: string;
+      limitations_accepted: boolean;
+      exclusions_preserved: boolean;
+    };
+    assert.equal(approval.format, 1, 'Invalid production approval format');
+    assert.equal(
+      approval.scope,
+      'production',
+      'Invalid production approval scope',
+    );
+    assert.equal(
+      approval.approved_by,
+      'user',
+      'Explicit user approval required',
+    );
+    assert(
+      typeof approval.approved_at === 'string' &&
+        Number.isFinite(Date.parse(approval.approved_at)),
+      'Invalid production approval date',
+    );
+    assert.equal(
+      approval.dataset_sha256,
+      manifest.sha256,
+      'Production approval dataset hash mismatch',
+    );
+    assert.equal(
+      approval.manifest_sha256,
+      digest(manifestBytes),
+      'Production approval manifest hash mismatch',
+    );
+    assert.equal(approval.documentary_status, 'pending_review');
+    assert.equal(approval.limitations_accepted, true);
+    assert.equal(approval.exclusions_preserved, true);
+  }
   assert.equal(manifest.format, 1);
   assert.equal(manifest.approval_scope, 'local_development');
   const bytes = readFileSync(join(directory, 'national.json'));

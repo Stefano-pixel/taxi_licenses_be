@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "scope": "production",
+  "approved_by": "user",
+  "approved_at": "2026-12-25T19:31:06.620Z",
+  "target": "taxiagora.gr",
+  "dataset_sha256": "fe10c9fdfcd44362f1106b5fa71eebd8a421d4bfc271bb080f0edb42490679b0",
+  "manifest_sha256": "04b18461e6cf8af34347a478ba989718870c76e0d12d605d63440601f89543fd",
+  "documentary_status": "pending_review",
+  "limitations_accepted": true,
+  "exclusions_preserved": true,
+  "authorization": "User authorized proceeding after review of the exact package hash, 3180 taxi bases, 6019 community associations and 416 settlement associations, including recorded documentary reservations and excluded territories.",
+  "notes": "Deployment authorization only; not a legal certification. Existing local-development approvals and the original manifest are unchanged. Any change to package or manifest requires renewed production approval."
+}

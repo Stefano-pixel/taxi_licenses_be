@@ -15,9 +15,82 @@ describe('Reference package validation', () => {
     ).toBe('Perni');
   });
   it('does not extend development approvals to production', () => {
-    expect(() => loadReferenceData(directory, 'production')).toThrow(
-      'production approval required',
-    );
+    const temp = mkdtempSync(join(tmpdir(), 'reference-data-'));
+    try {
+      writeFileSync(
+        join(temp, 'manifest.json'),
+        readFileSync(join(directory, 'manifest.json')),
+      );
+      expect(() => loadReferenceData(temp, 'production')).toThrow(
+        'production approval required',
+      );
+    } finally {
+      rmSync(temp, { recursive: true });
+    }
+  });
+  it('accepts the explicitly approved production package', () => {
+    const { data, manifest } = loadReferenceData(directory, 'production');
+    expect(manifest.approval_scope).toBe('local_development');
+    expect(data.taxi_bases).toHaveLength(3180);
+  });
+  it.each([
+    ['scope', 'local_development'],
+    ['approved_by', 'automatic'],
+    ['approved_at', 'invalid'],
+    ['dataset_sha256', '0'.repeat(64)],
+    ['manifest_sha256', '0'.repeat(64)],
+    ['limitations_accepted', false],
+    ['exclusions_preserved', false],
+  ])('rejects invalid production authorization: %s', (field, value) => {
+    const temp = mkdtempSync(join(tmpdir(), 'reference-data-'));
+    try {
+      writeFileSync(
+        join(temp, 'manifest.json'),
+        readFileSync(join(directory, 'manifest.json')),
+      );
+      const approval = JSON.parse(
+        readFileSync(join(directory, 'production-approval.json'), 'utf8'),
+      ) as Record<string, unknown>;
+      approval[field] = value;
+      writeFileSync(
+        join(temp, 'production-approval.json'),
+        JSON.stringify(approval),
+      );
+      expect(() => loadReferenceData(temp, 'production')).toThrow();
+    } finally {
+      rmSync(temp, { recursive: true });
+    }
+  });
+  it('rejects changed production data even with the original approval', () => {
+    const temp = mkdtempSync(join(tmpdir(), 'reference-data-'));
+    try {
+      for (const name of ['manifest.json', 'production-approval.json'])
+        writeFileSync(join(temp, name), readFileSync(join(directory, name)));
+      writeFileSync(join(temp, 'national.json'), '{}');
+      expect(() => loadReferenceData(temp, 'production')).toThrow(
+        'hash mismatch',
+      );
+    } finally {
+      rmSync(temp, { recursive: true });
+    }
+  });
+  it('rejects changed documentary metadata even when dataset bytes are unchanged', () => {
+    const temp = mkdtempSync(join(tmpdir(), 'reference-data-'));
+    try {
+      writeFileSync(
+        join(temp, 'production-approval.json'),
+        readFileSync(join(directory, 'production-approval.json')),
+      );
+      writeFileSync(
+        join(temp, 'manifest.json'),
+        readFileSync(join(directory, 'manifest.json'), 'utf8') + '\n',
+      );
+      expect(() => loadReferenceData(temp, 'production')).toThrow(
+        'Production approval manifest hash mismatch',
+      );
+    } finally {
+      rmSync(temp, { recursive: true });
+    }
   });
   it('rejects altered package bytes before any database connection', () => {
     const temp = mkdtempSync(join(tmpdir(), 'reference-data-'));

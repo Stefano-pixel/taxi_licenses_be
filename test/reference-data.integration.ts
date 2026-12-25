@@ -90,6 +90,19 @@ describe('Automatic reference data on isolated PostgreSQL', () => {
     expect(await snapshot()).toEqual(before);
     expect(await sequences()).toEqual(seq);
   });
+  it('approved production synchronization is idempotent on the isolated database', async () => {
+    const before = await snapshot();
+    for (let run = 0; run < 2; run++) {
+      const result = await ensureReferenceData(pool, directory, 'production');
+      expect(result.counts.taxi_bases).toBe(3180);
+      expect(result.counts.taxi_base_municipal_communities).toBe(6019);
+      expect(result.counts.taxi_base_settlements).toBe(416);
+      expect(
+        Object.values(result.changes).every((r) => !r.inserted && !r.updated),
+      ).toBe(true);
+    }
+    expect(await snapshot()).toEqual(before);
+  });
   it('restores a missing association and an altered display name', async () => {
     await pool.query(
       "UPDATE taxi_bases SET display_name_en='damaged' WHERE code='taxi-base-0526'",

@@ -153,7 +153,7 @@ Prima di accettare richieste HTTP, il backend sincronizza le nove tabelle geogra
 
 Il pacchetto contiene 13 regioni, 74 unità regionali, 332 comuni, 1.036 unità comunali, 6.141 comunità, 13.544 insediamenti, 3.180 sedi, 6.019 collegamenti a comunità e 416 a insediamenti. I territori taxi irrisolti restano esclusi dalle associazioni; possono essere presenti nell'anagrafica ELSTAT. Le riserve documentali sono conservate nel manifest e segnalate nei log.
 
-**Ambito attuale: sviluppo locale.** Il pacchetto deriva dalle approvazioni esistenti e non concede un'approvazione di produzione. Con `NODE_ENV=production` il backend rifiuta questo pacchetto prima di collegarsi al database. Prima del rilascio serve un flusso di approvazione di produzione esplicito; non aggirare il blocco cambiando `NODE_ENV` sul server. L'immagine Docker include già il pacchetto per il futuro rilascio.
+**Approvazione di produzione separata.** Il manifest e le approvazioni territoriali originali restano `local_development`. Con `NODE_ENV=production` serve anche `data/reference-data/production-approval.json`, autorizzato esplicitamente dall?utente e legato agli SHA-256 esatti di `national.json` e `manifest.json`. L?approvazione del 25 dicembre 2026 consente il pacchetto attuale su taxiagora.gr mantenendo esclusioni e riserve documentali (`pending_review`); non costituisce certificazione normativa. Il file ? incluso nell?immagine Docker. Qualsiasi modifica dei dati o del manifest invalida l?approvazione: serve una nuova revisione e autorizzazione, mai un bypass tramite `NODE_ENV`. `data:build` non genera n? rinnova approvazioni di produzione.
 
 Comandi offline, senza database:
 
