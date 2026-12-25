@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "regional_unit": "12",
+  "approved_by": "User - local development authorization in Central Macedonia task",
+  "approved_at": "2026-12-20T16:11:54.273Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/taxi-bases/datasets/serres-taxi-base-municipal-communities.json": "3e707fc9e2e36942e60d98f17c78fea490cd4fe08523d07267fb35075eec0e0e",
+    "data/taxi-bases/datasets/serres-taxi-bases-raw.json": "4d7e39ace6f4066efeabe5df8d12c1d2c4c3345e44f82bece1ff58b539ab6698",
+    "data/taxi-bases/datasets/serres-taxi-bases.json": "b5b9092c61f497f2cd393d38159c88a5fad6d1d3e6e44042416340251f4b702e",
+    "data/taxi-bases/manifests/12.json": "3fd3c90445a48ae86f7504494e2a7e3eb8e17850c762401340f750486ab7e0e8",
+    "data/taxi-bases/reports/serres-documentary-verification.json": "3fbfe3fd98925510c05ba36d4bd2b5ed5a93192d4a33a49d4323a469527c8fb3",
+    "data/taxi-bases/reports/serres-nominal-resolution-evidence.json": "9e476a29f48b5e865d3578337fe15bf7d906969723aa62a3b622eaaf314c3974",
+    "data/taxi-bases/reports/serres-visual-review.json": "66595c464c6546af6593a55b2fd9314020f30c25a64c28e39a25f0723c2ae01a",
+    "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Founding FEK table is scanned and not available to the PDF text extractor; visual review supports transcription but strict source text audit remains pending.",
+      "Name matches do not establish historical territorial continuity.",
+      "Later amendment chain and current validity have not been verified."
+    ],
+    "missing_documents": [
+      "Consolidated current Serres seat decision and all amendments since 2012.",
+      "Boundary succession evidence for communities."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/serres-visual-review.json",
+      "data/taxi-bases/reports/serres-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/serres-documentary-verification.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

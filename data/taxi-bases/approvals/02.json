@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "regional_unit": "02",
+  "approved_by": "User - explicit local development approval in conversation",
+  "approved_at": "2026-12-25T00:38:24.683Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/drama-taxi-base-municipal-communities.json": "b70be0e01f4fdc6c05848adacb6193368c3452824bd05c4acf861b93b3346ed3",
+    "data/taxi-bases/datasets/drama-taxi-bases-raw.json": "2f922bf94ffe6ae56469b09ea0926ef8bf9243ae0e39f0f5a93f21a3b14a0802",
+    "data/taxi-bases/datasets/drama-taxi-bases.json": "316b0267c83425a2f53514906a882951ac82b9d31620071305e0162989ae080b",
+    "data/taxi-bases/manifests/02.json": "1d474a3c95829dce1cdbfcc90dda9845e8a81672a8938b2036662c8f8c9fb415",
+    "data/taxi-bases/reports/drama-user-resolution-evidence.json": "a2420a47520889a608de414cb33f1231581f4f32810d03d93822d8b1d67e9f6e",
+    "data/taxi-bases/sources/eastern-macedonia-and-thrace/02-1c287d877b09c5d4.pdf": "1c287d877b09c5d449ba89206fdaf7e3a31225e10786474841f5bea66bdde7be"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Names and current administrative membership are not proof of historical territorial identity or current validity.",
+      "The 2025 invitation explicitly documents the seven-base Nikiforos merger by reference to decision 160/2017 (FEK 3939 B). Full historical boundaries and later amendments are not established."
+    ],
+    "missing_documents": [
+      "Full decision 213/2012 (FEK 2376 B) and amendment 160/2017 (FEK 3939 B), territorial succession evidence, and any subsequent amendments."
+    ],
+    "evidence": [
+      "data/taxi-bases/datasets/drama-taxi-bases-raw.json",
+      "data/elstat/settlements.json",
+      "data/taxi-bases/reports/drama-user-resolution-evidence.json"
+    ]
+  },
+  "origin": "user_authorized_national_metadata_remediation_only; unchanged previously approved datasets and documentary limitations"
+}

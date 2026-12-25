@@ -1,0 +1,156 @@
+{
+  "checked_on": "2026-12-19",
+  "regional_unit": "03",
+  "status": "partial_documentary_verification",
+  "reviewer": "Assistant source review; no approval inferred",
+  "page_numbering": "PDF pages are 1-based; printed gazette pages separately identified",
+  "sources": [
+    {
+      "id": "evros-decision-213-2012",
+      "url": "https://www.pamth.gov.gr/images/per_simvoulio/2012/apofaseis/Apospasma213.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf",
+      "sha256": "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8",
+      "status": "downloaded",
+      "decision": "213/2012",
+      "date": "2012-06-01",
+      "ada": "Β4ΛΕ7ΛΒ-Α0Ρ",
+      "pdf_pages": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        12,
+        13,
+        21
+      ],
+      "result": "Regional signed council extract recovered. Evros territorial proposals appear on pages 7-9 and 12-13; page 21 adopts regional proposals. Samothraki is explicitly one whole-island base on page 13. This supports historical base structure, not identity with ELSTAT 2026 boundaries.",
+      "anomalies": [
+        "Page 12 repeats ordinal 8: compare names, not original ordinal alone.",
+        "Kyprinos row on page 7 does not expressly list Galini; the 2025 invitation does. The omission alone proves neither exclusion nor a boundary amendment."
+      ],
+      "territorial_identity_with_2026": "not_verified"
+    },
+    {
+      "id": "evros-fek-b-2376-2012",
+      "url": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20120202376",
+      "status": "unavailable",
+      "error": "fetch failed",
+      "fek": "B 2376/27-08-2012",
+      "pdf_pages": null,
+      "result": "Gazette publication reference corroborated in FEK B 1318/2025 pages 1-2 and 2025 invitation page 2. Gazette text itself not recovered; regional decision extract is available, but not a verified substitute for the publication comparison."
+    },
+    {
+      "id": "evros-fek-b-3193-2012",
+      "url": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20120203193",
+      "status": "unavailable",
+      "error": "fetch failed",
+      "decision": "378/30-10-2012",
+      "fek": "B 3193/30-11-2012",
+      "pdf_pages": null,
+      "result": "Amendment cited by FEK B 1318/2025 pages 1-2. Regional Kavala invitation of 2015 page 2 cites it as a partial amendment. Full text unavailable; exact territorial scope and any effect on Evros remain unverified.",
+      "corroborating_url": "https://www.pamth.gov.gr/wp-content/uploads/images/stories/Metaforvn/prosklisi_ekdiolosis_endiaferontos_gia_tin_apoktisi_neas_adeias_edx.pdf"
+    },
+    {
+      "id": "evros-fek-b-1318-2025-mirror",
+      "url": "https://svbfcjrdvqksffawtciv.supabase.co/storage/v1/object/public/docs/feks/2025/02/20250201318.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf",
+      "sha256": "66b1f2a568a0cf8602051d424ae4278bf505ae9587964207162508d2c571bb3e",
+      "status": "downloaded",
+      "fek": "B 1318/19-03-2025",
+      "decision": "59075/3904",
+      "pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "printed_pages": [
+        11763,
+        11764,
+        11765,
+        11766
+      ],
+      "hosting": "Third-party mirror of gazette PDF; official download endpoint failed. Digital signature not independently validated.",
+      "result": "Sets maximum licences and category allocations by administrative base, with annex. Page 3 provides effectiveness on gazette publication. It cites the 2012 establishment/amendment chain but does not supply a historical-to-ELSTAT boundary crosswalk.",
+      "territorial_amendment_identified": false
+    },
+    {
+      "id": "evros-fek-b-2312-2025-mirror",
+      "url": "https://www.dikaio.ai/prod-assets/fek/2025/02/02312.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf",
+      "sha256": "698d18d21247cc9b4c45b8d2236695195c92e7734521fc94f17caa4ae224fa28",
+      "status": "downloaded",
+      "fek": "B 2312/12-05-2025",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        23680
+      ],
+      "section": 8,
+      "hosting": "Third-party mirror of gazette PDF; official download endpoint failed. Digital signature not independently validated.",
+      "verification": "Text extraction and local rendered page visually checked.",
+      "result": "Correction to B 1318: on printed page 11764 the Alexandroupoli EID.MISTH maximum changes from 3 to 4. Annex base 23 on page 11765 changes existing TAXI and total from 1 to 0, and difference from -1 to 0. Population remains 292. No territorial redefinition in this correction.",
+      "territorial_amendment_identified": false
+    },
+    {
+      "id": "evros-vehicle-replacement-2026",
+      "url": "https://orestiada.gr/wp-content/uploads/2026/11/2026-TAXI.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf",
+      "sha256": "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64",
+      "status": "downloaded",
+      "decision": "385401/981/12-11-2026",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "hosting": "Official municipality of Orestiada republishes regional document.",
+      "result": "Concerns replacement by 6-9 seat vehicles within the same base. Evros percentage and number are both zero on page 2. Does not redefine base territories.",
+      "territorial_amendment_identified": false
+    },
+    {
+      "decision": "Amendment to 385401/981/12-11-2026",
+      "url": "https://www.arriana.gr/images/%CE%A4%CE%A1%CE%9F%CE%A0%CE%9F%CE%A0%CE%9F%CE%99%CE%97%CE%A3%CE%97_%CE%A0%CE%A1%CE%9F%CE%A3%CE%9A%CE%9B%CE%97%CE%A3%CE%97%CE%A3_%CE%91%CE%9D%CE%A4%CE%99%CE%9A%CE%91%CE%A4%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%97%CE%A3_%CE%95%CE%94%CE%A7_%CE%9F%CE%A7%CE%97%CE%9C%CE%91%CE%A4%CE%A9%CE%9D_9%CE%9E%CE%A9%CE%A87%CE%9B%CE%92-9%CE%A7%CE%94.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "status": "official_municipal_publication_indexed_text_reviewed_not_archived",
+      "result": "Operative text limits cessation of the vehicle-replacement invitation to Rodopi and Kavala. Not evidence of an Evros territorial amendment."
+    }
+  ],
+  "search": {
+    "date": "2026-12-19",
+    "method": "Targeted web search of regional/municipal sites, indexed Diavgeia results and gazette copies; not an exhaustive legal register certification.",
+    "queries": [
+      "site.pamth.gov.gr \"213/2012\" τροποποίηση έδρες",
+      "site.pamth.gov.gr \"378\" \"2012\" έδρες",
+      "site.pamth.gov.gr Έβρου έδρες ΕΔΧ 2026 τροποποίηση",
+      "site.pamth.gov.gr \"Έβρου\" \"συνένωση\" \"έδρες\"",
+      "site.pamth.gov.gr \"Έβρου\" \"τροποποίηση\" \"59075\"",
+      "site.diavgeia.gov.gr Έβρου έδρες ταξί 2026 2025 τροποποίηση",
+      "\"Έβρου\" \"έδρες\" \"τροποποίηση\" \"2025\" \"2026\""
+    ],
+    "later_evros_territorial_amendments": "none_identified_in_consulted_results",
+    "absence_of_results_proves_absence": false,
+    "limitations": [
+      "Official gazette downloads failed; 2025 gazettes recovered from mirrors.",
+      "2012 gazettes and full amendment 378/2012 not recovered.",
+      "No exhaustive Diavgeia/FEK register export or authority certificate obtained."
+    ]
+  },
+  "conclusions": {
+    "nominal_correspondence": "Existing 16 resolutions and 88 proposed associations unchanged.",
+    "historical_base_structure": "Partially documented by decision 213/2012 and 2025 sources.",
+    "territorial_identity": "Not conclusively documented for all 88 ELSTAT communities. Whole-island scope for Samothraki is explicit in both 2012 and 2025, but pseudo-community boundary equivalence remains unverified. Galini requires succession/boundary evidence.",
+    "regulatory_validity": "2025 publication and correction documented; no subsequent Evros territorial change identified. Current consolidated validity remains not_verified.",
+    "seed_approval": false,
+    "database_access": false
+  },
+  "missing_evidence": [
+    "Gazette B 2376/2012 and full B 3193/2012 / decision 378/2012, including territorial annexes.",
+    "Complete chain of later amendments or authoritative current consolidated territorial schedule.",
+    "Official historical district-to-current community boundary/succession crosswalk, particularly Galini/Kyprinos and Samothraki statistical unit.",
+    "Official-host copies or independently authenticated versions of the two 2025 gazettes."
+  ]
+}

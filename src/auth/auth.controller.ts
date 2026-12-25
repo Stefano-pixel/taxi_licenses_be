@@ -1,5 +1,8 @@
 import {
   Controller,
+  Body,
+  Delete,
+  ForbiddenException,
   Get,
   Header,
   HttpCode,
@@ -18,6 +21,8 @@ import { AuthService } from './auth.service';
 import { EmailVerificationRequiredException } from '../users/users.service';
 import type { AuthenticatedRequest } from './auth.types';
 import { BffAuthGuard } from './guards/bff-auth.guard';
+import { AccountDeletionService } from './account-deletion.service';
+import { AccountActionDto, DeleteAccountDto } from './dto/account-action.dto';
 
 @Controller('auth')
 export class AuthController {
@@ -26,7 +31,57 @@ export class AuthController {
   constructor(
     private readonly authService: AuthService,
     private readonly config: ConfigService,
+    private readonly accountDeletion: AccountDeletionService,
   ) {}
+
+  @Get('account')
+  @UseGuards(BffAuthGuard)
+  account(@Req() req: AuthenticatedRequest) {
+    return {
+      deletionAvailable: this.accountDeletion.available,
+      deletionApproved: this.authService.deletionApproved(
+        req,
+        req.user.keycloakSubject,
+      ),
+    };
+  }
+
+  @Post('account/action')
+  @UseGuards(BffAuthGuard)
+  @Throttle({ default: { limit: 10, ttl: 60_000 } })
+  accountAction(
+    @Req() req: AuthenticatedRequest,
+    @Res({ passthrough: true }) res: FastifyReply,
+    @Body() dto: AccountActionDto,
+  ) {
+    return {
+      loginUrl: this.authService.getLoginURL(req, res, dto.locale, {
+        action: dto.action,
+        subject: req.user.keycloakSubject,
+      }),
+    };
+  }
+
+  @Delete('account')
+  @UseGuards(BffAuthGuard)
+  @HttpCode(HttpStatus.ACCEPTED)
+  async deleteAccount(
+    @Req() req: AuthenticatedRequest,
+    @Res({ passthrough: true }) res: FastifyReply,
+    @Body() dto: DeleteAccountDto,
+  ) {
+    if (
+      dto.confirmation !== 'DELETE' ||
+      !this.authService.deletionApproved(req, req.user.keycloakSubject)
+    ) {
+      throw new ForbiddenException(
+        'Please sign in again before deleting your account',
+      );
+    }
+    await this.accountDeletion.request(req.user);
+    this.authService.clearAccountCookies(res);
+    return { status: 'deletion_requested' };
+  }
 
   @Get('me')
   @UseGuards(BffAuthGuard)

@@ -1,0 +1,4674 @@
+{
+  "regional_unit": "18",
+  "role": "application_seat_territory_evidence_register",
+  "approval_status": "pending_user_review",
+  "seats": 37,
+  "community_associations": 320,
+  "unresolved": [
+    {
+      "municipal_community_elstat_code": "18060201",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αετομηλίτσης",
+      "settlement_candidates": [
+        {
+          "elstat_code": "1806020101",
+          "name_el": "Αετομηλίτσα,η"
+        }
+      ],
+      "municipality_elstat_code": "1806",
+      "candidate_seat": "No seat named for this community in the 2012 Konitsa table",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "page": 6,
+      "uncertainty": "Aetomilitsa and Fourka are absent from the source table; no territorial assignment can be inferred",
+      "evidence_needed": "Subsequent official decision or seat register explicitly assigning Aetomilitsa and Fourka"
+    },
+    {
+      "municipal_community_elstat_code": "18060501",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Φούρκας",
+      "settlement_candidates": [
+        {
+          "elstat_code": "1806050101",
+          "name_el": "Φούρκα,η"
+        }
+      ],
+      "municipality_elstat_code": "1806",
+      "candidate_seat": "No seat named for this community in the 2012 Konitsa table",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "page": 6,
+      "uncertainty": "Aetomilitsa and Fourka are absent from the source table; no territorial assignment can be inferred",
+      "evidence_needed": "Subsequent official decision or seat register explicitly assigning Aetomilitsa and Fourka"
+    }
+  ],
+  "links": [
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010101",
+      "community_name_el": "Δημοτική Κοινότητα Ιωαννιτών",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010102",
+      "community_name_el": "Δημοτική Κοινότητα Εξοχή",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010103",
+      "community_name_el": "Δημοτική Κοινότητα Μαρμάρων",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010104",
+      "community_name_el": "Δημοτική Κοινότητα Νεοχωροπούλου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010105",
+      "community_name_el": "Δημοτική Κοινότητα Σταυρακίου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010201",
+      "community_name_el": "Δημοτική Κοινότητα Ανατολής",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010202",
+      "community_name_el": "Δημοτική Κοινότητα Μπάφρας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010203",
+      "community_name_el": "Δημοτική Κοινότητα Νεοκαισαρείας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010301",
+      "community_name_el": "Δημοτική Κοινότητα Πεδινής",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010302",
+      "community_name_el": "Δημοτική Κοινότητα Αμπελιάς",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010303",
+      "community_name_el": "Δημοτική Κοινότητα Ασβεστοχωρίου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010304",
+      "community_name_el": "Δημοτική Κοινότητα Κόντσικας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010305",
+      "community_name_el": "Δημοτική Κοινότητα Κοσμηράς",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010306",
+      "community_name_el": "Δημοτική Κοινότητα Μανολιάσης",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010307",
+      "community_name_el": "Δημοτική Κοινότητα Μπιζανίου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010401",
+      "community_name_el": "Δημοτική Κοινότητα Νήσου Ιωαννίνων (νήσος)",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010501",
+      "community_name_el": "Δημοτική Κοινότητα Κατσικά",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010502",
+      "community_name_el": "Δημοτική Κοινότητα Ανατολικής",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010503",
+      "community_name_el": "Δημοτική Κοινότητα Βασιλικής",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010504",
+      "community_name_el": "Δημοτική Κοινότητα Δαφνούλας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010505",
+      "community_name_el": "Δημοτική Κοινότητα Δροσοχωρίου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010506",
+      "community_name_el": "Δημοτική Κοινότητα Ηλιοκάλης",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010507",
+      "community_name_el": "Δημοτική Κοινότητα Καστρίτσης",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010508",
+      "community_name_el": "Δημοτική Κοινότητα Κουτσελιού",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010509",
+      "community_name_el": "Δημοτική Κοινότητα Κράψης",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010510",
+      "community_name_el": "Δημοτική Κοινότητα Λογγάδων",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010511",
+      "community_name_el": "Δημοτική Κοινότητα Μουζακαίων",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010512",
+      "community_name_el": "Δημοτική Κοινότητα Πλατανιάς",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010513",
+      "community_name_el": "Δημοτική Κοινότητα Πλατάνου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010514",
+      "community_name_el": "Δημοτική Κοινότητα Χαροκοπίου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010601",
+      "community_name_el": "Δημοτική Κοινότητα Περάματος",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010602",
+      "community_name_el": "Δημοτική Κοινότητα Αμφιθέας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010603",
+      "community_name_el": "Δημοτική Κοινότητα Κρανούλας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010604",
+      "community_name_el": "Δημοτική Κοινότητα Κρύας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010605",
+      "community_name_el": "Δημοτική Κοινότητα Κρυόβρυση",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010606",
+      "community_name_el": "Δημοτική Κοινότητα Λιγκιάδων",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010607",
+      "community_name_el": "Δημοτική Κοινότητα Μάζιας",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010608",
+      "community_name_el": "Δημοτική Κοινότητα Περιβλέπτου",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18010609",
+      "community_name_el": "Δημοτική Κοινότητα Σπόθων",
+      "municipality_elstat_code": "1801",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050101",
+      "community_name_el": "Δημοτική Κοινότητα Ελεούσης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050102",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Ιωάννου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050103",
+      "community_name_el": "Δημοτική Κοινότητα Αναργύρων",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050104",
+      "community_name_el": "Δημοτική Κοινότητα Άνω Λαψίστης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050105",
+      "community_name_el": "Δημοτική Κοινότητα Βαγενιτίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050106",
+      "community_name_el": "Δημοτική Κοινότητα Βουνοπλαγιάς",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050107",
+      "community_name_el": "Δημοτική Κοινότητα Γραμμένου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050108",
+      "community_name_el": "Δημοτική Κοινότητα Ζωοδόχου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050109",
+      "community_name_el": "Δημοτική Κοινότητα Κάτω Λαψίστης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050110",
+      "community_name_el": "Δημοτική Κοινότητα Λοφίσκου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050111",
+      "community_name_el": "Δημοτική Κοινότητα Λύγγου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050112",
+      "community_name_el": "Δημοτική Κοινότητα Μεγάλου Γαρδικίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050113",
+      "community_name_el": "Δημοτική Κοινότητα Νεοχωρίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050114",
+      "community_name_el": "Δημοτική Κοινότητα Περάτη",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050115",
+      "community_name_el": "Δημοτική Κοινότητα Πετραλώνων",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050116",
+      "community_name_el": "Δημοτική Κοινότητα Πολυλόφου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050117",
+      "community_name_el": "Δημοτική Κοινότητα Ροδοτοπίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050201",
+      "community_name_el": "Δημοτική Κοινότητα Μεταμόρφωσης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050202",
+      "community_name_el": "Δημοτική Κοινότητα Ασφάκας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050203",
+      "community_name_el": "Δημοτική Κοινότητα Βατατάδων",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050204",
+      "community_name_el": "Δημοτική Κοινότητα Βλαχατάνου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050205",
+      "community_name_el": "Δημοτική Κοινότητα Γαβρισιών",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050206",
+      "community_name_el": "Δημοτική Κοινότητα Λιγοψάς",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050207",
+      "community_name_el": "Δημοτική Κοινότητα Πετσαλίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050301",
+      "community_name_el": "Δημοτική Κοινότητα Κληματιάς",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050302",
+      "community_name_el": "Δημοτική Κοινότητα Βασιλοπούλου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050303",
+      "community_name_el": "Δημοτική Κοινότητα Δελβινακοπούλου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050304",
+      "community_name_el": "Δημοτική Κοινότητα Κοκκινοχώματος",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050305",
+      "community_name_el": "Δημοτική Κοινότητα Λευκοθέας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050306",
+      "community_name_el": "Δημοτική Κοινότητα Παλιούρης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050307",
+      "community_name_el": "Δημοτική Κοινότητα Ραΐκου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050308",
+      "community_name_el": "Δημοτική Κοινότητα Σουλοπούλου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050401",
+      "community_name_el": "Δημοτική Κοινότητα Ζίτσης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050402",
+      "community_name_el": "Δημοτική Κοινότητα Δαφνοφύτου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050403",
+      "community_name_el": "Δημοτική Κοινότητα Καρίτσης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050404",
+      "community_name_el": "Δημοτική Κοινότητα Λιθίνου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050405",
+      "community_name_el": "Δημοτική Κοινότητα Πρωτόπαππα",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050501",
+      "community_name_el": "Δημοτική Κοινότητα Βουτσαρά",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050502",
+      "community_name_el": "Δημοτική Κοινότητα Αετοπέτρας Δωδώνης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050503",
+      "community_name_el": "Δημοτική Κοινότητα Βερενίκης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050504",
+      "community_name_el": "Δημοτική Κοινότητα Βροσίνας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050505",
+      "community_name_el": "Δημοτική Κοινότητα Βρυσούλας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050506",
+      "community_name_el": "Δημοτική Κοινότητα Γιουργάνιστας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050507",
+      "community_name_el": "Δημοτική Κοινότητα Γκριμπόβου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050508",
+      "community_name_el": "Δημοτική Κοινότητα Γρανίτσης",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050509",
+      "community_name_el": "Δημοτική Κοινότητα Γρανιτσοπούλας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050510",
+      "community_name_el": "Δημοτική Κοινότητα Δεσποτικού",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050511",
+      "community_name_el": "Δημοτική Κοινότητα Δοβλά",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050512",
+      "community_name_el": "Δημοτική Κοινότητα Εκκλησοχωρίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050513",
+      "community_name_el": "Δημοτική Κοινότητα Ζαλόγγου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050514",
+      "community_name_el": "Δημοτική Κοινότητα Καλοχωρίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050515",
+      "community_name_el": "Δημοτική Κοινότητα Κουρέντων",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050516",
+      "community_name_el": "Δημοτική Κοινότητα Πολυδώρου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050517",
+      "community_name_el": "Δημοτική Κοινότητα Ραδοβιζίου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050518",
+      "community_name_el": "Δημοτική Κοινότητα Ρίζου",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050519",
+      "community_name_el": "Δημοτική Κοινότητα Φωτεινού",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18001",
+      "seat_name_el": "ΙΩΑΝΝΙΝΑ",
+      "community_elstat_code": "18050520",
+      "community_name_el": "Δημοτική Κοινότητα Χίνκας",
+      "municipality_elstat_code": "1805",
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "pages": [
+        7
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070101",
+      "community_name_el": "Δημοτική Κοινότητα Μετσόβου",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070102",
+      "community_name_el": "Δημοτική Κοινότητα Ανηλίου",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070103",
+      "community_name_el": "Δημοτική Κοινότητα Ανθοχωρίου Μετσόβου",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070104",
+      "community_name_el": "Δημοτική Κοινότητα Βοτονοσίου",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070201",
+      "community_name_el": "Δημοτική Κοινότητα Μικρού Περιστερίου",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070202",
+      "community_name_el": "Δημοτική Κοινότητα Μεγάλης Γότιστας",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070203",
+      "community_name_el": "Δημοτική Κοινότητα Μεγάλου Περιστερίου",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070204",
+      "community_name_el": "Δημοτική Κοινότητα Μικράς Γότιστας",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070205",
+      "community_name_el": "Δημοτική Κοινότητα Σίτσαινα",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070206",
+      "community_name_el": "Δημοτική Κοινότητα Χρυσοβίτσης",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18002",
+      "seat_name_el": "ΜΕΤΣΟΒΟ",
+      "community_elstat_code": "18070301",
+      "community_name_el": "Δημοτική Κοινότητα Μηλέας",
+      "municipality_elstat_code": "1807",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030101",
+      "community_name_el": "Δημοτική Κοινότητα Θεριακησίου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030102",
+      "community_name_el": "Δημοτική Κοινότητα Αβγού",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030103",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Τριάδος",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030104",
+      "community_name_el": "Δημοτική Κοινότητα Βαρλαάμ",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030105",
+      "community_name_el": "Δημοτική Κοινότητα Βουλιάστης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030106",
+      "community_name_el": "Δημοτική Κοινότητα Επισκοπικού",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030107",
+      "community_name_el": "Δημοτική Κοινότητα Κοπάνης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030108",
+      "community_name_el": "Δημοτική Κοινότητα Κουκλεσίου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030109",
+      "community_name_el": "Δημοτική Κοινότητα Κρυφοβού",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030110",
+      "community_name_el": "Δημοτική Κοινότητα Μελιάς",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030111",
+      "community_name_el": "Δημοτική Κοινότητα Μουσιωτίτσης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030112",
+      "community_name_el": "Δημοτική Κοινότητα Μυροδάφνης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030113",
+      "community_name_el": "Δημοτική Κοινότητα Πέρδικας",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030114",
+      "community_name_el": "Δημοτική Κοινότητα Πεστών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030115",
+      "community_name_el": "Δημοτική Κοινότητα Ραβενίων",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030116",
+      "community_name_el": "Δημοτική Κοινότητα Σερβιανών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030117",
+      "community_name_el": "Δημοτική Κοινότητα Σκλίβανης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030118",
+      "community_name_el": "Δημοτική Κοινότητα Τερόβου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030201",
+      "community_name_el": "Δημοτική Κοινότητα Δωδώνης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030202",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Αναστασίας",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030203",
+      "community_name_el": "Δημοτική Κοινότητα Δραγοψάς",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030204",
+      "community_name_el": "Δημοτική Κοινότητα Δραμεσιών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030205",
+      "community_name_el": "Δημοτική Κοινότητα Κωστάνιανης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030206",
+      "community_name_el": "Δημοτική Κοινότητα Μαντείου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030207",
+      "community_name_el": "Δημοτική Κοινότητα Μελιγγών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030208",
+      "community_name_el": "Δημοτική Κοινότητα Πολυγύρου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030209",
+      "community_name_el": "Δημοτική Κοινότητα Ψήνας",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030301",
+      "community_name_el": "Δημοτική Κοινότητα Δερβιζιάνων",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030302",
+      "community_name_el": "Δημοτική Κοινότητα Αλεποχωρίου Μπότσαρη",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030303",
+      "community_name_el": "Δημοτική Κοινότητα Αρδόσεως",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030304",
+      "community_name_el": "Δημοτική Κοινότητα Αχλαδεών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030305",
+      "community_name_el": "Δημοτική Κοινότητα Βαργιάδων",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030306",
+      "community_name_el": "Δημοτική Κοινότητα Γεωργάνων",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030307",
+      "community_name_el": "Δημοτική Κοινότητα Ελάφου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030308",
+      "community_name_el": "Δημοτική Κοινότητα Μπεστιάς",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030309",
+      "community_name_el": "Δημοτική Κοινότητα Παλαιοχωρίου Μπότσαρη",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030310",
+      "community_name_el": "Δημοτική Κοινότητα Πεντολάκκου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030311",
+      "community_name_el": "Δημοτική Κοινότητα Ρωμανού",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030312",
+      "community_name_el": "Δημοτική Κοινότητα Σεριζιανών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030313",
+      "community_name_el": "Δημοτική Κοινότητα Σιστρουνίου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030314",
+      "community_name_el": "Δημοτική Κοινότητα Σμυρτιάς",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030401",
+      "community_name_el": "Δημοτική Κοινότητα Μπαουσιών",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030402",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Ανδρέου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030403",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Νικολάου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030404",
+      "community_name_el": "Δημοτική Κοινότητα Ανθοχωρίου Δωδώνης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030405",
+      "community_name_el": "Δημοτική Κοινότητα Αρτοπούλας",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030406",
+      "community_name_el": "Δημοτική Κοινότητα Ασπροχωρίου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030407",
+      "community_name_el": "Δημοτική Κοινότητα Βαλανιδιάς",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030408",
+      "community_name_el": "Δημοτική Κοινότητα Ζωτικού",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030409",
+      "community_name_el": "Δημοτική Κοινότητα Καταμάχης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030410",
+      "community_name_el": "Δημοτική Κοινότητα Κερασέας",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030411",
+      "community_name_el": "Δημοτική Κοινότητα Κουμαριάς",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030412",
+      "community_name_el": "Δημοτική Κοινότητα Λίππας",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030413",
+      "community_name_el": "Δημοτική Κοινότητα Παρδαλίτσης",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030414",
+      "community_name_el": "Δημοτική Κοινότητα Σενίκου",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18003",
+      "seat_name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "community_elstat_code": "18030415",
+      "community_name_el": "Δημοτική Κοινότητα Τσεριτσάνων",
+      "municipality_elstat_code": "1803",
+      "source": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040101",
+      "community_name_el": "Δημοτική Κοινότητα Ασπραγγέλων",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040102",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Μηνά",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040103",
+      "community_name_el": "Δημοτική Κοινότητα Άνω Πεδινών",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040104",
+      "community_name_el": "Δημοτική Κοινότητα Αρίστης",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040105",
+      "community_name_el": "Δημοτική Κοινότητα Βίτσης",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040106",
+      "community_name_el": "Δημοτική Κοινότητα Δικορύφου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040107",
+      "community_name_el": "Δημοτική Κοινότητα Διλόφου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040108",
+      "community_name_el": "Δημοτική Κοινότητα Διποτάμου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040109",
+      "community_name_el": "Δημοτική Κοινότητα Ελάτης",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040110",
+      "community_name_el": "Δημοτική Κοινότητα Ελαφότοπου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040111",
+      "community_name_el": "Δημοτική Κοινότητα Καλουτά",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040112",
+      "community_name_el": "Δημοτική Κοινότητα Κάτω Πεδινών",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040113",
+      "community_name_el": "Δημοτική Κοινότητα Μανασσή",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040114",
+      "community_name_el": "Δημοτική Κοινότητα Μεσοβουνίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040115",
+      "community_name_el": "Δημοτική Κοινότητα Μονοδενδρίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040201",
+      "community_name_el": "Δημοτική Κοινότητα Δεματίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040202",
+      "community_name_el": "Δημοτική Κοινότητα Αγία Παρασκευή",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040203",
+      "community_name_el": "Δημοτική Κοινότητα Ανθρακίτη",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040204",
+      "community_name_el": "Δημοτική Κοινότητα Γρεβενιτίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040205",
+      "community_name_el": "Δημοτική Κοινότητα Δόλιανης",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040206",
+      "community_name_el": "Δημοτική Κοινότητα Ελατοχωρίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040207",
+      "community_name_el": "Δημοτική Κοινότητα Ιτέας",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040208",
+      "community_name_el": "Δημοτική Κοινότητα Καβαλλαρίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040209",
+      "community_name_el": "Δημοτική Κοινότητα Καρυών",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040210",
+      "community_name_el": "Δημοτική Κοινότητα Καστανώνος Ζαγορίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040211",
+      "community_name_el": "Δημοτική Κοινότητα Μακρίνου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040212",
+      "community_name_el": "Δημοτική Κοινότητα Πέτρα",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040213",
+      "community_name_el": "Δημοτική Κοινότητα Ποταμιά",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040214",
+      "community_name_el": "Δημοτική Κοινότητα Τριστένου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040215",
+      "community_name_el": "Δημοτική Κοινότητα Φλαμπουραρίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040301",
+      "community_name_el": "Δημοτική Κοινότητα Βοβούσης",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040401",
+      "community_name_el": "Δημοτική Κοινότητα Παπίγκου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040501",
+      "community_name_el": "Δημοτική Κοινότητα Τσεπελόβου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040502",
+      "community_name_el": "Δημοτική Κοινότητα Βραδέτου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040503",
+      "community_name_el": "Δημοτική Κοινότητα Βρυσοχωρίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040504",
+      "community_name_el": "Δημοτική Κοινότητα Ηλιοχωρίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040505",
+      "community_name_el": "Δημοτική Κοινότητα Καπεσόβου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040506",
+      "community_name_el": "Δημοτική Κοινότητα Κήπων",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040507",
+      "community_name_el": "Δημοτική Κοινότητα Κουκκουλίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040508",
+      "community_name_el": "Δημοτική Κοινότητα Λαΐστης",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040509",
+      "community_name_el": "Δημοτική Κοινότητα Λεπτοκαρυάς Ζαγορίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040510",
+      "community_name_el": "Δημοτική Κοινότητα Νεγάδων",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040511",
+      "community_name_el": "Δημοτική Κοινότητα Σκαμνελλίου",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18040512",
+      "community_name_el": "Δημοτική Κοινότητα Φραγκάδων",
+      "municipality_elstat_code": "1804",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080101",
+      "community_name_el": "Δημοτική Κοινότητα Καλπακίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080102",
+      "community_name_el": "Δημοτική Κοινότητα Άνω Ραβενίων",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080103",
+      "community_name_el": "Δημοτική Κοινότητα Γεροπλατάνου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080104",
+      "community_name_el": "Δημοτική Κοινότητα Δολιανών",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080105",
+      "community_name_el": "Δημοτική Κοινότητα Κάτω Ραβενίων",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080106",
+      "community_name_el": "Δημοτική Κοινότητα Μαυροβουνίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080107",
+      "community_name_el": "Δημοτική Κοινότητα Νεγράδων",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080108",
+      "community_name_el": "Δημοτική Κοινότητα Χρυσορράχης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080201",
+      "community_name_el": "Δημοτική Κοινότητα Παρακαλάμου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080202",
+      "community_name_el": "Δημοτική Κοινότητα Αρετής",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080203",
+      "community_name_el": "Δημοτική Κοινότητα Βροντισμένης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080204",
+      "community_name_el": "Δημοτική Κοινότητα Ιερομνήμης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080205",
+      "community_name_el": "Δημοτική Κοινότητα Καταρράκτου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080206",
+      "community_name_el": "Δημοτική Κοινότητα Κουκλιών",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080207",
+      "community_name_el": "Δημοτική Κοινότητα Μαζαρακίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080208",
+      "community_name_el": "Δημοτική Κοινότητα Μαυρονόρους",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080209",
+      "community_name_el": "Δημοτική Κοινότητα Ρεπετίστης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080210",
+      "community_name_el": "Δημοτική Κοινότητα Ριαχόβου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080211",
+      "community_name_el": "Δημοτική Κοινότητα Σιταριάς",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080301",
+      "community_name_el": "Δημοτική Κοινότητα Κεφαλοβρύσου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080302",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Κοσμά",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080303",
+      "community_name_el": "Δημοτική Κοινότητα Βασιλικού",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080304",
+      "community_name_el": "Δημοτική Κοινότητα Κακολάκκου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080305",
+      "community_name_el": "Δημοτική Κοινότητα Κάτω Μερόπης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080306",
+      "community_name_el": "Δημοτική Κοινότητα Μερόπης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080307",
+      "community_name_el": "Δημοτική Κοινότητα Παλαιοπύργου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080308",
+      "community_name_el": "Δημοτική Κοινότητα Ρουψιάς",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080309",
+      "community_name_el": "Δημοτική Κοινότητα Ωραιοκάστρου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080401",
+      "community_name_el": "Δημοτική Κοινότητα Δελβινακίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080402",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Μαρίνης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080403",
+      "community_name_el": "Δημοτική Κοινότητα Αργυροχωρίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080404",
+      "community_name_el": "Δημοτική Κοινότητα Βήσσανης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080405",
+      "community_name_el": "Δημοτική Κοινότητα Ζαραβίνας",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080406",
+      "community_name_el": "Δημοτική Κοινότητα Καστάνιανης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080407",
+      "community_name_el": "Δημοτική Κοινότητα Κερασόβου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080408",
+      "community_name_el": "Δημοτική Κοινότητα Κρυονερίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080409",
+      "community_name_el": "Δημοτική Κοινότητα Κτισμάτων",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080410",
+      "community_name_el": "Δημοτική Κοινότητα Μαυροπούλου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080411",
+      "community_name_el": "Δημοτική Κοινότητα Ορεινού Ξηροβάλτου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080412",
+      "community_name_el": "Δημοτική Κοινότητα Περιστερίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080413",
+      "community_name_el": "Δημοτική Κοινότητα Ποντικατών",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080414",
+      "community_name_el": "Δημοτική Κοινότητα Στρατινίστης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080415",
+      "community_name_el": "Δημοτική Κοινότητα Τεριαχίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080416",
+      "community_name_el": "Δημοτική Κοινότητα Φαραγγίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080417",
+      "community_name_el": "Δημοτική Κοινότητα Χαραυγής",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080501",
+      "community_name_el": "Δημοτική Κοινότητα Λάβδανης",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080502",
+      "community_name_el": "Δημοτική Κοινότητα Διμοκορίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080601",
+      "community_name_el": "Δημοτική Κοινότητα Πωγωνιανής",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080602",
+      "community_name_el": "Δημοτική Κοινότητα Δολού",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080603",
+      "community_name_el": "Δημοτική Κοινότητα Δρυμάδων",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18004",
+      "seat_name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "community_elstat_code": "18080604",
+      "community_name_el": "Δημοτική Κοινότητα Σταυροσκιαδίου",
+      "municipality_elstat_code": "1808",
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020401",
+      "community_name_el": "Δημοτική Κοινότητα Καλεντζίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020402",
+      "community_name_el": "Δημοτική Κοινότητα Αετορράχης",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020403",
+      "community_name_el": "Δημοτική Κοινότητα Ελληνικού",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020404",
+      "community_name_el": "Δημοτική Κοινότητα Κορίτιανης",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020405",
+      "community_name_el": "Δημοτική Κοινότητα Μονολιθίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020406",
+      "community_name_el": "Δημοτική Κοινότητα Πηγαδίων",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020407",
+      "community_name_el": "Δημοτική Κοινότητα Πλαισίων Μαλακασίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020408",
+      "community_name_el": "Δημοτική Κοινότητα Πλατανούσσης",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18005",
+      "seat_name_el": "ΚΑΛΕΝΤΖΙ",
+      "community_elstat_code": "18020409",
+      "community_name_el": "Δημοτική Κοινότητα Φορτοσίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18006",
+      "seat_name_el": "ΠΡΑΜΑΝΤΑ",
+      "community_elstat_code": "18020101",
+      "community_name_el": "Δημοτική Κοινότητα Πραμάντων",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18006",
+      "seat_name_el": "ΠΡΑΜΑΝΤΑ",
+      "community_elstat_code": "18020102",
+      "community_name_el": "Δημοτική Κοινότητα Αμπελοχωρίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18006",
+      "seat_name_el": "ΠΡΑΜΑΝΤΑ",
+      "community_elstat_code": "18020103",
+      "community_name_el": "Δημοτική Κοινότητα Ραφταναίων",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020201",
+      "community_name_el": "Δημοτική Κοινότητα Βαθυπέδου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020301",
+      "community_name_el": "Δημοτική Κοινότητα Καλαρρυτών",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020501",
+      "community_name_el": "Δημοτική Κοινότητα Ματσουκίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020601",
+      "community_name_el": "Δημοτική Κοινότητα Συρράκου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020701",
+      "community_name_el": "Δημοτική Κοινότητα Χουλιαράδων",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020702",
+      "community_name_el": "Δημοτική Κοινότητα Βαπτιστού",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020703",
+      "community_name_el": "Δημοτική Κοινότητα Κέδρου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020704",
+      "community_name_el": "Δημοτική Κοινότητα Μιχαλιτσίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020705",
+      "community_name_el": "Δημοτική Κοινότητα Παλαιοχωρίου Σιράκου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020706",
+      "community_name_el": "Δημοτική Κοινότητα Πετροβουνίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020707",
+      "community_name_el": "Δημοτική Κοινότητα Ποτιστικών",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18007",
+      "seat_name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "community_elstat_code": "18020708",
+      "community_name_el": "Δημοτική Κοινότητα Προσηλίου",
+      "municipality_elstat_code": "1802",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        5
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060101",
+      "community_name_el": "Δημοτική Κοινότητα Κονίτσης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060104",
+      "community_name_el": "Δημοτική Κοινότητα Αετοπέτρας Κονίτσης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060105",
+      "community_name_el": "Δημοτική Κοινότητα Αηδονοχωρίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060111",
+      "community_name_el": "Δημοτική Κοινότητα Ηλιορράχης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060112",
+      "community_name_el": "Δημοτική Κοινότητα Καβασίλων",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060113",
+      "community_name_el": "Δημοτική Κοινότητα Καλλιθέας",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060114",
+      "community_name_el": "Δημοτική Κοινότητα Κλειδωνιάς",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060115",
+      "community_name_el": "Δημοτική Κοινότητα Μαζίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18008",
+      "seat_name_el": "ΚΟΝΙΤΣΑ",
+      "community_elstat_code": "18060116",
+      "community_name_el": "Δημοτική Κοινότητα Μελισσόπετρας",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18009",
+      "seat_name_el": "ΔΙΣΤΡΑΤΟ",
+      "community_elstat_code": "18060301",
+      "community_name_el": "Δημοτική Κοινότητα Διστράτου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18010",
+      "seat_name_el": "Δ.Δ. Αγ.-Βαρβάρας",
+      "community_elstat_code": "18060102",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Βαρβάρας",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18011",
+      "seat_name_el": "Δ.Δ. Αγ.-Παρασκευής",
+      "community_elstat_code": "18060103",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Παρασκευής",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18012",
+      "seat_name_el": "Δ.Δ. Αμαράντου",
+      "community_elstat_code": "18060106",
+      "community_name_el": "Δημοτική Κοινότητα Αμαράντου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18013",
+      "seat_name_el": "Δ.Δ. Αρμάτων",
+      "community_elstat_code": "18060107",
+      "community_name_el": "Δημοτική Κοινότητα Αρμάτων",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18014",
+      "seat_name_el": "Δ.Δ. Γαναδιού",
+      "community_elstat_code": "18060108",
+      "community_name_el": "Δημοτική Κοινότητα Γαναδιού",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18015",
+      "seat_name_el": "Δ.Δ. Ελευθέρου",
+      "community_elstat_code": "18060109",
+      "community_name_el": "Δημοτική Κοινότητα Ελευθέρου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18016",
+      "seat_name_el": "Δ.Δ. Εξοχής",
+      "community_elstat_code": "18060110",
+      "community_name_el": "Δημοτική Κοινότητα Εξοχής",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18017",
+      "seat_name_el": "Δ.Δ. Μολίστης",
+      "community_elstat_code": "18060117",
+      "community_name_el": "Δημοτική Κοινότητα Μολίστης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18018",
+      "seat_name_el": "Δ.Δ. Μολυβδοσκεπάστου",
+      "community_elstat_code": "18060118",
+      "community_name_el": "Δημοτική Κοινότητα Μολυβδοσκεπάστου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18019",
+      "seat_name_el": "Δ.Δ. Μοναστηρίου",
+      "community_elstat_code": "18060119",
+      "community_name_el": "Δημοτική Κοινότητα Μοναστηρίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18020",
+      "seat_name_el": "Δ.Δ. Νικάνορος",
+      "community_elstat_code": "18060120",
+      "community_name_el": "Δημοτική Κοινότητα Νικάνορος",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18021",
+      "seat_name_el": "Δ.Δ. Πάδων",
+      "community_elstat_code": "18060121",
+      "community_name_el": "Δημοτική Κοινότητα Πάδων",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18022",
+      "seat_name_el": "Δ.Δ. Παλαιοσελλίου",
+      "community_elstat_code": "18060122",
+      "community_name_el": "Δημοτική Κοινότητα Παλαιοσελλίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18023",
+      "seat_name_el": "Δ.Δ. Πηγής",
+      "community_elstat_code": "18060123",
+      "community_name_el": "Δημοτική Κοινότητα Πηγής",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18024",
+      "seat_name_el": "Δ.Δ. Πουρνιάς",
+      "community_elstat_code": "18060124",
+      "community_name_el": "Δημοτική Κοινότητα Πουρνιάς",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18025",
+      "seat_name_el": "Δ.Δ. Πύργου",
+      "community_elstat_code": "18060125",
+      "community_name_el": "Δημοτική Κοινότητα Πύργου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18026",
+      "seat_name_el": "Δ.Δ. Πυρσόγιαννη",
+      "community_elstat_code": "18060401",
+      "community_name_el": "Δημοτική Κοινότητα Πυρσόγιαννης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18027",
+      "seat_name_el": "Δ.Δ. Ασημοχωρίου",
+      "community_elstat_code": "18060402",
+      "community_name_el": "Δημοτική Κοινότητα Ασημοχωρίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18028",
+      "seat_name_el": "Δ.Δ. Βούρμπιανης",
+      "community_elstat_code": "18060403",
+      "community_name_el": "Δημοτική Κοινότητα Βούρμπιανης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18029",
+      "seat_name_el": "Δ.Δ. Γοργοποτάμου",
+      "community_elstat_code": "18060404",
+      "community_name_el": "Δημοτική Κοινότητα Γοργοποτάμου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18030",
+      "seat_name_el": "Δ.Δ. Δροσοπηγής",
+      "community_elstat_code": "18060405",
+      "community_name_el": "Δημοτική Κοινότητα Δροσοπηγής",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18031",
+      "seat_name_el": "Δ.Δ. Καστανέας",
+      "community_elstat_code": "18060406",
+      "community_name_el": "Δημοτική Κοινότητα Καστάνιανης",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18032",
+      "seat_name_el": "Δ.Δ. Κεφαλοχωρίου",
+      "community_elstat_code": "18060407",
+      "community_name_el": "Δημοτική Κοινότητα Κεφαλοχωρίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18033",
+      "seat_name_el": "Δ.Δ. Λαγκαδά",
+      "community_elstat_code": "18060408",
+      "community_name_el": "Δημοτική Κοινότητα Λαγκάδας",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18034",
+      "seat_name_el": "Δ.Δ. Οξυάς",
+      "community_elstat_code": "18060409",
+      "community_name_el": "Δημοτική Κοινότητα Οξυάς",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18035",
+      "seat_name_el": "Δ.Δ. Πλαγιάς",
+      "community_elstat_code": "18060410",
+      "community_name_el": "Δημοτική Κοινότητα Πλαγιάς",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18036",
+      "seat_name_el": "Δ.Δ. Πληκατίου",
+      "community_elstat_code": "18060411",
+      "community_name_el": "Δημοτική Κοινότητα Πληκατίου",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-18037",
+      "seat_name_el": "Δ.Δ. Χιονάδων",
+      "community_elstat_code": "18060412",
+      "community_name_el": "Δημοτική Κοινότητα Χιονάδων",
+      "municipality_elstat_code": "1806",
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "pages": [
+        6
+      ],
+      "method": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026",
+      "territorial_evidence_status": "supported_for_local_development_review",
+      "current_regulatory_validity": "pending_review"
+    }
+  ]
+}

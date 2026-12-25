@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "regional_unit": "03",
+  "scope": [
+    "03"
+  ],
+  "sources": [
+    {
+      "id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/03-3d075c31bdf19a96.pdf",
+      "sha256": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba",
+      "url": "https://www.pamth.gov.gr/wp-content/uploads/2025/05/%CE%A0%CE%A1%CE%9F%CE%A3%CE%9A%CE%9B%CE%97%CE%A3%CE%97-%CE%95%CE%9A%CE%94%CE%97%CE%9B%CE%A9%CE%A3%CE%97%CE%A3-%CE%95%CE%9D%CE%94%CE%99%CE%91%CE%A6%CE%95%CE%A1%CE%9F%CE%9D%CE%A4%CE%9F%CE%A3-%CE%95%CE%94%CE%A7-2025.pdf",
+      "date": "2025-05-27",
+      "ada": null,
+      "fek": null,
+      "role": "2025 invitation: 38 bases in two transport areas; explicit districts distinguished from subordinate settlements"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/evros-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/evros-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/evros-taxi-base-municipal-communities.json",
+  "layout_review": {
+    "reviewed_by": "Assistant visual inspection, 2026-12-18",
+    "notes": "Pages 1,3–6 rendered and inspected. Two-column table: 14 Alexandroupoli and 24 Orestiada bases. Districts extracted only from composition prose; subordinate settlements retained separately. Bases 5/6 settlement lists continue on page 4.",
+    "source_hashes": {
+      "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    }
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-0301",
+      "name_el": "1 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΛΕΞ/ΠΟΛΗΣ",
+      "name_en": "Alexandroupoli",
+      "name_latin": "Alexandroupoli"
+    },
+    "2": {
+      "code": "taxi-base-0302",
+      "name_el": "2 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΑΚΡΗΣ",
+      "name_en": "Makri",
+      "name_latin": "Makri"
+    },
+    "3": {
+      "code": "taxi-base-0303",
+      "name_el": "3 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΙΣΥΜΗΣ - ΑΒΑΝΤΑ",
+      "name_en": "Aessymi - Avas",
+      "name_latin": "Aessymi - Avas"
+    },
+    "4": {
+      "code": "taxi-base-0304",
+      "name_el": "4 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΥΚΟΡΡΑΧΗΣ - ΚΙΡΚΗΣ",
+      "name_en": "Sykorrachi - Kirki",
+      "name_latin": "Sykorrachi - Kirki"
+    },
+    "5": {
+      "code": "taxi-base-0305",
+      "name_el": "5 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΤΡΑΪΑΝΟΥΠΟΛΗΣ (ΑΝΘΕΙΑΣ – ΔΩΡΙΚΟΥ – ΛΟΥΤΡΟΥ - ΝΙΨΑΣ)",
+      "name_en": "Traianoupoli (Anthia - Doriko - Loutros - Nipsa)",
+      "name_latin": "Traianoupoli (Anthia - Doriko - Loutros - Nipsa)"
+    },
+    "6": {
+      "code": "taxi-base-0306",
+      "name_el": "6 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΦΕΡΩΝ (ΦΕΡΩΝ – ΑΡΔΑΝΙΟΥ - ΔΟΡΙΣΚΟΥ – ΚΑΒΗΣΟΥ - ΠΥΛΑΙΑΣ)",
+      "name_en": "Feres (Feres - Ardanio - Doriskos - Kavissos - Pylea)",
+      "name_latin": "Feres (Feres - Ardanio - Doriskos - Kavissos - Pylea)"
+    },
+    "7": {
+      "code": "taxi-base-0307",
+      "name_el": "7 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΕΠΛΟΥ - ΤΡΙΦΥΛΛΙΟΥ",
+      "name_en": "Peplos - Trifylli",
+      "name_latin": "Peplos - Trifylli"
+    },
+    "8": {
+      "code": "taxi-base-0308",
+      "name_el": "8 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΤΥΧΕΡΟΥ- ΦΥΛΑΚΤΟΥ",
+      "name_en": "Tychero - Fylakto",
+      "name_latin": "Tychero - Fylakto"
+    },
+    "9": {
+      "code": "taxi-base-0309",
+      "name_el": "9 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΕΥΚΙΜΗΣ",
+      "name_en": "Lefkimmi",
+      "name_latin": "Lefkimmi"
+    },
+    "10": {
+      "code": "taxi-base-0310",
+      "name_el": "10 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΡΟΒΑΤΩΝΑ - ΛΥΡΑΣ",
+      "name_en": "Provatonas - Lyra",
+      "name_latin": "Provatonas - Lyra"
+    },
+    "11": {
+      "code": "taxi-base-0311",
+      "name_el": "11 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΟΥΦΛΙΟΥ - ΚΟΡΝΟΦΩΛΙΑΣ",
+      "name_en": "Soufli - Kornofolia",
+      "name_latin": "Soufli - Kornofolia"
+    },
+    "12": {
+      "code": "taxi-base-0312",
+      "name_el": "12 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΑΓΥΝΩΝ - ΛΥΚΟΦΗΣ",
+      "name_en": "Lagyna - Lykofos",
+      "name_latin": "Lagyna - Lykofos"
+    },
+    "13": {
+      "code": "taxi-base-0313",
+      "name_el": "13 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΑΔΙΑΣ",
+      "name_en": "Dadia",
+      "name_latin": "Dadia"
+    },
+    "14": {
+      "code": "taxi-base-0314",
+      "name_el": "14 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΑΜΟΘΡΑΚΗΣ",
+      "name_en": "Samothraki",
+      "name_latin": "Samothraki"
+    },
+    "15": {
+      "code": "taxi-base-0315",
+      "name_el": "15 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΙΚΑΙΩΝ",
+      "name_en": "Dikea",
+      "name_latin": "Dikea"
+    },
+    "16": {
+      "code": "taxi-base-0316",
+      "name_el": "16 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΛΑΤΗΣ- ΕΛΑΙΑΣ-ΣΠΗΛΑΙΟΥ",
+      "name_en": "Plati - Elea - Spileo",
+      "name_latin": "Plati - Elea - Spileo"
+    },
+    "17": {
+      "code": "taxi-base-0317",
+      "name_el": "17 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΡΖΟΥ-ΜΑΡΑΣΙΩΝ",
+      "name_en": "Arzos - Marassia",
+      "name_latin": "Arzos - Marassia"
+    },
+    "18": {
+      "code": "taxi-base-0318",
+      "name_el": "18 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ ΟΡΜΕΝΙΟΥ-ΠΤΕΛΕΑΣ",
+      "name_en": "Ormenio - Ptelea",
+      "name_latin": "Ormenio - Ptelea"
+    },
+    "19": {
+      "code": "taxi-base-0319",
+      "name_el": "19 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΕΝΤΑΛΟΦΟΥ - ΠΕΤΡΩΤΩΝ",
+      "name_en": "Pentalofos - Petrota",
+      "name_latin": "Pentalofos - Petrota"
+    },
+    "20": {
+      "code": "taxi-base-0320",
+      "name_el": "20 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΟΜΑΡΩΝ-ΘΕΡΑΠΕΙΟΥ-ΜΗΛΕΑΣ",
+      "name_en": "Komara - Therapio - Milia",
+      "name_latin": "Komara - Therapio - Milia"
+    },
+    "21": {
+      "code": "taxi-base-0321",
+      "name_el": "21 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΥΠΡΙΝΟΥ",
+      "name_en": "Kyprinos",
+      "name_latin": "Kyprinos"
+    },
+    "22": {
+      "code": "taxi-base-0322",
+      "name_el": "22 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΦΥΛΑΚΙΟΥ",
+      "name_en": "Fylakio",
+      "name_latin": "Fylakio"
+    },
+    "23": {
+      "code": "taxi-base-0323",
+      "name_el": "23 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΖΩΝΗΣ",
+      "name_en": "Zoni",
+      "name_latin": "Zoni"
+    },
+    "24": {
+      "code": "taxi-base-0324",
+      "name_el": "24 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ",
+      "name_en": "Orestiada",
+      "name_latin": "Orestiada"
+    },
+    "25": {
+      "code": "taxi-base-0325",
+      "name_el": "25 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΟΧΩΡΙΟΥ",
+      "name_en": "Neochori",
+      "name_latin": "Neochori"
+    },
+    "26": {
+      "code": "taxi-base-0326",
+      "name_el": "26 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΘΟΥΡΙΟΥ-ΝΕΟΥ ΧΕΙΜΩΝΙΟΥ",
+      "name_en": "Thourio - Neo Chimonio",
+      "name_latin": "Thourio - Neo Chimonio"
+    },
+    "27": {
+      "code": "taxi-base-0327",
+      "name_el": "27 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΒΑΛΤΟΥ",
+      "name_en": "Valtos",
+      "name_latin": "Valtos"
+    },
+    "28": {
+      "code": "taxi-base-0328",
+      "name_el": "28 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΕΓΑΛΗΣ ΔΟΞΙΠΑΡΑΣ – ΧΑΝΔΡΑ",
+      "name_en": "Megali Doxipara - Chandras",
+      "name_latin": "Megali Doxipara - Chandras"
+    },
+    "29": {
+      "code": "taxi-base-0329",
+      "name_el": "29 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΒΥΣΣΑΣ - ΚΑΣΤΑΝΙΩΝ ΡΙΖΙΩΝ - ΚΑΒΥΛΗΣ – ΣΤΕΡΝΑΣ",
+      "name_en": "Nea Vyssa - Kastanies - Rizia - Kavyli - Sterna",
+      "name_latin": "Nea Vyssa - Kastanies - Rizia - Kavyli - Sterna"
+    },
+    "30": {
+      "code": "taxi-base-0330",
+      "name_el": "30 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΙΔΥΜΟΤΕΙΧΟΥ - ΙΣΑΑΚΙΟΥ - ΕΛΛΗΝΟΧΩΡΙΟΥ- ΚΟΥΦΟΒΟΥΝΟΥ ΑΣΒΕΣΤΑΔΩΝ",
+      "name_en": "Didymoticho - Issaakio - Ellinochori - Koufovouno - Asvestades",
+      "name_latin": "Didymoticho - Issaakio - Ellinochori - Koufovouno - Asvestades"
+    },
+    "31": {
+      "code": "taxi-base-0331",
+      "name_el": "31 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΠΥΘΙΟΥ-ΣΟΦΙΚΟΥ-ΠΕΤΡΑΔΩΝ - ΑΣΗΜΕΝΙΟΥ-ΠΡΑΓΓΙΟΥ",
+      "name_en": "Pythio - Sofiko - Petrades - Assimenio - Pragi",
+      "name_latin": "Pythio - Sofiko - Petrades - Assimenio - Pragi"
+    },
+    "32": {
+      "code": "taxi-base-0332",
+      "name_el": "32 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΑΡΩΤΗΣ - ΜΑΝΗΣ",
+      "name_en": "Karoti - Mani",
+      "name_latin": "Karoti - Mani"
+    },
+    "33": {
+      "code": "taxi-base-0333",
+      "name_el": "33 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΟΙΜΕΝΙΚΟΥ- ΑΜΠΕΛΑΚΙΩΝ - ΣΙΤΟΧΩΡΙΟΥ",
+      "name_en": "Pimeniko - Abelakia - Sitochori",
+      "name_latin": "Pimeniko - Abelakia - Sitochori"
+    },
+    "34": {
+      "code": "taxi-base-0334",
+      "name_el": "34 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΕΛΑΦΟΧΩΡΙΟΥ-ΔΟΞΑΣ-ΛΑΔΗΣ",
+      "name_en": "Elafochori - Doxa - Ladi",
+      "name_latin": "Elafochori - Doxa - Ladi"
+    },
+    "35": {
+      "code": "taxi-base-0335",
+      "name_el": "35 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΕΤΑΞΑΔΩΝ - ΑΛΕΠΟΧΩΡΙΟΥ - ΠΑΛΙΟΥΡΙΟΥ - ΒΡΥΣΙΚΩΝ - ΑΣΠΡΟΝΕΡΙΟΥ- ΚΥΑΝΗΣ",
+      "name_en": "Metaxades - Alepochori - Paliouri - Vryssika - Asproneri - Kyani",
+      "name_latin": "Metaxades - Alepochori - Paliouri - Vryssika - Asproneri - Kyani"
+    },
+    "36": {
+      "code": "taxi-base-0336",
+      "name_el": "36 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΑΒΑΡΩΝ - AMO Ρ IOY",
+      "name_en": "Lavara - Amorio",
+      "name_latin": "Lavara - Amorio"
+    },
+    "37": {
+      "code": "taxi-base-0337",
+      "name_el": "37 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΠΡΩΤΟΚΚΛΗΣΙΟΥ - ΜΑΝΔΡΑΣ - ΜΑΥΡΟΚΚΛΗΣΙΟΥ - ΚΥΡΙΑΚΗΣ",
+      "name_en": "Protokklissi - Mandra - Mavrokklissi - Kyriaki",
+      "name_latin": "Protokklissi - Mandra - Mavrokklissi - Kyriaki"
+    },
+    "38": {
+      "code": "taxi-base-0338",
+      "name_el": "38 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΙΚΡΟΥ ΔΕΡΕΙΟΥ",
+      "name_en": "Mikro Derio",
+      "name_latin": "Mikro Derio"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 2,
+      "community_codes": [
+        "03010102"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#3/2; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 4,
+      "community_codes": [
+        "03010304"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#6/4; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "03050302"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#9/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "03050304"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#10/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 2,
+      "community_codes": [
+        "03050103"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#11/2; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "03040000"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#14/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030402"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#17/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030409"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#19/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 2,
+      "community_codes": [
+        "03030404"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#20/2; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 3,
+      "community_codes": [
+        "03030407"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#20/3; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030301",
+        "03030302"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#21/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030101"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#24/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030201"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#29/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 2,
+      "community_codes": [
+        "03030203"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#29/2; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "03020101"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#30/1; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 2,
+      "community_codes": [
+        "03020115"
+      ],
+      "evidence": "data/taxi-bases/reports/evros-documentary-verification.json#31/2; source wording checked; ELSTAT proposal retained; territorial identity and current validity not verified",
+      "reviewed_by": "Assistant nominal analysis; explicit user instruction to retain proposals, not seed approval"
+    }
+  ],
+  "accepted_anomalies": [
+    {
+      "key": "historical_continuity",
+      "reason": "Explicit provisional acceptance by the user for local development only. Documentary status and Galini/Samothraki limitations retained. See data/taxi-bases/reports/evros-local-development-approval.json"
+    },
+    {
+      "key": "current_validity",
+      "reason": "Explicit provisional acceptance by the user for local development only. Documentary status and Galini/Samothraki limitations retained. See data/taxi-bases/reports/evros-local-development-approval.json"
+    }
+  ],
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Nominal correspondence does not prove historical territorial identity or current legal validity.",
+      "Source ADA cannot be fully read from supplied PDF text/render; left null.",
+      "16 candidate nominal resolutions and the additional Galini community proposal retained at explicit user request, without seed approval. Galini settlement/community level discrepancy and Samothraki statistical pseudo-community remain explicit; territorial continuity is not established.",
+      "Official regional URL consulted and downloaded: SHA-256 identical to archived PDF. Review confirms 2025 source wording, not historical succession or regulatory validity today. Proposed ELSTAT codes derive from local ELSTAT 2026 datasets, not from the PDF.",
+      "Research updated 2026-12-19: 2012 council decision and 2025 gazettes reviewed. Partial historic base evidence does not establish all current community boundaries. No later Evros territorial amendment identified in limited searches; current validity remains unverified. See evros-legal-history-review.json."
+    ],
+    "missing_documents": [
+      "Gazette B 2376/2012 and full B 3193/2012 / decision 378/2012, including territorial annexes.",
+      "Complete chain of later amendments or authoritative current consolidated territorial schedule.",
+      "Official historical district-to-current community boundary/succession crosswalk, particularly Galini/Kyprinos and Samothraki statistical unit.",
+      "Official-host copies or independently authenticated versions of the two 2025 gazettes."
+    ],
+    "evidence": [
+      "data/taxi-bases/datasets/evros-taxi-bases-raw.json",
+      "data/elstat/settlements.json",
+      "data/taxi-bases/reports/evros-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/evros-documentary-verification.json",
+      "data/taxi-bases/work/03/official-source-check.json",
+      "data/taxi-bases/reports/evros-legal-history-review.json",
+      "data/taxi-bases/work/03/legal-source-acquisition.json",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf",
+      "data/taxi-bases/reports/evros-local-development-approval.json"
+    ]
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/evros-taxi-bases.json": "b5d9eccf919939eaba1b388af265485ccb4889aaf644f6ebd2694ad5c8709331",
+    "data/taxi-bases/datasets/evros-taxi-base-municipal-communities.json": "9ae3cb294004354d322f30ca359e2db31f2432a514adf4be2f3b2f7412f548c2"
+  }
+}

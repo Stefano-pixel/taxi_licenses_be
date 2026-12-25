@@ -1,0 +1,780 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΤΗΝ ΗΓΟΥΜΕΝΙΤΣΑ",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγ. Βλασίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Αγ. Μαρίνας",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Γραικοχωρίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δριμίτσας",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Ηγουμενίτσας",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Καστρίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Κρυόβρυσης",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Λαδοχωρίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Μαυρουδίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Νέας Σελεύκειας",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Παραποτάμου",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΤΗ ΜΑΖΑΡΑΚΙΑ",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καρτερίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Μαζαρακιάς",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Μεσοβουνίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΤΟ ΜΑΡΓΑΡΙΤΙ",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καταβόθρας",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Μαργαριτίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Ελευθερίου",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ελευθερίου",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Σπαθαραίων",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σπαθαραίων",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "ΤΗΝ ΠΛΑΤΑΡΙΑ",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αργυροτόπου",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Πλαταριάς",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Σκορπιώνας",
+          "page": 9,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Συβότων",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "Πέρδικας",
+      "name_page": 9,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Πέρδικας",
+          "page": 9,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "ΤΗΝ ΠΑΡΑΜΥΘΙΑ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καριωτίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Παγκρατών",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Παραμυθιάς",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "ΤΟΝ ΞΗΡΟΛΟΦΟ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καρβουναρίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Ξηρολόφου",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "ΤΟ ΓΑΡΔΙΚΙ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γαρδικίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Ζερβοχωρίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Προδρομίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Σκανδάλου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Χρυσαυγής",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "ΤΗ ΓΛΥΚΗ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γλυκής",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Χόϊκας",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "ΤΟ ΝΕΟΧΩΡΙ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γεροπλατάνου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κορίτιανης",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Νεοχωρίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "ΤΟ ΠΕΤΟΥΣΙ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγ. Κυριακής",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Ελαταριάς",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Πετουσίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Σαλονίκης",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "ΤΗ ΣΑΜΟΝΙΒΑ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αυλοτόπου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κουκουλιών",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Σαμονίβας",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Τσαγγαρίου",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Φροσύνης",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "ΤΗΝ ΠΛΑΚΩΤΗ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Πέντε Εκκλησιών",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Πετροβίτσας",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Πλακωτής",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Πολυδρόσου",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "ΤΗΝ ΚΡΥΣΤΑΛΛΟΠΗΓΗ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καλλιθέας",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κρυσταλλοπηγής",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "ΤΗΝ ΑΜΠΕΛΙΑ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αμπελιάς",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Σεβαστού",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "ΤΗΝ ΨΑΚΑ",
+      "name_page": 10,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γρίκας",
+          "page": 10,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Ψάκας",
+          "page": 10,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "ΦΙΛΙΑΤΕΣ",
+      "name_page": 11,
+      "source_id": "amendment-2022",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ασπροκκλησίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Βρυσέλλας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Γηρομερίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κεστρίνης",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Ξεχώρου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Πλαισίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Ραγίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Σαγιάδας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Σίδερης",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Σμέρτου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Τρικορύφου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Φανερωμένης",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 13,
+          "name_el": "Φιλιατών",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 14,
+          "name_el": "Φοινικίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 15,
+          "name_el": "Αετού",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 16,
+          "name_el": "Άνω Παλαιοκκλησίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 17,
+          "name_el": "Αχλαδέας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 18,
+          "name_el": "Γολάς",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 19,
+          "name_el": "Κοκκινιάς",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 20,
+          "name_el": "Κυπαρίσσου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 21,
+          "name_el": "Παλαιοχωρίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 22,
+          "name_el": "Ριζού",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 23,
+          "name_el": "Αγ. Νικολάου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 24,
+          "name_el": "Αγ. Πάντων",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 25,
+          "name_el": "Αμπελώνος",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 26,
+          "name_el": "Βαβουρίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 27,
+          "name_el": "Κάτω Ξεχώρου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 28,
+          "name_el": "Κερασοχωρίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 29,
+          "name_el": "Παλαμπά",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 30,
+          "name_el": "Κρυονερίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 31,
+          "name_el": "Λιάς",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 32,
+          "name_el": "Πλατάνου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 33,
+          "name_el": "Τσαμαντά",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 34,
+          "name_el": "Αναβρυτού",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 35,
+          "name_el": "Γαρδικίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 36,
+          "name_el": "Καλλιθέας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 37,
+          "name_el": "Κεραμίτσας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 38,
+          "name_el": "Κεφαλοχωρίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 39,
+          "name_el": "Κοκκινολιθαρίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 40,
+          "name_el": "Κουρεμαδίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 41,
+          "name_el": "Λεπτοκαρυάς",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 42,
+          "name_el": "Λίστας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 43,
+          "name_el": "Μαλουνίου",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 44,
+          "name_el": "Μηλέας",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 45,
+          "name_el": "Ραβενής",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 46,
+          "name_el": "Χαραυγής",
+          "page": 11,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 47,
+          "name_el": "ΦΙΛΙΑΤΕΣ",
+          "page": 6,
+          "source_id": "amendment-2022"
+        }
+      ]
+    }
+  ]
+}

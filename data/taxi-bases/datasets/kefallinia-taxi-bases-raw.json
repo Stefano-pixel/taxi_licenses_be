@@ -1,0 +1,55 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Αργοστολίου",
+      "canonical_name_el": "Αργοστολίου",
+      "source_text_verbatim": "Αργοστολίου",
+      "name_page": 8,
+      "source_id": "ionian-fek-b-3564-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αργοστολίου",
+          "page": 8,
+          "source_id": "ionian-fek-b-3564-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Παλλικής",
+      "canonical_name_el": "Παλλικής",
+      "source_text_verbatim": "Παλλικής",
+      "name_page": 8,
+      "source_id": "ionian-fek-b-3564-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Παλλικής",
+          "page": 8,
+          "source_id": "ionian-fek-b-3564-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Σάμης",
+      "canonical_name_el": "Σάμης",
+      "source_text_verbatim": "Σάμης",
+      "name_page": 8,
+      "source_id": "ionian-fek-b-3564-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σάμης",
+          "page": 8,
+          "source_id": "ionian-fek-b-3564-2012"
+        }
+      ]
+    }
+  ]
+}

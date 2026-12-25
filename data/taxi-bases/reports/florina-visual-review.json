@@ -1,0 +1,687 @@
+{
+  "regional_unit": "17",
+  "source": "data/taxi-bases/sources/western-macedonia/western-macedonia-maximum-licences-2025.pdf",
+  "pages": [
+    7,
+    8,
+    9
+  ],
+  "method": "rendered_pdf_visual_review_cross_checked_with_text_extraction",
+  "source_rows": [
+    {
+      "sequence": 1,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Φλώρινας",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 2,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Αλώνων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 3,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Αρμενοχωρίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 4,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Μεσονησίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 5,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Πρώτης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 6,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Σίμος Ιωαννίδης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 7,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "name_el": "Δ.Κ. Σκοπιάς",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 8,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Κάτω Κλεινών",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 9,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Αγίας Παρασκευής",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 10,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Ακρίτα",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 11,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Άνω Καλλινίκης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 12,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Άνω Κλεινών",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 13,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Εθνικού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 14,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Κάτω Καλλινίκης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 15,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Κλαδορράχης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 16,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Κρατερού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 17,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Μαρίνης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 18,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Μεσόκαμπου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 19,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Μεσοχωρίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 20,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Νέου Καύκασου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 21,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Νίκης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 22,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Παρορείου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 23,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΚΑΤΩ ΚΛΕΙΝΩΝ",
+      "name_el": "Δ.Κ. Πολυπλάτανου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 24,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Νεοχωρακίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 25,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Αχλάδας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 26,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Βεύης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 27,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ.Ιτέας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 28,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Λόφων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 29,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ.Μελίτης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 30,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Παλαίστρας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 31,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Παπαγιάννη",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 32,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Σιταριάς",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 33,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Σκοπού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 34,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "name_el": "Δ.Κ. Τριπόταμου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 35,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Περάσματος",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 36,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Αγίου Βαρθολομαίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 37,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Αμμοχωρίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 38,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Άνω Υδρούσσης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 39,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Ατραπού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 40,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Δροσοπηγής",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 41,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Κολχικής",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 42,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Λεπτοκαρυών",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 43,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Πολυπόταμου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 44,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Τριανταφυλλέας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 45,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Τροπαιούχου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 46,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Υδρούσσης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 47,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΠΕΡΑΣΜΑΤΟΣ",
+      "name_el": "Δ.Κ. Φλάμπουρου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 48,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Αμυνταίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 49,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Αγίου Παντελεήμονα",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 50,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Κέλλης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 51,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Κλειδίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 52,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Ξινού Νερού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 53,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Πετρών",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 54,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Ροδώνος",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 55,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "name_el": "Δ.Κ. Φανού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 56,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Αετού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 57,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Αγραπιδιών",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 58,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Αναργύρων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 59,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Ασπρογείων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 60,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Βαλτονέρων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 61,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Λιμνοχωρίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 62,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Πεδινού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 63,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "name_el": "Δ.Κ. Σκλήθρου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 64,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΒΑΡΥΚΟΥ",
+      "name_el": "Δ.Κ. Βαρυκού",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 65,
+      "page": 8,
+      "source_unit": "Δ.Ε. ΛΕΧΟΒΟΥ",
+      "name_el": "Δ.Κ. Λεχόβου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 66,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΝΥΜΦΑΙΟΥ",
+      "name_el": "Δ.Κ. Νυμφαίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 67,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "Δ.Κ. Φιλώτα",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 68,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "ΔΚ. Αντιγονείας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 69,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "Δ.Κ. Βεγόρων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 70,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "Δ.Κ. Λεβαίας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 71,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "Δ.Κ. Μανιακίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 72,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "Δ.Κ. Πελαργού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 73,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΦΙΛΩΤΑ",
+      "name_el": "Δ.Κ. Φαραγγίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 74,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Λαιμού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 75,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Αγίου Αχιλλείου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 76,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Αγίου Γερμανού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 77,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Ανταρτικού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 78,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Βροντερού",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 79,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Καλλιθέας",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 80,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Καρυών",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 81,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Λευκώνος",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 82,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Μικρολίμνης",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 83,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Πισοδερίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 84,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Πλατέος",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 85,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Πρασίνου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 86,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΠΡΕΣΠΩΝ",
+      "name_el": "Δ.Κ. Ψαράδων",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 87,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΚΡΥΣΤΑΛΛΟΠΗΓΗΣ",
+      "name_el": "Δ.Κ. Κρυσταλλοπηγής",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 88,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΚΡΥΣΤΑΛΛΟΠΗΓΗΣ",
+      "name_el": "Δ.Κ. Βατοχωρίου",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 89,
+      "page": 9,
+      "source_unit": "Δ.Ε. ΚΡΥΣΤΑΛΛΟΠΗΓΗΣ",
+      "name_el": "Δ.Κ. Κώτα",
+      "confidence": "exact_within_unit"
+    }
+  ],
+  "exceptions": [
+    {
+      "taxi_base_sequence": 1,
+      "source_name_el": "Δ.Κ. Φλώρινας",
+      "source_page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "community_elstat_code": "17010101",
+      "community_name_el": "Δημοτική Κοινότητα Φλωρίνης",
+      "method": "documented_variant",
+      "reason": "Inflection Φλώρινας/Φλωρίνης; same municipal unit 170101, PDF page 7."
+    },
+    {
+      "taxi_base_sequence": 31,
+      "source_name_el": "Δ.Κ. Παπαγιάννη",
+      "source_page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "community_elstat_code": "17010308",
+      "community_name_el": "Δημοτική Κοινότητα Παππαγιάννη",
+      "method": "documented_variant",
+      "reason": "One-pi versus two-pi spelling Παπαγιάννη/Παππαγιάννη, municipal unit 170103, page 7."
+    },
+    {
+      "taxi_base_sequence": 49,
+      "source_name_el": "Δ.Κ. Αγίου Παντελεήμονα",
+      "source_page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "community_elstat_code": "17020102",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Παντελεήμονος",
+      "method": "documented_variant",
+      "reason": "Inflection Παντελεήμονα/Παντελεήμονος; same municipal unit 170201, page 8. Source name spans two printed lines."
+    },
+    {
+      "taxi_base_sequence": 57,
+      "source_name_el": "Δ.Κ. Αγραπιδιών",
+      "source_page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "community_elstat_code": "17020202",
+      "community_name_el": "Δημοτική Κοινότητα Αγραπιδεών",
+      "method": "documented_variant",
+      "reason": "Inflection Αγραπιδιών/Αγραπιδεών; same municipal unit 170202, page 8."
+    },
+    {
+      "taxi_base_sequence": 64,
+      "source_name_el": "Δ.Κ. Βαρυκού",
+      "source_page": 8,
+      "source_unit": "Δ.Ε. ΒΑΡΥΚΟΥ",
+      "community_elstat_code": "17020301",
+      "community_name_el": "Δημοτική Κοινότητα Βαρικού",
+      "method": "documented_variant",
+      "reason": "Orthographic difference Βαρυκού/Βαρικού; same municipal unit 170203, page 8."
+    }
+  ]
+}

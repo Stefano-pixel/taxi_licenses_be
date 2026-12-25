@@ -1,0 +1,21 @@
+{
+  "regional_unit": "22",
+  "historical_seats": 47,
+  "current_seats_after_documented_merger": 46,
+  "community_associations": 161,
+  "settlement_associations": 11,
+  "divided_communities": [
+    "22050403",
+    "22030101",
+    "22060101"
+  ],
+  "unresolved_settlement": {
+    "elstat_code": "2206010104",
+    "name_el": "Περαχώρα,η",
+    "historical_source_name_el": "Περίχωρα,τα",
+    "candidate_seat": "taxi-base-22039",
+    "reason": "Different historical and ELSTAT name; direct alias evidence not yet located."
+  },
+  "approval_status": "pending_user_review",
+  "project_database_access": false
+}

@@ -1,7 +1,25 @@
 # compiled output
 /dist
 /node_modules
+/data/taxi-bases/work/pdf-renderer-node/node_modules/
 /build
+
+# Taxi data: keep datasets, raw JSON, manifests, approvals and evidence reports.
+# Large documentary assets remain local; restore them at their original paths
+# before running PDF/visual audits on a fresh checkout. Git is not their backup.
+/data/**/*.zip
+/data/**/*.pdf
+/data/**/*.xlsx
+/data/**/*.png
+/data/**/*.jpg
+/data/**/*.jpeg
+/data/**/*.webp
+/data/**/*.tif
+/data/**/*.tiff
+
+# Superseded bundle staging copies (not the authoritative datasets).
+/data/taxi-bases/work/review-bundle-*/
+# Do not ignore all work/: some scripts read JSON evidence/snapshots from it.
 
 # Logs
 logs

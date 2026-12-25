@@ -1,0 +1,4403 @@
+{
+  "regional_unit": "43",
+  "seats": [
+    {
+      "sequence": 1,
+      "code": "taxi-base-43001",
+      "name_el": "ΣΠΑΡΤΗ-ΑΜΥΚΛΕΣ",
+      "name_en": "Sparti - Amykles",
+      "name_latin": "Sparti - Amykles",
+      "source_id": "peloponnese-conversion-2026",
+      "page": 14,
+      "source_text_verbatim": "ΣΠΑΡΤΗ – ΑΜΥΚΛΕΣ",
+      "classification": "subsequent_official_combined_seat",
+      "rationale": "The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010101",
+        "43010102"
+      ],
+      "community_codes": [
+        "43010101",
+        "43010102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 2,
+      "code": "taxi-base-43002",
+      "name_el": "Αφισίου",
+      "name_en": "Afissio",
+      "name_latin": "Afissio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αφισίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010103"
+      ],
+      "community_codes": [
+        "43010103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 3,
+      "code": "taxi-base-43003",
+      "name_el": "Καλυβίων Σοχάς",
+      "name_en": "Kalyvia Sochas",
+      "name_latin": "Kalyvia Sochas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Καλυβίων Σοχάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010104"
+      ],
+      "community_codes": [
+        "43010104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 4,
+      "code": "taxi-base-43004",
+      "name_el": "Κλαδά",
+      "name_en": "Kladas",
+      "name_latin": "Kladas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Κλαδά",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010105"
+      ],
+      "community_codes": [
+        "43010105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 5,
+      "code": "taxi-base-43005",
+      "name_el": "Γκοριτσάς",
+      "name_en": "Goritsa",
+      "name_latin": "Goritsa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Γκοριτσάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010201"
+      ],
+      "community_codes": [
+        "43010201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 6,
+      "code": "taxi-base-43006",
+      "name_el": "Αγίων Αναργύρων",
+      "name_en": "Aghii Anargyri",
+      "name_latin": "Aghii Anargyri",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγ. Αναργύρων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010202"
+      ],
+      "community_codes": [
+        "43010202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 7,
+      "code": "taxi-base-43007",
+      "name_el": "Αγριάνων",
+      "name_en": "Agriani",
+      "name_latin": "Agriani",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγριάνων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010203"
+      ],
+      "community_codes": [
+        "43010203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 8,
+      "code": "taxi-base-43008",
+      "name_el": "Καλλονής",
+      "name_en": "Kalloni",
+      "name_latin": "Kalloni",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Καλλονής",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010204"
+      ],
+      "community_codes": [
+        "43010204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 9,
+      "code": "taxi-base-43009",
+      "name_el": "Κεφαλά",
+      "name_en": "Kefalas",
+      "name_latin": "Kefalas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κεφαλά",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010205"
+      ],
+      "community_codes": [
+        "43010205"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 10,
+      "code": "taxi-base-43010",
+      "name_el": "Πλατάνας",
+      "name_en": "Platana",
+      "name_latin": "Platana",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Πλατάνας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010206"
+      ],
+      "community_codes": [
+        "43010206"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 11,
+      "code": "taxi-base-43011",
+      "name_el": "Σκούρας",
+      "name_en": "Skoura",
+      "name_latin": "Skoura",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Σκούρας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010207"
+      ],
+      "community_codes": [
+        "43010207"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 12,
+      "code": "taxi-base-43012",
+      "name_el": "Χρυσάφων",
+      "name_en": "Chryssafa",
+      "name_latin": "Chryssafa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Χρυσάφων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010208"
+      ],
+      "community_codes": [
+        "43010208"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 13,
+      "code": "taxi-base-43013",
+      "name_el": "Καρυών",
+      "name_en": "Karyes",
+      "name_latin": "Karyes",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Καρυών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010301"
+      ],
+      "community_codes": [
+        "43010301"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 14,
+      "code": "taxi-base-43014",
+      "name_el": "Αγίας Ειρήνης",
+      "name_en": "Aghia Irini",
+      "name_latin": "Aghia Irini",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αγίας Ειρήνης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010402"
+      ],
+      "community_codes": [
+        "43010402"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 15,
+      "code": "taxi-base-43015",
+      "name_el": "ΑΓΙΟΣ ΙΩΑΝΝΗΣ-ΜΑΓΟΥΛΑ-ΜΥΣΤΡΑ",
+      "name_en": "Aghios Ioannis Lakedaemonos - Magoula - Mystras",
+      "name_latin": "Aghios Ioannis Lakedaemonos - Magoula - Mystras",
+      "source_id": "peloponnese-conversion-2026",
+      "page": 14,
+      "source_text_verbatim": "ΑΓΙΟΣ ΙΩΑΝΝΗΣ -",
+      "classification": "subsequent_official_combined_seat",
+      "rationale": "The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010403",
+        "43010401",
+        "43010406"
+      ],
+      "community_codes": [
+        "43010403",
+        "43010401",
+        "43010406"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 16,
+      "code": "taxi-base-43016",
+      "name_el": "Αναβρυτής",
+      "name_en": "Anavryti",
+      "name_latin": "Anavryti",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αναβρυτής",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010404"
+      ],
+      "community_codes": [
+        "43010404"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 17,
+      "code": "taxi-base-43017",
+      "name_el": "Λογγάστρας",
+      "name_en": "Logastra",
+      "name_latin": "Logastra",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Λογγάστρας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010405"
+      ],
+      "community_codes": [
+        "43010405"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 18,
+      "code": "taxi-base-43018",
+      "name_el": "Παρορείου",
+      "name_en": "Parorio",
+      "name_latin": "Parorio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Παρορείου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010407"
+      ],
+      "community_codes": [
+        "43010407"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 19,
+      "code": "taxi-base-43019",
+      "name_el": "Σουστιάνων",
+      "name_en": "Soustiani",
+      "name_latin": "Soustiani",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Σουστιάνων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010408"
+      ],
+      "community_codes": [
+        "43010408"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 20,
+      "code": "taxi-base-43020",
+      "name_el": "Τρύπης",
+      "name_en": "Trypi",
+      "name_latin": "Trypi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Τρύπης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010409"
+      ],
+      "community_codes": [
+        "43010409"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 21,
+      "code": "taxi-base-43021",
+      "name_el": "Σελλασίας",
+      "name_en": "Selassia",
+      "name_latin": "Selassia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Σελλασίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010501"
+      ],
+      "community_codes": [
+        "43010501"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 22,
+      "code": "taxi-base-43022",
+      "name_el": "Βαμβακούς",
+      "name_en": "Vamvakou",
+      "name_latin": "Vamvakou",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βαμβακούς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010502"
+      ],
+      "community_codes": [
+        "43010502"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 23,
+      "code": "taxi-base-43023",
+      "name_el": "Βαρβίτσης",
+      "name_en": "Varvitsa",
+      "name_latin": "Varvitsa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βαρβίτσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010503"
+      ],
+      "community_codes": [
+        "43010503"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 24,
+      "code": "taxi-base-43024",
+      "name_el": "Βασαρά",
+      "name_en": "Vassaras",
+      "name_latin": "Vassaras",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βασαρά",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010504"
+      ],
+      "community_codes": [
+        "43010504"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 25,
+      "code": "taxi-base-43025",
+      "name_el": "Βουτιάνων",
+      "name_en": "Voutiani",
+      "name_latin": "Voutiani",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βουτιανών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010505"
+      ],
+      "community_codes": [
+        "43010505"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 26,
+      "code": "taxi-base-43026",
+      "name_el": "Βρεσθένων",
+      "name_en": "Vresthena",
+      "name_latin": "Vresthena",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βρεσθένων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010506"
+      ],
+      "community_codes": [
+        "43010506"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 27,
+      "code": "taxi-base-43027",
+      "name_el": "Θεολόγου",
+      "name_en": "Theologos",
+      "name_latin": "Theologos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Θεολόγου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010507"
+      ],
+      "community_codes": [
+        "43010507"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 28,
+      "code": "taxi-base-43028",
+      "name_el": "Κονιδίτσης",
+      "name_en": "Koniditsa",
+      "name_latin": "Koniditsa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Κονιδίτσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010508"
+      ],
+      "community_codes": [
+        "43010508"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 29,
+      "code": "taxi-base-43029",
+      "name_el": "Καστορείου",
+      "name_en": "Kastorio",
+      "name_latin": "Kastorio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Καστορείου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010601"
+      ],
+      "community_codes": [
+        "43010601"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 30,
+      "code": "taxi-base-43030",
+      "name_el": "Αγίου Κωνσταντίνου",
+      "name_en": "Aghios Konstantinos",
+      "name_latin": "Aghios Konstantinos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αγίου Κωνσταντίνου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010602"
+      ],
+      "community_codes": [
+        "43010602"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 31,
+      "code": "taxi-base-43031",
+      "name_el": "Αγόριανης",
+      "name_en": "Agoriani",
+      "name_latin": "Agoriani",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αγόριανης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010603"
+      ],
+      "community_codes": [
+        "43010603"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 32,
+      "code": "taxi-base-43032",
+      "name_el": "Αλευρούς",
+      "name_en": "Alevrou",
+      "name_latin": "Alevrou",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αλευρούς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010604"
+      ],
+      "community_codes": [
+        "43010604"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 33,
+      "code": "taxi-base-43033",
+      "name_el": "Βορδονίας",
+      "name_en": "Vordonia",
+      "name_latin": "Vordonia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βορδονίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010605"
+      ],
+      "community_codes": [
+        "43010605"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 34,
+      "code": "taxi-base-43034",
+      "name_el": "Γεωργιτσίου",
+      "name_en": "Georgitsi",
+      "name_latin": "Georgitsi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Γεωργιτσίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010606"
+      ],
+      "community_codes": [
+        "43010606"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 35,
+      "code": "taxi-base-43035",
+      "name_el": "Λογκανίκου",
+      "name_en": "Loganikos",
+      "name_latin": "Loganikos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Λογκανίκου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010607"
+      ],
+      "community_codes": [
+        "43010607"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 36,
+      "code": "taxi-base-43036",
+      "name_el": "Πελλάνας",
+      "name_en": "Pellana",
+      "name_latin": "Pellana",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Πελλάνας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010608"
+      ],
+      "community_codes": [
+        "43010608"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 37,
+      "code": "taxi-base-43037",
+      "name_el": "Περιβολίων",
+      "name_en": "Perivolia",
+      "name_latin": "Perivolia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Περιβολίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010609"
+      ],
+      "community_codes": [
+        "43010609"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 38,
+      "code": "taxi-base-43038",
+      "name_el": "Ξηροκαμπίου",
+      "name_en": "Xirokabi",
+      "name_latin": "Xirokabi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Ξηροκαμπίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010701"
+      ],
+      "community_codes": [
+        "43010701"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 39,
+      "code": "taxi-base-43039",
+      "name_el": "Ανωγείων",
+      "name_en": "Anogia",
+      "name_latin": "Anogia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Ανωγείων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010702"
+      ],
+      "community_codes": [
+        "43010702"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 40,
+      "code": "taxi-base-43040",
+      "name_el": "Άρνης",
+      "name_en": "Arna",
+      "name_latin": "Arna",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αρνης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010703"
+      ],
+      "community_codes": [
+        "43010703"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 41,
+      "code": "taxi-base-43041",
+      "name_el": "Βασιλικής",
+      "name_en": "Vassiliki",
+      "name_latin": "Vassiliki",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βασιλικής",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010704"
+      ],
+      "community_codes": [
+        "43010704"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 42,
+      "code": "taxi-base-43042",
+      "name_el": "Γοράνων",
+      "name_en": "Gorani",
+      "name_latin": "Gorani",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Γοράνων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010705"
+      ],
+      "community_codes": [
+        "43010705"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 43,
+      "code": "taxi-base-43043",
+      "name_el": "Καμινίων",
+      "name_en": "Kaminia",
+      "name_latin": "Kaminia",
+      "source_id": "administrative-fek-a-253-2005",
+      "page": 1,
+      "source_text_verbatim": "Καμινίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "PD208/2005 explicitly renames the entire Dafni district of Farida to Kaminia; Law2539 Farida district correspondence retained.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010706"
+      ],
+      "community_codes": [
+        "43010706"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 44,
+      "code": "taxi-base-43044",
+      "name_el": "Λευκοχώματος",
+      "name_en": "Lefkochoma",
+      "name_latin": "Lefkochoma",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Λευκοχώματος",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010707"
+      ],
+      "community_codes": [
+        "43010707"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 45,
+      "code": "taxi-base-43045",
+      "name_el": "Παλαιοπαναγίας",
+      "name_en": "Paleopanaghia",
+      "name_latin": "Paleopanaghia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Παλαιοπαναγίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010708"
+      ],
+      "community_codes": [
+        "43010708"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 46,
+      "code": "taxi-base-43046",
+      "name_el": "Πολοβίτσης",
+      "name_en": "Polovitsa",
+      "name_latin": "Polovitsa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Πολοβίτσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010709"
+      ],
+      "community_codes": [
+        "43010709"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 47,
+      "code": "taxi-base-43047",
+      "name_el": "Ποταμιάς",
+      "name_en": "Potamia",
+      "name_latin": "Potamia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Ποταμιάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010710"
+      ],
+      "community_codes": [
+        "43010710"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 48,
+      "code": "taxi-base-43048",
+      "name_el": "Σπαρτιάς",
+      "name_en": "Spartia",
+      "name_latin": "Spartia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Σπαρτιάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010711"
+      ],
+      "community_codes": [
+        "43010711"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 49,
+      "code": "taxi-base-43049",
+      "name_el": "Τραπεζαντής",
+      "name_en": "Trapezanti",
+      "name_latin": "Trapezanti",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Τραπεζαντής",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43010712"
+      ],
+      "community_codes": [
+        "43010712"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 50,
+      "code": "taxi-base-43050",
+      "name_el": "Γυθείου",
+      "name_en": "Gythio",
+      "name_latin": "Gythio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Γυθείου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020101"
+      ],
+      "community_codes": [
+        "43020101"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 51,
+      "code": "taxi-base-43051",
+      "name_el": "Αγίου Βασιλείου",
+      "name_en": "Aghios Vassilios",
+      "name_latin": "Aghios Vassilios",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίου Βασιλείου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020102"
+      ],
+      "community_codes": [
+        "43020102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 52,
+      "code": "taxi-base-43052",
+      "name_el": "Αιγιών",
+      "name_en": "Aegies",
+      "name_latin": "Aegies",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αιγίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020103"
+      ],
+      "community_codes": [
+        "43020103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 53,
+      "code": "taxi-base-43053",
+      "name_el": "Δροσοπηγής",
+      "name_en": "Drossopigi",
+      "name_latin": "Drossopigi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Δροσοπηγής",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020104"
+      ],
+      "community_codes": [
+        "43020104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 54,
+      "code": "taxi-base-43054",
+      "name_el": "Καλυβίων",
+      "name_en": "Kalyvia",
+      "name_latin": "Kalyvia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Καλυβίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020105"
+      ],
+      "community_codes": [
+        "43020105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 55,
+      "code": "taxi-base-43055",
+      "name_el": "Καρβελά",
+      "name_en": "Karvelas",
+      "name_latin": "Karvelas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Καρβελά",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020106"
+      ],
+      "community_codes": [
+        "43020106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 56,
+      "code": "taxi-base-43056",
+      "name_el": "Καρυουπόλεως",
+      "name_en": "Karyoupoli",
+      "name_latin": "Karyoupoli",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Καρυουπόλεως",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020107"
+      ],
+      "community_codes": [
+        "43020107"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 57,
+      "code": "taxi-base-43057",
+      "name_el": "Κονακίων",
+      "name_en": "Konakia",
+      "name_latin": "Konakia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κονακίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020108"
+      ],
+      "community_codes": [
+        "43020108"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 58,
+      "code": "taxi-base-43058",
+      "name_el": "Κρήνης",
+      "name_en": "Krini",
+      "name_latin": "Krini",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κρήνης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020109"
+      ],
+      "community_codes": [
+        "43020109"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 59,
+      "code": "taxi-base-43059",
+      "name_el": "Λυγερέα",
+      "name_en": "Lygereas",
+      "name_latin": "Lygereas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Λυγερέα",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020110"
+      ],
+      "community_codes": [
+        "43020110"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 60,
+      "code": "taxi-base-43060",
+      "name_el": "Μαραθέας",
+      "name_en": "Marathea",
+      "name_latin": "Marathea",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Μαραθέας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020111"
+      ],
+      "community_codes": [
+        "43020111"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 61,
+      "code": "taxi-base-43061",
+      "name_el": "Μυρσίνης",
+      "name_en": "Myrsini",
+      "name_latin": "Myrsini",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Μυρσίνης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020112"
+      ],
+      "community_codes": [
+        "43020112"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 62,
+      "code": "taxi-base-43062",
+      "name_el": "Νεοχωρίου",
+      "name_en": "Neochori",
+      "name_latin": "Neochori",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Νεοχωρίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020113"
+      ],
+      "community_codes": [
+        "43020113"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 63,
+      "code": "taxi-base-43063",
+      "name_el": "Πλατάνου",
+      "name_en": "Platanos",
+      "name_latin": "Platanos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Πλατάνου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020114"
+      ],
+      "community_codes": [
+        "43020114"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 64,
+      "code": "taxi-base-43064",
+      "name_el": "Σιδηροκάστρου",
+      "name_en": "Sidirokastro",
+      "name_latin": "Sidirokastro",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Σιδηροκάστρου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020115"
+      ],
+      "community_codes": [
+        "43020115"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 65,
+      "code": "taxi-base-43065",
+      "name_el": "Σκαμνακίου",
+      "name_en": "Skamnaki",
+      "name_latin": "Skamnaki",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Σκαμνακίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020116"
+      ],
+      "community_codes": [
+        "43020116"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 66,
+      "code": "taxi-base-43066",
+      "name_el": "Σκουταρίου",
+      "name_en": "Skoutari",
+      "name_latin": "Skoutari",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Σκουταρίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020117"
+      ],
+      "community_codes": [
+        "43020117"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 67,
+      "code": "taxi-base-43067",
+      "name_el": "Χωσιαρίου",
+      "name_en": "Chossiario",
+      "name_latin": "Chossiario",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Χωσιαρίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020118"
+      ],
+      "community_codes": [
+        "43020118"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 68,
+      "code": "taxi-base-43068",
+      "name_el": "Κότρωνα",
+      "name_en": "Kotronas",
+      "name_latin": "Kotronas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κότρωνα",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020201"
+      ],
+      "community_codes": [
+        "43020201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 69,
+      "code": "taxi-base-43069",
+      "name_el": "Δρυμού",
+      "name_en": "Drymos",
+      "name_latin": "Drymos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Δρυμού",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020202"
+      ],
+      "community_codes": [
+        "43020202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 70,
+      "code": "taxi-base-43070",
+      "name_el": "Έξω Νυμφίου",
+      "name_en": "Exo Nymfio",
+      "name_latin": "Exo Nymfio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Εξω Νυμφίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020203"
+      ],
+      "community_codes": [
+        "43020203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 71,
+      "code": "taxi-base-43071",
+      "name_el": "Κοκκάλας",
+      "name_en": "Kokkala",
+      "name_latin": "Kokkala",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κοκκάλας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020204"
+      ],
+      "community_codes": [
+        "43020204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 72,
+      "code": "taxi-base-43072",
+      "name_el": "Λαγίας",
+      "name_en": "Lagia",
+      "name_latin": "Lagia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Λαγίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020205"
+      ],
+      "community_codes": [
+        "43020205"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 73,
+      "code": "taxi-base-43073",
+      "name_el": "Πυρρίχου",
+      "name_en": "Pyrrichos",
+      "name_latin": "Pyrrichos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Πυρρίχου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020206"
+      ],
+      "community_codes": [
+        "43020206"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 74,
+      "code": "taxi-base-43074",
+      "name_el": "Αρεοπόλεως",
+      "name_en": "Areopoli",
+      "name_latin": "Areopoli",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αρεοπόλεως",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020301"
+      ],
+      "community_codes": [
+        "43020301"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 75,
+      "code": "taxi-base-43075",
+      "name_el": "Αλίκων",
+      "name_en": "Alika",
+      "name_latin": "Alika",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αλίκων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020302"
+      ],
+      "community_codes": [
+        "43020302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 76,
+      "code": "taxi-base-43076",
+      "name_el": "Άνω Μπουλαριών",
+      "name_en": "Ano Boularii",
+      "name_latin": "Ano Boularii",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Ανω Μπουλαρίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020303"
+      ],
+      "community_codes": [
+        "43020303"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 77,
+      "code": "taxi-base-43077",
+      "name_el": "Βάθειας",
+      "name_en": "Vathia",
+      "name_latin": "Vathia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βάθειας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020304"
+      ],
+      "community_codes": [
+        "43020304"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 78,
+      "code": "taxi-base-43078",
+      "name_el": "Βαχού",
+      "name_en": "Vachos",
+      "name_latin": "Vachos",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 328,
+      "source_text_verbatim": "7 43020305 Δημοτική Κοινότητα Βαχού",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020305"
+      ],
+      "community_codes": [
+        "43020305"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 79,
+      "code": "taxi-base-43079",
+      "name_el": "Γέρμας",
+      "name_en": "Germa",
+      "name_latin": "Germa",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 328,
+      "source_text_verbatim": "7 43020306 Δημοτική Κοινότητα Γέρμας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020306"
+      ],
+      "community_codes": [
+        "43020306"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 80,
+      "code": "taxi-base-43080",
+      "name_el": "Γερολιμένος",
+      "name_en": "Gerolimenas",
+      "name_latin": "Gerolimenas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Γερολιμένος",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020307"
+      ],
+      "community_codes": [
+        "43020307"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 81,
+      "code": "taxi-base-43081",
+      "name_el": "Δρυάλου",
+      "name_en": "Dryalos",
+      "name_latin": "Dryalos",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 328,
+      "source_text_verbatim": "7 43020308 Δημοτική Κοινότητα Δρυάλου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020308"
+      ],
+      "community_codes": [
+        "43020308"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 82,
+      "code": "taxi-base-43082",
+      "name_el": "Καρέας",
+      "name_en": "Karea",
+      "name_latin": "Karea",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 328,
+      "source_text_verbatim": "7 43020309 Δημοτική Κοινότητα Καρέας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020309"
+      ],
+      "community_codes": [
+        "43020309"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 83,
+      "code": "taxi-base-43083",
+      "name_el": "Κελεφάς",
+      "name_en": "Kelefa",
+      "name_latin": "Kelefa",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 328,
+      "source_text_verbatim": "7 43020310 Δημοτική Κοινότητα Κελεφάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020310"
+      ],
+      "community_codes": [
+        "43020310"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 84,
+      "code": "taxi-base-43084",
+      "name_el": "Κοίτας",
+      "name_en": "Kita",
+      "name_latin": "Kita",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Κοίτας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020311"
+      ],
+      "community_codes": [
+        "43020311"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 85,
+      "code": "taxi-base-43085",
+      "name_el": "Κούνου",
+      "name_en": "Kounos",
+      "name_latin": "Kounos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Κούνου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020312"
+      ],
+      "community_codes": [
+        "43020312"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 86,
+      "code": "taxi-base-43086",
+      "name_el": "Κρυονερίου",
+      "name_en": "Kryoneri",
+      "name_latin": "Kryoneri",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 329,
+      "source_text_verbatim": "7 43020313 Δημοτική Κοινότητα Κρυονερίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020313"
+      ],
+      "community_codes": [
+        "43020313"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 87,
+      "code": "taxi-base-43087",
+      "name_el": "Μίνας",
+      "name_en": "Mina",
+      "name_latin": "Mina",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 329,
+      "source_text_verbatim": "7 43020314 Δημοτική Κοινότητα Μίνας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020314"
+      ],
+      "community_codes": [
+        "43020314"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 88,
+      "code": "taxi-base-43088",
+      "name_el": "Νέου Οιτύλου",
+      "name_en": "Neo Itylo",
+      "name_latin": "Neo Itylo",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 329,
+      "source_text_verbatim": "7 43020315 Δημοτική Κοινότητα Νέου Οιτύλου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020315"
+      ],
+      "community_codes": [
+        "43020315"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 89,
+      "code": "taxi-base-43089",
+      "name_el": "Οιτύλου",
+      "name_en": "Itylo",
+      "name_latin": "Itylo",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Οιτύλου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020316"
+      ],
+      "community_codes": [
+        "43020316"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 90,
+      "code": "taxi-base-43090",
+      "name_el": "Πύργου Διρού",
+      "name_en": "Pyrgos Dirou",
+      "name_latin": "Pyrgos Dirou",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 329,
+      "source_text_verbatim": "7 43020317 Δημοτική Κοινότητα Πύργου Διρού",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020317"
+      ],
+      "community_codes": [
+        "43020317"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 91,
+      "code": "taxi-base-43091",
+      "name_el": "Τσικκαλιών",
+      "name_en": "Tsikkalia",
+      "name_latin": "Tsikkalia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Τσικκαλίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020318"
+      ],
+      "community_codes": [
+        "43020318"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 92,
+      "code": "taxi-base-43092",
+      "name_el": "Αγίου Νικολάου",
+      "name_en": "Aghios Nikolaos",
+      "name_latin": "Aghios Nikolaos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Αγίου Νικολάου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020401"
+      ],
+      "community_codes": [
+        "43020401"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 93,
+      "code": "taxi-base-43093",
+      "name_el": "Αρχοντικού",
+      "name_en": "Archontiko",
+      "name_latin": "Archontiko",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 330,
+      "source_text_verbatim": "7 43020402 Δημοτική Κοινότητα Αρχοντικού",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020402"
+      ],
+      "community_codes": [
+        "43020402"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 94,
+      "code": "taxi-base-43094",
+      "name_el": "Καστανιάς",
+      "name_en": "Kastania",
+      "name_latin": "Kastania",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 330,
+      "source_text_verbatim": "7 43020403 Δημοτική Κοινότητα Καστανιάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020403"
+      ],
+      "community_codes": [
+        "43020403"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 95,
+      "code": "taxi-base-43095",
+      "name_el": "Κόκκινων Λουριών",
+      "name_en": "Kokkina Louria",
+      "name_latin": "Kokkina Louria",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 330,
+      "source_text_verbatim": "7 43020404 Δημοτική Κοινότητα Κόκκινων Λουριών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020404"
+      ],
+      "community_codes": [
+        "43020404"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 96,
+      "code": "taxi-base-43096",
+      "name_el": "Μελίσσης",
+      "name_en": "Melissa",
+      "name_latin": "Melissa",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 330,
+      "source_text_verbatim": "7 43020405 Δημοτική Κοινότητα Μελίσσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020405"
+      ],
+      "community_codes": [
+        "43020405"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 97,
+      "code": "taxi-base-43097",
+      "name_el": "Μελιτίνης",
+      "name_en": "Melitini",
+      "name_latin": "Melitini",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Μελιτίνης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020406"
+      ],
+      "community_codes": [
+        "43020406"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 98,
+      "code": "taxi-base-43098",
+      "name_el": "Παλαιόβρυσης",
+      "name_en": "Paleovryssi",
+      "name_latin": "Paleovryssi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Παλαιοβρύσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020407"
+      ],
+      "community_codes": [
+        "43020407"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 99,
+      "code": "taxi-base-43099",
+      "name_el": "Πετρίνας",
+      "name_en": "Petrina",
+      "name_latin": "Petrina",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Πετρίνας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020408"
+      ],
+      "community_codes": [
+        "43020408"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 100,
+      "code": "taxi-base-43100",
+      "name_el": "Προσηλίου",
+      "name_en": "Prossilio",
+      "name_latin": "Prossilio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Προσηλίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020409"
+      ],
+      "community_codes": [
+        "43020409"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 101,
+      "code": "taxi-base-43101",
+      "name_el": "Σελεγουδίου",
+      "name_en": "Selegoudi",
+      "name_latin": "Selegoudi",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 330,
+      "source_text_verbatim": "7 43020410 Δημοτική Κοινότητα Σελεγουδίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43020410"
+      ],
+      "community_codes": [
+        "43020410"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 102,
+      "code": "taxi-base-43102",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ελαφονήσου",
+      "name_en": "Elafonissos (psevdo)",
+      "name_latin": "Elafonissos (psevdo)",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Ελαφονήσου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43030000"
+      ],
+      "community_codes": [
+        "43030000"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 103,
+      "code": "taxi-base-43103",
+      "name_el": "Σκάλας",
+      "name_en": "Skala",
+      "name_latin": "Skala",
+      "source_id": "peloponnese-decision-340-2013",
+      "page": 13,
+      "source_text_verbatim": "ΣΚΑΛΑ",
+      "classification": "direct_territorial_table",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040101"
+      ],
+      "community_codes": [
+        "43040101"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 104,
+      "code": "taxi-base-43104",
+      "name_el": "Βρονταμά",
+      "name_en": "Vrontamas",
+      "name_latin": "Vrontamas",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 330,
+      "source_text_verbatim": "7 43040102 Δημοτική Κοινότητα Βρονταμά",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040102"
+      ],
+      "community_codes": [
+        "43040102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 105,
+      "code": "taxi-base-43105",
+      "name_el": "Γραμμούσης",
+      "name_en": "Gramoussa",
+      "name_latin": "Gramoussa",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 331,
+      "source_text_verbatim": "7 43040103 Δημοτική Κοινότητα Γραμμούσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040103"
+      ],
+      "community_codes": [
+        "43040103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 106,
+      "code": "taxi-base-43106",
+      "name_el": "Λεήμονα",
+      "name_en": "Leimonas",
+      "name_latin": "Leimonas",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 331,
+      "source_text_verbatim": "7 43040104 Δημοτική Κοινότητα Λεήμονα",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040104"
+      ],
+      "community_codes": [
+        "43040104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 107,
+      "code": "taxi-base-43107",
+      "name_el": "Περιστερίου",
+      "name_en": "Peristeri",
+      "name_latin": "Peristeri",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 331,
+      "source_text_verbatim": "7 43040105 Δημοτική Κοινότητα Περιστερίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040105"
+      ],
+      "community_codes": [
+        "43040105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 108,
+      "code": "taxi-base-43108",
+      "name_el": "Στεφανιάς",
+      "name_en": "Stefania",
+      "name_latin": "Stefania",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 331,
+      "source_text_verbatim": "7 43040106 Δημοτική Κοινότητα Στεφανιάς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040106"
+      ],
+      "community_codes": [
+        "43040106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 109,
+      "code": "taxi-base-43109",
+      "name_el": "Γερακίου",
+      "name_en": "Geraki",
+      "name_latin": "Geraki",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Γερακίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040201"
+      ],
+      "community_codes": [
+        "43040201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 110,
+      "code": "taxi-base-43110",
+      "name_el": "Αλεποχωρίου",
+      "name_en": "Alepochori",
+      "name_latin": "Alepochori",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αλεποχωρίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040202"
+      ],
+      "community_codes": [
+        "43040202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 111,
+      "code": "taxi-base-43111",
+      "name_el": "Ζαραφώνας",
+      "name_en": "Zarafona",
+      "name_latin": "Zarafona",
+      "source_id": "administrative-fek-a-118-2017",
+      "page": 2,
+      "source_text_verbatim": "Ζαραφώνα",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "PD85/2017 explicitly renames the whole Kallithea community of Evrotas and the eponymous settlement to Zarafona; Law2539 district of Geronthres.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040203"
+      ],
+      "community_codes": [
+        "43040203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 112,
+      "code": "taxi-base-43112",
+      "name_el": "Καρίτσης",
+      "name_en": "Karitsa",
+      "name_latin": "Karitsa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Καρίτσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040204"
+      ],
+      "community_codes": [
+        "43040204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 113,
+      "code": "taxi-base-43113",
+      "name_el": "ΒΛΑΧΙΩΤΗ-ΕΛΟΥΣ-ΓΛΥΚΟΒΡΥΣΗΣ-ΜΥΡΤΙΑΣ-ΑΣΤΕΡΙΟΥ-ΓΟΥΒΩΝ",
+      "name_en": "Vlachiotis - Elos - Glykovryssi - Myrtea - Asteri - Gouves",
+      "name_latin": "Vlachiotis - Elos - Glykovryssi - Myrtea - Asteri - Gouves",
+      "source_id": "peloponnese-decision-340-2013",
+      "page": 13,
+      "source_text_verbatim": "Βλαχιώτη",
+      "classification": "adopted_territorial_merger",
+      "rationale": "Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040301",
+        "43040306",
+        "43040304",
+        "43040307",
+        "43040303",
+        "43040305"
+      ],
+      "community_codes": [
+        "43040301",
+        "43040306",
+        "43040304",
+        "43040307",
+        "43040303",
+        "43040305"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 114,
+      "code": "taxi-base-43114",
+      "name_el": "Αγίου Ιωάννη",
+      "name_en": "Aghios Ioannis",
+      "name_latin": "Aghios Ioannis",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Aγίoυ Ιωάννη",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040302"
+      ],
+      "community_codes": [
+        "43040302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 115,
+      "code": "taxi-base-43115",
+      "name_el": "Κροκεών",
+      "name_en": "Krokees",
+      "name_latin": "Krokees",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κροκεών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040401"
+      ],
+      "community_codes": [
+        "43040401"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 116,
+      "code": "taxi-base-43116",
+      "name_el": "Βασιλακίου",
+      "name_en": "Vassilaki",
+      "name_latin": "Vassilaki",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Βασιλακίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040402"
+      ],
+      "community_codes": [
+        "43040402"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 117,
+      "code": "taxi-base-43117",
+      "name_el": "Δαφνίου",
+      "name_en": "Dafnio",
+      "name_latin": "Dafnio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Δαφνίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040403"
+      ],
+      "community_codes": [
+        "43040403"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 118,
+      "code": "taxi-base-43118",
+      "name_el": "Λάγιου",
+      "name_en": "Lagio",
+      "name_latin": "Lagio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Λάγιου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040404"
+      ],
+      "community_codes": [
+        "43040404"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 119,
+      "code": "taxi-base-43119",
+      "name_el": "ΑΓΙΟΣ ΔΗΜΗΤΡΙΟΣ-ΑΠΙΔΕΑ-ΝΙΑΤΑ",
+      "name_en": "Aghios Dimitrios Zaraka - Apidia - Niata",
+      "name_latin": "Aghios Dimitrios Zaraka - Apidia - Niata",
+      "source_id": "peloponnese-decision-340-2013",
+      "page": 13,
+      "source_text_verbatim": "Αγ. Δημητρίου Ζάρακα",
+      "classification": "adopted_territorial_merger",
+      "rationale": "Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040501",
+        "43040502",
+        "43040504"
+      ],
+      "community_codes": [
+        "43040501",
+        "43040502",
+        "43040504"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 120,
+      "code": "taxi-base-43120",
+      "name_el": "Κρεμαστής",
+      "name_en": "Kremasti",
+      "name_latin": "Kremasti",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Κρεμαστής",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43040503"
+      ],
+      "community_codes": [
+        "43040503"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 121,
+      "code": "taxi-base-43121",
+      "name_el": "Μολάων",
+      "name_en": "Molai",
+      "name_latin": "Molai",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Μολάων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050101"
+      ],
+      "community_codes": [
+        "43050101"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 122,
+      "code": "taxi-base-43122",
+      "name_el": "Ελαίας",
+      "name_en": "Elea",
+      "name_latin": "Elea",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Ελαίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050102"
+      ],
+      "community_codes": [
+        "43050102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 123,
+      "code": "taxi-base-43123",
+      "name_el": "Κουπιών",
+      "name_en": "Koupia",
+      "name_latin": "Koupia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κουπιών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050103"
+      ],
+      "community_codes": [
+        "43050103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 124,
+      "code": "taxi-base-43124",
+      "name_el": "Μεταμορφώσεως",
+      "name_en": "Metamorfossi",
+      "name_latin": "Metamorfossi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Μεταμορφώσεως",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050104"
+      ],
+      "community_codes": [
+        "43050104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 125,
+      "code": "taxi-base-43125",
+      "name_el": "Πακίων",
+      "name_en": "Pakia",
+      "name_latin": "Pakia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Πακίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050105"
+      ],
+      "community_codes": [
+        "43050105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 126,
+      "code": "taxi-base-43126",
+      "name_el": "Συκέας",
+      "name_en": "Sykia",
+      "name_latin": "Sykia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Συκέας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050106"
+      ],
+      "community_codes": [
+        "43050106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 127,
+      "code": "taxi-base-43127",
+      "name_el": "ΠΛΥΤΡΑ",
+      "name_en": "Plytra",
+      "name_latin": "Plytra",
+      "source_id": "peloponnese-decision-340-2013",
+      "page": 16,
+      "source_text_verbatim": "ΠΛΥΤΡΑ",
+      "classification": "explicit_settlement_seat",
+      "rationale": "The territorial table expressly retains this settlement as a separate seat inside the parent community. Current ELSTAT settlement code identifies its exact administrative level. The parent seat is restricted to the remaining settlements.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "4305020103"
+      ],
+      "community_codes": [],
+      "settlement_codes": [
+        "4305020103"
+      ],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 128,
+      "code": "taxi-base-43128",
+      "name_el": "ΑΣΩΠΟΥ-ΠΑΠΑΔΙΑΝΙΚΩΝ-ΦΟΙΝΙΚΙΟΥ-ΔΑΙΜΟΝΙΑΣ",
+      "name_en": "Assopos - Papadianika - Finikio - Demonia",
+      "name_latin": "Assopos - Papadianika - Finikio - Demonia",
+      "source_id": "peloponnese-decision-340-2013",
+      "page": 13,
+      "source_text_verbatim": "Ασωπού",
+      "classification": "adopted_territorial_merger",
+      "rationale": "Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments. Separate Plytra seat is retained in the final table p16; Papadianika is therefore split at settlement level. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050202",
+        "43050201",
+        "43050204",
+        "43050203"
+      ],
+      "community_codes": [
+        "43050202",
+        "43050204",
+        "43050203"
+      ],
+      "settlement_codes": [
+        "4305020101",
+        "4305020102"
+      ],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 129,
+      "code": "taxi-base-43129",
+      "name_el": "Νεαπόλεως",
+      "name_en": "Neapoli",
+      "name_latin": "Neapoli",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Νεαπόλεως",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050301"
+      ],
+      "community_codes": [
+        "43050301"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 130,
+      "code": "taxi-base-43130",
+      "name_el": "Αγίου Γεωργίου",
+      "name_en": "Aghios Georgios",
+      "name_latin": "Aghios Georgios",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίου Γεωργίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050302"
+      ],
+      "community_codes": [
+        "43050302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 131,
+      "code": "taxi-base-43131",
+      "name_el": "Αγίου Νικολάου Βοιών",
+      "name_en": "Aghios Nikolaos Voion",
+      "name_latin": "Aghios Nikolaos Voion",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίου Nικoλάoυ Βοιών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050303"
+      ],
+      "community_codes": [
+        "43050303"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 132,
+      "code": "taxi-base-43132",
+      "name_el": "Αγίων Αποστόλων",
+      "name_en": "Aghii Apostoli",
+      "name_latin": "Aghii Apostoli",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίων Αποστόλων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050304"
+      ],
+      "community_codes": [
+        "43050304"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 133,
+      "code": "taxi-base-43133",
+      "name_el": "Άνω Καστανέας",
+      "name_en": "Ano Kastania",
+      "name_latin": "Ano Kastania",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Ανω Καστανέας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050305"
+      ],
+      "community_codes": [
+        "43050305"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 134,
+      "code": "taxi-base-43134",
+      "name_el": "Βελανιδίων",
+      "name_en": "Velanidia",
+      "name_latin": "Velanidia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Βελανιδίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050306"
+      ],
+      "community_codes": [
+        "43050306"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 135,
+      "code": "taxi-base-43135",
+      "name_el": "Ελίκας",
+      "name_en": "Elika",
+      "name_latin": "Elika",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Ελίκας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050307"
+      ],
+      "community_codes": [
+        "43050307"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 136,
+      "code": "taxi-base-43136",
+      "name_el": "Κάμπου",
+      "name_en": "Kabos",
+      "name_latin": "Kabos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κάμπου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050308"
+      ],
+      "community_codes": [
+        "43050308"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 137,
+      "code": "taxi-base-43137",
+      "name_el": "Καστανέας Επιδαύρου Λιμηράς",
+      "name_en": "Kastania Epidavrou Limiras",
+      "name_latin": "Kastania Epidavrou Limiras",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Καστανέας Επιδαύρου Λιμηράς",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050309"
+      ],
+      "community_codes": [
+        "43050309"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 138,
+      "code": "taxi-base-43138",
+      "name_el": "Λαχίου",
+      "name_en": "Lachio",
+      "name_latin": "Lachio",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Λαχίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050310"
+      ],
+      "community_codes": [
+        "43050310"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 139,
+      "code": "taxi-base-43139",
+      "name_el": "Μεσοχωρίου",
+      "name_en": "Messochori",
+      "name_latin": "Messochori",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Μεσοχωρίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050311"
+      ],
+      "community_codes": [
+        "43050311"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 140,
+      "code": "taxi-base-43140",
+      "name_el": "Παντανάσσης",
+      "name_en": "Pantanassa",
+      "name_latin": "Pantanassa",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Παντανάσσης",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050312"
+      ],
+      "community_codes": [
+        "43050312"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 141,
+      "code": "taxi-base-43141",
+      "name_el": "Φαρακλού",
+      "name_en": "Faraklo",
+      "name_latin": "Faraklo",
+      "source_id": "elstat-fek-b-2090-2024",
+      "page": 334,
+      "source_text_verbatim": "7 43050313 Δημοτική Κοινότητα Φαρακλού",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050313"
+      ],
+      "community_codes": [
+        "43050313"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 142,
+      "code": "taxi-base-43142",
+      "name_el": "Ρειχέας",
+      "name_en": "Richea",
+      "name_latin": "Richea",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Ρειχέας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050401"
+      ],
+      "community_codes": [
+        "43050401"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 143,
+      "code": "taxi-base-43143",
+      "name_el": "Ιέρακος",
+      "name_en": "Ierax",
+      "name_latin": "Ierax",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Ιέρακος",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050402"
+      ],
+      "community_codes": [
+        "43050402"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 144,
+      "code": "taxi-base-43144",
+      "name_el": "Κυπαρισσίου",
+      "name_en": "Kyparissi",
+      "name_latin": "Kyparissi",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Κυπαρισσίου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050403"
+      ],
+      "community_codes": [
+        "43050403"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 145,
+      "code": "taxi-base-43145",
+      "name_el": "Λαμποκάμπου",
+      "name_en": "Labokabos",
+      "name_latin": "Labokabos",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Λαμποκάμπου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050404"
+      ],
+      "community_codes": [
+        "43050404"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 146,
+      "code": "taxi-base-43146",
+      "name_el": "Χάρακος",
+      "name_en": "Charakas",
+      "name_latin": "Charakas",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Χάρακος",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050405"
+      ],
+      "community_codes": [
+        "43050405"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 147,
+      "code": "taxi-base-43147",
+      "name_el": "Μονεμβασίας",
+      "name_en": "Monemvassia",
+      "name_latin": "Monemvassia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Μονεμβασίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050501"
+      ],
+      "community_codes": [
+        "43050501"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 148,
+      "code": "taxi-base-43148",
+      "name_el": "Αγγελώνας",
+      "name_en": "Aghelona",
+      "name_latin": "Aghelona",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγγελώνας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050502"
+      ],
+      "community_codes": [
+        "43050502"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 149,
+      "code": "taxi-base-43149",
+      "name_el": "Αγίου Δημητρίου Μονεμβασίας",
+      "name_en": "Aghios Dimitrios Monemvassias",
+      "name_latin": "Aghios Dimitrios Monemvassias",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίου Δημητρίου Μονεμβασίας",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050503"
+      ],
+      "community_codes": [
+        "43050503"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 150,
+      "code": "taxi-base-43150",
+      "name_el": "Αγίου Ιωάννου Επιδαύρου Λιμήρας",
+      "name_en": "Aghios Ioannis Epidavrou Limiras",
+      "name_latin": "Aghios Ioannis Epidavrou Limiras",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίου Ιωάννου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050504"
+      ],
+      "community_codes": [
+        "43050504"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 151,
+      "code": "taxi-base-43151",
+      "name_el": "Αγίου Νικολάου Μονεμβασίας",
+      "name_en": "Aghios Nikolaos Monemvassias",
+      "name_latin": "Aghios Nikolaos Monemvassias",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 47,
+      "source_text_verbatim": "Αγίου Νικολάου",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050505"
+      ],
+      "community_codes": [
+        "43050505"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 152,
+      "code": "taxi-base-43152",
+      "name_el": "Βελιών",
+      "name_en": "Velies",
+      "name_latin": "Velies",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Βελιών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050506"
+      ],
+      "community_codes": [
+        "43050506"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 153,
+      "code": "taxi-base-43153",
+      "name_el": "Κουλεντίων",
+      "name_en": "Koulenti",
+      "name_latin": "Koulenti",
+      "source_id": "administrative-fek-a-253-2005",
+      "page": 2,
+      "source_text_verbatim": "Κουλεντίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "PD210/2005 explicitly renames the entire Elliniko district of Monemvasia to Koulentia.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050507"
+      ],
+      "community_codes": [
+        "43050507"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 154,
+      "code": "taxi-base-43154",
+      "name_el": "Λιρών",
+      "name_en": "Lira",
+      "name_latin": "Lira",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Λιρών",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050508"
+      ],
+      "community_codes": [
+        "43050508"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 155,
+      "code": "taxi-base-43155",
+      "name_el": "Νομίων",
+      "name_en": "Nomia",
+      "name_latin": "Nomia",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Νομίων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050509"
+      ],
+      "community_codes": [
+        "43050509"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 156,
+      "code": "taxi-base-43156",
+      "name_el": "Ταλάντων",
+      "name_en": "Talanta",
+      "name_latin": "Talanta",
+      "source_id": "law-2539-1997-institutional-text",
+      "page": 48,
+      "source_text_verbatim": "Ταλάντων",
+      "classification": "statutory_administrative_reconstruction",
+      "rationale": "Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "retention_source": {
+        "source_id": "peloponnese-decision-340-2013",
+        "page": 13,
+        "adoption_page": 27
+      },
+      "exclusion_check": "All retained historical districts and acquired 2013/2026 seat rows compared. Explicit mergers and separate settlement seats applied; programmatic ownership and cross-level overlap checks.",
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "43050510"
+      ],
+      "community_codes": [
+        "43050510"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    }
+  ],
+  "unresolved": [],
+  "whole_district_administrative_inference_explicit": true
+}

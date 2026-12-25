@@ -1,0 +1,41 @@
+{
+  "regional_unit": "12",
+  "resolutions": [
+    {
+      "taxi_base_sequence": 70,
+      "taxi_base_code": "taxi-base-12070",
+      "district_sequence": 1,
+      "source_name_el": "ΝΕΟΧΩΡΙΟΥ",
+      "source_page": 16,
+      "community_elstat_code": "12040205",
+      "elstat_name_el": "Δημοτική Κοινότητα Νεοχωρίου Σερρών",
+      "resolution_type": "documented_name_variant",
+      "evidence": "FEK B 2506/2012 PDF page 16 row 70 prints ΝΕΟΧΩΡΙΟΥ; ELSTAT 2026 12040205 names Δημοτική Κοινότητα Νεοχωρίου Σερρών. Administrative context is the former municipal unit; historical territorial identity is not independently certified.",
+      "historical_identity_verified": false
+    },
+    {
+      "taxi_base_sequence": 95,
+      "taxi_base_code": "taxi-base-12095",
+      "district_sequence": 1,
+      "source_name_el": "ΡΟΔΟΠΟΛΗΣ",
+      "source_page": 17,
+      "community_elstat_code": "12070401",
+      "elstat_name_el": "Δημοτική Κοινότητα Ροδοπόλεως",
+      "resolution_type": "documented_name_variant",
+      "evidence": "FEK B 2506/2012 PDF page 17 row 95 prints ΡΟΔΟΠΟΛΗΣ; ELSTAT 2026 12070401 names Δημοτική Κοινότητα Ροδοπόλεως. Administrative context is the former municipal unit; historical territorial identity is not independently certified.",
+      "historical_identity_verified": false
+    },
+    {
+      "taxi_base_sequence": 130,
+      "taxi_base_code": "taxi-base-12130",
+      "district_sequence": 1,
+      "source_name_el": "ΟΙΝΟΥΣΣΑΣ (ΧΙΟΝΟΧΩΡΙΟΥ)",
+      "source_page": 18,
+      "community_elstat_code": "12010104",
+      "elstat_name_el": "Δημοτική Κοινότητα Οινούσσας",
+      "resolution_type": "documented_name_variant",
+      "evidence": "FEK B 2506/2012 PDF page 18 row 130 prints ΟΙΝΟΥΣΣΑΣ (ΧΙΟΝΟΧΩΡΙΟΥ); ELSTAT 2026 12010104 names Δημοτική Κοινότητα Οινούσσας. Administrative context is the former municipal unit; historical territorial identity is not independently certified.",
+      "historical_identity_verified": false
+    }
+  ]
+}

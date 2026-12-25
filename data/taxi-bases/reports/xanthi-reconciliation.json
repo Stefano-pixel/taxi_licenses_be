@@ -1,0 +1,112 @@
+{
+  "stage": "preliminary_nominal_reconciliation",
+  "source": "data/taxi-bases/datasets/xanthi-taxi-bases-raw.json",
+  "geographic_sources": [
+    "data/elstat/regional_units.json",
+    "data/elstat/municipalities.json",
+    "data/elstat/municipal_units.json",
+    "data/elstat/municipal_communities.json"
+  ],
+  "regional_unit_elstat_code": "06",
+  "normalization": "Solo durante il confronto: Unicode NFD, rimozione accenti, maiuscole greche, rimozione del prefisso Δημοτική Κοινότητα, spazi uniformati. Dati originali conservati.",
+  "historical_territorial_identity_verified": false,
+  "notes": [
+    "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate.",
+    "Perimetro ricostruito tramite le relazioni ELSTAT: regional_units -> municipalities -> municipal_units -> municipal_communities. settlements.json non necessario: nessuna ambiguità nominale."
+  ],
+  "summary": {
+    "municipalities": 4,
+    "municipal_units": 10,
+    "current_municipal_communities": 37,
+    "taxi_bases": 10,
+    "historical_districts": 37,
+    "matched_historical_districts": 37,
+    "matched_municipal_communities": 37,
+    "exact_matches": 37,
+    "probable_matches": 0,
+    "ambiguous_matches": 0,
+    "unmatched_districts": 0,
+    "communities_associated_with_multiple_taxi_bases": 0,
+    "unassociated_municipal_communities": 0,
+    "historically_verified_associations": 0
+  },
+  "per_taxi_base": [
+    {
+      "taxi_base_sequence": 1,
+      "historical_districts": 3,
+      "exact_matches": 3
+    },
+    {
+      "taxi_base_sequence": 2,
+      "historical_districts": 7,
+      "exact_matches": 7
+    },
+    {
+      "taxi_base_sequence": 3,
+      "historical_districts": 4,
+      "exact_matches": 4
+    },
+    {
+      "taxi_base_sequence": 4,
+      "historical_districts": 8,
+      "exact_matches": 8
+    },
+    {
+      "taxi_base_sequence": 5,
+      "historical_districts": 1,
+      "exact_matches": 1
+    },
+    {
+      "taxi_base_sequence": 6,
+      "historical_districts": 3,
+      "exact_matches": 3
+    },
+    {
+      "taxi_base_sequence": 7,
+      "historical_districts": 1,
+      "exact_matches": 1
+    },
+    {
+      "taxi_base_sequence": 8,
+      "historical_districts": 1,
+      "exact_matches": 1
+    },
+    {
+      "taxi_base_sequence": 9,
+      "historical_districts": 1,
+      "exact_matches": 1
+    },
+    {
+      "taxi_base_sequence": 10,
+      "historical_districts": 8,
+      "exact_matches": 8
+    }
+  ],
+  "communities_associated_with_multiple_taxi_bases": [],
+  "unassociated_municipal_communities": [],
+  "probable_matches": [],
+  "ambiguous_matches": [],
+  "unmatched_districts": [],
+  "ada_visual_verification": {
+    "source_pdf": "data/taxi-bases/sources/eastern-macedonia-and-thrace/xanthi-taxi-bases-2025.pdf",
+    "page": 1,
+    "reference_number": 4,
+    "existing_value": "9ΞΞΣ7ΛΒ-ΨΨΞ",
+    "suggested_value": "9ΞΞΞ7ΛΒ-ΨΨΞ",
+    "visually_observed_value": "9ΞΞΣ7ΛΒ-ΨΨΞ",
+    "corrected": false,
+    "notes": "Verificato visivamente il dettaglio del punto 4: il carattere immediatamente precedente al 7 è Σ, non Ξ. JSON originale invariato."
+  },
+  "anomalies": [
+    {
+      "type": "source_bibliographic_date_discrepancy",
+      "reference_number": 6,
+      "page": 1,
+      "notes": "Il PDF riporta ΦΕΚ 3357/Β΄/01.01.2012 per la decisione οικ. 49536/4711/10.12.2012. Discrepanza cronologica già segnalata nella fonte grezza, conservata senza correzioni e non verificata esternamente."
+    }
+  ],
+  "limitations": [
+    "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate.",
+    "La copertura nominale completa non dimostra la coincidenza dei confini amministrativi storici con quelli attuali."
+  ]
+}

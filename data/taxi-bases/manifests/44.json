@@ -1,0 +1,4228 @@
+{
+  "version": 1,
+  "regional_unit": "44",
+  "scope": [
+    "44"
+  ],
+  "sources": [
+    {
+      "id": "peloponnese-decision-340-2013",
+      "url": "https://diavgeia.gov.gr/doc/ΒΛ9Ω7Λ1-ΡΒΧ",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf",
+      "sha256": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "bytes": 321785,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-conversion-2026",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2026/11/PROSKLISI-EKDILOSIS-ENDIAFERONTOS-ANTIKATASTASI-EDCH-TAXI-SE-POLYTHESIA-Ps6OS7L1-M3A.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf",
+      "sha256": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "bytes": 686407,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-87-1996",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1996/19960100087.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-87-1996.pdf",
+      "sha256": "46c23ab150963a83b5364324e9f500723312efbd432763e180ea4b520cc9f58b",
+      "bytes": 425987,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-agaliani-withdrawn-2020",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2020/11/ΠΙΝΑΚΑΣ-ΔΗΜΟΣΙΕΥΣΗΣ-4.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-agaliani-withdrawn-2020.pdf",
+      "sha256": "d81939a83d3480564ce788dbbbbf462e4f87ba8a89caf5b5f2f4b5d111919276",
+      "bytes": 156608,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/messenia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/messenia-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/messenia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/messenia-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-44001",
+      "name_el": "ΚΑΛΑΜΑΤΑ-ΒΕΡΓΑ-Μ.ΜΑΝΤΙΝΕΙΑ-ΑΣΠΡΟΧΩΜΑ-ΛΕΙΚΑ-ΑΝΤΙΚΑΛΑΜΟΣ-ΣΠΕΡΧΟΓΕΙΑ",
+      "name_en": "Kalamata - Verga - Mikri Mantinia - Asprochoma - Leika - Antikalamos - Sperchogia",
+      "name_latin": "Kalamata - Verga - Mikri Mantinia - Asprochoma - Leika - Antikalamos - Sperchogia"
+    },
+    "2": {
+      "code": "taxi-base-44002",
+      "name_el": "Αλαγονίας",
+      "name_en": "Alagonia",
+      "name_latin": "Alagonia"
+    },
+    "3": {
+      "code": "taxi-base-44003",
+      "name_el": "Αρτεμισίας",
+      "name_en": "Artemissia",
+      "name_latin": "Artemissia"
+    },
+    "4": {
+      "code": "taxi-base-44004",
+      "name_el": "Ελαιοχωρίου",
+      "name_en": "Eleochori",
+      "name_latin": "Eleochori"
+    },
+    "5": {
+      "code": "taxi-base-44005",
+      "name_el": "Καρβελίου",
+      "name_en": "Karveli",
+      "name_latin": "Karveli"
+    },
+    "6": {
+      "code": "taxi-base-44006",
+      "name_el": "Λαδά",
+      "name_en": "Ladas",
+      "name_latin": "Ladas"
+    },
+    "7": {
+      "code": "taxi-base-44007",
+      "name_el": "Νεδούσης",
+      "name_en": "Nedoussa",
+      "name_latin": "Nedoussa"
+    },
+    "8": {
+      "code": "taxi-base-44008",
+      "name_el": "Πηγών",
+      "name_en": "Piges",
+      "name_latin": "Piges"
+    },
+    "9": {
+      "code": "taxi-base-44009",
+      "name_el": "Άριος",
+      "name_en": "Aris",
+      "name_latin": "Aris"
+    },
+    "10": {
+      "code": "taxi-base-44010",
+      "name_el": "Αλωνίων",
+      "name_en": "Alonia",
+      "name_latin": "Alonia"
+    },
+    "11": {
+      "code": "taxi-base-44011",
+      "name_el": "Άμμου",
+      "name_en": "Ammos",
+      "name_latin": "Ammos"
+    },
+    "12": {
+      "code": "taxi-base-44012",
+      "name_el": "Ανεμομύλου",
+      "name_en": "Anemomylos",
+      "name_latin": "Anemomylos"
+    },
+    "13": {
+      "code": "taxi-base-44013",
+      "name_el": "Αριοχωρίου",
+      "name_en": "Ariochori",
+      "name_latin": "Ariochori"
+    },
+    "14": {
+      "code": "taxi-base-44014",
+      "name_el": "Ασπροπουλιάς",
+      "name_en": "Aspropoulia",
+      "name_latin": "Aspropoulia"
+    },
+    "15": {
+      "code": "taxi-base-44015",
+      "name_el": "Αρφαρών",
+      "name_en": "Arfara",
+      "name_latin": "Arfara"
+    },
+    "16": {
+      "code": "taxi-base-44016",
+      "name_el": "Αγίου Φλώρου",
+      "name_en": "Aghios Floros",
+      "name_latin": "Aghios Floros"
+    },
+    "17": {
+      "code": "taxi-base-44017",
+      "name_el": "Αγρίλου",
+      "name_en": "Agrilos",
+      "name_latin": "Agrilos"
+    },
+    "18": {
+      "code": "taxi-base-44018",
+      "name_el": "Βελανιδιάς",
+      "name_en": "Velanidia",
+      "name_latin": "Velanidia"
+    },
+    "19": {
+      "code": "taxi-base-44019",
+      "name_el": "Βρομόβρυσης",
+      "name_en": "Vromovryssi",
+      "name_latin": "Vromovryssi"
+    },
+    "20": {
+      "code": "taxi-base-44020",
+      "name_el": "Πηδήματος",
+      "name_en": "Pidima",
+      "name_latin": "Pidima"
+    },
+    "21": {
+      "code": "taxi-base-44021",
+      "name_el": "Πλατέος",
+      "name_en": "Platy",
+      "name_latin": "Platy"
+    },
+    "22": {
+      "code": "taxi-base-44022",
+      "name_el": "Σταματινού",
+      "name_en": "Stamatino",
+      "name_latin": "Stamatino"
+    },
+    "23": {
+      "code": "taxi-base-44023",
+      "name_el": "ΘΟΥΡΙΑΣ-ΑΜΦΕΙΑΣ",
+      "name_en": "Thouria - Amfia",
+      "name_latin": "Thouria - Amfia"
+    },
+    "24": {
+      "code": "taxi-base-44024",
+      "name_el": "Αιθαίας",
+      "name_en": "Aethea",
+      "name_latin": "Aethea"
+    },
+    "25": {
+      "code": "taxi-base-44025",
+      "name_el": "Ανθείας",
+      "name_en": "Anthia",
+      "name_latin": "Anthia"
+    },
+    "26": {
+      "code": "taxi-base-44026",
+      "name_el": "Μικρομάνης",
+      "name_en": "Mikromani",
+      "name_latin": "Mikromani"
+    },
+    "27": {
+      "code": "taxi-base-44027",
+      "name_el": "Πολιανής",
+      "name_en": "Poliani",
+      "name_latin": "Poliani"
+    },
+    "28": {
+      "code": "taxi-base-44028",
+      "name_el": "Καρδαμύλης",
+      "name_en": "Kardamyli",
+      "name_latin": "Kardamyli"
+    },
+    "29": {
+      "code": "taxi-base-44029",
+      "name_el": "Αγίου Νικολάου",
+      "name_en": "Aghios Nikolaos",
+      "name_latin": "Aghios Nikolaos"
+    },
+    "30": {
+      "code": "taxi-base-44030",
+      "name_el": "Αγίου Νίκωνος",
+      "name_en": "Aghios Nikon",
+      "name_latin": "Aghios Nikon"
+    },
+    "31": {
+      "code": "taxi-base-44031",
+      "name_el": "Εξωχωρίου",
+      "name_en": "Exochori",
+      "name_latin": "Exochori"
+    },
+    "32": {
+      "code": "taxi-base-44032",
+      "name_el": "Θαλαμών",
+      "name_en": "Thalames",
+      "name_latin": "Thalames"
+    },
+    "33": {
+      "code": "taxi-base-44033",
+      "name_el": "Καρυοβουνίου",
+      "name_en": "Karyovounio",
+      "name_latin": "Karyovounio"
+    },
+    "34": {
+      "code": "taxi-base-44034",
+      "name_el": "Καστανέας",
+      "name_en": "Kastania",
+      "name_latin": "Kastania"
+    },
+    "35": {
+      "code": "taxi-base-44035",
+      "name_el": "Λαγκάδας",
+      "name_en": "Lagada",
+      "name_latin": "Lagada"
+    },
+    "36": {
+      "code": "taxi-base-44036",
+      "name_el": "Μηλέας",
+      "name_en": "Milia",
+      "name_latin": "Milia"
+    },
+    "37": {
+      "code": "taxi-base-44037",
+      "name_el": "Νεοχωρίου",
+      "name_en": "Neochori",
+      "name_latin": "Neochori"
+    },
+    "38": {
+      "code": "taxi-base-44038",
+      "name_el": "Νομιτσή",
+      "name_en": "Nomitsis",
+      "name_latin": "Nomitsis"
+    },
+    "39": {
+      "code": "taxi-base-44039",
+      "name_el": "Πλάτσης",
+      "name_en": "Platsa",
+      "name_latin": "Platsa"
+    },
+    "40": {
+      "code": "taxi-base-44040",
+      "name_el": "Προαστίου",
+      "name_en": "Proastio",
+      "name_latin": "Proastio"
+    },
+    "41": {
+      "code": "taxi-base-44041",
+      "name_el": "Προσηλίου",
+      "name_en": "Prossilio",
+      "name_latin": "Prossilio"
+    },
+    "42": {
+      "code": "taxi-base-44042",
+      "name_el": "Πύργου Καλαμών",
+      "name_en": "Pyrgos Kalamon",
+      "name_latin": "Pyrgos Kalamon"
+    },
+    "43": {
+      "code": "taxi-base-44043",
+      "name_el": "Ριγκλίων",
+      "name_en": "Riglia",
+      "name_latin": "Riglia"
+    },
+    "44": {
+      "code": "taxi-base-44044",
+      "name_el": "Σαϊδόνας",
+      "name_en": "Saidona",
+      "name_latin": "Saidona"
+    },
+    "45": {
+      "code": "taxi-base-44045",
+      "name_el": "Τραχήλας",
+      "name_en": "Trachila",
+      "name_latin": "Trachila"
+    },
+    "46": {
+      "code": "taxi-base-44046",
+      "name_el": "Τσερίων",
+      "name_en": "Tseria",
+      "name_latin": "Tseria"
+    },
+    "47": {
+      "code": "taxi-base-44047",
+      "name_el": "Κάμπου",
+      "name_en": "Kabos",
+      "name_latin": "Kabos"
+    },
+    "48": {
+      "code": "taxi-base-44048",
+      "name_el": "Αβίας",
+      "name_en": "Avia",
+      "name_latin": "Avia"
+    },
+    "49": {
+      "code": "taxi-base-44049",
+      "name_el": "Αλτομιρών",
+      "name_en": "Altomira",
+      "name_latin": "Altomira"
+    },
+    "50": {
+      "code": "taxi-base-44050",
+      "name_el": "Δολών",
+      "name_en": "Doli",
+      "name_latin": "Doli"
+    },
+    "51": {
+      "code": "taxi-base-44051",
+      "name_el": "Κέντρου",
+      "name_en": "Kentro",
+      "name_latin": "Kentro"
+    },
+    "52": {
+      "code": "taxi-base-44052",
+      "name_el": "Πηγαδίων",
+      "name_en": "Pigadia",
+      "name_latin": "Pigadia"
+    },
+    "53": {
+      "code": "taxi-base-44053",
+      "name_el": "Σταυροπηγίου",
+      "name_en": "Stavropigio",
+      "name_latin": "Stavropigio"
+    },
+    "54": {
+      "code": "taxi-base-44054",
+      "name_el": "Σωτηριανίκων",
+      "name_en": "Sotirianika",
+      "name_latin": "Sotirianika"
+    },
+    "55": {
+      "code": "taxi-base-44055",
+      "name_el": "Μεσσήνης",
+      "name_en": "Messini",
+      "name_latin": "Messini"
+    },
+    "56": {
+      "code": "taxi-base-44056",
+      "name_el": "Αβραμιού",
+      "name_en": "Avramio",
+      "name_latin": "Avramio"
+    },
+    "57": {
+      "code": "taxi-base-44057",
+      "name_el": "Αναλήψεως",
+      "name_en": "Analipsi",
+      "name_latin": "Analipsi"
+    },
+    "58": {
+      "code": "taxi-base-44058",
+      "name_el": "Βελίκας",
+      "name_en": "Velika",
+      "name_latin": "Velika"
+    },
+    "59": {
+      "code": "taxi-base-44059",
+      "name_el": "Καρτερολίου",
+      "name_en": "Karterolio",
+      "name_latin": "Karterolio"
+    },
+    "60": {
+      "code": "taxi-base-44060",
+      "name_el": "Λευκοχώρας",
+      "name_en": "Lefkochora",
+      "name_latin": "Lefkochora"
+    },
+    "61": {
+      "code": "taxi-base-44061",
+      "name_el": "Λυκοτράφου",
+      "name_en": "Lykotrafos",
+      "name_latin": "Lykotrafos"
+    },
+    "62": {
+      "code": "taxi-base-44062",
+      "name_el": "Μαδένης",
+      "name_en": "Madena",
+      "name_latin": "Madena"
+    },
+    "63": {
+      "code": "taxi-base-44063",
+      "name_el": "Μαυρομματίου Παμίσου",
+      "name_en": "Mavrommati Pamissou",
+      "name_latin": "Mavrommati Pamissou"
+    },
+    "64": {
+      "code": "taxi-base-44064",
+      "name_el": "Νεοχωρίου Αριστομένους",
+      "name_en": "Neochori Aristomenous",
+      "name_latin": "Neochori Aristomenous"
+    },
+    "65": {
+      "code": "taxi-base-44065",
+      "name_el": "Πιλαλίστρας",
+      "name_en": "Pilalistra",
+      "name_latin": "Pilalistra"
+    },
+    "66": {
+      "code": "taxi-base-44066",
+      "name_el": "Πιπερίτσης",
+      "name_en": "Piperitsa",
+      "name_latin": "Piperitsa"
+    },
+    "67": {
+      "code": "taxi-base-44067",
+      "name_el": "Σπιταλίου",
+      "name_en": "Spitalio",
+      "name_latin": "Spitalio"
+    },
+    "68": {
+      "code": "taxi-base-44068",
+      "name_el": "Τριόδου",
+      "name_en": "Triodos",
+      "name_latin": "Triodos"
+    },
+    "69": {
+      "code": "taxi-base-44069",
+      "name_el": "Λογγάς",
+      "name_en": "Loga",
+      "name_latin": "Loga"
+    },
+    "70": {
+      "code": "taxi-base-44070",
+      "name_el": "Αδριανής",
+      "name_en": "Adriani",
+      "name_latin": "Adriani"
+    },
+    "71": {
+      "code": "taxi-base-44071",
+      "name_el": "Μηλίτσης",
+      "name_en": "Militsa",
+      "name_latin": "Militsa"
+    },
+    "72": {
+      "code": "taxi-base-44072",
+      "name_el": "Νέας Κορώνης",
+      "name_en": "Nea Koroni",
+      "name_latin": "Nea Koroni"
+    },
+    "73": {
+      "code": "taxi-base-44073",
+      "name_el": "Χράνων",
+      "name_en": "Chrani",
+      "name_latin": "Chrani"
+    },
+    "74": {
+      "code": "taxi-base-44074",
+      "name_el": "Ανδρούσης",
+      "name_en": "Androussa",
+      "name_latin": "Androussa"
+    },
+    "75": {
+      "code": "taxi-base-44075",
+      "name_el": "Αγριλιάς Μεσσήνης",
+      "name_en": "Agrilia Messinis",
+      "name_latin": "Agrilia Messinis"
+    },
+    "76": {
+      "code": "taxi-base-44076",
+      "name_el": "Αμφιθέας",
+      "name_en": "Amfithea",
+      "name_latin": "Amfithea"
+    },
+    "77": {
+      "code": "taxi-base-44077",
+      "name_el": "Ελληνοεκκλησίας",
+      "name_en": "Ellinoeklissia",
+      "name_latin": "Ellinoeklissia"
+    },
+    "78": {
+      "code": "taxi-base-44078",
+      "name_el": "Εύας",
+      "name_en": "Eva",
+      "name_latin": "Eva"
+    },
+    "79": {
+      "code": "taxi-base-44079",
+      "name_el": "Καλαμαρά",
+      "name_en": "Kalamaras",
+      "name_latin": "Kalamaras"
+    },
+    "80": {
+      "code": "taxi-base-44080",
+      "name_el": "Καλογερόρραχης",
+      "name_en": "Kalogerorachi",
+      "name_latin": "Kalogerorachi"
+    },
+    "81": {
+      "code": "taxi-base-44081",
+      "name_el": "Μαγγανιακού",
+      "name_en": "Maganiako",
+      "name_latin": "Maganiako"
+    },
+    "82": {
+      "code": "taxi-base-44082",
+      "name_el": "Πολυλόφου",
+      "name_en": "Polylofos",
+      "name_latin": "Polylofos"
+    },
+    "83": {
+      "code": "taxi-base-44083",
+      "name_el": "Αριστομένους",
+      "name_en": "Aristomenis",
+      "name_latin": "Aristomenis"
+    },
+    "84": {
+      "code": "taxi-base-44084",
+      "name_el": "Βουταίνης",
+      "name_en": "Voutena",
+      "name_latin": "Voutena"
+    },
+    "85": {
+      "code": "taxi-base-44085",
+      "name_el": "Διοδίων",
+      "name_en": "Diodia",
+      "name_latin": "Diodia"
+    },
+    "86": {
+      "code": "taxi-base-44086",
+      "name_el": "Κεφαλοβρύσου",
+      "name_en": "Kefalovrysso",
+      "name_latin": "Kefalovrysso"
+    },
+    "87": {
+      "code": "taxi-base-44087",
+      "name_el": "Κουτίφαρη",
+      "name_en": "Koutifaris",
+      "name_latin": "Koutifaris"
+    },
+    "88": {
+      "code": "taxi-base-44088",
+      "name_el": "Μάνεση",
+      "name_en": "Manessis",
+      "name_latin": "Manessis"
+    },
+    "89": {
+      "code": "taxi-base-44089",
+      "name_el": "Πελεκανάδας",
+      "name_en": "Pelekanada",
+      "name_latin": "Pelekanada"
+    },
+    "90": {
+      "code": "taxi-base-44090",
+      "name_el": "Πλατανόβρυσης",
+      "name_en": "Platanovryssi",
+      "name_latin": "Platanovryssi"
+    },
+    "91": {
+      "code": "taxi-base-44091",
+      "name_el": "Πουλιτσίου",
+      "name_en": "Poulitsio",
+      "name_latin": "Poulitsio"
+    },
+    "92": {
+      "code": "taxi-base-44092",
+      "name_el": "Στέρνας",
+      "name_en": "Sterna",
+      "name_latin": "Sterna"
+    },
+    "93": {
+      "code": "taxi-base-44093",
+      "name_el": "Στρεφίου",
+      "name_en": "Strefi",
+      "name_latin": "Strefi"
+    },
+    "94": {
+      "code": "taxi-base-44094",
+      "name_el": "Χατζή",
+      "name_en": "Chatzis",
+      "name_latin": "Chatzis"
+    },
+    "95": {
+      "code": "taxi-base-44095",
+      "name_el": "Βλάση",
+      "name_en": "Vlassis",
+      "name_latin": "Vlassis"
+    },
+    "96": {
+      "code": "taxi-base-44096",
+      "name_el": "Κουρτακίου",
+      "name_en": "Kourtakio",
+      "name_latin": "Kourtakio"
+    },
+    "97": {
+      "code": "taxi-base-44097",
+      "name_el": "Μηλιωτίου",
+      "name_en": "Miliotio",
+      "name_latin": "Miliotio"
+    },
+    "98": {
+      "code": "taxi-base-44098",
+      "name_el": "Πετριτσίου",
+      "name_en": "Petritsio",
+      "name_latin": "Petritsio"
+    },
+    "99": {
+      "code": "taxi-base-44099",
+      "name_el": "Χαραυγής",
+      "name_en": "Charavgi",
+      "name_latin": "Charavgi"
+    },
+    "100": {
+      "code": "taxi-base-44100",
+      "name_el": "Βαλύρας",
+      "name_en": "Valyra",
+      "name_latin": "Valyra"
+    },
+    "101": {
+      "code": "taxi-base-44101",
+      "name_el": "Αριστοδημείου",
+      "name_en": "Aristodimio",
+      "name_latin": "Aristodimio"
+    },
+    "102": {
+      "code": "taxi-base-44102",
+      "name_el": "Αρσινόης",
+      "name_en": "Arsinoi",
+      "name_latin": "Arsinoi"
+    },
+    "103": {
+      "code": "taxi-base-44103",
+      "name_el": "Αρχαίας Μεσσήνης",
+      "name_en": "Archea Messini",
+      "name_latin": "Archea Messini"
+    },
+    "104": {
+      "code": "taxi-base-44104",
+      "name_el": "Ζερμπισίων",
+      "name_en": "Zerbissia",
+      "name_latin": "Zerbissia"
+    },
+    "105": {
+      "code": "taxi-base-44105",
+      "name_el": "Κεφαλινού",
+      "name_en": "Kefalinos",
+      "name_latin": "Kefalinos"
+    },
+    "106": {
+      "code": "taxi-base-44106",
+      "name_el": "Λαμπαίνης",
+      "name_en": "Labena",
+      "name_latin": "Labena"
+    },
+    "107": {
+      "code": "taxi-base-44107",
+      "name_el": "Ρευματιάς",
+      "name_en": "Revmatia",
+      "name_latin": "Revmatia"
+    },
+    "108": {
+      "code": "taxi-base-44108",
+      "name_el": "Πεταλιδίου",
+      "name_en": "Petalidi",
+      "name_latin": "Petalidi"
+    },
+    "109": {
+      "code": "taxi-base-44109",
+      "name_el": "Αχλαδοχωρίου",
+      "name_en": "Achladochori",
+      "name_latin": "Achladochori"
+    },
+    "110": {
+      "code": "taxi-base-44110",
+      "name_el": "Δάρα",
+      "name_en": "Daras",
+      "name_latin": "Daras"
+    },
+    "111": {
+      "code": "taxi-base-44111",
+      "name_el": "Δροσιάς",
+      "name_en": "Drossia",
+      "name_latin": "Drossia"
+    },
+    "112": {
+      "code": "taxi-base-44112",
+      "name_el": "Καλοχωρίου",
+      "name_en": "Kalochori",
+      "name_latin": "Kalochori"
+    },
+    "113": {
+      "code": "taxi-base-44113",
+      "name_el": "Καρποφόρων",
+      "name_en": "Karpofora",
+      "name_latin": "Karpofora"
+    },
+    "114": {
+      "code": "taxi-base-44114",
+      "name_el": "Καστανίων",
+      "name_en": "Kastanies",
+      "name_latin": "Kastanies"
+    },
+    "115": {
+      "code": "taxi-base-44115",
+      "name_el": "Κοκκίνου",
+      "name_en": "Kokkino",
+      "name_latin": "Kokkino"
+    },
+    "116": {
+      "code": "taxi-base-44116",
+      "name_el": "Λυκίσσης",
+      "name_en": "Lykissa",
+      "name_latin": "Lykissa"
+    },
+    "117": {
+      "code": "taxi-base-44117",
+      "name_el": "Μαθίας",
+      "name_en": "Mathia",
+      "name_latin": "Mathia"
+    },
+    "118": {
+      "code": "taxi-base-44118",
+      "name_el": "Νερομύλου",
+      "name_en": "Neromylos",
+      "name_latin": "Neromylos"
+    },
+    "119": {
+      "code": "taxi-base-44119",
+      "name_el": "Πανιπερίου",
+      "name_en": "Paniperi",
+      "name_latin": "Paniperi"
+    },
+    "120": {
+      "code": "taxi-base-44120",
+      "name_el": "Τρικόρφου",
+      "name_en": "Trikorfo",
+      "name_latin": "Trikorfo"
+    },
+    "121": {
+      "code": "taxi-base-44121",
+      "name_el": "Δραΐνας",
+      "name_en": "Draina",
+      "name_latin": "Draina"
+    },
+    "122": {
+      "code": "taxi-base-44122",
+      "name_el": "Κλήματος",
+      "name_en": "Klima",
+      "name_latin": "Klima"
+    },
+    "123": {
+      "code": "taxi-base-44123",
+      "name_el": "Κορομηλέας",
+      "name_en": "Koromilia",
+      "name_latin": "Koromilia"
+    },
+    "124": {
+      "code": "taxi-base-44124",
+      "name_el": "Παλαιοκάστρου",
+      "name_en": "Paleokastro",
+      "name_latin": "Paleokastro"
+    },
+    "125": {
+      "code": "taxi-base-44125",
+      "name_el": "Μελιγαλά",
+      "name_en": "Meligalas",
+      "name_latin": "Meligalas"
+    },
+    "126": {
+      "code": "taxi-base-44126",
+      "name_el": "Ανθούσης",
+      "name_en": "Anthoussa",
+      "name_latin": "Anthoussa"
+    },
+    "127": {
+      "code": "taxi-base-44127",
+      "name_el": "Ζευγολατείου",
+      "name_en": "Zevgolatio",
+      "name_latin": "Zevgolatio"
+    },
+    "128": {
+      "code": "taxi-base-44128",
+      "name_el": "Καλλιρρόης",
+      "name_en": "Kallirroi",
+      "name_latin": "Kallirroi"
+    },
+    "129": {
+      "code": "taxi-base-44129",
+      "name_el": "Μαγούλας",
+      "name_en": "Magoula",
+      "name_latin": "Magoula"
+    },
+    "130": {
+      "code": "taxi-base-44130",
+      "name_el": "Μίλα",
+      "name_en": "Mila",
+      "name_latin": "Mila"
+    },
+    "131": {
+      "code": "taxi-base-44131",
+      "name_el": "Νεοχωρίου Ιθώμης",
+      "name_en": "Neochori Ithomis",
+      "name_latin": "Neochori Ithomis"
+    },
+    "132": {
+      "code": "taxi-base-44132",
+      "name_el": "Πολίχνης",
+      "name_en": "Polichni",
+      "name_latin": "Polichni"
+    },
+    "133": {
+      "code": "taxi-base-44133",
+      "name_el": "Σκάλας",
+      "name_en": "Skala",
+      "name_latin": "Skala"
+    },
+    "134": {
+      "code": "taxi-base-44134",
+      "name_el": "Στενυκλάρου",
+      "name_en": "Stenyklaros",
+      "name_latin": "Stenyklaros"
+    },
+    "135": {
+      "code": "taxi-base-44135",
+      "name_el": "Τσουκαλαιίκων",
+      "name_en": "Tsoukaleika",
+      "name_latin": "Tsoukaleika"
+    },
+    "136": {
+      "code": "taxi-base-44136",
+      "name_el": "Διαβολιτσίου",
+      "name_en": "Diavolitsio",
+      "name_latin": "Diavolitsio"
+    },
+    "137": {
+      "code": "taxi-base-44137",
+      "name_el": "Αγριλοβούνου",
+      "name_en": "Agrilovouno",
+      "name_latin": "Agrilovouno"
+    },
+    "138": {
+      "code": "taxi-base-44138",
+      "name_el": "Άνω Μελπείας",
+      "name_en": "Ano Melpia",
+      "name_latin": "Ano Melpia"
+    },
+    "139": {
+      "code": "taxi-base-44139",
+      "name_el": "Δασοχωρίου",
+      "name_en": "Dassochori",
+      "name_latin": "Dassochori"
+    },
+    "140": {
+      "code": "taxi-base-44140",
+      "name_el": "Δεσύλλα",
+      "name_en": "Dessylas",
+      "name_latin": "Dessylas"
+    },
+    "141": {
+      "code": "taxi-base-44141",
+      "name_el": "Ηλέκτρας",
+      "name_en": "Ilektra",
+      "name_latin": "Ilektra"
+    },
+    "142": {
+      "code": "taxi-base-44142",
+      "name_el": "Καρνασίου",
+      "name_en": "Karnassio",
+      "name_latin": "Karnassio"
+    },
+    "143": {
+      "code": "taxi-base-44143",
+      "name_el": "Κάτω Μελπείας",
+      "name_en": "Kato Melpia",
+      "name_latin": "Kato Melpia"
+    },
+    "144": {
+      "code": "taxi-base-44144",
+      "name_el": "Κεντρικού",
+      "name_en": "Kentriko",
+      "name_latin": "Kentriko"
+    },
+    "145": {
+      "code": "taxi-base-44145",
+      "name_el": "Κωνσταντίνων",
+      "name_en": "Konstantini",
+      "name_latin": "Konstantini"
+    },
+    "146": {
+      "code": "taxi-base-44146",
+      "name_el": "Μάλτας",
+      "name_en": "Malta",
+      "name_latin": "Malta"
+    },
+    "147": {
+      "code": "taxi-base-44147",
+      "name_el": "Μάνδρας",
+      "name_en": "Mandra",
+      "name_latin": "Mandra"
+    },
+    "148": {
+      "code": "taxi-base-44148",
+      "name_el": "Μαντζαρίου",
+      "name_en": "Mantzario",
+      "name_latin": "Mantzario"
+    },
+    "149": {
+      "code": "taxi-base-44149",
+      "name_el": "Παραπουγκίου",
+      "name_en": "Parapougi",
+      "name_latin": "Parapougi"
+    },
+    "150": {
+      "code": "taxi-base-44150",
+      "name_el": "Δωρίου",
+      "name_en": "Dorio",
+      "name_latin": "Dorio"
+    },
+    "151": {
+      "code": "taxi-base-44151",
+      "name_el": "Άνω Δωρίου",
+      "name_en": "Ano Dorio",
+      "name_latin": "Ano Dorio"
+    },
+    "152": {
+      "code": "taxi-base-44152",
+      "name_el": "Βασιλικού",
+      "name_en": "Vassiliko",
+      "name_latin": "Vassiliko"
+    },
+    "153": {
+      "code": "taxi-base-44153",
+      "name_el": "Κόκλα",
+      "name_en": "Koklas",
+      "name_latin": "Koklas"
+    },
+    "154": {
+      "code": "taxi-base-44154",
+      "name_el": "Κούβελα",
+      "name_en": "Kouvelas",
+      "name_latin": "Kouvelas"
+    },
+    "155": {
+      "code": "taxi-base-44155",
+      "name_el": "Μάλθης",
+      "name_en": "Malthi",
+      "name_latin": "Malthi"
+    },
+    "156": {
+      "code": "taxi-base-44156",
+      "name_el": "Χαλκιά",
+      "name_en": "Chalkias",
+      "name_latin": "Chalkias"
+    },
+    "157": {
+      "code": "taxi-base-44157",
+      "name_el": "Χρυσοχωρίου",
+      "name_en": "Chryssochori",
+      "name_latin": "Chryssochori"
+    },
+    "158": {
+      "code": "taxi-base-44158",
+      "name_el": "Ψαρίου",
+      "name_en": "Psari",
+      "name_latin": "Psari"
+    },
+    "159": {
+      "code": "taxi-base-44159",
+      "name_el": "Νέδας",
+      "name_en": "Neda",
+      "name_latin": "Neda"
+    },
+    "160": {
+      "code": "taxi-base-44160",
+      "name_el": "Αγίου Σώστου",
+      "name_en": "Aghios Sostis",
+      "name_latin": "Aghios Sostis"
+    },
+    "161": {
+      "code": "taxi-base-44161",
+      "name_el": "Αμπελιώνας",
+      "name_en": "Abeliona",
+      "name_latin": "Abeliona"
+    },
+    "162": {
+      "code": "taxi-base-44162",
+      "name_el": "Κακαλετρίου",
+      "name_en": "Kakaletri",
+      "name_latin": "Kakaletri"
+    },
+    "163": {
+      "code": "taxi-base-44163",
+      "name_el": "Πέτρας",
+      "name_en": "Petra",
+      "name_latin": "Petra"
+    },
+    "164": {
+      "code": "taxi-base-44164",
+      "name_el": "Σκληρού",
+      "name_en": "Sklirou",
+      "name_latin": "Sklirou"
+    },
+    "165": {
+      "code": "taxi-base-44165",
+      "name_el": "Στασίμου",
+      "name_en": "Stassimo",
+      "name_latin": "Stassimo"
+    },
+    "166": {
+      "code": "taxi-base-44166",
+      "name_el": "Συρρίζου",
+      "name_en": "Syrrizo",
+      "name_latin": "Syrrizo"
+    },
+    "167": {
+      "code": "taxi-base-44167",
+      "name_el": "Μερόπης",
+      "name_en": "Meropi",
+      "name_latin": "Meropi"
+    },
+    "168": {
+      "code": "taxi-base-44168",
+      "name_el": "Ανδανίας",
+      "name_en": "Andania",
+      "name_latin": "Andania"
+    },
+    "169": {
+      "code": "taxi-base-44169",
+      "name_el": "Καλυβίων",
+      "name_en": "Kalyvia",
+      "name_latin": "Kalyvia"
+    },
+    "170": {
+      "code": "taxi-base-44170",
+      "name_el": "Κατσαρού",
+      "name_en": "Katsarou",
+      "name_latin": "Katsarou"
+    },
+    "171": {
+      "code": "taxi-base-44171",
+      "name_el": "Λουτρού",
+      "name_en": "Loutro",
+      "name_latin": "Loutro"
+    },
+    "172": {
+      "code": "taxi-base-44172",
+      "name_el": "Οιχαλίας",
+      "name_en": "Ichalia",
+      "name_latin": "Ichalia"
+    },
+    "173": {
+      "code": "taxi-base-44173",
+      "name_el": "Πεύκου",
+      "name_en": "Pefko",
+      "name_latin": "Pefko"
+    },
+    "174": {
+      "code": "taxi-base-44174",
+      "name_el": "Σιάμου",
+      "name_en": "Siamou",
+      "name_latin": "Siamou"
+    },
+    "175": {
+      "code": "taxi-base-44175",
+      "name_el": "Σολακίου",
+      "name_en": "Solaki",
+      "name_latin": "Solaki"
+    },
+    "176": {
+      "code": "taxi-base-44176",
+      "name_el": "Φίλια",
+      "name_en": "Filia",
+      "name_latin": "Filia"
+    },
+    "177": {
+      "code": "taxi-base-44177",
+      "name_el": "Πύλου",
+      "name_en": "Pylos",
+      "name_latin": "Pylos"
+    },
+    "178": {
+      "code": "taxi-base-44178",
+      "name_el": "Αμπελοκήπων",
+      "name_en": "Abelokipi",
+      "name_latin": "Abelokipi"
+    },
+    "179": {
+      "code": "taxi-base-44179",
+      "name_el": "Γλυφάδας",
+      "name_en": "Glyfada",
+      "name_latin": "Glyfada"
+    },
+    "180": {
+      "code": "taxi-base-44180",
+      "name_el": "Ικλαίνης",
+      "name_en": "Iklena",
+      "name_latin": "Iklena"
+    },
+    "181": {
+      "code": "taxi-base-44181",
+      "name_el": "Καλλιθέας",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea"
+    },
+    "182": {
+      "code": "taxi-base-44182",
+      "name_el": "Κυνηγού",
+      "name_en": "Kynigos",
+      "name_latin": "Kynigos"
+    },
+    "183": {
+      "code": "taxi-base-44183",
+      "name_el": "Μεσοχωρίου",
+      "name_en": "Messochori",
+      "name_latin": "Messochori"
+    },
+    "184": {
+      "code": "taxi-base-44184",
+      "name_el": "Παππουλίων",
+      "name_en": "Pappoulia",
+      "name_latin": "Pappoulia"
+    },
+    "185": {
+      "code": "taxi-base-44185",
+      "name_el": "Πηδάσου",
+      "name_en": "Pidassos",
+      "name_latin": "Pidassos"
+    },
+    "186": {
+      "code": "taxi-base-44186",
+      "name_el": "Πύλας",
+      "name_en": "Pyla",
+      "name_latin": "Pyla"
+    },
+    "187": {
+      "code": "taxi-base-44187",
+      "name_el": "Χωματάδας",
+      "name_en": "Chomatada",
+      "name_latin": "Chomatada"
+    },
+    "188": {
+      "code": "taxi-base-44188",
+      "name_el": "Κορώνης",
+      "name_en": "Koroni",
+      "name_latin": "Koroni"
+    },
+    "189": {
+      "code": "taxi-base-44189",
+      "name_el": "Ακριτοχωρίου",
+      "name_en": "Akritochori",
+      "name_latin": "Akritochori"
+    },
+    "190": {
+      "code": "taxi-base-44190",
+      "name_el": "Βασιλιτσίου",
+      "name_en": "Vassilitsio",
+      "name_latin": "Vassilitsio"
+    },
+    "191": {
+      "code": "taxi-base-44191",
+      "name_el": "Βουναρίων",
+      "name_en": "Vounaria",
+      "name_latin": "Vounaria"
+    },
+    "192": {
+      "code": "taxi-base-44192",
+      "name_el": "Καπλανίου",
+      "name_en": "Kaplani",
+      "name_latin": "Kaplani"
+    },
+    "193": {
+      "code": "taxi-base-44193",
+      "name_el": "Κόμπων",
+      "name_en": "Kobi",
+      "name_latin": "Kobi"
+    },
+    "194": {
+      "code": "taxi-base-44194",
+      "name_el": "Υαμείας",
+      "name_en": "Yamia",
+      "name_latin": "Yamia"
+    },
+    "195": {
+      "code": "taxi-base-44195",
+      "name_el": "Φαλάνθης",
+      "name_en": "Falanthi",
+      "name_latin": "Falanthi"
+    },
+    "196": {
+      "code": "taxi-base-44196",
+      "name_el": "Χαρακοπίου",
+      "name_en": "Charakopio",
+      "name_latin": "Charakopio"
+    },
+    "197": {
+      "code": "taxi-base-44197",
+      "name_el": "Χρυσοκελλαριάς",
+      "name_en": "Chryssokellaria",
+      "name_latin": "Chryssokellaria"
+    },
+    "198": {
+      "code": "taxi-base-44198",
+      "name_el": "Μεθώνης",
+      "name_en": "Methoni",
+      "name_latin": "Methoni"
+    },
+    "199": {
+      "code": "taxi-base-44199",
+      "name_el": "Ευαγγελισμού",
+      "name_en": "Evaghelismos",
+      "name_latin": "Evaghelismos"
+    },
+    "200": {
+      "code": "taxi-base-44200",
+      "name_el": "Καινούργιου Χωρίου",
+      "name_en": "Kenourgio Chorio",
+      "name_latin": "Kenourgio Chorio"
+    },
+    "201": {
+      "code": "taxi-base-44201",
+      "name_el": "Λαχανάδας",
+      "name_en": "Lachanada",
+      "name_latin": "Lachanada"
+    },
+    "202": {
+      "code": "taxi-base-44202",
+      "name_el": "Φοινίκης",
+      "name_en": "Finiki",
+      "name_latin": "Finiki"
+    },
+    "203": {
+      "code": "taxi-base-44203",
+      "name_el": "Φοινικούντος",
+      "name_en": "Finikounta",
+      "name_latin": "Finikounta"
+    },
+    "204": {
+      "code": "taxi-base-44204",
+      "name_el": "Χώρας",
+      "name_en": "Chora",
+      "name_latin": "Chora"
+    },
+    "205": {
+      "code": "taxi-base-44205",
+      "name_el": "Αμπελοφύτου",
+      "name_en": "Abelofyto",
+      "name_latin": "Abelofyto"
+    },
+    "206": {
+      "code": "taxi-base-44206",
+      "name_el": "Κορυφασίου",
+      "name_en": "Koryfassio",
+      "name_latin": "Koryfassio"
+    },
+    "207": {
+      "code": "taxi-base-44207",
+      "name_el": "Μεταξάδας",
+      "name_en": "Metaxada",
+      "name_latin": "Metaxada"
+    },
+    "208": {
+      "code": "taxi-base-44208",
+      "name_el": "Μυρσινοχωρίου",
+      "name_en": "Myrsinochori",
+      "name_latin": "Myrsinochori"
+    },
+    "209": {
+      "code": "taxi-base-44209",
+      "name_el": "Παλαιού Λουτρού",
+      "name_en": "Paleo Loutro",
+      "name_latin": "Paleo Loutro"
+    },
+    "210": {
+      "code": "taxi-base-44210",
+      "name_el": "Ρωμανού",
+      "name_en": "Romanos",
+      "name_latin": "Romanos"
+    },
+    "211": {
+      "code": "taxi-base-44211",
+      "name_el": "Φλεσιάδος",
+      "name_en": "Flessiada",
+      "name_latin": "Flessiada"
+    },
+    "212": {
+      "code": "taxi-base-44212",
+      "name_el": "Βλαχοπούλου",
+      "name_en": "Vlachopoulo",
+      "name_latin": "Vlachopoulo"
+    },
+    "213": {
+      "code": "taxi-base-44213",
+      "name_el": "Μανιακίου",
+      "name_en": "Maniaki",
+      "name_latin": "Maniaki"
+    },
+    "214": {
+      "code": "taxi-base-44214",
+      "name_el": "Μαργελίου",
+      "name_en": "Margelio",
+      "name_latin": "Margelio"
+    },
+    "215": {
+      "code": "taxi-base-44215",
+      "name_el": "Μεταμορφώσεως",
+      "name_en": "Metamorfossi",
+      "name_latin": "Metamorfossi"
+    },
+    "216": {
+      "code": "taxi-base-44216",
+      "name_el": "Παπαφλέσσα",
+      "name_en": "Papaflessas",
+      "name_latin": "Papaflessas"
+    },
+    "217": {
+      "code": "taxi-base-44217",
+      "name_el": "Χανδρινού",
+      "name_en": "Chandrinos",
+      "name_latin": "Chandrinos"
+    },
+    "218": {
+      "code": "taxi-base-44218",
+      "name_el": "Κουκκουνάρας",
+      "name_en": "Koukkounara",
+      "name_latin": "Koukkounara"
+    },
+    "219": {
+      "code": "taxi-base-44219",
+      "name_el": "Κρεμμυδίων",
+      "name_en": "Kremmydia",
+      "name_latin": "Kremmydia"
+    },
+    "220": {
+      "code": "taxi-base-44220",
+      "name_el": "Μεσοποτάμου",
+      "name_en": "Messopotamos",
+      "name_latin": "Messopotamos"
+    },
+    "221": {
+      "code": "taxi-base-44221",
+      "name_el": "Σουληναρίου",
+      "name_en": "Soulinari",
+      "name_latin": "Soulinari"
+    },
+    "222": {
+      "code": "taxi-base-44222",
+      "name_el": "Κυπαρισσίας",
+      "name_en": "Kyparissia",
+      "name_latin": "Kyparissia"
+    },
+    "223": {
+      "code": "taxi-base-44223",
+      "name_el": "Αρμενιών",
+      "name_en": "Armenii",
+      "name_latin": "Armenii"
+    },
+    "224": {
+      "code": "taxi-base-44224",
+      "name_el": "Βρυσών",
+      "name_en": "Vrysses",
+      "name_latin": "Vrysses"
+    },
+    "225": {
+      "code": "taxi-base-44225",
+      "name_el": "Μουριατάδας",
+      "name_en": "Mouriatada",
+      "name_latin": "Mouriatada"
+    },
+    "226": {
+      "code": "taxi-base-44226",
+      "name_el": "Μύρου",
+      "name_en": "Myro",
+      "name_latin": "Myro"
+    },
+    "227": {
+      "code": "taxi-base-44227",
+      "name_el": "Ξηροκάμπου",
+      "name_en": "Xirokabos",
+      "name_latin": "Xirokabos"
+    },
+    "228": {
+      "code": "taxi-base-44228",
+      "name_el": "ΠΕΡΔΙΚΟΝΕΡΙ-ΣΠΗΛΙΑ",
+      "name_en": "Perdikoneri - Spilia",
+      "name_latin": "Perdikoneri - Spilia"
+    },
+    "229": {
+      "code": "taxi-base-44229",
+      "name_el": "Ραχών",
+      "name_en": "Raches",
+      "name_latin": "Raches"
+    },
+    "230": {
+      "code": "taxi-base-44230",
+      "name_el": "Στασιού",
+      "name_en": "Stassio",
+      "name_latin": "Stassio"
+    },
+    "231": {
+      "code": "taxi-base-44231",
+      "name_el": "Φαρακλάδας",
+      "name_en": "Faraklada",
+      "name_latin": "Faraklada"
+    },
+    "232": {
+      "code": "taxi-base-44232",
+      "name_el": "Κοπανακίου",
+      "name_en": "Kopanaki",
+      "name_latin": "Kopanaki"
+    },
+    "233": {
+      "code": "taxi-base-44233",
+      "name_el": "Αγριλιάς Τριφυλίας",
+      "name_en": "Agrilia Trifylias",
+      "name_latin": "Agrilia Trifylias"
+    },
+    "234": {
+      "code": "taxi-base-44234",
+      "name_el": "Αετού",
+      "name_en": "Aetos",
+      "name_latin": "Aetos"
+    },
+    "235": {
+      "code": "taxi-base-44235",
+      "name_el": "Αρτικίου",
+      "name_en": "Artikio",
+      "name_latin": "Artikio"
+    },
+    "236": {
+      "code": "taxi-base-44236",
+      "name_el": "Γλυκορριζίου",
+      "name_en": "Glykorizio",
+      "name_latin": "Glykorizio"
+    },
+    "237": {
+      "code": "taxi-base-44237",
+      "name_el": "Καμαρίου",
+      "name_en": "Kamari",
+      "name_latin": "Kamari"
+    },
+    "238": {
+      "code": "taxi-base-44238",
+      "name_el": "Κεφαλόβρυσης",
+      "name_en": "Kefalovryssi",
+      "name_latin": "Kefalovryssi"
+    },
+    "239": {
+      "code": "taxi-base-44239",
+      "name_el": "Κρυονερίου",
+      "name_en": "Kryoneri",
+      "name_latin": "Kryoneri"
+    },
+    "240": {
+      "code": "taxi-base-44240",
+      "name_el": "Μοναστηρίου",
+      "name_en": "Monastiri",
+      "name_latin": "Monastiri"
+    },
+    "241": {
+      "code": "taxi-base-44241",
+      "name_el": "Πολυθέας",
+      "name_en": "Polythea",
+      "name_latin": "Polythea"
+    },
+    "242": {
+      "code": "taxi-base-44242",
+      "name_el": "Σιτοχωρίου",
+      "name_en": "Sitochori",
+      "name_latin": "Sitochori"
+    },
+    "243": {
+      "code": "taxi-base-44243",
+      "name_el": "Σιδηροκάστρου",
+      "name_en": "Sidirokastro",
+      "name_latin": "Sidirokastro"
+    },
+    "244": {
+      "code": "taxi-base-44244",
+      "name_el": "Αγαλιανής",
+      "name_en": "Agaliani",
+      "name_latin": "Agaliani"
+    },
+    "245": {
+      "code": "taxi-base-44245",
+      "name_el": "Αυλώνος",
+      "name_en": "Avlonas",
+      "name_latin": "Avlonas"
+    },
+    "246": {
+      "code": "taxi-base-44246",
+      "name_el": "Βανάδας",
+      "name_en": "Vanada",
+      "name_latin": "Vanada"
+    },
+    "247": {
+      "code": "taxi-base-44247",
+      "name_el": "ΕΛΑΙΑΣ-ΚΑΛΟ ΝΕΡΟ",
+      "name_en": "Elea - Kalo Nero",
+      "name_latin": "Elea - Kalo Nero"
+    },
+    "248": {
+      "code": "taxi-base-44248",
+      "name_el": "Καλιτσαίνης",
+      "name_en": "Kalitsena",
+      "name_latin": "Kalitsena"
+    },
+    "249": {
+      "code": "taxi-base-44249",
+      "name_el": "Καρυών",
+      "name_en": "Karyes",
+      "name_latin": "Karyes"
+    },
+    "250": {
+      "code": "taxi-base-44250",
+      "name_el": "Πλατανίων",
+      "name_en": "Platania",
+      "name_latin": "Platania"
+    },
+    "251": {
+      "code": "taxi-base-44251",
+      "name_el": "Προδρόμου",
+      "name_en": "Prodromos",
+      "name_latin": "Prodromos"
+    },
+    "252": {
+      "code": "taxi-base-44252",
+      "name_el": "Γαργαλιάνων",
+      "name_en": "Gargaliani",
+      "name_latin": "Gargaliani"
+    },
+    "253": {
+      "code": "taxi-base-44253",
+      "name_el": "Βάλτας",
+      "name_en": "Valta",
+      "name_latin": "Valta"
+    },
+    "254": {
+      "code": "taxi-base-44254",
+      "name_el": "Λεύκης",
+      "name_en": "Lefki",
+      "name_latin": "Lefki"
+    },
+    "255": {
+      "code": "taxi-base-44255",
+      "name_el": "Μαραθοπόλεως",
+      "name_en": "Marathopoli",
+      "name_latin": "Marathopoli"
+    },
+    "256": {
+      "code": "taxi-base-44256",
+      "name_el": "Μουζακίου",
+      "name_en": "Mouzaki",
+      "name_latin": "Mouzaki"
+    },
+    "257": {
+      "code": "taxi-base-44257",
+      "name_el": "Πύργου Τριφυλίας",
+      "name_en": "Pyrgos Trifylias",
+      "name_latin": "Pyrgos Trifylias"
+    },
+    "258": {
+      "code": "taxi-base-44258",
+      "name_el": "Φλόκας",
+      "name_en": "Floka",
+      "name_latin": "Floka"
+    },
+    "259": {
+      "code": "taxi-base-44259",
+      "name_el": "Ραπτοπούλου",
+      "name_en": "Raptopoulo",
+      "name_latin": "Raptopoulo"
+    },
+    "260": {
+      "code": "taxi-base-44260",
+      "name_el": "Καλογερεσίου",
+      "name_en": "Kalogeressio",
+      "name_latin": "Kalogeressio"
+    },
+    "261": {
+      "code": "taxi-base-44261",
+      "name_el": "Λαντζουνάτου",
+      "name_en": "Lantzounato",
+      "name_latin": "Lantzounato"
+    },
+    "262": {
+      "code": "taxi-base-44262",
+      "name_el": "Λυκουδεσίου",
+      "name_en": "Lypoudessio",
+      "name_latin": "Lypoudessio"
+    },
+    "263": {
+      "code": "taxi-base-44263",
+      "name_el": "Ροδιάς",
+      "name_en": "Rodia",
+      "name_latin": "Rodia"
+    },
+    "264": {
+      "code": "taxi-base-44264",
+      "name_el": "Σελλά",
+      "name_en": "Sellas",
+      "name_latin": "Sellas"
+    },
+    "265": {
+      "code": "taxi-base-44265",
+      "name_el": "Τριπύλας",
+      "name_en": "Tripyla",
+      "name_latin": "Tripyla"
+    },
+    "266": {
+      "code": "taxi-base-44266",
+      "name_el": "Φιλιατρών",
+      "name_en": "Filiatra",
+      "name_latin": "Filiatra"
+    },
+    "267": {
+      "code": "taxi-base-44267",
+      "name_el": "Εξοχικού",
+      "name_en": "Exochiko",
+      "name_latin": "Exochiko"
+    },
+    "268": {
+      "code": "taxi-base-44268",
+      "name_el": "Μάλης",
+      "name_en": "Mali",
+      "name_latin": "Mali"
+    },
+    "269": {
+      "code": "taxi-base-44269",
+      "name_el": "Πλάτης",
+      "name_en": "Plati",
+      "name_latin": "Plati"
+    },
+    "270": {
+      "code": "taxi-base-44270",
+      "name_el": "Χαλαζονίου",
+      "name_en": "Chalazonio",
+      "name_latin": "Chalazonio"
+    },
+    "271": {
+      "code": "taxi-base-44271",
+      "name_el": "Χριστιανουπόλεως",
+      "name_en": "Christianoupoli",
+      "name_latin": "Christianoupoli"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010101",
+        "44010106",
+        "44010111",
+        "44010105",
+        "44010110",
+        "44010103",
+        "44010114"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44001. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010102"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44002. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010104"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44003. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010107"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44004. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010108"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44005. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010109"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44006. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010112"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44007. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010113"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44008. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010201"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44009. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010202"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44010. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010203"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44011. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010204"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44012. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010205"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44013. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010206"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44014. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010301"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44015. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010302"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44016. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010303"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44017. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010304"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44018. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010305"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44019. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010306"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44020. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010307"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44021. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010308"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44022. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010401",
+        "44010403"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44023. The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010402"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44024. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010404"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44025. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010405"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44026. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "44010406"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44027. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020101"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44028. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020102"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44029. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020103"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44030. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020104"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44031. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020105"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44032. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020106"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44033. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020107"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44034. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020108"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44035. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020109"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44036. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020110"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44037. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020111"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44038. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020112"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44039. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020113"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44040. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020114"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44041. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020115"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44042. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020116"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44043. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020117"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44044. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020118"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44045. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020119"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44046. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020201"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44047. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020202"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44048. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020203"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44049. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020204"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44050. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020205"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44051. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020206"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44052. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020207"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44053. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "44020208"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44054. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030101"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44055. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030102"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44056. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030103"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44057. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030104"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44058. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030105"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44059. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030106"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44060. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030107"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44061. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030108"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44062. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030109"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44063. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030110"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44064. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030111"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44065. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030112"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44066. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030113"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44067. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030114"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44068. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030201"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44069. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030202"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44070. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030203"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44071. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030204"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44072. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030205"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44073. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030301"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44074. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030302"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44075. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030303"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44076. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030304"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44077. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030305"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44078. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030306"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44079. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030307"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44080. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030308"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44081. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030309"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44082. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030401"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44083. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030402"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44084. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030403"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44085. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030404"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44086. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 87,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030405"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44087. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 88,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030406"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44088. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 89,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030407"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44089. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 90,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030408"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44090. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 91,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030409"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44091. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 92,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030410"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44092. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 93,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030411"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44093. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 94,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030501"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44094. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 95,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030502"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44095. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 96,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030503"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44096. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 97,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030504"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44097. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 98,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030505"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44098. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 99,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030506"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44099. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 100,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030601"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44100. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 101,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030602"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44101. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 102,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030603"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44102. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 103,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030604"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44103. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 104,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030605"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44104. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 105,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030606"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44105. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 106,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030607"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44106. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 107,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030608"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44107. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 108,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030701"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44108. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 109,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030702"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44109. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 110,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030703"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44110. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 111,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030704"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44111. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 112,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030705"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44112. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 113,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030706"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44113. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 114,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030707"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44114. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 115,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030708"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44115. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 116,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030709"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44116. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 117,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030710"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44117. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 118,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030711"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44118. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 119,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030712"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44119. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 120,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030801"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44120. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 121,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030802"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44121. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 122,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030803"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44122. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 123,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030804"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44123. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 124,
+      "district_sequence": 1,
+      "community_codes": [
+        "44030805"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44124. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 125,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040101"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44125. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 126,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040102"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44126. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 127,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040103"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44127. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 128,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040104"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44128. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 129,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040105"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44129. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 130,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040106"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44130. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 131,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040107"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44131. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 132,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040108"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44132. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 133,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040109"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44133. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 134,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040110"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44134. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 135,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040111"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44135. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 136,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040201"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44136. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 137,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040202"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44137. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 138,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040203"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44138. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 139,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040204"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44139. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 140,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040205"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44140. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 141,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040206"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44141. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 142,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040207"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44142. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 143,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040208"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44143. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 144,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040209"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44144. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 145,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040210"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44145. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 146,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040211"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44146. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 147,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040212"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44147. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 148,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040213"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44148. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 149,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040214"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44149. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 150,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040301"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44150. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 151,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040302"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44151. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 152,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040303"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44152. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 153,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040304"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44153. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 154,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040305"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44154. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 155,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040306"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44155. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 156,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040307"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44156. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 157,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040308"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44157. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 158,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040309"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44158. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 159,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040401"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44159. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 160,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040402"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44160. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 161,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040403"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44161. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 162,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040404"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44162. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 163,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040405"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44163. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 164,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040406"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44164. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 165,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040407"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44165. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 166,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040408"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44166. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 167,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040501"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44167. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 168,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040502"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44168. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 169,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040503"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44169. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 170,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040504"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44170. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 171,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040505"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44171. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 172,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040506"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44172. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 173,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040507"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44173. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 174,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040508"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44174. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 175,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040509"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44175. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 176,
+      "district_sequence": 1,
+      "community_codes": [
+        "44040510"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44176. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 177,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050101"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44177. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 178,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050102"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44178. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 179,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050103"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44179. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 180,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050104"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44180. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 181,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050105"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44181. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 182,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050106"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44182. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 183,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050107"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44183. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 184,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050108"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44184. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 185,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050109"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44185. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 186,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050110"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44186. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 187,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050111"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44187. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 188,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050201"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44188. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 189,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050202"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44189. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 190,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050203"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44190. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 191,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050204"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44191. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 192,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050205"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44192. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 193,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050206"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44193. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 194,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050207"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44194. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 195,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050208"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44195. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 196,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050209"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44196. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 197,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050210"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44197. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 198,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050301"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44198. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 199,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050302"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44199. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 200,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050303"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44200. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 201,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050304"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44201. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 202,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050305"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44202. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 203,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050306"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44203. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 204,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050401"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44204. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 205,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050402"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44205. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 206,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050403"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44206. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 207,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050404"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44207. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 208,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050405"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44208. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 209,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050406"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44209. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 210,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050407"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44210. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 211,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050408"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44211. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 212,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050501"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44212. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 213,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050502"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44213. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 214,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050503"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44214. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 215,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050504"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44215. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 216,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050505"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44216. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 217,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050601"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44217. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 218,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050602"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44218. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 219,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050603"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44219. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 220,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050604"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44220. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 221,
+      "district_sequence": 1,
+      "community_codes": [
+        "44050605"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44221. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 222,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060101"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44222. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 223,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060102"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44223. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 224,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060103"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44224. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 225,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060104"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44225. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 226,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060105"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44226. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 227,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060106"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44227. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 228,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060107",
+        "44060109"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44228. The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 229,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060108"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44229. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 230,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060110"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44230. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 231,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060111"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44231. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 232,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060201"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44232. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 233,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060202"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44233. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 234,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060203"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44234. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 235,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060204"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44235. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 236,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060205"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44236. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 237,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060206"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44237. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 238,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060207"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44238. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 239,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060208"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44239. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 240,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060209"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44240. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 241,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060210"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44241. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 242,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060211"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44242. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 243,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060301"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44243. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 244,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060302"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44244. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 245,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060303"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44245. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 246,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060304"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44246. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 247,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060305",
+        "44060307"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44247. The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 248,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060306"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44248. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 249,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060308"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44249. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 250,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060309"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44250. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 251,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060310"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44251. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 252,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060401"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44252. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 253,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060402"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44253. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 254,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060403"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44254. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 255,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060404"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44255. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 256,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060405"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44256. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 257,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060406"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44257. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 258,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060407"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44258. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 259,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060501"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44259. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 260,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060502"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44260. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 261,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060503"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44261. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 262,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060504"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44262. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 263,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060505"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44263. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 264,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060506"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44264. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 265,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060507"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44265. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 266,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060601"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44266. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 267,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060602"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44267. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 268,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060603"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44268. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 269,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060604"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44269. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 270,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060605"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44270. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 271,
+      "district_sequence": 1,
+      "community_codes": [
+        "44060606"
+      ],
+      "evidence": "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json: taxi-base-44271. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Adopted2013 decision p27, merger paragraphs and ambiguous table cells visually inspected. Exact canonical/verbatim separation retained. See visual review and historical crosswalk.",
+    "source_hashes": {
+      "peloponnese-decision-340-2013": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "peloponnese-conversion-2026": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "administrative-fek-a-87-1996": "46c23ab150963a83b5364324e9f500723312efbd432763e180ea4b520cc9f58b",
+      "peloponnese-agaliani-withdrawn-2020": "d81939a83d3480564ce788dbbbbf462e4f87ba8a89caf5b5f2f4b5d111919276"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+      "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+      "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+      "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+      "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+      "Thouria-Amfeia, Elaia-Kalo Nero and Perdikoneri-Spilia are explicitly combined in 2026; original constitutive merger acts not recovered.",
+      "The 2026 common percentage cell for six West Mani names is not sufficient proof of a territorial merger. Six historically distinct seats are retained with a specific request for clarification.",
+      "The Agaliani merger request was postponed in decision391/2020 and withdrawn in417/2020, not adopted."
+    ],
+    "missing_documents": [
+      "Constitutive acts for the three later combined seats and clarification of the 2026 West Mani common cell."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/messenia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/messenia-documentary-verification.json",
+      "data/taxi-bases/reports/messenia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/messenia-taxi-bases.json": "18f4a43f1f1133f8a814820dc77d13e14b4511ea205ded0507af666daf30b4c2",
+    "data/taxi-bases/datasets/messenia-taxi-base-municipal-communities.json": "cd63dc229015a406c5a6f27413a8230e90b8ce89724d859dca3199b27c5a2765",
+    "data/taxi-bases/datasets/messenia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

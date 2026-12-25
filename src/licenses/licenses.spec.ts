@@ -1,6 +1,7 @@
 import { ValidationPipe } from '@nestjs/common';
 import sharp from 'sharp';
 import { DatabaseService } from '../database/database.service';
+import { taxiBases } from '../database/schema';
 import { CreateLicenseDto } from './dto/create-license.dto';
 import { UpdateLicenseDto } from './dto/update-license.dto';
 import { ListLicensesQueryDto } from './dto/list-licenses-query.dto';
@@ -24,11 +25,11 @@ describe('License input validation', () => {
   it('allows vehicles and optional fields to be absent', async () => {
     await expect(
       create({
-        cityCode: 'athens',
+        taxiBaseCode: 'athens',
         status: 'active',
         email: 'test@example.com',
       }),
-    ).resolves.toMatchObject({ cityCode: 'athens' });
+    ).resolves.toMatchObject({ taxiBaseCode: 'athens' });
   });
 
   it('allows clearing optional fields and keeps zero mileage/price', async () => {
@@ -48,7 +49,10 @@ describe('License input validation', () => {
   });
 
   it.each([
-    { cityCode: null },
+    { cityCode: 'legacy-city' },
+    { cityId: 1 },
+    { taxiBaseId: 1 },
+    { taxiBaseCode: null },
     { status: null },
     { vehicles: null },
     { status: 'suspended' },
@@ -68,7 +72,7 @@ describe('License input validation', () => {
     'accepts %s on create and update',
     async (status) => {
       await expect(
-        create({ cityCode: 'athens', status, email: 'test@example.com' }),
+        create({ taxiBaseCode: 'athens', status, email: 'test@example.com' }),
       ).resolves.toMatchObject({ status });
       await expect(update({ status })).resolves.toMatchObject({ status });
     },
@@ -78,7 +82,7 @@ describe('License input validation', () => {
     'rejects %s on create',
     async (status) => {
       await expect(
-        create({ cityCode: 'athens', status, email: 'test@example.com' }),
+        create({ taxiBaseCode: 'athens', status, email: 'test@example.com' }),
       ).rejects.toThrow();
     },
   );
@@ -103,13 +107,13 @@ describe('License filter validation', () => {
   it('accepts and converts supported filters', async () => {
     await expect(
       query({
-        city: 'ATH',
+        taxiBase: 'ATH',
         status: 'active',
         minPrice: '100',
         maxPrice: '250.50',
       }),
     ).resolves.toMatchObject({
-      city: 'ATH',
+      taxiBase: 'ATH',
       status: 'active',
       minPrice: 100,
       maxPrice: 250.5,
@@ -117,7 +121,8 @@ describe('License filter validation', () => {
   });
 
   it.each([
-    { city: '../ATH' },
+    { city: 'legacy-city' },
+    { taxiBase: '../ATH' },
     { status: 'unknown' },
     { minPrice: '-1' },
     { maxPrice: '100000000' },
@@ -227,7 +232,7 @@ describe('License storage quota', () => {
     } as unknown as DatabaseService);
     await expect(
       service.create(
-        { cityCode: 'ATH', status: 'active', email: 'test@example.test' },
+        { taxiBaseCode: 'ATH', status: 'active', email: 'test@example.test' },
         'owner',
       ),
     ).rejects.toThrow('at most');
@@ -235,6 +240,40 @@ describe('License storage quota', () => {
     expect(execute.mock.invocationCallOrder[0]).toBeLessThan(
       where.mock.invocationCallOrder[0],
     );
+    expect(insert).not.toHaveBeenCalled();
+  });
+});
+
+describe('Taxi base resolution', () => {
+  it('rejects unknown taxi base codes without inserting a license', async () => {
+    const from = jest
+      .fn()
+      .mockReturnValue({ where: () => ({ limit: () => Promise.resolve([]) }) });
+    const insert = jest.fn();
+    const tx = {
+      execute: jest.fn(),
+      select: jest
+        .fn()
+        .mockReturnValueOnce({
+          from: () => ({ where: () => Promise.resolve([{ total: 0 }]) }),
+        })
+        .mockReturnValue({ from }),
+      insert,
+    };
+    const service = new LicensesService({
+      db: { transaction: (run: (connection: typeof tx) => unknown) => run(tx) },
+    } as unknown as DatabaseService);
+    await expect(
+      service.create(
+        {
+          taxiBaseCode: 'missing-base',
+          status: 'active',
+          email: 'test@example.test',
+        },
+        'owner',
+      ),
+    ).rejects.toThrow('Select a valid taxi base');
+    expect(from).toHaveBeenCalledWith(taxiBases);
     expect(insert).not.toHaveBeenCalled();
   });
 });

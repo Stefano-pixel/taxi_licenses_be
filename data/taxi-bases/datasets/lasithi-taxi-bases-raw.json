@@ -1,0 +1,76 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Δήμος Αγ. Νικολάου",
+      "canonical_name_el": "Δήμος Αγ. Νικολάου",
+      "source_text_verbatim": "Δήμος Αγ. Νικολάου:",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2080-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Elounda is explicitly named within this unified municipality.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Αγ. Νικολάου:",
+          "page": 3,
+          "source_id": "crete-fek-b-2080-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Δήμος Ιεράπετρας",
+      "canonical_name_el": "Δήμος Ιεράπετρας",
+      "source_text_verbatim": "Δήμος Ιεράπετρας:",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2080-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. The four Analipsi communities had already transferred to Sitia under PD105/2011 before this taxi decision.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Ιεράπετρας:",
+          "page": 3,
+          "source_id": "crete-fek-b-2080-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Δήμος Σητείας",
+      "canonical_name_el": "Δήμος Σητείας",
+      "source_text_verbatim": "Δήμος Σητείας:",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2080-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. PD105/2011 FEKA239 p1 transfers Pefki, Chryssopigi, Lithines and Perivolakia before the taxi act. Law4257/2014 art9 FEKA93 p2 places them in Analipsi within Sitia; no inter-seat transfer in 2014.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Σητείας:",
+          "page": 3,
+          "source_id": "crete-fek-b-2080-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Δήμος Οροπεδίου",
+      "canonical_name_el": "Δήμος Οροπεδίου",
+      "source_text_verbatim": "Δήμος Οροπεδίου:",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2080-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Οροπεδίου:",
+          "page": 3,
+          "source_id": "crete-fek-b-2080-2012"
+        }
+      ]
+    }
+  ]
+}

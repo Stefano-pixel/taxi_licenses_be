@@ -1,0 +1,190 @@
+{
+  "source": {
+    "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/xanthi-taxi-bases-2025.pdf",
+    "page_count": 6,
+    "title_el": "Πρόσκληση εκδήλωσης ενδιαφέροντος για μετατροπή υφιστάμενης άδειας Ε.Δ.Χ. αυτοκινήτου σε άλλο τύπο, σύμφωνα με τον ν.4070/12.",
+    "date_original": "14.03.2025",
+    "date": "2025-03-14",
+    "protocol_number": "86960/5279",
+    "ada": "ΨΝΒ17ΛΒ-ΨΞΖ",
+    "metadata_page": 1,
+    "previous_decisions": [
+      {
+        "reference_number": 3,
+        "number_and_date_original": "οικ. 19359/263/25-01-2024",
+        "ada": "ΨΡΖΡ7ΛΒ-Α6Ω",
+        "description_el": "περί μεταβίβασης άσκησης αρμοδιοτήτων στους Αντιπεριφερειάρχες της Περιφέρειας Ανατολικής Μακεδονίας και Θράκης",
+        "pages": [1]
+      },
+      {
+        "reference_number": 4,
+        "number_and_date_original": "429526/6185/31-12-2024",
+        "ada": "9ΞΞΣ7ΛΒ-ΨΨΞ",
+        "title_el": "Ορισμός Αντιπεριφερειαρχών και υπεύθυνων τομέων δράσεων στην Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
+        "pages": [1]
+      },
+      {
+        "reference_number": 6,
+        "number_and_date_original": "οικ. 49536/4711/10.12.2012",
+        "ada": null,
+        "title_el": "Διαδικασία ηλεκτρονικής κλήρωσης, για τη χορήγηση νέων αδειών κυκλοφορίας Επιβατικών Δημόσιας Χρήσης αυτοκινήτων(ΤΑΞΙ και ΕΙΔ.ΜΙΣΘ.), κατά τα οριζόμενα στο Νόμο 4070/2012",
+        "gazette_reference_original": "ΦΕΚ 3357/Β΄/01.01.2012",
+        "pages": [1]
+      },
+      {
+        "reference_number": 10,
+        "number_and_date_original": "213/2012",
+        "ada": null,
+        "title_el": "Καθορισμός εδρών Ε.Δ.Χ. αυτοκινήτων σύμφωνα με τις διατάξεις του άρθρου 83 του Ν. 4070/2012 στην Περιφέρεια Α.Μ.Θ.",
+        "gazette_reference_original": "ΦΕΚ 2376/Β/2012/27-8-2012",
+        "qualification_el": "όπως αυτή τροποποιήθηκε και ισχύει",
+        "pages": [2]
+      },
+      {
+        "reference_number": 11,
+        "number_and_date_original": "57124/3470/27-02-2025",
+        "qualification_el": "ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ",
+        "ada": "6ΙΑΝ7ΛΒ-Ε8Ε",
+        "title_el": "Καθορισμός μέγιστου αριθμού αδειών κυκλοφορίας Επιβατικών Δημοσίας Χρήσης (Ε.Δ.Χ.) αυτοκινήτων ανά έδρα – διοικητική μονάδα, καθώς και επιμερισμός αυτών των αδειών κυκλοφορίας ανά κατηγορία (ΤΑΞΙ-ΕΙΔ.ΜΙΣΘ.-ΕΙΔ.ΜΙΣΘ.ΑΜΕΑ-ΕΙΔ.ΜΕΤ) στην Περιφερειακή Ενότητα Ξάνθης",
+        "gazette_reference_original": "ΦΕΚ1213Β΄/12-03-2025",
+        "pages": [2, 5]
+      }
+    ]
+  },
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 2,
+      "pages": [2],
+      "districts": [
+        { "sequence": 1, "name_el": "ΞΑΝΘΗΣ", "page": 2 },
+        { "sequence": 2, "name_el": "ΕΥΜΟΙΡΟΥ", "page": 2 },
+        { "sequence": 3, "name_el": "ΚΙΜΜΕΡΙΩΝ", "page": 2 }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "2Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 2,
+      "pages": [2],
+      "districts": [
+        { "sequence": 1, "name_el": "ΣΤΑΥΡΟΥΠΟΛΕΩΣ", "page": 2 },
+        { "sequence": 2, "name_el": "ΠΑΣΧΑΛΙΑΣ", "page": 2 },
+        { "sequence": 3, "name_el": "ΝΕΟΧΩΡΙΟΥ", "page": 2 },
+        { "sequence": 4, "name_el": "ΚΟΜΝΗΝΩΝ", "page": 2 },
+        { "sequence": 5, "name_el": "ΚΑΡΥΟΦΥΤΟΥ", "page": 2 },
+        { "sequence": 6, "name_el": "ΔΑΦΝΩΝΟΣ", "page": 2 },
+        { "sequence": 7, "name_el": "ΓΕΡΑΚΑ", "page": 2 }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 2,
+      "pages": [2, 3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΑΒΔΗΡΩΝ", "page": 3 },
+        { "sequence": 2, "name_el": "ΝΕΑΣ ΚΕΣΣΑΝΗΣ", "page": 3 },
+        { "sequence": 3, "name_el": "ΜΥΡΩΔΑΤΟΥ", "page": 3 },
+        { "sequence": 4, "name_el": "ΜΑΝΔΡΑΣ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 2,
+      "pages": [2, 3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΓΕΝΙΣΕΑΣ", "page": 3 },
+        { "sequence": 2, "name_el": "ΣΟΥΝΙΟΥ", "page": 3 },
+        { "sequence": 3, "name_el": "ΣΕΛΙΝΟΥ", "page": 3 },
+        { "sequence": 4, "name_el": "ΠΟΛΥΣΙΤΟΥ", "page": 3 },
+        { "sequence": 5, "name_el": "ΠΗΓΑΔΙΩΝ", "page": 3 },
+        { "sequence": 6, "name_el": "ΜΑΓΙΚΟΥ", "page": 3 },
+        { "sequence": 7, "name_el": "ΚΟΥΤΣΟΥ", "page": 3 },
+        { "sequence": 8, "name_el": "ΔΙΟΜΗΔΕΙΑΣ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 3,
+      "pages": [3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΣΕΛΕΡΟΥ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 3,
+      "pages": [3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΜΥΚΗΣ", "page": 3 },
+        { "sequence": 2, "name_el": "ΩΡΑΙΟΥ", "page": 3 },
+        { "sequence": 3, "name_el": "ΕΧΙΝΟΥ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 3,
+      "pages": [3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΘΕΡΜΩΝ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 3,
+      "pages": [3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΚΟΤΥΛΗΣ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 3,
+      "pages": [3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΣΑΤΡΩΝ", "page": 3 }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΞΑΝΘΗΣ",
+      "name_page": 3,
+      "pages": [3],
+      "districts": [
+        { "sequence": 1, "name_el": "ΤΟΞΟΤΩΝ", "page": 3 },
+        { "sequence": 2, "name_el": "ΟΛΒΙΟΥ", "page": 3 },
+        { "sequence": 3, "name_el": "ΜΑΓΓΑΝΩΝ", "page": 3 },
+        { "sequence": 4, "name_el": "ΕΡΑΣΜΙΟΥ", "page": 3 },
+        { "sequence": 5, "name_el": "ΕΞΟΧΗΣ", "page": 3 },
+        { "sequence": 6, "name_el": "ΓΑΛΑΝΗΣ", "page": 3 },
+        { "sequence": 7, "name_el": "ΑΒΑΤΟΥ", "page": 3 },
+        { "sequence": 8, "name_el": "ΕΥΛΑΛΟΥ", "page": 3 }
+      ]
+    }
+  ],
+  "validation": {
+    "expected_taxi_bases": 10,
+    "actual_taxi_bases": 10,
+    "expected_districts": 37,
+    "actual_districts": 37,
+    "unique_district_names": 37,
+    "duplicate_districts": [],
+    "unresolved_ambiguities": [],
+    "notes": [
+      "Numerazione delle pagine a partire da 1, coincidente con quella stampata nel PDF.",
+      "Le denominazioni delle sedi sono le intestazioni numerate delle unità amministrative; il documento non indica un nome geografico distinto per ciascuna sede.",
+      "Le intestazioni delle sedi 3 e 4 sono a pagina 2; i distretti proseguono rispettivamente nella colonna sinistra e destra di pagina 3. Associazioni verificate visivamente.",
+      "Nomi greci conservati senza traduzioni o correzioni. A capo riuniti con spazi; la H greca ordinale in apice nelle intestazioni è rappresentata come Η nel testo semplice. Numeri di elenco separati dai nomi dei distretti.",
+      "Data, protocollo e ΑΔΑ verificati anche nella resa visiva di pagina 1, poiché non compaiono nell'estrazione del solo testo principale.",
+      "Il riferimento al ΦΕΚ 3357/Β΄/01.01.2012 è riportato così nel PDF, benché la data preceda quella della decisione ministeriale 10.12.2012 citata al punto 6. Conservato senza correzioni; non verificato su fonti esterne."
+    ]
+  }
+}

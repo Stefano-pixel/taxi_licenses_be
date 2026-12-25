@@ -1,0 +1,33 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΚΑΡΠΑΘΟΣ",
+      "canonical_name_el": "ΚΑΡΠΑΘΟΣ",
+      "source_text_verbatim": "ΚΑΡΠΑΘΟΣ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΡΠΑΘΟΣ",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-5534-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΚΑΣΟΣ",
+      "canonical_name_el": "ΚΑΣΟΣ",
+      "source_text_verbatim": "ΚΑΣΟΣ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    }
+  ]
+}

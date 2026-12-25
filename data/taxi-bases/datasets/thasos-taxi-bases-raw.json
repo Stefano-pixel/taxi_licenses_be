@@ -1,0 +1,220 @@
+{
+  "source": {
+    "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/kavala-thasos-2023.pdf",
+    "page_count": 11
+  },
+  "taxi_bases": [
+    {
+      "sequence": 3,
+      "name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΘΑΣΟΥ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "3 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 4,
+      "name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΘΕΟΛΟΓΟΥ",
+          "page": 3
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΛΙΜΕΝΑΡΙΩΝ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "4 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 5,
+      "name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΛΙΡΑΧΗΣ",
+          "page": 3
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΜΑΡΙΩΝ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "5 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 6,
+      "name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΝΑΓΙΑΣ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "6 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 7,
+      "name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΤΑΜΙΑΣ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "7 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 8,
+      "name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΡΙΝΟΥ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "8 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 9,
+      "name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΡΑΧΩΝΙΟΥ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "9 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    },
+    {
+      "sequence": 10,
+      "name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_page": 3,
+      "pages": [
+        3
+      ],
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΩΤΗΡΟΣ",
+          "page": 3
+        }
+      ],
+      "canonical_name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "source_text_verbatim": "10 η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "PDF text extraction separates the ordinal eta from the number; canonical Greek form confirmed visually."
+    }
+  ],
+  "validation": {
+    "actual_taxi_bases": 37,
+    "actual_districts": 79,
+    "visual_transcription": true,
+    "registry_assignment": {
+      "thasos": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "kavala": [
+        1,
+        2,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    "registry_note": "ELSTAT registry assigns Thasos=04 and Kavala=05; source numbering is retained.",
+    "source_split": "thasos"
+  }
+}

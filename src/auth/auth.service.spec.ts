@@ -406,6 +406,140 @@ describe('AuthService BFF sessions', () => {
     ).toBe(attempt.verifier);
   });
 
+  it.each(['profile', 'password', 'delete'] as const)(
+    'binds %s actions to the current identity and requests fresh authentication',
+    (action) => {
+      const f = fixture();
+      const url = new URL(
+        f.service.getLoginURL(f.request, f.reply, 'el', {
+          action,
+          subject: 'subject',
+        }),
+      );
+      expect(url.searchParams.get('prompt')).toBe('login');
+      expect(url.searchParams.get('max_age')).toBe('0');
+      expect(url.searchParams.get('ui_locales')).toBe('el');
+      expect(url.searchParams.get('kc_action')).toBe(
+        action === 'delete'
+          ? null
+          : action === 'profile'
+            ? 'UPDATE_PROFILE'
+            : 'UPDATE_PASSWORD',
+      );
+      const attempt: unknown = JSON.parse(
+        f.crypto.decrypt(f.setCookie.mock.calls[0][1], 'oidc-attempt'),
+      );
+      expect(attempt).toEqual(
+        expect.objectContaining({
+          action,
+          subject: 'subject',
+          sessionHash: f.crypto.hash(f.request.cookies.taxi_session),
+        }),
+      );
+    },
+  );
+
+  it('accepts deletion proof only for its session and identity before expiration', () => {
+    const f = fixture();
+    const seal = (expiresAt: number, subject = 'subject') =>
+      f.crypto.encrypt(
+        JSON.stringify({
+          expiresAt,
+          subject,
+          sessionHash: f.crypto.hash(f.request.cookies.taxi_session),
+        }),
+        'account-deletion',
+      );
+    expect(f.service.deletionApproved(f.request, 'subject')).toBe(false);
+    f.request.cookies.taxi_delete = seal(Date.now() + 300_000);
+    expect(f.service.deletionApproved(f.request, 'subject')).toBe(true);
+    expect(f.service.deletionApproved(f.request, 'other-subject')).toBe(false);
+    f.request.cookies.taxi_delete = seal(Date.now() - 1);
+    expect(f.service.deletionApproved(f.request, 'subject')).toBe(false);
+    f.request.cookies.taxi_delete = 'tampered';
+    expect(f.service.deletionApproved(f.request, 'subject')).toBe(false);
+  });
+
+  it.each([true, false])(
+    'only issues deletion approval after provider-confirmed fresh authentication: %s',
+    async (fresh) => {
+      const f = fixture();
+      const url = new URL(
+        f.service.getLoginURL(f.request, f.reply, 'en', {
+          action: 'delete',
+          subject: 'subject',
+        }),
+      );
+      f.request.cookies.taxi_oidc = f.setCookie.mock.calls[0][1];
+      fetchMock
+        .mockResolvedValueOnce(tokenResponse())
+        .mockResolvedValueOnce(
+          Response.json({ sub: 'subject', email: 'owner@example.com' }),
+        )
+        .mockResolvedValueOnce(
+          Response.json({
+            active: true,
+            sub: 'subject',
+            client_id: 'taxi-bff',
+            auth_time: Math.floor(Date.now() / 1000) - (fresh ? 0 : 3600),
+          }),
+        )
+        .mockResolvedValueOnce(new Response(null, { status: 204 }));
+      const completed = f.service.completeLogin(
+        f.request,
+        f.reply,
+        'code',
+        url.searchParams.get('state')!,
+      );
+      if (fresh) {
+        await completed;
+        const sessionCookie = f.setCookie.mock.calls.find(
+          ([name]) => name === 'taxi_session',
+        )![1];
+        const proof = f.setCookie.mock.calls.find(
+          ([name]) => name === 'taxi_delete',
+        )![1];
+        f.request.cookies.taxi_session = sessionCookie;
+        f.request.cookies.taxi_delete = proof;
+        expect(f.service.deletionApproved(f.request, 'subject')).toBe(true);
+        f.request.cookies.taxi_session = 'other-session';
+        expect(f.service.deletionApproved(f.request, 'subject')).toBe(false);
+      } else {
+        await expect(completed).rejects.toBeInstanceOf(ForbiddenException);
+        expect(f.users.upsertOidcUser).not.toHaveBeenCalled();
+        expect(
+          f.setCookie.mock.calls.some(([name]) => name === 'taxi_delete'),
+        ).toBe(false);
+      }
+    },
+  );
+
+  it('rejects account actions completed with another provider identity', async () => {
+    const f = fixture();
+    const url = new URL(
+      f.service.getLoginURL(f.request, f.reply, 'en', {
+        action: 'profile',
+        subject: 'subject',
+      }),
+    );
+    f.request.cookies.taxi_oidc = f.setCookie.mock.calls[0][1];
+    fetchMock
+      .mockResolvedValueOnce(tokenResponse())
+      .mockResolvedValueOnce(
+        Response.json({ sub: 'different-account', email: 'other@example.com' }),
+      )
+      .mockResolvedValueOnce(new Response(null, { status: 204 }));
+    await expect(
+      f.service.completeLogin(
+        f.request,
+        f.reply,
+        'code',
+        url.searchParams.get('state')!,
+      ),
+    ).rejects.toBeInstanceOf(ForbiddenException);
+    expect(f.users.upsertOidcUser).not.toHaveBeenCalled();
+  });
+
   it.each(['wrong-state', 'expired', 'tampered', 'wrong-issuer'])(
     'rejects an invalid OIDC callback: %s',
     async (failure) => {

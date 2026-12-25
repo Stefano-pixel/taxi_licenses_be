@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "regional_unit": "04",
+  "scope": [
+    "04"
+  ],
+  "sources": [
+    {
+      "id": "135b8d369a9abdfaf9d54a6f73c8189580378262e4f1fbdd011f31880e0ea1b5",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/kavala-thasos-2023.pdf",
+      "sha256": "135b8d369a9abdfaf9d54a6f73c8189580378262e4f1fbdd011f31880e0ea1b5",
+      "role": "official source"
+    },
+    {
+      "id": "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/kavala-thasos-2026.pdf",
+      "sha256": "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64",
+      "role": "official source"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/thasos-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/thasos-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/thasos-taxi-base-municipal-communities.json",
+  "layout_review": {
+    "status": "reviewed",
+    "source_hashes": {
+      "135b8d369a9abdfaf9d54a6f73c8189580378262e4f1fbdd011f31880e0ea1b5": "135b8d369a9abdfaf9d54a6f73c8189580378262e4f1fbdd011f31880e0ea1b5",
+      "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64": "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64"
+    },
+    "reviewed_by": "Visual review",
+    "notes": "Columns and page continuations reviewed; seat headings and territories checked."
+  },
+  "documentary": {
+    "historical_continuity": "not_verified",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Territorial continuity and current legal validity are not certified."
+    ],
+    "missing_documents": [],
+    "evidence": []
+  },
+  "base_registry": {
+    "3": {
+      "code": "taxi-base-0401",
+      "name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "3rd Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "3I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "4": {
+      "code": "taxi-base-0402",
+      "name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "4th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "4I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "5": {
+      "code": "taxi-base-0403",
+      "name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "5th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "5I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "6": {
+      "code": "taxi-base-0404",
+      "name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "6th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "6I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "7": {
+      "code": "taxi-base-0405",
+      "name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "7th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "7I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "8": {
+      "code": "taxi-base-0406",
+      "name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "8th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "8I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "9": {
+      "code": "taxi-base-0407",
+      "name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "9th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "9I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    },
+    "10": {
+      "code": "taxi-base-0408",
+      "name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "name_en": "10th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Thasos",
+      "name_latin": "10I DIOIKITIKI MONADA E.D.CH. P.E. THASOS"
+    }
+  },
+  "resolutions": [],
+  "accepted_anomalies": [
+    {
+      "key": "historical_continuity",
+      "reason": "Accepted for local development only; historical territorial continuity remains uncertified."
+    },
+    {
+      "key": "current_validity",
+      "reason": "Accepted for local development only; current regulatory validity remains unverified."
+    }
+  ],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/thasos-taxi-bases.json": "16a5c1ad8edc3d5aec36762dfad9ed1f3198e39ca8b2645b80131250ca3bc285",
+    "data/taxi-bases/datasets/thasos-taxi-base-municipal-communities.json": "a815a12dd3aecc8659a5a72668bebb22ad00d0f62cb7d2faa8edbe6e2d524299"
+  }
+}

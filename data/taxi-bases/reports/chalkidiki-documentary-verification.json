@@ -1,0 +1,21 @@
+{
+  "regional_unit": "13",
+  "founding_source": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+  "follow_up_sources": [
+    "data/taxi-bases/sources/central-macedonia/chalkidiki-invitation-2026.pdf",
+    "data/taxi-bases/sources/central-macedonia/chalkidiki-decision-3550-2026.pdf"
+  ],
+  "founding_seats": 1,
+  "nominal_territories": 74,
+  "administrative_match": "proposed_pending_user_review",
+  "historical_continuity": "partial_not_certified",
+  "current_validity": "supported_as_of_april_2026_not_exhaustively_certified",
+  "limitations": [
+    "2012 founding table is scanned; strict verbatim PDF text verification is unavailable.",
+    "2026 regional sources confirm the unified base as of 14 April 2026 but do not independently certify every historical territorial boundary or absence of all later amendments."
+  ],
+  "missing_documents": [
+    "Independent territorial succession proof for historical communities.",
+    "Complete amendment chain after 2012."
+  ]
+}

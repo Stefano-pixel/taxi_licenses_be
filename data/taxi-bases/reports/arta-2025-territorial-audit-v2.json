@@ -1,0 +1,2107 @@
+{
+  "regional_unit": "19",
+  "supersedes": "data/taxi-bases/reports/arta-2025-territorial-audit.json",
+  "scope": "administrative correspondence only; no legal or exact boundary certification",
+  "source_hashes": {
+    "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+    "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf": "838d6d44117ba0638e874a59881b3525c6f85e2c51fc9c34ba29bbeb3cd3b807",
+    "data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf": "a7745f8bff84f736e1663aa9ebc9e0def7724c3491c5de451dc16000ce6f94dd",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf": "223d71b74481892beed732a81fc1b24b2995d026e5d4317a7b2196570194cc2b"
+  },
+  "counts": {
+    "previously_documented_community_links": 20,
+    "newly_documented_administrative_links": 56,
+    "community_links_total": 76,
+    "settlement_links_preserved": 31,
+    "previously_candidate_links": 56,
+    "candidates_without_administrative_bridge": 0,
+    "links_with_exact_historical_boundary_certification": 0
+  },
+  "groups": {
+    "explicit_territory_plus_administrative_bridge": 39,
+    "documented_2019_merger": 1,
+    "retained_district_seat_plus_administrative_bridge": 15,
+    "documented_2019_addition": 1
+  },
+  "new_resolutions": [
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Κεραμάτων",
+      "municipal_community_elstat_code": "19010102",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κεραματών",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 115,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Κωστακιών",
+      "municipal_community_elstat_code": "19010103",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κωστακιών",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 115,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Λιμίνης",
+      "municipal_community_elstat_code": "19010104",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Λιμίνης",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 115,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Κιρκιζάτων",
+      "municipal_community_elstat_code": "19010505",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κιρκιζατών",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Ρόκκας",
+      "municipal_community_elstat_code": "19010506",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ρόκκας",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Ράχης",
+      "municipal_community_elstat_code": "19010207",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ράχης",
+      "evidence_type": "documented_2019_merger",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf",
+          "page": 6,
+          "role": "Rachi seat merged into Arta"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        },
+        {
+          "url": "https://eetaa.gr/eetaa/metaboles/oikmet_details.php?id=17219",
+          "role": "EETAA Rachi administrative history; this does not itself assign a taxi seat"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Πολύδροσου",
+      "municipal_community_elstat_code": "19010206",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Πολυδρόσου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Βίγλας",
+      "municipal_community_elstat_code": "19010202",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Βίγλας",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 1,
+      "source_text_el": "Δ. Κ. Καλοβάτου",
+      "municipal_community_elstat_code": "19010504",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Καλοβάτου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 2,
+      "source_text_el": "Δ. Κ. Γαβριάς",
+      "municipal_community_elstat_code": "19010203",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Γαβριάς",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 2,
+      "source_text_el": "Δ. Κ. Καλογερικού",
+      "municipal_community_elstat_code": "19010204",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Καλογερικού",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 2,
+      "source_text_el": "Δ. Κ. Ψαθοτοπίου",
+      "municipal_community_elstat_code": "19010209",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ψαθοτοπίου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 3,
+      "source_text_el": "Δ. Κ. Αμμοτόπου",
+      "municipal_community_elstat_code": "19010401",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αμμοτόπου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 3,
+      "source_text_el": "Δ. Κ. Καμπής",
+      "municipal_community_elstat_code": "19010403",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Καμπής",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 3,
+      "source_text_el": "Δ. Κ. Παντανάσσης",
+      "municipal_community_elstat_code": "19010404",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Παντανάσσης",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 4,
+      "source_text_el": "Δ. Κ. Κορφοβουνίου",
+      "municipal_community_elstat_code": "19010304",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κορφοβουνίου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 5,
+      "source_text_el": "Δ. Κ. Χαλκιάδων",
+      "municipal_community_elstat_code": "19010501",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Χαλκιάδων",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 5,
+      "source_text_el": "Δ. Κ. Καλαμιάς",
+      "municipal_community_elstat_code": "19010503",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Καλαμιάς",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 7,
+      "source_text_el": "Δ. Κ. Ροδαυγής",
+      "municipal_community_elstat_code": "19010406",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ροδαυγής",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 7,
+      "source_text_el": "Δ. Κ. Πιστιανών",
+      "municipal_community_elstat_code": "19010405",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Πιστιανών",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 7,
+      "source_text_el": "Δ. Κ. Σκούπας",
+      "municipal_community_elstat_code": "19010407",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σκούπας",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 7,
+      "source_text_el": "Δ. Κ. Δαφνωτής",
+      "municipal_community_elstat_code": "19010402",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Δαφνωτής",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 11,
+      "source_text_el": "Δ. Κ. Νεοχωρίου",
+      "municipal_community_elstat_code": "19040201",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Νεοχωρίου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 11,
+      "source_text_el": "Δ. Κ. Παχυκάλαμου",
+      "municipal_community_elstat_code": "19040205",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Παχυκαλάμου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 12,
+      "source_text_el": "Δ. Κ. Κομμένου",
+      "municipal_community_elstat_code": "19040301",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κομμένου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 12,
+      "source_text_el": "Δ. Κ. Περάνθης",
+      "municipal_community_elstat_code": "19040206",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Περάνθης",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 12,
+      "source_text_el": "Δ. Δ. Συκεών",
+      "municipal_community_elstat_code": "19040207",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Συκεών",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 12,
+      "source_text_el": "Δ. Κ. Λουτροτόπου",
+      "municipal_community_elstat_code": "19040204",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Λουτροτόπου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 22,
+      "source_text_el": "Δ. Κ. Αστροχωρίου",
+      "municipal_community_elstat_code": "19020301",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αστροχωρίου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 22,
+      "source_text_el": "Δ. Κ. Μεσοπύργου",
+      "municipal_community_elstat_code": "19020305",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μεσοπύργου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 22,
+      "source_text_el": "Δ. Κ. Μεγαλόχαρης",
+      "municipal_community_elstat_code": "19020304",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μεγαλόχαρης",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 23,
+      "source_text_el": "Δ. Κ. Άνω Καλεντίνης",
+      "municipal_community_elstat_code": "19020101",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Άνω Καλεντίνης",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 118,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 23,
+      "source_text_el": "Δ. Κ. Βελεντζικού",
+      "municipal_community_elstat_code": "19020102",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Βελεντζικού",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 118,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 25,
+      "source_text_el": "Δ. Κ. Σκουληκαριάς",
+      "municipal_community_elstat_code": "19020205",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σκουληκαριάς",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 36,
+      "source_text_el": "Δ. Κ. Αθαμανίου",
+      "municipal_community_elstat_code": "19030102",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αθαμανίου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 15,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 120,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 36,
+      "source_text_el": "Δ. Κ. Θεοδωριάνων",
+      "municipal_community_elstat_code": "19030301",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Θεοδωριάνων",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 15,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 122,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 37,
+      "source_text_el": "Δ. Κ. Βουργαρελίου",
+      "municipal_community_elstat_code": "19030101",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Βουργαρελίου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 15,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 120,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 5,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 37,
+      "source_text_el": "Δ. Κ. Παλαιοκατούνου",
+      "municipal_community_elstat_code": "19030111",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Παλαιοκατούνου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 15,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 121,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 5,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 38,
+      "source_text_el": "Δ. Κ. Μεσούντας",
+      "municipal_community_elstat_code": "19030110",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μεσούντας",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 15,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 121,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 5,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 38,
+      "source_text_el": "Δ. Κ. Τετρακώμου",
+      "municipal_community_elstat_code": "19030112",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Τετρακώμου",
+      "evidence_type": "explicit_territory_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 15,
+          "role": "explicit district assignment to this seat"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 121,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 5,
+          "role": "named seat territory"
+        }
+      ],
+      "rationale": "The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 6,
+      "source_text_el": "ΕΔΡΑ ΑΓΙΟΣ ΣΠΥΡΙΔΩΝΑΣ",
+      "municipal_community_elstat_code": "19010502",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αγίου Σπυρίδωνος",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 2,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 8,
+      "source_text_el": "ΕΔΡΑ ΦΑΝΕΡΩΜΕΝΗ",
+      "municipal_community_elstat_code": "19010408",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Φανερωμένης",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 117,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 9,
+      "source_text_el": "ΕΔΡΑ ΚΟΡΩΝΗΣΙΑ",
+      "municipal_community_elstat_code": "19010205",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κορωνησίας",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 12,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 47,
+          "printed_page": 14443,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 116,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 13,
+      "source_text_el": "ΕΔΡΑ ΚΟΜΠΟΤΙ",
+      "municipal_community_elstat_code": "19040401",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κομποτίου",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 124,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 14,
+      "source_text_el": "ΕΔΡΑ ΣΕΛΛΑΔΕΣ",
+      "municipal_community_elstat_code": "19040402",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σελλάδων",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 124,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 15,
+      "source_text_el": "ΕΔΡΑ ΦΩΤΕΙΝΟ",
+      "municipal_community_elstat_code": "19040403",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Φωτεινού",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 124,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 16,
+      "source_text_el": "ΕΔΡΑ ΜΕΓΑΡΧΗ",
+      "municipal_community_elstat_code": "19040103",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μεγάρχης",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 17,
+      "source_text_el": "ΕΔΡΑ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗ",
+      "municipal_community_elstat_code": "19040202",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αγίας Παρασκευής",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 13,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 3,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 27,
+      "source_text_el": "ΕΔΡΑ ΔΗΜΑΡΙΌ",
+      "municipal_community_elstat_code": "19020202",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Δημαρίου",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 118,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 30,
+      "source_text_el": "ΕΔΡΑ ΔΙΧΟΜΟΊΡΙ",
+      "municipal_community_elstat_code": "19020103",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Διχομοιρίου",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 118,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 31,
+      "source_text_el": "ΕΔΡΑ ΡΕΤΣΙΑΝΑ",
+      "municipal_community_elstat_code": "19020104",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ρετσιανών",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 118,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 32,
+      "source_text_el": "ΕΔΡΑ ΕΛΑΤΗ",
+      "municipal_community_elstat_code": "19020302",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ελάτης",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 33,
+      "source_text_el": "ΕΔΡΑ ΚΑΣΤΑΝΕΑ",
+      "municipal_community_elstat_code": "19020303",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Καστανέας",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 34,
+      "source_text_el": "ΕΔΡΑ ΜΗΛΙΑΝΑ",
+      "municipal_community_elstat_code": "19020306",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μηλιανών",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 119,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 35,
+      "source_text_el": "ΕΔΡΑ ΠΗΓΕΣ",
+      "municipal_community_elstat_code": "19020307",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Πηγών",
+      "evidence_type": "retained_district_seat_plus_administrative_bridge",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": 14,
+          "role": "retained district seat or existing seat named in decision"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 48,
+          "printed_page": 14444,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 120,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 4,
+          "role": "named seat heading"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    },
+    {
+      "seat_sequence": 54,
+      "source_text_el": "ΕΔΡΑ ΜΕΛΙΣΣΟΥΡΓΟΙ",
+      "municipal_community_elstat_code": "19030401",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μελισσουργών",
+      "evidence_type": "documented_2019_addition",
+      "evidence": [
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+          "page": null,
+          "role": "omitted in original; see 2019 amendment"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf",
+          "page": 6,
+          "role": "Melissourgoi seat added"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+          "page": 49,
+          "printed_page": 14445,
+          "role": "2011 census community hierarchy published 2014"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+          "page": 123,
+          "role": "ELSTAT community code and current administrative hierarchy"
+        },
+        {
+          "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+          "page": 5,
+          "role": "named seat heading"
+        },
+        {
+          "url": "https://eetaa.gr/eetaa/metaboles/dkmet_details.php?id=26",
+          "role": "EETAA Melissourgoi administrative history; taxi seat addition is established by FEK B 1232/2019"
+        }
+      ],
+      "rationale": "The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat.",
+      "administrative_correspondence": "documented",
+      "exact_historical_boundary_continuity": "pending_review",
+      "current_normative_validity": "pending_review",
+      "missing_if_boundary_certification_required": "A georeferenced historic district boundary and the current ELSTAT community boundary, or an official act expressly declaring unchanged territorial limits between them."
+    }
+  ],
+  "previous_documented_links_unchanged": [
+    {
+      "seat_sequence": 11,
+      "municipal_community_elstat_code": "19040203"
+    },
+    {
+      "seat_sequence": 39,
+      "municipal_community_elstat_code": "19030201"
+    },
+    {
+      "seat_sequence": 40,
+      "municipal_community_elstat_code": "19030202"
+    },
+    {
+      "seat_sequence": 41,
+      "municipal_community_elstat_code": "19030203"
+    },
+    {
+      "seat_sequence": 42,
+      "municipal_community_elstat_code": "19030204"
+    },
+    {
+      "seat_sequence": 43,
+      "municipal_community_elstat_code": "19030205"
+    },
+    {
+      "seat_sequence": 44,
+      "municipal_community_elstat_code": "19030206"
+    },
+    {
+      "seat_sequence": 45,
+      "municipal_community_elstat_code": "19030207"
+    },
+    {
+      "seat_sequence": 46,
+      "municipal_community_elstat_code": "19030208"
+    },
+    {
+      "seat_sequence": 47,
+      "municipal_community_elstat_code": "19030103"
+    },
+    {
+      "seat_sequence": 48,
+      "municipal_community_elstat_code": "19030104"
+    },
+    {
+      "seat_sequence": 49,
+      "municipal_community_elstat_code": "19030105"
+    },
+    {
+      "seat_sequence": 50,
+      "municipal_community_elstat_code": "19030106"
+    },
+    {
+      "seat_sequence": 51,
+      "municipal_community_elstat_code": "19030107"
+    },
+    {
+      "seat_sequence": 52,
+      "municipal_community_elstat_code": "19030108"
+    },
+    {
+      "seat_sequence": 53,
+      "municipal_community_elstat_code": "19030109"
+    },
+    {
+      "seat_sequence": 1,
+      "municipal_community_elstat_code": "19010101"
+    },
+    {
+      "seat_sequence": 1,
+      "municipal_community_elstat_code": "19010301"
+    },
+    {
+      "seat_sequence": 2,
+      "municipal_community_elstat_code": "19010201"
+    },
+    {
+      "seat_sequence": 6,
+      "municipal_community_elstat_code": "19010208"
+    }
+  ],
+  "exceptions": [
+    {
+      "code": "19010207",
+      "name": "Ράχη",
+      "note": "2012 placed the district in a separate Rachi seat; FEK B 1232/2019 merged it into Arta, as reflected by the 2025 invitation."
+    },
+    {
+      "code": "19030401",
+      "name": "Μελισσουργοί",
+      "note": "Omitted from the 2012 Arta seat list; FEK B 1232/2019 added the seat and the 2025 invitation lists it."
+    }
+  ],
+  "administrative_bridge_caution": "FEK B 955/2014 records the 2011 census community hierarchy; it corroborates name and parent municipality, not unchanged legal boundaries. The 2024 ELSTAT FEK records the current community code. EETAA history is used for the two amended cases and the FEK archive.",
+  "normative_status": "pending_review",
+  "normative_note": "The 2025 invitation expressly describes the seats then existing under the 2012 decision as modified by FEK B 1232/2019. Later changes through the intended seed date are not exhaustively ruled out.",
+  "approval_status": "pending_user_review",
+  "database_access": false,
+  "seed_executed": false
+}

@@ -1,0 +1,860 @@
+{
+  "regional_unit": "10",
+  "source": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+  "pages": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "method": "rendered_pdf_visual_review",
+  "confidence": "high_for_readable_rows",
+  "rows": [
+    {
+      "taxi_base_sequence": 1,
+      "code": "taxi-base-1001",
+      "source_sequence": 1,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΓΙΟΥ ΑΘΑΝΑΣΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΓΙΟΥ ΑΘΑΝΑΣΙΟΥ",
+          "community_elstat_code": "10010202"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "code": "taxi-base-1002",
+      "source_sequence": 2,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΡΝΙΣΣΗΣ",
+      "territories": [
+        {
+          "name_el": "ΑΡΝΙΣΣΗΣ",
+          "community_elstat_code": "10010201"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 3,
+      "code": "taxi-base-1003",
+      "source_sequence": 3,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΓΡΑΜΜΑΤΙΚΟΥ",
+      "territories": [
+        {
+          "name_el": "ΓΡΑΜΜΑΤΙΚΟΥ",
+          "community_elstat_code": "10010203"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "code": "taxi-base-1004",
+      "source_sequence": 4,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΠΑΝΑΓΙΤΣΑΣ",
+      "territories": [
+        {
+          "name_el": "ΠΑΝΑΓΙΤΣΑΣ",
+          "community_elstat_code": "10010204"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 5,
+      "code": "taxi-base-1005",
+      "source_sequence": 5,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΠΕΡΑΙΑΣ",
+      "territories": [
+        {
+          "name_el": "ΠΕΡΑΙΑΣ",
+          "community_elstat_code": "10010205"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 6,
+      "code": "taxi-base-1006",
+      "source_sequence": 6,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΚΡΥΑΣ ΒΡΥΣΗΣ",
+      "territories": [
+        {
+          "name_el": "ΚΡΥΑΣ ΒΡΥΣΗΣ",
+          "community_elstat_code": "10030201"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 7,
+      "code": "taxi-base-1007",
+      "source_sequence": 7,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΓΙΟΥ ΛΟΥΚΑ",
+      "territories": [
+        {
+          "name_el": "ΑΓΙΟΥ ΛΟΥΚΑ",
+          "community_elstat_code": "10030202"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 8,
+      "code": "taxi-base-1008",
+      "source_sequence": 8,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΚΡΟΛΙΜΝΗΣ",
+      "territories": [
+        {
+          "name_el": "ΑΚΡΟΛΙΜΝΗΣ",
+          "community_elstat_code": "10030203"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 9,
+      "code": "taxi-base-1009",
+      "source_sequence": 9,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΕΣΩΒΑΛΤΩΝ",
+      "territories": [
+        {
+          "name_el": "ΕΣΩΒΑΛΤΩΝ",
+          "community_elstat_code": "10030204"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "code": "taxi-base-1010",
+      "source_sequence": 10,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΞΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΞΟΥ",
+          "community_elstat_code": "10030302"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 11,
+      "code": "taxi-base-1011",
+      "source_sequence": 11,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΡΑΒΗΣΣΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΡΑΒΗΣΣΟΥ",
+          "community_elstat_code": "10030303"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 12,
+      "code": "taxi-base-1012",
+      "source_sequence": 12,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΑΧΛΑΔΟΧΩΡΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΧΛΑΔΟΧΩΡΙΟΥ",
+          "community_elstat_code": "10030304"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 13,
+      "code": "taxi-base-1013",
+      "source_sequence": 13,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΛΑΚΚΑΣ",
+      "territories": [
+        {
+          "name_el": "ΛΑΚΚΑΣ",
+          "community_elstat_code": "10030305"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 14,
+      "code": "taxi-base-1014",
+      "source_sequence": 14,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΜΥΛΟΤΟΠΟΥ",
+      "territories": [
+        {
+          "name_el": "ΜΥΛΟΤΟΠΟΥ",
+          "community_elstat_code": "10030301"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 15,
+      "code": "taxi-base-1015",
+      "source_sequence": 15,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΠΑΛΑΙΟΥ ΜΥΛΟΤΟΠΟΥ",
+      "territories": [
+        {
+          "name_el": "ΠΑΛΑΙΟΥ ΜΥΛΟΤΟΠΟΥ",
+          "community_elstat_code": "10030306"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 16,
+      "code": "taxi-base-1016",
+      "source_sequence": 16,
+      "source_section": "individual",
+      "pdf_page": 7,
+      "name_el": "ΠΛΑΓΙΑΡΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΠΛΑΓΙΑΡΙΟΥ",
+          "community_elstat_code": "10030307"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 17,
+      "code": "taxi-base-1017",
+      "source_sequence": 17,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΓΑΛΑΤΑΔΩΝ",
+      "territories": [
+        {
+          "name_el": "ΓΑΛΑΤΑΔΩΝ",
+          "community_elstat_code": "10030401"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 18,
+      "code": "taxi-base-1018",
+      "source_sequence": 18,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΔΡΟΣΕΡΟΥ",
+      "territories": [
+        {
+          "name_el": "ΔΡΟΣΕΡΟΥ",
+          "community_elstat_code": "10030403"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 19,
+      "code": "taxi-base-1019",
+      "source_sequence": 19,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΛΙΠΑΡΟΥ",
+      "territories": [
+        {
+          "name_el": "ΛΙΠΑΡΟΥ",
+          "community_elstat_code": "10030405"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 20,
+      "code": "taxi-base-1020",
+      "source_sequence": 20,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΚΑΡΥΩΤΙΣΣΗΣ",
+      "territories": [
+        {
+          "name_el": "ΚΑΡΥΩΤΙΣΣΗΣ",
+          "community_elstat_code": "10030404"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 21,
+      "code": "taxi-base-1021",
+      "source_sequence": 21,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΠΑΛΑΙΦΥΤΟΥ",
+      "territories": [
+        {
+          "name_el": "ΠΑΛΑΙΦΥΤΟΥ",
+          "community_elstat_code": "10030406"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 22,
+      "code": "taxi-base-1022",
+      "source_sequence": 22,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΤΡΙΦΥΛΛΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΤΡΙΦΥΛΛΙΟΥ",
+          "community_elstat_code": "10030407"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 23,
+      "code": "taxi-base-1023",
+      "source_sequence": 23,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+          "community_elstat_code": "10030402"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 24,
+      "code": "taxi-base-1024",
+      "source_sequence": 24,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΠΕΛΛΗΣ",
+      "territories": [
+        {
+          "name_el": "ΠΕΛΛΗΣ",
+          "community_elstat_code": "10030501"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 25,
+      "code": "taxi-base-1025",
+      "source_sequence": 25,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΑΓΡΟΣΥΚΕΑΣ",
+      "territories": [
+        {
+          "name_el": "ΑΓΡΟΣΥΚΕΑΣ",
+          "community_elstat_code": "10030502"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 26,
+      "code": "taxi-base-1026",
+      "source_sequence": 26,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΑΘΥΡΩΝ",
+      "territories": [
+        {
+          "name_el": "ΑΘΥΡΩΝ",
+          "community_elstat_code": "10030503"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 27,
+      "code": "taxi-base-1027",
+      "source_sequence": 27,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΔΥΤΙΚΟΥ",
+      "territories": [
+        {
+          "name_el": "ΔΥΤΙΚΟΥ",
+          "community_elstat_code": "10030504"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 28,
+      "code": "taxi-base-1028",
+      "source_sequence": 28,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΝΕΑΣ ΠΕΛΛΗΣ",
+      "territories": [
+        {
+          "name_el": "ΝΕΑΣ ΠΕΛΛΗΣ",
+          "community_elstat_code": "10030505"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 29,
+      "code": "taxi-base-1029",
+      "source_sequence": 29,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΡΑΧΩΝΑΣ",
+      "territories": [
+        {
+          "name_el": "ΡΑΧΩΝΑΣ",
+          "community_elstat_code": "10030506"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 30,
+      "code": "taxi-base-1030",
+      "source_sequence": 30,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΑΝΥΔΡΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΝΥΔΡΟΥ",
+          "community_elstat_code": "10040202"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 31,
+      "code": "taxi-base-1031",
+      "source_sequence": 31,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΚΑΛΗΣ",
+      "territories": [
+        {
+          "name_el": "ΚΑΛΗΣ",
+          "community_elstat_code": "10040201"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 32,
+      "code": "taxi-base-1032",
+      "source_sequence": 32,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΚΑΛΛΙΠΟΛΕΩΣ",
+      "territories": [
+        {
+          "name_el": "ΚΑΛΛΙΠΟΛΕΩΣ",
+          "community_elstat_code": "10040203"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 33,
+      "code": "taxi-base-1033",
+      "source_sequence": 33,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΚΡΑΝΕΑΣ",
+      "territories": [
+        {
+          "name_el": "ΚΡΑΝΕΑΣ",
+          "community_elstat_code": "10040204"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 34,
+      "code": "taxi-base-1034",
+      "source_sequence": 34,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΜΑΝΔΑΛΟΥ",
+      "territories": [
+        {
+          "name_el": "ΜΑΝΔΑΛΟΥ",
+          "community_elstat_code": "10040205"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 35,
+      "code": "taxi-base-1035",
+      "source_sequence": 35,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΠΡΟΦΗΤΟΥ ΗΛΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΠΡΟΦΗΤΟΥ ΗΛΙΟΥ",
+          "community_elstat_code": "10040206"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 36,
+      "code": "taxi-base-1036",
+      "source_sequence": 36,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΣΚΥΔΡΑΣ",
+      "territories": [
+        {
+          "name_el": "ΣΚΥΔΡΑΣ",
+          "community_elstat_code": "10040101"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 37,
+      "code": "taxi-base-1037",
+      "source_sequence": 37,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΑΡΣΕΝΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΡΣΕΝΙΟΥ",
+          "community_elstat_code": "10040102"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 38,
+      "code": "taxi-base-1038",
+      "source_sequence": 38,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΑΣΠΡΟΥ",
+      "territories": [
+        {
+          "name_el": "ΑΣΠΡΟΥ",
+          "community_elstat_code": "10040103"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 39,
+      "code": "taxi-base-1039",
+      "source_sequence": 39,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΔΑΦΝΗΣ",
+      "territories": [
+        {
+          "name_el": "ΔΑΦΝΗΣ",
+          "community_elstat_code": "10040104"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 40,
+      "code": "taxi-base-1040",
+      "source_sequence": 40,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΚΑΛΥΒΙΩΝ",
+      "territories": [
+        {
+          "name_el": "ΚΑΛΥΒΙΩΝ",
+          "community_elstat_code": "10040105"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 41,
+      "code": "taxi-base-1041",
+      "source_sequence": 41,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΠΕΤΡΑΙΑΣ",
+      "territories": [
+        {
+          "name_el": "ΠΕΤΡΑΙΑΣ",
+          "community_elstat_code": "10040110"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 42,
+      "code": "taxi-base-1042",
+      "source_sequence": 42,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΛΙΠΟΧΩΡΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΛΙΠΟΧΩΡΙΟΥ",
+          "community_elstat_code": "10040106"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 43,
+      "code": "taxi-base-1043",
+      "source_sequence": 43,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΜΑΥΡΟΒΟΥΝΙΟΥ",
+      "territories": [
+        {
+          "name_el": "ΜΑΥΡΟΒΟΥΝΙΟΥ",
+          "community_elstat_code": "10040108"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 44,
+      "code": "taxi-base-1044",
+      "source_sequence": 44,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΝΕΑΣ ΖΩΗΣ",
+      "territories": [
+        {
+          "name_el": "ΝΕΑΣ ΖΩΗΣ",
+          "community_elstat_code": "10040109"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 45,
+      "code": "taxi-base-1045",
+      "source_sequence": 45,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΡΙΖΟΥ",
+      "territories": [
+        {
+          "name_el": "ΡΙΖΟΥ",
+          "community_elstat_code": "10040111"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 46,
+      "code": "taxi-base-1046",
+      "source_sequence": 46,
+      "source_section": "individual",
+      "pdf_page": 8,
+      "name_el": "ΣΕΒΑΣΤΙΑΝΩΝ",
+      "territories": [
+        {
+          "name_el": "ΣΕΒΑΣΤΙΑΝΩΝ",
+          "community_elstat_code": "10040112"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 47,
+      "code": "taxi-base-1047",
+      "source_sequence": 1,
+      "source_section": "merged",
+      "pdf_page": 9,
+      "name_el": "ΕΔΡΑ ΑΛΜΩΠΙΑ",
+      "territories": [
+        {
+          "name_el": "ΑΡΙΔΑΙΑΣ",
+          "community_elstat_code": "10020101"
+        },
+        {
+          "name_el": "ΑΛΩΡΟΥ",
+          "community_elstat_code": "10020102"
+        },
+        {
+          "name_el": "ΑΨΑΛΟΥ",
+          "community_elstat_code": "10020103"
+        },
+        {
+          "name_el": "ΒΟΡΕΙΝΟΥ",
+          "community_elstat_code": "10020104"
+        },
+        {
+          "name_el": "ΓΑΡΕΦΕΙΟΥ",
+          "community_elstat_code": "10020105"
+        },
+        {
+          "name_el": "ΔΩΡΟΘΕΑΣ",
+          "community_elstat_code": "10020106"
+        },
+        {
+          "name_el": "ΛΟΥΤΡΑΚΙΟΥ",
+          "community_elstat_code": "10020107"
+        },
+        {
+          "name_el": "ΛΥΚΟΣΤΟΜΟΥ",
+          "community_elstat_code": "10020108"
+        },
+        {
+          "name_el": "ΜΕΓΑΠΛΑΤΑΝΟΥ",
+          "community_elstat_code": "10020109"
+        },
+        {
+          "name_el": "ΞΙΦΙΑΝΗΣ",
+          "community_elstat_code": "10020110"
+        },
+        {
+          "name_el": "ΟΡΜΗΣ",
+          "community_elstat_code": "10020111"
+        },
+        {
+          "name_el": "ΠΙΠΕΡΙΩΝ",
+          "community_elstat_code": "10020112"
+        },
+        {
+          "name_el": "ΠΟΛΥΚΑΡΠΙΟΥ",
+          "community_elstat_code": "10020113"
+        },
+        {
+          "name_el": "ΠΡΟΜΑΧΩΝ",
+          "community_elstat_code": "10020114"
+        },
+        {
+          "name_el": "ΣΑΡΑΚΗΝΩΝ",
+          "community_elstat_code": "10020115"
+        },
+        {
+          "name_el": "ΣΩΣΑΝΔΡΑΣ",
+          "community_elstat_code": "10020116"
+        },
+        {
+          "name_el": "ΤΣΑΚΩΝ",
+          "community_elstat_code": "10020117"
+        },
+        {
+          "name_el": "ΑΡΧΑΓΓΕΛΟΥ",
+          "community_elstat_code": "10020202"
+        },
+        {
+          "name_el": "ΕΞΑΠΛΑΤΑΝΟΥ",
+          "community_elstat_code": "10020201"
+        },
+        {
+          "name_el": "ΘΕΟΔΩΡΑΚΕΙΟΥ",
+          "community_elstat_code": "10020203"
+        },
+        {
+          "name_el": "ΘΗΡΙΟΠΕΤΡΑΣ",
+          "community_elstat_code": "10020204"
+        },
+        {
+          "name_el": "ΙΔΑΣ",
+          "community_elstat_code": "10020205"
+        },
+        {
+          "name_el": "ΚΩΝΣΤΑΝΤΙΑΣ",
+          "community_elstat_code": "10020206"
+        },
+        {
+          "name_el": "ΜΗΛΕΑΣ",
+          "community_elstat_code": "10020207"
+        },
+        {
+          "name_el": "ΝΕΡΟΜΥΛΩΝ",
+          "community_elstat_code": "10020208"
+        },
+        {
+          "name_el": "ΝΟΤΙΑΣ",
+          "community_elstat_code": "10020209"
+        },
+        {
+          "name_el": "ΠΕΡΙΚΛΕΙΑΣ",
+          "community_elstat_code": "10020210"
+        },
+        {
+          "name_el": "ΦΙΛΩΤΕΙΑΣ",
+          "community_elstat_code": "10020211"
+        },
+        {
+          "name_el": "ΦΟΥΣΤΑΝΗΣ",
+          "community_elstat_code": "10020212"
+        },
+        {
+          "name_el": "ΧΡΥΣΗΣ",
+          "community_elstat_code": "10020213"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 48,
+      "code": "taxi-base-1048",
+      "source_sequence": 2,
+      "source_section": "merged",
+      "pdf_page": 9,
+      "name_el": "ΕΔΡΑ ΓΙΑΝΝΙΤΣΑ",
+      "territories": [
+        {
+          "name_el": "ΓΙΑΝΝΙΤΣΩΝ",
+          "community_elstat_code": "10030101"
+        },
+        {
+          "name_el": "ΑΜΠΕΛΕΙΩΝ",
+          "community_elstat_code": "10030102"
+        },
+        {
+          "name_el": "ΜΕΛΙΣΣΙΟΥ",
+          "community_elstat_code": "10030103"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 49,
+      "code": "taxi-base-1049",
+      "source_sequence": 3,
+      "source_section": "merged",
+      "pdf_page": 10,
+      "name_el": "ΕΔΡΑ ΕΔΕΣΣΑ",
+      "territories": [
+        {
+          "name_el": "ΕΔΕΣΣΗΣ",
+          "community_elstat_code": "10010101"
+        },
+        {
+          "name_el": "ΑΓΡΑ",
+          "community_elstat_code": "10010102"
+        },
+        {
+          "name_el": "ΒΡΥΤΩΝ",
+          "community_elstat_code": "10010103"
+        },
+        {
+          "name_el": "ΚΑΡΥΔΙΑΣ",
+          "community_elstat_code": "10010104"
+        },
+        {
+          "name_el": "ΜΕΣΗΜΕΡΙΟΥ",
+          "community_elstat_code": "10010105"
+        },
+        {
+          "name_el": "ΝΗΣΙΟΥ",
+          "community_elstat_code": "10010106"
+        },
+        {
+          "name_el": "ΠΛΑΤΑΝΗΣ",
+          "community_elstat_code": "10010107"
+        },
+        {
+          "name_el": "ΡΙΖΑΡΙΟΥ",
+          "community_elstat_code": "10010108"
+        },
+        {
+          "name_el": "ΣΩΤΗΡΑΣ",
+          "community_elstat_code": "10010109"
+        },
+        {
+          "name_el": "ΦΛΑΜΟΥΡΙΑΣ",
+          "community_elstat_code": "10010110"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "regional_unit": "11",
+  "sources": [
+    {
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-4582-2021.pdf",
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "method": "rendered_pdf_visual_review",
+  "confidence": "high_for_readable_rows",
+  "merger_2021": {
+    "decision": "52/2021",
+    "fek": "B 4582/2021",
+    "pdf_page": 8,
+    "former_individual_source_sequences": [
+      22,
+      25,
+      19,
+      18,
+      21,
+      20,
+      6
+    ],
+    "active_base": "Katerini",
+    "territories": [
+      {
+        "name": "Κάτω Αγίου Ιωάννου",
+        "page": 11,
+        "original_sequence": 22
+      },
+      {
+        "name": "Νέας Τραπεζούντος",
+        "page": 12,
+        "original_sequence": 25
+      },
+      {
+        "name": "Γανοχώρας",
+        "page": 11,
+        "original_sequence": 19
+      },
+      {
+        "name": "Άνω Αγίου Ιωάννου",
+        "page": 11,
+        "original_sequence": 18
+      },
+      {
+        "name": "Σβορώνου",
+        "page": 11,
+        "original_sequence": 21
+      },
+      {
+        "name": "Νεοκαισαρείας",
+        "page": 11,
+        "original_sequence": 20
+      },
+      {
+        "name": "Νέας Εφέσου",
+        "page": 11,
+        "original_sequence": 6
+      }
+    ]
+  },
+  "rows": [
+    {
+      "taxi_base_sequence": 1,
+      "code": "taxi-base-1101",
+      "source_sequence": 1,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Δίου",
+      "territories": [
+        {
+          "name_el": "Δίου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "code": "taxi-base-1102",
+      "source_sequence": 2,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Αγίου Σπυρίδωνος",
+      "territories": [
+        {
+          "name_el": "Αγίου Σπυρίδωνος"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 3,
+      "code": "taxi-base-1103",
+      "source_sequence": 3,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Βροντούς",
+      "territories": [
+        {
+          "name_el": "Βροντούς"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "code": "taxi-base-1104",
+      "source_sequence": 4,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Καρίτσης",
+      "territories": [
+        {
+          "name_el": "Καρίτσης"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 5,
+      "code": "taxi-base-1105",
+      "source_sequence": 5,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Κονταριωτίσσης",
+      "territories": [
+        {
+          "name_el": "Κονταριωτίσσης"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 6,
+      "code": "taxi-base-1106",
+      "source_sequence": 7,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Δήμος Λιτοχώρου",
+      "territories": [
+        {
+          "name_el": "Δήμος Λιτοχώρου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 7,
+      "code": "taxi-base-1107",
+      "source_sequence": 8,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Κολινδρού",
+      "territories": [
+        {
+          "name_el": "Κολινδρού"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 8,
+      "code": "taxi-base-1108",
+      "source_sequence": 9,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Καστανέας",
+      "territories": [
+        {
+          "name_el": "Καστανέας"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 9,
+      "code": "taxi-base-1109",
+      "source_sequence": 10,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Λιβαδίου",
+      "territories": [
+        {
+          "name_el": "Λιβαδίου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "code": "taxi-base-1110",
+      "source_sequence": 11,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Ρυακίων",
+      "territories": [
+        {
+          "name_el": "Ρυακίων"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 11,
+      "code": "taxi-base-1111",
+      "source_sequence": 12,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Αιγινίου",
+      "territories": [
+        {
+          "name_el": "Αιγινίου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 12,
+      "code": "taxi-base-1112",
+      "source_sequence": 13,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Καταχά",
+      "territories": [
+        {
+          "name_el": "Καταχά"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 13,
+      "code": "taxi-base-1113",
+      "source_sequence": 14,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Μακρυγιάλου",
+      "territories": [
+        {
+          "name_el": "Μακρυγιάλου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 14,
+      "code": "taxi-base-1114",
+      "source_sequence": 15,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Μεθώνης",
+      "territories": [
+        {
+          "name_el": "Μεθώνης"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 15,
+      "code": "taxi-base-1115",
+      "source_sequence": 16,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Νέας Αγαθουπόλεως",
+      "territories": [
+        {
+          "name_el": "Νέας Αγαθουπόλεως"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 16,
+      "code": "taxi-base-1116",
+      "source_sequence": 17,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Παλαιού Ελευθεροχωρίου",
+      "territories": [
+        {
+          "name_el": "Παλαιού Ελευθεροχωρίου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 17,
+      "code": "taxi-base-1117",
+      "source_sequence": 23,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Κορινού",
+      "territories": [
+        {
+          "name_el": "Κορινού"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 18,
+      "code": "taxi-base-1118",
+      "source_sequence": 24,
+      "source_section": "individual",
+      "pdf_page": 11,
+      "name_el": "Κούκκου",
+      "territories": [
+        {
+          "name_el": "Κούκκου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 19,
+      "code": "taxi-base-1119",
+      "source_sequence": 26,
+      "source_section": "individual",
+      "pdf_page": 12,
+      "name_el": "Σεβαστής",
+      "territories": [
+        {
+          "name_el": "Σεβαστής"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 20,
+      "code": "taxi-base-1120",
+      "source_sequence": 27,
+      "source_section": "individual",
+      "pdf_page": 12,
+      "name_el": "Βρίας",
+      "territories": [
+        {
+          "name_el": "Βρίας"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 21,
+      "code": "taxi-base-1121",
+      "source_sequence": 28,
+      "source_section": "individual",
+      "pdf_page": 12,
+      "name_el": "Ελατοχωρίου",
+      "territories": [
+        {
+          "name_el": "Ελατοχωρίου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 22,
+      "code": "taxi-base-1122",
+      "source_sequence": 29,
+      "source_section": "individual",
+      "pdf_page": 12,
+      "name_el": "Ρητίνης",
+      "territories": [
+        {
+          "name_el": "Ρητίνης"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 23,
+      "code": "taxi-base-1123",
+      "source_sequence": 1,
+      "source_section": "merged",
+      "pdf_page": 12,
+      "name_el": "ΕΔΡΑ ΠΥΔΝΑΣ",
+      "territories": [
+        {
+          "name_el": "Αλωνίων"
+        },
+        {
+          "name_el": "Παλαιοστάνης"
+        },
+        {
+          "name_el": "Πύδνας"
+        },
+        {
+          "name_el": "Σφενδαμίου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 24,
+      "code": "taxi-base-1124",
+      "source_sequence": 2,
+      "source_section": "merged",
+      "pdf_page": 12,
+      "name_el": "ΕΔΡΑ ΠΕΤΡΑΣ",
+      "territories": [
+        {
+          "name_el": "Αγίου Δημητρίου"
+        },
+        {
+          "name_el": "Λόφου"
+        },
+        {
+          "name_el": "Μηλιάς"
+        },
+        {
+          "name_el": "Μοσχοχωρίου"
+        },
+        {
+          "name_el": "Φωτεινών"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 25,
+      "code": "taxi-base-1125",
+      "source_sequence": 3,
+      "source_section": "merged",
+      "pdf_page": 13,
+      "name_el": "ΕΔΡΑ ΕΛΑΦΙΝΑΣ",
+      "territories": [
+        {
+          "name_el": "Αρωνά"
+        },
+        {
+          "name_el": "Ελάφου"
+        },
+        {
+          "name_el": "Εξοχής"
+        },
+        {
+          "name_el": "Καταλωνίων"
+        },
+        {
+          "name_el": "Λαγορράχης"
+        },
+        {
+          "name_el": "Μοσχοποτάμου"
+        },
+        {
+          "name_el": "Παλαιού Κεραμιδίου"
+        },
+        {
+          "name_el": "Τριλόφου"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 26,
+      "code": "taxi-base-1126",
+      "source_sequence": 4,
+      "source_section": "merged",
+      "pdf_page": 13,
+      "name_el": "ΕΔΡΑ ΑΝΑΤΟΛΙΚΟΥ ΟΛΥΜΠΟΥ",
+      "territories": [
+        {
+          "name_el": "Λεπτοκαρυάς"
+        },
+        {
+          "name_el": "Παντελεήμονος"
+        },
+        {
+          "name_el": "Πλαταμώνος"
+        },
+        {
+          "name_el": "Πόρων"
+        },
+        {
+          "name_el": "Σκοτίνης"
+        }
+      ]
+    },
+    {
+      "taxi_base_sequence": 27,
+      "code": "taxi-base-1127",
+      "source_sequence": 5,
+      "source_section": "merged",
+      "pdf_page": 13,
+      "name_el": "ΕΔΡΑ ΚΑΤΕΡΙΝΗΣ",
+      "territories": [
+        {
+          "name_el": "Καλλιθέας"
+        },
+        {
+          "name_el": "Παραλίας"
+        },
+        {
+          "name_el": "Περιστάσεως"
+        },
+        {
+          "name_el": "Κατερίνης"
+        },
+        {
+          "name_el": "Κάτω Αγίου Ιωάννου"
+        },
+        {
+          "name_el": "Νέας Τραπεζούντος"
+        },
+        {
+          "name_el": "Γανοχώρας"
+        },
+        {
+          "name_el": "Άνω Αγίου Ιωάννου"
+        },
+        {
+          "name_el": "Σβορώνου"
+        },
+        {
+          "name_el": "Νεοκαισαρείας"
+        },
+        {
+          "name_el": "Νέας Εφέσου"
+        }
+      ]
+    }
+  ]
+}

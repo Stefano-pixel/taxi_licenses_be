@@ -1,0 +1,28 @@
+{
+  "regional_unit": "15",
+  "source": "data/taxi-bases/sources/western-macedonia/fek-b-2436-2012.pdf",
+  "pages": [
+    4,
+    5
+  ],
+  "method": "rendered_pdf_visual_review",
+  "seats": [
+    {
+      "source_sequence": 1,
+      "name_el": "Δήμος Γρεβενών",
+      "page": 4,
+      "coverage": "All communities in municipality 1501"
+    },
+    {
+      "source_sequence": 2,
+      "name_el": "Δήμος Δεσκάτης",
+      "page": 5,
+      "coverage": "All communities in municipality 1502"
+    }
+  ],
+  "confidence": "high_for_municipality_wide_clauses",
+  "limitations": [
+    "2012 founding decision and 2025 regional decision support two municipality-wide seats; historical territorial succession of every community has not been independently certified.",
+    "Absence of amendments after the 2025 decision is not established."
+  ]
+}

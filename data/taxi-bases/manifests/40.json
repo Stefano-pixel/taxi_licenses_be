@@ -1,0 +1,3949 @@
+{
+  "version": 1,
+  "regional_unit": "40",
+  "scope": [
+    "40"
+  ],
+  "sources": [
+    {
+      "id": "peloponnese-decision-340-2013",
+      "url": "https://diavgeia.gov.gr/doc/ΒΛ9Ω7Λ1-ΡΒΧ",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf",
+      "sha256": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "bytes": 321785,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-conversion-2026",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2026/11/PROSKLISI-EKDILOSIS-ENDIAFERONTOS-ANTIKATASTASI-EDCH-TAXI-SE-POLYTHESIA-Ps6OS7L1-M3A.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf",
+      "sha256": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "bytes": 686407,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-188-1989",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1989/19890100188.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-188-1989.pdf",
+      "sha256": "79034642483ebabd2fa7d66302a3fc0d6849011232802117e8e40ec96639a911",
+      "bytes": 373919,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-203-1996",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1996/19960100203.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-203-1996.pdf",
+      "sha256": "703f4f6efe78618566a7edcf03bf437be4feb059afe4bcc77be1c0ebdc561572",
+      "bytes": 179481,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/arcadia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/arcadia-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/arcadia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/arcadia-taxi-base-settlements.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-40168",
+      "settlement_elstat_code": "4003080801",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 7,
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40168/4003080801. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-40168",
+      "settlement_elstat_code": "4003080803",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 7,
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40168/4003080803. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-40168",
+      "settlement_elstat_code": "4003080804",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 7,
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40168/4003080804. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-40169",
+      "settlement_elstat_code": "4003080802",
+      "source_id": "peloponnese-decision-340-2013",
+      "source_page": 21,
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40169/4003080802. The territorial table expressly retains this settlement as a separate seat inside the parent community. Current ELSTAT settlement code identifies its exact administrative level. The parent seat is restricted to the remaining settlements.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-40001",
+      "name_el": "Τριπόλεως",
+      "name_en": "Tripoli",
+      "name_latin": "Tripoli"
+    },
+    "2": {
+      "code": "taxi-base-40002",
+      "name_el": "Αγίου Βασιλείου Μαντινείας",
+      "name_en": "Aghios Vassilios Mantinias",
+      "name_latin": "Aghios Vassilios Mantinias"
+    },
+    "3": {
+      "code": "taxi-base-40003",
+      "name_el": "Αγίου Κωνσταντίνου",
+      "name_en": "Aghios Konstantinos",
+      "name_latin": "Aghios Konstantinos"
+    },
+    "4": {
+      "code": "taxi-base-40004",
+      "name_el": "Ευάνδρου",
+      "name_en": "Evandro",
+      "name_latin": "Evandro"
+    },
+    "5": {
+      "code": "taxi-base-40005",
+      "name_el": "Θάνα",
+      "name_en": "Thanas",
+      "name_latin": "Thanas"
+    },
+    "6": {
+      "code": "taxi-base-40006",
+      "name_el": "Μάκρης",
+      "name_en": "Makri",
+      "name_latin": "Makri"
+    },
+    "7": {
+      "code": "taxi-base-40007",
+      "name_el": "Μερκοβουνίου",
+      "name_en": "Merkovounio",
+      "name_latin": "Merkovounio"
+    },
+    "8": {
+      "code": "taxi-base-40008",
+      "name_el": "Παλλαντίου",
+      "name_en": "Pallantio",
+      "name_latin": "Pallantio"
+    },
+    "9": {
+      "code": "taxi-base-40009",
+      "name_el": "Πελάγους",
+      "name_en": "Pelagos",
+      "name_latin": "Pelagos"
+    },
+    "10": {
+      "code": "taxi-base-40010",
+      "name_el": "Περθωρίου",
+      "name_en": "Perthorio",
+      "name_latin": "Perthorio"
+    },
+    "11": {
+      "code": "taxi-base-40011",
+      "name_el": "Σκοπής",
+      "name_en": "Skopi",
+      "name_latin": "Skopi"
+    },
+    "12": {
+      "code": "taxi-base-40012",
+      "name_el": "Ασέας",
+      "name_en": "Assea",
+      "name_latin": "Assea"
+    },
+    "13": {
+      "code": "taxi-base-40013",
+      "name_el": "Αγριακόνας",
+      "name_en": "Agriakona",
+      "name_latin": "Agriakona"
+    },
+    "14": {
+      "code": "taxi-base-40014",
+      "name_el": "Αθηναίου",
+      "name_en": "Athineo",
+      "name_latin": "Athineo"
+    },
+    "15": {
+      "code": "taxi-base-40015",
+      "name_el": "Αμπελακίου",
+      "name_en": "Abelaki",
+      "name_latin": "Abelaki"
+    },
+    "16": {
+      "code": "taxi-base-40016",
+      "name_el": "Αραχαμιτών",
+      "name_en": "Arachamites",
+      "name_latin": "Arachamites"
+    },
+    "17": {
+      "code": "taxi-base-40017",
+      "name_el": "Βαλτετσίου",
+      "name_en": "Valtetsi",
+      "name_latin": "Valtetsi"
+    },
+    "18": {
+      "code": "taxi-base-40018",
+      "name_el": "Δάφνης",
+      "name_en": "Dafni",
+      "name_latin": "Dafni"
+    },
+    "19": {
+      "code": "taxi-base-40019",
+      "name_el": "Δόριζα",
+      "name_en": "Dorizas",
+      "name_latin": "Dorizas"
+    },
+    "20": {
+      "code": "taxi-base-40020",
+      "name_el": "Καλτεζών",
+      "name_en": "Kaltezes",
+      "name_latin": "Kaltezes"
+    },
+    "21": {
+      "code": "taxi-base-40021",
+      "name_el": "Κεραστάρη",
+      "name_en": "Kerastaris",
+      "name_latin": "Kerastaris"
+    },
+    "22": {
+      "code": "taxi-base-40022",
+      "name_el": "Μάναρη",
+      "name_en": "Manaris",
+      "name_latin": "Manaris"
+    },
+    "23": {
+      "code": "taxi-base-40023",
+      "name_el": "Μαυρογιάννη",
+      "name_en": "Mavroyannis",
+      "name_latin": "Mavroyannis"
+    },
+    "24": {
+      "code": "taxi-base-40024",
+      "name_el": "Παλαιοχούνης",
+      "name_en": "Paleochouni",
+      "name_latin": "Paleochouni"
+    },
+    "25": {
+      "code": "taxi-base-40025",
+      "name_el": "Πάπαρη",
+      "name_en": "Paparis",
+      "name_latin": "Paparis"
+    },
+    "26": {
+      "code": "taxi-base-40026",
+      "name_el": "Στενού",
+      "name_en": "Steno",
+      "name_latin": "Steno"
+    },
+    "27": {
+      "code": "taxi-base-40027",
+      "name_el": "Αγιωργιτίκων",
+      "name_en": "Aghiorgitika",
+      "name_latin": "Aghiorgitika"
+    },
+    "28": {
+      "code": "taxi-base-40028",
+      "name_el": "Ελαιοχωρίου",
+      "name_en": "Eleochori",
+      "name_latin": "Eleochori"
+    },
+    "29": {
+      "code": "taxi-base-40029",
+      "name_el": "Ζευγολατείου",
+      "name_en": "Zevgolatio",
+      "name_latin": "Zevgolatio"
+    },
+    "30": {
+      "code": "taxi-base-40030",
+      "name_el": "Νεοχωρίου Μαντινείας",
+      "name_en": "Neochori Mantinias",
+      "name_latin": "Neochori Mantinias"
+    },
+    "31": {
+      "code": "taxi-base-40031",
+      "name_el": "Παρθενίου",
+      "name_en": "Parthenio",
+      "name_latin": "Parthenio"
+    },
+    "32": {
+      "code": "taxi-base-40032",
+      "name_el": "Λεβιδίου",
+      "name_en": "Levidi",
+      "name_latin": "Levidi"
+    },
+    "33": {
+      "code": "taxi-base-40033",
+      "name_el": "Βλαχέρνης",
+      "name_en": "Vlacherna",
+      "name_latin": "Vlacherna"
+    },
+    "34": {
+      "code": "taxi-base-40034",
+      "name_el": "Δάρα",
+      "name_en": "Daras",
+      "name_latin": "Daras"
+    },
+    "35": {
+      "code": "taxi-base-40035",
+      "name_el": "Κανδήλας",
+      "name_en": "Kandila",
+      "name_latin": "Kandila"
+    },
+    "36": {
+      "code": "taxi-base-40036",
+      "name_el": "Καρδαρά",
+      "name_en": "Kardaras",
+      "name_latin": "Kardaras"
+    },
+    "37": {
+      "code": "taxi-base-40037",
+      "name_el": "Κώμης",
+      "name_en": "Komi",
+      "name_latin": "Komi"
+    },
+    "38": {
+      "code": "taxi-base-40038",
+      "name_el": "Λίμνης",
+      "name_en": "Limni",
+      "name_latin": "Limni"
+    },
+    "39": {
+      "code": "taxi-base-40039",
+      "name_el": "Ορχομενού",
+      "name_en": "Orchomenos",
+      "name_latin": "Orchomenos"
+    },
+    "40": {
+      "code": "taxi-base-40040",
+      "name_el": "Παλαιοπύργου",
+      "name_en": "Paleopyrgos",
+      "name_latin": "Paleopyrgos"
+    },
+    "41": {
+      "code": "taxi-base-40041",
+      "name_el": "Παναγίτσας",
+      "name_en": "Panagitsa",
+      "name_latin": "Panagitsa"
+    },
+    "42": {
+      "code": "taxi-base-40042",
+      "name_el": "Χωτούσσης",
+      "name_en": "Chotoussa",
+      "name_latin": "Chotoussa"
+    },
+    "43": {
+      "code": "taxi-base-40043",
+      "name_el": "Νεστάνης",
+      "name_en": "Nestani",
+      "name_latin": "Nestani"
+    },
+    "44": {
+      "code": "taxi-base-40044",
+      "name_el": "Αρτεμισίου",
+      "name_en": "Artemissio",
+      "name_latin": "Artemissio"
+    },
+    "45": {
+      "code": "taxi-base-40045",
+      "name_el": "Κάψα",
+      "name_en": "Kapsas",
+      "name_latin": "Kapsas"
+    },
+    "46": {
+      "code": "taxi-base-40046",
+      "name_el": "Λουκά",
+      "name_en": "Loukas",
+      "name_latin": "Loukas"
+    },
+    "47": {
+      "code": "taxi-base-40047",
+      "name_el": "Πικέρνη",
+      "name_en": "Pikernis",
+      "name_latin": "Pikernis"
+    },
+    "48": {
+      "code": "taxi-base-40048",
+      "name_el": "Σάγκα",
+      "name_en": "Sagas",
+      "name_latin": "Sagas"
+    },
+    "49": {
+      "code": "taxi-base-40049",
+      "name_el": "Σιμιάδων",
+      "name_en": "Simiades",
+      "name_latin": "Simiades"
+    },
+    "50": {
+      "code": "taxi-base-40050",
+      "name_el": "Βλαχοκερασέας",
+      "name_en": "Vlachokerassea",
+      "name_latin": "Vlachokerassea"
+    },
+    "51": {
+      "code": "taxi-base-40051",
+      "name_el": "Αγίας Βαρβάρας",
+      "name_en": "Aghia Varvara",
+      "name_latin": "Aghia Varvara"
+    },
+    "52": {
+      "code": "taxi-base-40052",
+      "name_el": "Αλεποχωρίου",
+      "name_en": "Alepochori",
+      "name_latin": "Alepochori"
+    },
+    "53": {
+      "code": "taxi-base-40053",
+      "name_el": "Βουρβούρων",
+      "name_en": "Vourvoura",
+      "name_latin": "Vourvoura"
+    },
+    "54": {
+      "code": "taxi-base-40054",
+      "name_el": "Κερασιάς",
+      "name_en": "Kerassea",
+      "name_latin": "Kerassea"
+    },
+    "55": {
+      "code": "taxi-base-40055",
+      "name_el": "Κολλινών",
+      "name_en": "Kollines",
+      "name_latin": "Kollines"
+    },
+    "56": {
+      "code": "taxi-base-40056",
+      "name_el": "Πηγαδακίων",
+      "name_en": "Pigadakia",
+      "name_latin": "Pigadakia"
+    },
+    "57": {
+      "code": "taxi-base-40057",
+      "name_el": "Σταδίου",
+      "name_en": "Stadio",
+      "name_latin": "Stadio"
+    },
+    "58": {
+      "code": "taxi-base-40058",
+      "name_el": "Αλέας",
+      "name_en": "Alea",
+      "name_latin": "Alea"
+    },
+    "59": {
+      "code": "taxi-base-40059",
+      "name_el": "Βουνού",
+      "name_en": "Vouno",
+      "name_latin": "Vouno"
+    },
+    "60": {
+      "code": "taxi-base-40060",
+      "name_el": "Γαρέας",
+      "name_en": "Garea",
+      "name_latin": "Garea"
+    },
+    "61": {
+      "code": "taxi-base-40061",
+      "name_el": "Επισκοπής",
+      "name_en": "Episkopi",
+      "name_latin": "Episkopi"
+    },
+    "62": {
+      "code": "taxi-base-40062",
+      "name_el": "Καμαρίου",
+      "name_en": "Kamari",
+      "name_latin": "Kamari"
+    },
+    "63": {
+      "code": "taxi-base-40063",
+      "name_el": "Κανδάλου",
+      "name_en": "Kandalos",
+      "name_latin": "Kandalos"
+    },
+    "64": {
+      "code": "taxi-base-40064",
+      "name_el": "Κερασίτσης",
+      "name_en": "Kerassitsa",
+      "name_latin": "Kerassitsa"
+    },
+    "65": {
+      "code": "taxi-base-40065",
+      "name_el": "Λιθοβουνίων",
+      "name_en": "Lithovounia",
+      "name_latin": "Lithovounia"
+    },
+    "66": {
+      "code": "taxi-base-40066",
+      "name_el": "Μαγούλας",
+      "name_en": "Magoula",
+      "name_latin": "Magoula"
+    },
+    "67": {
+      "code": "taxi-base-40067",
+      "name_el": "Μανθυρέας",
+      "name_en": "Manthyrea",
+      "name_latin": "Manthyrea"
+    },
+    "68": {
+      "code": "taxi-base-40068",
+      "name_el": "Μαυρικίου",
+      "name_en": "Mavrikio",
+      "name_latin": "Mavrikio"
+    },
+    "69": {
+      "code": "taxi-base-40069",
+      "name_el": "Ριζών",
+      "name_en": "Rizes",
+      "name_latin": "Rizes"
+    },
+    "70": {
+      "code": "taxi-base-40070",
+      "name_el": "Στρίγκου",
+      "name_en": "Strigos",
+      "name_latin": "Strigos"
+    },
+    "71": {
+      "code": "taxi-base-40071",
+      "name_el": "Τζίβα",
+      "name_en": "Tzivas",
+      "name_latin": "Tzivas"
+    },
+    "72": {
+      "code": "taxi-base-40072",
+      "name_el": "Ψηλής Βρύσης",
+      "name_en": "Psili Vryssi",
+      "name_latin": "Psili Vryssi"
+    },
+    "73": {
+      "code": "taxi-base-40073",
+      "name_el": "Τσελεπάκου",
+      "name_en": "Tselepakos",
+      "name_latin": "Tselepakos"
+    },
+    "74": {
+      "code": "taxi-base-40074",
+      "name_el": "Αλωνισταίνης",
+      "name_en": "Alonistena",
+      "name_latin": "Alonistena"
+    },
+    "75": {
+      "code": "taxi-base-40075",
+      "name_el": "Μαινάλου",
+      "name_en": "Menalo",
+      "name_latin": "Menalo"
+    },
+    "76": {
+      "code": "taxi-base-40076",
+      "name_el": "Πιάνας",
+      "name_en": "Piana",
+      "name_latin": "Piana"
+    },
+    "77": {
+      "code": "taxi-base-40077",
+      "name_el": "Ροεινού",
+      "name_en": "Roino",
+      "name_latin": "Roino"
+    },
+    "78": {
+      "code": "taxi-base-40078",
+      "name_el": "Σιλίμνης",
+      "name_en": "Silimna",
+      "name_latin": "Silimna"
+    },
+    "79": {
+      "code": "taxi-base-40079",
+      "name_el": "Χρυσοβιτσίου",
+      "name_en": "Chryssovitsio",
+      "name_latin": "Chryssovitsio"
+    },
+    "80": {
+      "code": "taxi-base-40080",
+      "name_el": "Άστρους",
+      "name_en": "Astros",
+      "name_latin": "Astros"
+    },
+    "81": {
+      "code": "taxi-base-40081",
+      "name_el": "Αγίας Σοφίας",
+      "name_en": "Aghia Sofia",
+      "name_latin": "Aghia Sofia"
+    },
+    "82": {
+      "code": "taxi-base-40082",
+      "name_el": "Αγίου Ανδρέου",
+      "name_en": "Aghios Andreas",
+      "name_latin": "Aghios Andreas"
+    },
+    "83": {
+      "code": "taxi-base-40083",
+      "name_el": "Αγίου Γεωργίου",
+      "name_en": "Aghios Georgios",
+      "name_latin": "Aghios Georgios"
+    },
+    "84": {
+      "code": "taxi-base-40084",
+      "name_el": "Αγίου Πέτρου",
+      "name_en": "Aghios Petros",
+      "name_latin": "Aghios Petros"
+    },
+    "85": {
+      "code": "taxi-base-40085",
+      "name_el": "Βερβένων",
+      "name_en": "Vervena",
+      "name_latin": "Vervena"
+    },
+    "86": {
+      "code": "taxi-base-40086",
+      "name_el": "Δολιανών",
+      "name_en": "Doliana",
+      "name_latin": "Doliana"
+    },
+    "87": {
+      "code": "taxi-base-40087",
+      "name_el": "Ελάτου",
+      "name_en": "Elatos",
+      "name_latin": "Elatos"
+    },
+    "88": {
+      "code": "taxi-base-40088",
+      "name_el": "Καράτουλα Κυνουρίας",
+      "name_en": "Karatoulas Kynourias",
+      "name_latin": "Karatoulas Kynourias"
+    },
+    "89": {
+      "code": "taxi-base-40089",
+      "name_el": "Καστανίτσης",
+      "name_en": "Kastanitsa",
+      "name_latin": "Kastanitsa"
+    },
+    "90": {
+      "code": "taxi-base-40090",
+      "name_el": "Καστρίου",
+      "name_en": "Kastri",
+      "name_latin": "Kastri"
+    },
+    "91": {
+      "code": "taxi-base-40091",
+      "name_el": "Κορακοβουνίου",
+      "name_en": "Korakovounio",
+      "name_latin": "Korakovounio"
+    },
+    "92": {
+      "code": "taxi-base-40092",
+      "name_el": "Κουτρούφων",
+      "name_en": "Koutroufa",
+      "name_latin": "Koutroufa"
+    },
+    "93": {
+      "code": "taxi-base-40093",
+      "name_el": "Μελιγούς",
+      "name_en": "Meligou",
+      "name_latin": "Meligou"
+    },
+    "94": {
+      "code": "taxi-base-40094",
+      "name_el": "Μεσορράχης",
+      "name_en": "Messorachi",
+      "name_latin": "Messorachi"
+    },
+    "95": {
+      "code": "taxi-base-40095",
+      "name_el": "Νέας Χώρας",
+      "name_en": "Nea Chora",
+      "name_latin": "Nea Chora"
+    },
+    "96": {
+      "code": "taxi-base-40096",
+      "name_el": "Ξηροπηγάδου",
+      "name_en": "Xiropigado",
+      "name_latin": "Xiropigado"
+    },
+    "97": {
+      "code": "taxi-base-40097",
+      "name_el": "Παραλίου Άστρους",
+      "name_en": "Paralio Astros",
+      "name_latin": "Paralio Astros"
+    },
+    "98": {
+      "code": "taxi-base-40098",
+      "name_el": "Περδικόβρυσης",
+      "name_en": "Perdikovryssi",
+      "name_latin": "Perdikovryssi"
+    },
+    "99": {
+      "code": "taxi-base-40099",
+      "name_el": "Πλατάνας",
+      "name_en": "Platana",
+      "name_latin": "Platana"
+    },
+    "100": {
+      "code": "taxi-base-40100",
+      "name_el": "Πλατάνου",
+      "name_en": "Platanos",
+      "name_latin": "Platanos"
+    },
+    "101": {
+      "code": "taxi-base-40101",
+      "name_el": "Πραστού",
+      "name_en": "Prastos",
+      "name_latin": "Prastos"
+    },
+    "102": {
+      "code": "taxi-base-40102",
+      "name_el": "Σιταίνης",
+      "name_en": "Sitena",
+      "name_latin": "Sitena"
+    },
+    "103": {
+      "code": "taxi-base-40103",
+      "name_el": "Στόλου",
+      "name_en": "Stolos",
+      "name_latin": "Stolos"
+    },
+    "104": {
+      "code": "taxi-base-40104",
+      "name_el": "Χαράδρου",
+      "name_en": "Charadros",
+      "name_latin": "Charadros"
+    },
+    "105": {
+      "code": "taxi-base-40105",
+      "name_el": "Ωριάς ή Ωργιάς",
+      "name_en": "Oria",
+      "name_latin": "Oria"
+    },
+    "106": {
+      "code": "taxi-base-40106",
+      "name_el": "Δημητσάνης",
+      "name_en": "Dimitsana",
+      "name_latin": "Dimitsana"
+    },
+    "107": {
+      "code": "taxi-base-40107",
+      "name_el": "Ζατούνης",
+      "name_en": "Zatouna",
+      "name_latin": "Zatouna"
+    },
+    "108": {
+      "code": "taxi-base-40108",
+      "name_el": "Ζιγοβιστίου",
+      "name_en": "Zigovisti",
+      "name_latin": "Zigovisti"
+    },
+    "109": {
+      "code": "taxi-base-40109",
+      "name_el": "Μελισσοπέτρας",
+      "name_en": "Melissopetra",
+      "name_latin": "Melissopetra"
+    },
+    "110": {
+      "code": "taxi-base-40110",
+      "name_el": "Παναγίας",
+      "name_en": "Panaghia",
+      "name_latin": "Panaghia"
+    },
+    "111": {
+      "code": "taxi-base-40111",
+      "name_el": "Ράδου",
+      "name_en": "Rados",
+      "name_latin": "Rados"
+    },
+    "112": {
+      "code": "taxi-base-40112",
+      "name_el": "Ριζοσπηλιάς",
+      "name_en": "Rizospilia",
+      "name_latin": "Rizospilia"
+    },
+    "113": {
+      "code": "taxi-base-40113",
+      "name_el": "Βυτίνας",
+      "name_en": "Vytina",
+      "name_latin": "Vytina"
+    },
+    "114": {
+      "code": "taxi-base-40114",
+      "name_el": "Ελάτης",
+      "name_en": "Elati",
+      "name_latin": "Elati"
+    },
+    "115": {
+      "code": "taxi-base-40115",
+      "name_el": "Καμενίτσης",
+      "name_en": "Kamenitsa",
+      "name_latin": "Kamenitsa"
+    },
+    "116": {
+      "code": "taxi-base-40116",
+      "name_el": "Λάστης",
+      "name_en": "Lasta",
+      "name_latin": "Lasta"
+    },
+    "117": {
+      "code": "taxi-base-40117",
+      "name_el": "Μαγουλιάνων",
+      "name_en": "Magouliana",
+      "name_latin": "Magouliana"
+    },
+    "118": {
+      "code": "taxi-base-40118",
+      "name_el": "Νυμφασίας",
+      "name_en": "Nymfassia",
+      "name_latin": "Nymfassia"
+    },
+    "119": {
+      "code": "taxi-base-40119",
+      "name_el": "Πυργακίου",
+      "name_en": "Pyrgaki",
+      "name_latin": "Pyrgaki"
+    },
+    "120": {
+      "code": "taxi-base-40120",
+      "name_el": "Παλούμπας",
+      "name_en": "Palouba",
+      "name_latin": "Palouba"
+    },
+    "121": {
+      "code": "taxi-base-40121",
+      "name_el": "Αγίου Ιωάννου Αρχαίας Ηραίας",
+      "name_en": "Aghios Ioannis Archeas Ireas",
+      "name_latin": "Aghios Ioannis Archeas Ireas"
+    },
+    "122": {
+      "code": "taxi-base-40122",
+      "name_el": "Αραχόβης",
+      "name_en": "Arachova",
+      "name_latin": "Arachova"
+    },
+    "123": {
+      "code": "taxi-base-40123",
+      "name_el": "Κακουραίικων",
+      "name_en": "Kakoureika",
+      "name_latin": "Kakoureika"
+    },
+    "124": {
+      "code": "taxi-base-40124",
+      "name_el": "Κοκκινορράχης",
+      "name_en": "Kokkinorachi",
+      "name_latin": "Kokkinorachi"
+    },
+    "125": {
+      "code": "taxi-base-40125",
+      "name_el": "Κοκκορά",
+      "name_en": "Kokkoras",
+      "name_latin": "Kokkoras"
+    },
+    "126": {
+      "code": "taxi-base-40126",
+      "name_el": "Λιοδώρας",
+      "name_en": "Liodora",
+      "name_latin": "Liodora"
+    },
+    "127": {
+      "code": "taxi-base-40127",
+      "name_el": "Λυκούρεση",
+      "name_en": "Lykouressis",
+      "name_latin": "Lykouressis"
+    },
+    "128": {
+      "code": "taxi-base-40128",
+      "name_el": "Λυσσαρέας",
+      "name_en": "Lyssarea",
+      "name_latin": "Lyssarea"
+    },
+    "129": {
+      "code": "taxi-base-40129",
+      "name_el": "Όχθιας",
+      "name_en": "Ochthia",
+      "name_latin": "Ochthia"
+    },
+    "130": {
+      "code": "taxi-base-40130",
+      "name_el": "Πυρί",
+      "name_en": "Pyri",
+      "name_latin": "Pyri"
+    },
+    "131": {
+      "code": "taxi-base-40131",
+      "name_el": "Ράφτη",
+      "name_en": "Raftis",
+      "name_latin": "Raftis"
+    },
+    "132": {
+      "code": "taxi-base-40132",
+      "name_el": "Σαρακινίου Ηραίας",
+      "name_en": "Sarakinio Ireas",
+      "name_latin": "Sarakinio Ireas"
+    },
+    "133": {
+      "code": "taxi-base-40133",
+      "name_el": "Σέρβου",
+      "name_en": "Servos",
+      "name_latin": "Servos"
+    },
+    "134": {
+      "code": "taxi-base-40134",
+      "name_el": "Χρυσοχωρίου",
+      "name_en": "Chryssochori",
+      "name_latin": "Chryssochori"
+    },
+    "135": {
+      "code": "taxi-base-40135",
+      "name_el": "Ψαρίου",
+      "name_en": "Psari",
+      "name_latin": "Psari"
+    },
+    "136": {
+      "code": "taxi-base-40136",
+      "name_el": "Μυγδαλιάς",
+      "name_en": "Mygdalia",
+      "name_latin": "Mygdalia"
+    },
+    "137": {
+      "code": "taxi-base-40137",
+      "name_el": "Αγριδίου",
+      "name_en": "Agridio",
+      "name_latin": "Agridio"
+    },
+    "138": {
+      "code": "taxi-base-40138",
+      "name_el": "Βαλτεσινίκου",
+      "name_en": "Valtessiniko",
+      "name_latin": "Valtessiniko"
+    },
+    "139": {
+      "code": "taxi-base-40139",
+      "name_el": "Δρακοβουνίου",
+      "name_en": "Drakovounio",
+      "name_latin": "Drakovounio"
+    },
+    "140": {
+      "code": "taxi-base-40140",
+      "name_el": "Θεοκτίστου",
+      "name_en": "Theoktisto",
+      "name_latin": "Theoktisto"
+    },
+    "141": {
+      "code": "taxi-base-40141",
+      "name_el": "Κερπινής",
+      "name_en": "Kerpini",
+      "name_latin": "Kerpini"
+    },
+    "142": {
+      "code": "taxi-base-40142",
+      "name_el": "Ξηροκαριταίνης",
+      "name_en": "Xirokaritena",
+      "name_latin": "Xirokaritena"
+    },
+    "143": {
+      "code": "taxi-base-40143",
+      "name_el": "Πουρναριάς",
+      "name_en": "Pournaria",
+      "name_latin": "Pournaria"
+    },
+    "144": {
+      "code": "taxi-base-40144",
+      "name_el": "Πρασίνου",
+      "name_en": "Prassino",
+      "name_latin": "Prassino"
+    },
+    "145": {
+      "code": "taxi-base-40145",
+      "name_el": "Κοντοβαζαίνης",
+      "name_en": "Kontovazena",
+      "name_latin": "Kontovazena"
+    },
+    "146": {
+      "code": "taxi-base-40146",
+      "name_el": "Βάχλιας",
+      "name_en": "Vachlia",
+      "name_latin": "Vachlia"
+    },
+    "147": {
+      "code": "taxi-base-40147",
+      "name_el": "Βελημαχίου",
+      "name_en": "Velimachi",
+      "name_latin": "Velimachi"
+    },
+    "148": {
+      "code": "taxi-base-40148",
+      "name_el": "Βιδιακίου",
+      "name_en": "Vidiakio",
+      "name_latin": "Vidiakio"
+    },
+    "149": {
+      "code": "taxi-base-40149",
+      "name_el": "Βούτση",
+      "name_en": "Voutsis",
+      "name_latin": "Voutsis"
+    },
+    "150": {
+      "code": "taxi-base-40150",
+      "name_el": "Δήμητρας",
+      "name_en": "Dimitra",
+      "name_latin": "Dimitra"
+    },
+    "151": {
+      "code": "taxi-base-40151",
+      "name_el": "Καρδαριτσίου",
+      "name_en": "Kardaritsio",
+      "name_latin": "Kardaritsio"
+    },
+    "152": {
+      "code": "taxi-base-40152",
+      "name_el": "Μοναστηρακίου",
+      "name_en": "Monastiraki",
+      "name_latin": "Monastiraki"
+    },
+    "153": {
+      "code": "taxi-base-40153",
+      "name_el": "Παραλογγών",
+      "name_en": "Paraloghi",
+      "name_latin": "Paraloghi"
+    },
+    "154": {
+      "code": "taxi-base-40154",
+      "name_el": "Λαγκαδίων",
+      "name_en": "Lagadia",
+      "name_latin": "Lagadia"
+    },
+    "155": {
+      "code": "taxi-base-40155",
+      "name_el": "Λευκοχωρίου",
+      "name_en": "Lefkochori",
+      "name_latin": "Lefkochori"
+    },
+    "156": {
+      "code": "taxi-base-40156",
+      "name_el": "Στεμνίτσης",
+      "name_en": "Stemnitsa",
+      "name_latin": "Stemnitsa"
+    },
+    "157": {
+      "code": "taxi-base-40157",
+      "name_el": "Ελληνικού",
+      "name_en": "Elliniko",
+      "name_latin": "Elliniko"
+    },
+    "158": {
+      "code": "taxi-base-40158",
+      "name_el": "Παλαμαρίου",
+      "name_en": "Palamari",
+      "name_latin": "Palamari"
+    },
+    "159": {
+      "code": "taxi-base-40159",
+      "name_el": "Παύλιας",
+      "name_en": "Pavlia",
+      "name_latin": "Pavlia"
+    },
+    "160": {
+      "code": "taxi-base-40160",
+      "name_el": "Σύρνας",
+      "name_en": "Syrna",
+      "name_latin": "Syrna"
+    },
+    "161": {
+      "code": "taxi-base-40161",
+      "name_el": "Τροπαίων",
+      "name_en": "Tropea",
+      "name_latin": "Tropea"
+    },
+    "162": {
+      "code": "taxi-base-40162",
+      "name_el": "Αετορράχη",
+      "name_en": "Aetorrachi",
+      "name_latin": "Aetorrachi"
+    },
+    "163": {
+      "code": "taxi-base-40163",
+      "name_el": "Βυζικίου",
+      "name_en": "Vyzikio",
+      "name_latin": "Vyzikio"
+    },
+    "164": {
+      "code": "taxi-base-40164",
+      "name_el": "Δόξης",
+      "name_en": "Doxa",
+      "name_latin": "Doxa"
+    },
+    "165": {
+      "code": "taxi-base-40165",
+      "name_el": "Καλλιανίου",
+      "name_en": "Kallianio",
+      "name_latin": "Kallianio"
+    },
+    "166": {
+      "code": "taxi-base-40166",
+      "name_el": "Καστρακίου",
+      "name_en": "Kastraki",
+      "name_latin": "Kastraki"
+    },
+    "167": {
+      "code": "taxi-base-40167",
+      "name_el": "Λιβαδακίου",
+      "name_en": "Livadaki",
+      "name_latin": "Livadaki"
+    },
+    "168": {
+      "code": "taxi-base-40168",
+      "name_el": "Νεοχωρίου Γορτυνίας",
+      "name_en": "Neochori Gortynias",
+      "name_latin": "Neochori Gortynias"
+    },
+    "169": {
+      "code": "taxi-base-40169",
+      "name_el": "ΜΠΕΡΤΣΙΑ",
+      "name_en": "Bertsia",
+      "name_latin": "Bertsia"
+    },
+    "170": {
+      "code": "taxi-base-40170",
+      "name_el": "Περδικονερίου",
+      "name_en": "Perdikoneri",
+      "name_latin": "Perdikoneri"
+    },
+    "171": {
+      "code": "taxi-base-40171",
+      "name_el": "Ραχών",
+      "name_en": "Raches",
+      "name_latin": "Raches"
+    },
+    "172": {
+      "code": "taxi-base-40172",
+      "name_el": "Σπάθαρη",
+      "name_en": "Spatharis",
+      "name_latin": "Spatharis"
+    },
+    "173": {
+      "code": "taxi-base-40173",
+      "name_el": "Σταυροδρομίου",
+      "name_en": "Stavrodromi",
+      "name_latin": "Stavrodromi"
+    },
+    "174": {
+      "code": "taxi-base-40174",
+      "name_el": "Τριποταμιάς",
+      "name_en": "Tripotamia",
+      "name_latin": "Tripotamia"
+    },
+    "175": {
+      "code": "taxi-base-40175",
+      "name_el": "Χώρας",
+      "name_en": "Chora",
+      "name_latin": "Chora"
+    },
+    "176": {
+      "code": "taxi-base-40176",
+      "name_el": "Μεγαλοπόλεως",
+      "name_en": "Megalopoli",
+      "name_latin": "Megalopoli"
+    },
+    "177": {
+      "code": "taxi-base-40177",
+      "name_el": "Ανθοχωρίου",
+      "name_en": "Anthochori",
+      "name_latin": "Anthochori"
+    },
+    "178": {
+      "code": "taxi-base-40178",
+      "name_el": "Άνω Καρυών",
+      "name_en": "Ano Karyes",
+      "name_latin": "Ano Karyes"
+    },
+    "179": {
+      "code": "taxi-base-40179",
+      "name_el": "Βάγγου",
+      "name_en": "Vagos",
+      "name_latin": "Vagos"
+    },
+    "180": {
+      "code": "taxi-base-40180",
+      "name_el": "Βάστα",
+      "name_en": "Vastas",
+      "name_latin": "Vastas"
+    },
+    "181": {
+      "code": "taxi-base-40181",
+      "name_el": "Γεφύρας",
+      "name_en": "Gefyra",
+      "name_latin": "Gefyra"
+    },
+    "182": {
+      "code": "taxi-base-40182",
+      "name_el": "Θωκνίας",
+      "name_en": "Thoknia",
+      "name_latin": "Thoknia"
+    },
+    "183": {
+      "code": "taxi-base-40183",
+      "name_el": "Ίσαρη",
+      "name_en": "Issaris",
+      "name_latin": "Issaris"
+    },
+    "184": {
+      "code": "taxi-base-40184",
+      "name_el": "Ισώματος Καρυών",
+      "name_en": "Issoma Karyon",
+      "name_latin": "Issoma Karyon"
+    },
+    "185": {
+      "code": "taxi-base-40185",
+      "name_el": "Καράτουλα",
+      "name_en": "Karatoulas",
+      "name_latin": "Karatoulas"
+    },
+    "186": {
+      "code": "taxi-base-40186",
+      "name_el": "Καστανοχωρίου",
+      "name_en": "Kastanochori",
+      "name_latin": "Kastanochori"
+    },
+    "187": {
+      "code": "taxi-base-40187",
+      "name_el": "Κάτω Καρυών",
+      "name_en": "Kato Karyes",
+      "name_latin": "Kato Karyes"
+    },
+    "188": {
+      "code": "taxi-base-40188",
+      "name_el": "Λυκαίου",
+      "name_en": "Lykeo",
+      "name_latin": "Lykeo"
+    },
+    "189": {
+      "code": "taxi-base-40189",
+      "name_el": "Λυκοσούρας",
+      "name_en": "Lykossoura",
+      "name_latin": "Lykossoura"
+    },
+    "190": {
+      "code": "taxi-base-40190",
+      "name_el": "Λυκοχίων",
+      "name_en": "Lykochia",
+      "name_latin": "Lykochia"
+    },
+    "191": {
+      "code": "taxi-base-40191",
+      "name_el": "Μακρυσίου",
+      "name_en": "Makryssio",
+      "name_latin": "Makryssio"
+    },
+    "192": {
+      "code": "taxi-base-40192",
+      "name_el": "Μαλλωτών",
+      "name_en": "Mallota",
+      "name_latin": "Mallota"
+    },
+    "193": {
+      "code": "taxi-base-40193",
+      "name_el": "Μαραθούσσης",
+      "name_en": "Marathoussa",
+      "name_latin": "Marathoussa"
+    },
+    "194": {
+      "code": "taxi-base-40194",
+      "name_el": "Νέας Εκκλησούλας",
+      "name_en": "Nea Eklissoula",
+      "name_latin": "Nea Eklissoula"
+    },
+    "195": {
+      "code": "taxi-base-40195",
+      "name_el": "Νεοχωρίου Λυκοσούρας",
+      "name_en": "Neochori Lykossouras",
+      "name_latin": "Neochori Lykossouras"
+    },
+    "196": {
+      "code": "taxi-base-40196",
+      "name_el": "Παραδεισίων",
+      "name_en": "Paradissia",
+      "name_latin": "Paradissia"
+    },
+    "197": {
+      "code": "taxi-base-40197",
+      "name_el": "Περιβολίων",
+      "name_en": "Perivolia",
+      "name_latin": "Perivolia"
+    },
+    "198": {
+      "code": "taxi-base-40198",
+      "name_el": "Πλάκας",
+      "name_en": "Plaka",
+      "name_latin": "Plaka"
+    },
+    "199": {
+      "code": "taxi-base-40199",
+      "name_el": "Ραψομμάτη",
+      "name_en": "Rapsommatis",
+      "name_latin": "Rapsommatis"
+    },
+    "200": {
+      "code": "taxi-base-40200",
+      "name_el": "Σουλίου",
+      "name_en": "Souli",
+      "name_latin": "Souli"
+    },
+    "201": {
+      "code": "taxi-base-40201",
+      "name_el": "Σούλου",
+      "name_en": "Soulos",
+      "name_latin": "Soulos"
+    },
+    "202": {
+      "code": "taxi-base-40202",
+      "name_el": "Τριλόφου",
+      "name_en": "Trilofo",
+      "name_latin": "Trilofo"
+    },
+    "203": {
+      "code": "taxi-base-40203",
+      "name_el": "Τριποτάμου",
+      "name_en": "Tripotamo",
+      "name_latin": "Tripotamo"
+    },
+    "204": {
+      "code": "taxi-base-40204",
+      "name_el": "Χιράδων",
+      "name_en": "Chirades",
+      "name_latin": "Chirades"
+    },
+    "205": {
+      "code": "taxi-base-40205",
+      "name_el": "Χράνων",
+      "name_en": "Chrani",
+      "name_latin": "Chrani"
+    },
+    "206": {
+      "code": "taxi-base-40206",
+      "name_el": "Χωρέμη",
+      "name_en": "Choremis",
+      "name_latin": "Choremis"
+    },
+    "207": {
+      "code": "taxi-base-40207",
+      "name_el": "Καριταίνης",
+      "name_en": "Karitena",
+      "name_latin": "Karitena"
+    },
+    "208": {
+      "code": "taxi-base-40208",
+      "name_el": "Ατσιχόλου",
+      "name_en": "Atsicholos",
+      "name_latin": "Atsicholos"
+    },
+    "209": {
+      "code": "taxi-base-40209",
+      "name_el": "Ζώνης",
+      "name_en": "Zoni",
+      "name_latin": "Zoni"
+    },
+    "210": {
+      "code": "taxi-base-40210",
+      "name_el": "Κατσίμπαλη",
+      "name_en": "Katsibalis",
+      "name_latin": "Katsibalis"
+    },
+    "211": {
+      "code": "taxi-base-40211",
+      "name_el": "Κοτυλίου",
+      "name_en": "Kotilio",
+      "name_latin": "Kotilio"
+    },
+    "212": {
+      "code": "taxi-base-40212",
+      "name_el": "Κουρουνιού",
+      "name_en": "Kourounios",
+      "name_latin": "Kourounios"
+    },
+    "213": {
+      "code": "taxi-base-40213",
+      "name_el": "Κυπαρισσίων",
+      "name_en": "Kyparissia",
+      "name_latin": "Kyparissia"
+    },
+    "214": {
+      "code": "taxi-base-40214",
+      "name_el": "Μάραθα",
+      "name_en": "Marathas",
+      "name_latin": "Marathas"
+    },
+    "215": {
+      "code": "taxi-base-40215",
+      "name_el": "Μαυριών",
+      "name_en": "Mavria",
+      "name_latin": "Mavria"
+    },
+    "216": {
+      "code": "taxi-base-40216",
+      "name_el": "Σαρακινίου",
+      "name_en": "Sarakinio",
+      "name_latin": "Sarakinio"
+    },
+    "217": {
+      "code": "taxi-base-40217",
+      "name_el": "Λεονταρίου",
+      "name_en": "Leontari",
+      "name_latin": "Leontari"
+    },
+    "218": {
+      "code": "taxi-base-40218",
+      "name_el": "Ακόβου",
+      "name_en": "Akovos",
+      "name_latin": "Akovos"
+    },
+    "219": {
+      "code": "taxi-base-40219",
+      "name_el": "Αναβρυτού",
+      "name_en": "Anavryto",
+      "name_latin": "Anavryto"
+    },
+    "220": {
+      "code": "taxi-base-40220",
+      "name_el": "Ανεμοδουρίου",
+      "name_en": "Anemodourio",
+      "name_latin": "Anemodourio"
+    },
+    "221": {
+      "code": "taxi-base-40221",
+      "name_el": "Βελιγοστής",
+      "name_en": "Veligosti",
+      "name_latin": "Veligosti"
+    },
+    "222": {
+      "code": "taxi-base-40222",
+      "name_el": "Βουτσαρά",
+      "name_en": "Voutsaras",
+      "name_latin": "Voutsaras"
+    },
+    "223": {
+      "code": "taxi-base-40223",
+      "name_el": "Γιανναίων",
+      "name_en": "Giannei",
+      "name_latin": "Giannei"
+    },
+    "224": {
+      "code": "taxi-base-40224",
+      "name_el": "Γραικού",
+      "name_en": "Grekos",
+      "name_latin": "Grekos"
+    },
+    "225": {
+      "code": "taxi-base-40225",
+      "name_el": "Δυρραχίου",
+      "name_en": "Dyrrachio",
+      "name_latin": "Dyrrachio"
+    },
+    "226": {
+      "code": "taxi-base-40226",
+      "name_el": "Ελληνίτσης",
+      "name_en": "Ellinitsa",
+      "name_latin": "Ellinitsa"
+    },
+    "227": {
+      "code": "taxi-base-40227",
+      "name_el": "Καμάρας",
+      "name_en": "Kamara",
+      "name_latin": "Kamara"
+    },
+    "228": {
+      "code": "taxi-base-40228",
+      "name_el": "Λεπτινίου",
+      "name_en": "Leptinio",
+      "name_latin": "Leptinio"
+    },
+    "229": {
+      "code": "taxi-base-40229",
+      "name_el": "Νεοχωρίου Φαλαισίας",
+      "name_en": "Neochori Falessias",
+      "name_latin": "Neochori Falessias"
+    },
+    "230": {
+      "code": "taxi-base-40230",
+      "name_el": "Πετρίνας",
+      "name_en": "Petrina",
+      "name_latin": "Petrina"
+    },
+    "231": {
+      "code": "taxi-base-40231",
+      "name_el": "Ποταμιάς",
+      "name_en": "Potamia",
+      "name_latin": "Potamia"
+    },
+    "232": {
+      "code": "taxi-base-40232",
+      "name_el": "Ρουτσίου",
+      "name_en": "Routsio",
+      "name_latin": "Routsio"
+    },
+    "233": {
+      "code": "taxi-base-40233",
+      "name_el": "Σκορτσινού",
+      "name_en": "Skortsinos",
+      "name_latin": "Skortsinos"
+    },
+    "234": {
+      "code": "taxi-base-40234",
+      "name_el": "Σουλαρίου",
+      "name_en": "Soulario",
+      "name_latin": "Soulario"
+    },
+    "235": {
+      "code": "taxi-base-40235",
+      "name_el": "Τουρκολέκα",
+      "name_en": "Tourkolekas",
+      "name_latin": "Tourkolekas"
+    },
+    "236": {
+      "code": "taxi-base-40236",
+      "name_el": "Φαλαισίας",
+      "name_en": "Falessia",
+      "name_latin": "Falessia"
+    },
+    "237": {
+      "code": "taxi-base-40237",
+      "name_el": "Λεωνιδίου",
+      "name_en": "Leonidio",
+      "name_latin": "Leonidio"
+    },
+    "238": {
+      "code": "taxi-base-40238",
+      "name_el": "Αγίου Βασιλείου Κυνουρίας",
+      "name_en": "Aghios Vassilios Kynourias",
+      "name_latin": "Aghios Vassilios Kynourias"
+    },
+    "239": {
+      "code": "taxi-base-40239",
+      "name_el": "Βλησιδιάς",
+      "name_en": "Vlissidia",
+      "name_latin": "Vlissidia"
+    },
+    "240": {
+      "code": "taxi-base-40240",
+      "name_el": "Κουνουπιάς",
+      "name_en": "Kounoupia",
+      "name_latin": "Kounoupia"
+    },
+    "241": {
+      "code": "taxi-base-40241",
+      "name_el": "Μαρίου",
+      "name_en": "Mario",
+      "name_latin": "Mario"
+    },
+    "242": {
+      "code": "taxi-base-40242",
+      "name_el": "Παλαιοχωρίου",
+      "name_en": "Paleochori",
+      "name_latin": "Paleochori"
+    },
+    "243": {
+      "code": "taxi-base-40243",
+      "name_el": "Πελετών",
+      "name_en": "Peleta",
+      "name_latin": "Peleta"
+    },
+    "244": {
+      "code": "taxi-base-40244",
+      "name_el": "Πηγαδίου",
+      "name_en": "Pigadi",
+      "name_latin": "Pigadi"
+    },
+    "245": {
+      "code": "taxi-base-40245",
+      "name_el": "Πλατανακίου",
+      "name_en": "Platanaki",
+      "name_latin": "Platanaki"
+    },
+    "246": {
+      "code": "taxi-base-40246",
+      "name_el": "Πουλίθρων",
+      "name_en": "Poulithra",
+      "name_latin": "Poulithra"
+    },
+    "247": {
+      "code": "taxi-base-40247",
+      "name_el": "Πραγματευτή",
+      "name_en": "Pragmateftis",
+      "name_latin": "Pragmateftis"
+    },
+    "248": {
+      "code": "taxi-base-40248",
+      "name_el": "Τσιταλίων",
+      "name_en": "Tsitalia",
+      "name_latin": "Tsitalia"
+    },
+    "249": {
+      "code": "taxi-base-40249",
+      "name_el": "Κοσμά",
+      "name_en": "Cosmas",
+      "name_latin": "Cosmas"
+    },
+    "250": {
+      "code": "taxi-base-40250",
+      "name_el": "Τυρού",
+      "name_en": "Tyros",
+      "name_latin": "Tyros"
+    },
+    "251": {
+      "code": "taxi-base-40251",
+      "name_el": "Πέρα Μελάνων",
+      "name_en": "Pera Melana",
+      "name_latin": "Pera Melana"
+    },
+    "252": {
+      "code": "taxi-base-40252",
+      "name_el": "Σαπουνακαίϊκων",
+      "name_en": "Sapounakeika",
+      "name_latin": "Sapounakeika"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010101"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40001. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010102"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40002. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010103"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40003. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010104"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40004. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010105"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40005. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010106"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40006. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010107"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40007. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010108"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40008. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010109"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40009. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010110"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40010. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010111"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40011. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010201"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40012. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010202"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40013. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010203"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40014. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010204"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40015. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010205"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40016. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010206"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40017. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010207"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40018. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010208"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40019. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010209"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40020. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010210"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40021. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010211"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40022. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010212"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40023. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010213"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40024. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010214"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40025. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010301"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40026. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010302"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40027. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010303"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40028. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010304"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40029. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010305"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40030. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010306"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40031. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010401"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40032. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010402"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40033. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010403"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40034. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010404"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40035. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010405"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40036. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010406"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40037. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010407"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40038. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010408"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40039. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010409"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40040. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010410"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40041. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010411"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40042. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010501"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40043. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010502"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40044. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010503"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40045. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010504"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40046. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010505"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40047. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010506"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40048. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010507"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40049. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010601"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40050. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010602"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40051. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010603"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40052. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010604"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40053. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010605"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40054. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010606"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40055. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010607"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40056. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010701"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40057. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010702"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40058. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010703"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40059. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010704"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40060. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010705"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40061. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010706"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40062. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010707"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40063. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010708"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40064. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010709"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40065. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010710"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40066. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010711"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40067. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010712"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40068. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010713"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40069. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010714"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40070. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010715"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40071. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010716"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40072. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010801"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40073. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010802"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40074. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010803"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40075. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010804"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40076. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010805"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40077. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010806"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40078. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "40010807"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40079. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020001"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40080. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020002"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40081. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020003"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40082. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020004"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40083. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020005"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40084. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020006"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40085. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020007"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40086. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 87,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020008"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40087. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 88,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020009"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40088. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 89,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020010"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40089. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 90,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020011"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40090. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 91,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020012"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40091. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 92,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020013"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40092. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 93,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020014"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40093. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 94,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020015"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40094. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 95,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020016"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40095. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 96,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020017"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40096. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 97,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020018"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40097. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 98,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020019"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40098. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 99,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020020"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40099. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 100,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020021"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40100. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 101,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020022"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40101. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 102,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020023"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40102. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 103,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020024"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40103. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 104,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020025"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40104. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 105,
+      "district_sequence": 1,
+      "community_codes": [
+        "40020026"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40105. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 106,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030101"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40106. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 107,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030102"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40107. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 108,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030103"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40108. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 109,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030104"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40109. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 110,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030105"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40110. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 111,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030106"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40111. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 112,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030107"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40112. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 113,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030201"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40113. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 114,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030202"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40114. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 115,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030203"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40115. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 116,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030204"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40116. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 117,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030205"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40117. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 118,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030206"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40118. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 119,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030207"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40119. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 120,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030301"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40120. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 121,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030302"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40121. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 122,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030303"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40122. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 123,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030304"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40123. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 124,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030305"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40124. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 125,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030306"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40125. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 126,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030307"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40126. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 127,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030309"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40127. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 128,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030310"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40128. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 129,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030311"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40129. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 130,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030312"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40130. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 131,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030313"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40131. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 132,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030314"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40132. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 133,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030315"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40133. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 134,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030316"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40134. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 135,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030317"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40135. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 136,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030401"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40136. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 137,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030402"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40137. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 138,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030403"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40138. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 139,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030404"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40139. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 140,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030405"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40140. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 141,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030406"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40141. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 142,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030407"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40142. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 143,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030408"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40143. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 144,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030409"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40144. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 145,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030501"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40145. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 146,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030502"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40146. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 147,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030503"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40147. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 148,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030504"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40148. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 149,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030505"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40149. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 150,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030506"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40150. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 151,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030507"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40151. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 152,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030508"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40152. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 153,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030509"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40153. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 154,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030601"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40154. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 155,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030602"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40155. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 156,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030701"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40156. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 157,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030702"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40157. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 158,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030703"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40158. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 159,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030704"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40159. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 160,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030705"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40160. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 161,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030801"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40161. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 162,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030802"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40162. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 163,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030803"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40163. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 164,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030804"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40164. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 165,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030805"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40165. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 166,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030806"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40166. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 167,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030807"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40167. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 170,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030809"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40170. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 171,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030810"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40171. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 172,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030811"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40172. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 173,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030812"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40173. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 174,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030813"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40174. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 175,
+      "district_sequence": 1,
+      "community_codes": [
+        "40030814"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40175. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 176,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040101"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40176. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 177,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040102"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40177. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 178,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040103"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40178. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 179,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040104"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40179. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 180,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040105"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40180. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 181,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040106"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40181. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 182,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040107"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40182. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 183,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040108"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40183. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 184,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040109"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40184. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 185,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040110"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40185. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 186,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040111"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40186. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 187,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040112"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40187. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 188,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040113"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40188. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 189,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040114"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40189. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 190,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040115"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40190. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 191,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040116"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40191. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 192,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040117"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40192. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 193,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040118"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40193. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 194,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040119"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40194. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 195,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040120"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40195. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 196,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040121"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40196. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 197,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040122"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40197. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 198,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040123"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40198. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 199,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040124"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40199. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 200,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040125"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40200. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 201,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040126"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40201. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 202,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040127"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40202. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 203,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040128"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40203. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 204,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040129"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40204. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 205,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040130"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40205. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 206,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040131"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40206. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 207,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040201"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40207. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 208,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040202"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40208. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 209,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040203"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40209. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 210,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040204"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40210. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 211,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040205"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40211. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 212,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040206"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40212. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 213,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040207"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40213. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 214,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040208"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40214. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 215,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040209"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40215. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 216,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040210"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40216. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 217,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040301"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40217. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 218,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040302"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40218. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 219,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040303"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40219. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 220,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040304"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40220. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 221,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040305"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40221. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 222,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040306"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40222. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 223,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040307"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40223. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 224,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040308"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40224. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 225,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040309"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40225. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 226,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040310"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40226. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 227,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040311"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40227. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 228,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040312"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40228. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 229,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040313"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40229. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 230,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040314"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40230. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 231,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040315"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40231. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 232,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040316"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40232. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 233,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040317"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40233. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 234,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040318"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40234. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 235,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040319"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40235. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 236,
+      "district_sequence": 1,
+      "community_codes": [
+        "40040320"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40236. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 237,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050101"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40237. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 238,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050102"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40238. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 239,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050103"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40239. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 240,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050104"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40240. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 241,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050105"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40241. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 242,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050106"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40242. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 243,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050107"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40243. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 244,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050108"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40244. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 245,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050109"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40245. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 246,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050110"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40246. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 247,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050111"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40247. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 248,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050112"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40248. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 249,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050201"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40249. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 250,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050301"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40250. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 251,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050302"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40251. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 252,
+      "district_sequence": 1,
+      "community_codes": [
+        "40050303"
+      ],
+      "evidence": "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json: taxi-base-40252. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Adopted2013 decision p27, merger paragraphs and ambiguous table cells visually inspected. Exact canonical/verbatim separation retained. See visual review and historical crosswalk.",
+    "source_hashes": {
+      "peloponnese-decision-340-2013": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "peloponnese-conversion-2026": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "administrative-fek-a-188-1989": "79034642483ebabd2fa7d66302a3fc0d6849011232802117e8e40ec96639a911",
+      "administrative-fek-a-203-1996": "703f4f6efe78618566a7edcf03bf437be4feb059afe4bcc77be1c0ebdc561572"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+      "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+      "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+      "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+      "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+      "Loutra and Loutra Iraias are two source rows with unproven territorial separation; their current six-settlement community is excluded. Doliana under Heraia is an unidentified historical row; the positively documented North Kynouria Doliana remains included.",
+      "Mpertsia is explicitly a separate settlement seat. Neochori retains the other three settlements by whole-district minus explicit exception inference. Sapounakaiika remains a statutory seat despite absence from the 2026 licensed list."
+    ],
+    "missing_documents": [
+      "Arcadia Transport Directorate territorial register or correction identifying the boundaries/component settlements of the two Loutra rows.",
+      "Correction or archival territorial identification of the Doliana row under Heraia in decision340/2013."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/arcadia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/arcadia-documentary-verification.json",
+      "data/taxi-bases/reports/arcadia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/arcadia-taxi-bases.json": "55910f642160ac8fa730f778ab6f039de075f77649f781de6f3bb3babf730b1d",
+    "data/taxi-bases/datasets/arcadia-taxi-base-municipal-communities.json": "07322652ecfa7afed2b2a71127c2387e731af77c7f8e8d1756f8e58906db96b8",
+    "data/taxi-bases/datasets/arcadia-taxi-base-settlements.json": "707d877f3a1e8b9ff488642994cb4b76424cf30fafcb6abdc629e0666d0b6133"
+  }
+}

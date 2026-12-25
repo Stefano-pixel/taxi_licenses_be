@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "scope": "local_development",
+  "approval_status": "user_approved_for_local_development",
+  "approved_by": "user",
+  "approved_at": "2026-12-25T09:45:05.404Z",
+  "authorization": "Explicit approval of all 3180 national-naming proposals, including the three manual display-name decisions; apply only after isolated migration, population, API and test checks pass.",
+  "bases": 3180,
+  "dataset": "data/taxi-bases/display-names/national.json",
+  "dataset_sha256": "ac0f7fc2a24fc35eded39246d9003d6cc7ecf2f31a31ddeb0bdb64db9ae4ea40",
+  "approved_review_bundle": "data/taxi-bases/reports/review-bundle-national-naming.zip",
+  "approved_review_bundle_sha256": "6ab3b830f7418a4b1306dcfd72c2420d3d655301ef9b3507800c557293f37414",
+  "approved_proposals": "data/taxi-bases/reports/national-taxi-base-naming-proposals.json",
+  "approved_proposals_sha256": "d930305d933aa5991a58bf56bdf6926be2656f597f2cbcb32c47dc47824547cb",
+  "allowed_columns": [
+    "display_name_el",
+    "display_name_en",
+    "display_name_latin"
+  ],
+  "manual_decisions": [
+    {
+      "code": "taxi-base-39105",
+      "names": {
+        "el": "Άγιος Χαράλαμπος (Ηλεία)",
+        "en": "Aghios Charalabos (Elis)",
+        "latin": "Aghios Charalabos (Ilia)"
+      },
+      "documentary_limitations": [
+        "Whole historical districts are linked through documented administrative correspondence and the current ELSTAT hierarchy, cross-checked against every seat. This is an administrative inference, not geometric certification.",
+        "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to find a later amendment does not prove that none exists.",
+        "License invitations and vehicle-conversion tables are follow-up evidence, not exhaustive territorial registers. Reconstructed statutory seats do not imply zero registered taxis.",
+        "Approvals remain pending_user_review. Test approvals may exist only in the isolated copy. No project database access."
+      ]
+    },
+    {
+      "code": "taxi-base-40105",
+      "names": {
+        "el": "Ωριά ή Ωργιά",
+        "en": "Oria or Orgia",
+        "latin": "Oria i Orgia"
+      },
+      "documentary_limitations": [
+        "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+        "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+        "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+        "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+        "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+        "Loutra and Loutra Iraias are two source rows with unproven territorial separation; their current six-settlement community is excluded. Doliana under Heraia is an unidentified historical row; the positively documented North Kynouria Doliana remains included.",
+        "Mpertsia is explicitly a separate settlement seat. Neochori retains the other three settlements by whole-district minus explicit exception inference. Sapounakaiika remains a statutory seat despite absence from the 2026 licensed list."
+      ]
+    },
+    {
+      "code": "taxi-base-42081",
+      "names": {
+        "el": "Αρχαία Σικυώνα – Βασιλικό",
+        "en": "Archaia Sikyona – Vassiliko",
+        "latin": "Archaia Sikyona – Vassiliko"
+      },
+      "documentary_limitations": [
+        "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+        "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+        "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+        "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+        "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+        "Kalentzi is a settlement within Zevgolatio, not a seventh independent community in the adopted merger. Deferred merger requests on p8 were not applied."
+      ]
+    }
+  ],
+  "documentary_reservations": [
+    "taxi-base-39105: the original official heading is truncated. The approved display name does not repair or replace that source heading.",
+    "All existing territorial and regulatory reservations remain unchanged."
+  ],
+  "runtime_source": "taxi_bases columns only; this dataset is a population artifact, not a runtime catalog"
+}

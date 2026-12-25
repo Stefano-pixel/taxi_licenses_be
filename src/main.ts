@@ -68,11 +68,16 @@ export async function createApp(): Promise<NestFastifyApplication> {
     AppModule,
     createHttpAdapter(),
   );
-  await configureApp(app);
-  app.enableShutdownHooks();
-  await app.init();
-  await app.getHttpAdapter().getInstance().ready();
-  return app;
+  try {
+    await configureApp(app);
+    app.enableShutdownHooks();
+    await app.init();
+    await app.getHttpAdapter().getInstance().ready();
+    return app;
+  } catch (error) {
+    await app.close();
+    throw error;
+  }
 }
 
 async function bootstrap(): Promise<void> {

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "regional_unit": "36",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T15:35:52.900Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/lefkada-taxi-base-municipal-communities.json": "a5f78ec3ad128285d86be9aa66e841a1f7232b31a46dcabbe475d9eee5463019",
+    "data/taxi-bases/datasets/lefkada-taxi-base-settlements.json": "b791f48480924caaafae85dc2d6717612ac76d585fd1dc85cd5e680fa144df5d",
+    "data/taxi-bases/datasets/lefkada-taxi-bases-raw.json": "ba90ba61447f5b0afe46c025f62b80a5b938444ac669431b168abb59151a5156",
+    "data/taxi-bases/datasets/lefkada-taxi-bases.json": "d79a6d90db85789e2151d85ade48c0f62c53fc8bc5d4f0779bc367ed8ba35e96",
+    "data/taxi-bases/manifests/36.json": "3316187121a0c4fa6db6aa40b841df7b32ec85891efa4495266c347986fea619",
+    "data/taxi-bases/reports/lefkada-documentary-verification.json": "8134b7048f93c0f5a0aadace580a8ffc5b90d259774dfdb2c27c4e120dbd18d7",
+    "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json": "a5130138e4a9288fb56d0391b47aa2dc6b811899a30977226e677c17ab56f2f8",
+    "data/taxi-bases/reports/lefkada-territorial-register.json": "d755db58d530ec7363baed4165de057b1b8e8f2b35b8695c3684765c0a273c22",
+    "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/ionian-islands/ionian-fek-b-3564-2012.pdf": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+    "data/taxi-bases/sources/ionian-islands/ionian-invitation-53863-6.pdf": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+    "data/taxi-bases/sources/ionian-islands/ionian-invitation-59164-4.pdf": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is supported by historical lists and the current ELSTAT hierarchy, cross-checked against every seat in the unit. This is an explicit administrative inference, not a geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to locate a later amendment does not prove that none exists.",
+      "License invitations are follow-up evidence only and are not an exhaustive territorial register. Registered taxi counts are not inferred to be zero for reconstructed statutory seats.",
+      "Approvals remain pending_user_review. Any trial authorization exists only in the isolated test copy; no project database access is authorized."
+    ],
+    "missing_documents": [
+      "Pre-1997 official settlement allocation to Kalamos or Episkopi, or an explicit taxi territorial decision."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/lefkada-documentary-verification.json",
+      "data/taxi-bases/reports/lefkada-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

@@ -1,0 +1,1650 @@
+{
+  "version": 1,
+  "regional_unit": "26",
+  "scope": [
+    "26"
+  ],
+  "sources": [
+    {
+      "id": "trikala-seat-table-2021",
+      "path": "data/taxi-bases/sources/thessaly/trikala-seat-table-2021.pdf",
+      "sha256": "16f51596725956cb613524a34a473c12d9d2f811b992c96d309b2e0d15977c08",
+      "url": "https://www.thessaly.gov.gr/data/anakoin/2021/an3342a.pdf",
+      "role": "Territorial table"
+    },
+    {
+      "id": "trikala-invitation-2024",
+      "path": "data/taxi-bases/sources/thessaly/trikala-invitation-2024.pdf",
+      "sha256": "375bdd7977979780cd78609e138a7c3e036d22f3050df5bd74c2fb382c46e175",
+      "url": "https://dnpiliou.gov.gr/wp-content/uploads/2024/06/%CE%A10%CE%95%CE%A67%CE%9B%CE%A1-%CE%997%CE%9B-1.pdf",
+      "role": "2024 subsequent citation of founding decision"
+    },
+    {
+      "id": "trikala-seat-decision-2012",
+      "path": "data/taxi-bases/sources/thessaly/trikala-seat-decision-2012.pdf",
+      "sha256": "238c1d41d77a6e0b6038afe2cbdd992a981a8c2bed6c88ae33ae56749fb59e27",
+      "url": "https://farkadona.gr/wp-content/uploads/2024/06/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%95%CE%A3-%CE%9C%CE%9F%CE%9D%CE%91%CE%94%CE%95%CE%A3-%CE%95.%CE%94.%CE%A7.-%CE%A0.%CE%95.-%CE%A4%CE%A1%CE%99%CE%9A%CE%91%CE%9B%CE%A9%CE%9D-%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97-%CE%A0.%CE%A3.-2012.pdf",
+      "role": "Original published decision"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/trikala-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/trikala-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/trikala-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/trikala-taxi-base-settlements.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-26033",
+      "settlement_elstat_code": "2601030201",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 13,
+      "evidence": "Explicit settlement Δενδροχώριον,το in seat 33, 2021 appendix reproducing decision 273/2012, PDF p.13 right column. Current parent 26010302; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26033",
+      "settlement_elstat_code": "2601030202",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 13,
+      "evidence": "Explicit settlement Εξάλοφος,ο in seat 33, 2021 appendix reproducing decision 273/2012, PDF p.13 right column. Current parent 26010302; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26012",
+      "settlement_elstat_code": "2601030203",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 10,
+      "evidence": "Explicit settlement Ματσουκιώτικα,τα in seat 12, 2021 appendix reproducing decision 273/2012, PDF p.10 left column. Current parent 26010302; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26012",
+      "settlement_elstat_code": "2601030302",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 10,
+      "evidence": "Explicit settlement Αμμουδιά,η in seat 12, 2021 appendix reproducing decision 273/2012, PDF p.10 left column. Current parent 26010303; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26033",
+      "settlement_elstat_code": "2601030303",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 13,
+      "evidence": "Explicit settlement Μέλιγος,ο in seat 33, 2021 appendix reproducing decision 273/2012, PDF p.13 right column. Current parent 26010303; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26013",
+      "settlement_elstat_code": "2602040401",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 10,
+      "evidence": "Explicit settlement Ελάφιον,το in seat 13, 2021 appendix reproducing decision 273/2012, PDF p.10 right column. Current parent 26020404; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26022",
+      "settlement_elstat_code": "2602070801",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 12,
+      "evidence": "Explicit settlement Αχελινάδα,η in seat 22, 2021 appendix reproducing decision 273/2012, PDF p.12 left column. Current parent 26020708; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26022",
+      "settlement_elstat_code": "2602070901",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 12,
+      "evidence": "Explicit settlement Καλοχώριον,το in seat 22, 2021 appendix reproducing decision 273/2012, PDF p.12 left column. Current parent 26020709; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-26030",
+      "settlement_elstat_code": "2602080901",
+      "source_id": "trikala-seat-table-2021",
+      "source_page": 12,
+      "evidence": "Explicit settlement Άγιος Δημήτριος,ο in seat 30, 2021 appendix reproducing decision 273/2012, PDF p.12 right column. Current parent 26020809; settlement-level assignment prevents expansion across historical split boundaries.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and visual review; pending user approval",
+    "notes": "All territorial pages 8, 9, 10, 11, 12, 13 inspected; column continuations and original seat numbering retained.",
+    "source_hashes": {
+      "trikala-seat-table-2021": "16f51596725956cb613524a34a473c12d9d2f811b992c96d309b2e0d15977c08",
+      "trikala-invitation-2024": "375bdd7977979780cd78609e138a7c3e036d22f3050df5bd74c2fb382c46e175",
+      "trikala-seat-decision-2012": "238c1d41d77a6e0b6038afe2cbdd992a981a8c2bed6c88ae33ae56749fb59e27"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and the complete amendment chain through 2026-12-24 have not been exhaustively certified.",
+      "Full-district to current-community relationships use administrative continuity and the complete-seat exclusion cross-check; they are not independent boundary certifications.",
+      "Original table row 34 is headed 35η: the official heading number 35 is retained. No additional seat 34 is invented.",
+      "The source prints ΔΟΙΚΗΤΙΚΗ in seat 21; retained in the Greek name.",
+      "Mesiaka is explicitly listed under seat 12; Kato Elati is explicitly listed under seat 33. EETAA records Mesiaka abolished in 2011, but provides no taxi-boundary equivalence. There is no separate current Mesiaka settlement code. Excluding the potentially overlapping current settlement avoids an unsupported whole-territory assignment."
+    ],
+    "missing_documents": [
+      "Regional Transport Directorate clarification or amendment delimiting the Mesiaka territory of seat 12 within current Kato Elati relative to seat 33."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/trikala-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/trikala-documentary-verification.json",
+      "data/taxi-bases/reports/thessaly-23-26-supplemental-evidence.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-26001",
+      "name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "1st Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "1i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "2": {
+      "code": "taxi-base-26002",
+      "name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "2nd Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "2i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "3": {
+      "code": "taxi-base-26003",
+      "name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "3rd Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "3i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "4": {
+      "code": "taxi-base-26004",
+      "name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "4th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "4i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "5": {
+      "code": "taxi-base-26005",
+      "name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "5th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "5i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "6": {
+      "code": "taxi-base-26006",
+      "name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "6th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "6i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "7": {
+      "code": "taxi-base-26007",
+      "name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "7th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "7i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "8": {
+      "code": "taxi-base-26008",
+      "name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "8th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "8i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "9": {
+      "code": "taxi-base-26009",
+      "name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "9th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "9i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "10": {
+      "code": "taxi-base-26010",
+      "name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "10th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "10i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "11": {
+      "code": "taxi-base-26011",
+      "name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "11th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "11i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "12": {
+      "code": "taxi-base-26012",
+      "name_el": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "12th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "12i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "13": {
+      "code": "taxi-base-26013",
+      "name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "13th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "13i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "14": {
+      "code": "taxi-base-26014",
+      "name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "14th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "14i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "15": {
+      "code": "taxi-base-26015",
+      "name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "15th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "15i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "16": {
+      "code": "taxi-base-26016",
+      "name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "16th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "16i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "17": {
+      "code": "taxi-base-26017",
+      "name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "17th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "17i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "18": {
+      "code": "taxi-base-26018",
+      "name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "18th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "18i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "19": {
+      "code": "taxi-base-26019",
+      "name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "19th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "19i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "20": {
+      "code": "taxi-base-26020",
+      "name_el": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "20th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "20i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "21": {
+      "code": "taxi-base-26021",
+      "name_el": "21η ΔΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "21st Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "21i DOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "22": {
+      "code": "taxi-base-26022",
+      "name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "22nd Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "22i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "23": {
+      "code": "taxi-base-26023",
+      "name_el": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "23rd Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "23i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "24": {
+      "code": "taxi-base-26024",
+      "name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "24th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "24i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "25": {
+      "code": "taxi-base-26025",
+      "name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "25th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "25i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "26": {
+      "code": "taxi-base-26026",
+      "name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "26th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "26i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "27": {
+      "code": "taxi-base-26027",
+      "name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "27th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "27i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "28": {
+      "code": "taxi-base-26028",
+      "name_el": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "28th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "28i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "29": {
+      "code": "taxi-base-26029",
+      "name_el": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "29th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "29i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "30": {
+      "code": "taxi-base-26030",
+      "name_el": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "30th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "30i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "31": {
+      "code": "taxi-base-26031",
+      "name_el": "31η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "31st Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "31i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "32": {
+      "code": "taxi-base-26032",
+      "name_el": "32η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "32nd Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "32i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "33": {
+      "code": "taxi-base-26033",
+      "name_el": "33η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "33rd Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "33i DIOIKITIKI MONADA EDCH (TAXI)"
+    },
+    "35": {
+      "code": "taxi-base-26035",
+      "name_el": "35η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "name_en": "35th Administrative Unit of Public-Use Passenger Vehicles (TAXI)",
+      "name_latin": "35i DIOIKITIKI MONADA EDCH (TAXI)"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "26010101"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Τρικκαίων is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010101 Δημοτική Κοινότητα Τρικκαίων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 2,
+      "community_codes": [
+        "26010801"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κεφαλοβρύσου is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010801 Δημοτική Κοινότητα Κεφαλοβρύσου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 3,
+      "community_codes": [
+        "26010803"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Διποτάμου is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010803 Δημοτική Κοινότητα Διποτάμου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 4,
+      "community_codes": [
+        "26010804"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μεγάλου Κεφαλοβρύσου is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010804 Δημοτική Κοινότητα Μεγάλου Κεφαλοβρύσου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 5,
+      "community_codes": [
+        "26010601"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παλαιοπύργου is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010601 Δημοτική Κοινότητα Παλαιοπύργου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 6,
+      "community_codes": [
+        "26010602"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγρελιάς is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010602 Δημοτική Κοινότητα Αγρελιάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 7,
+      "community_codes": [
+        "26010603"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αρδανίου is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010603 Δημοτική Κοινότητα Αρδανίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 8,
+      "community_codes": [
+        "26010604"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ζηλευτής is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010604 Δημοτική Κοινότητα Ζηλευτής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 9,
+      "community_codes": [
+        "26010605"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κουμαριάς is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010605 Δημοτική Κοινότητα Κουμαριάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 10,
+      "community_codes": [
+        "26010606"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κρηνίτσης is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010606 Δημοτική Κοινότητα Κρηνίτσης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 11,
+      "community_codes": [
+        "26010607"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Λιοπράσου is explicitly assigned to numbered seat 1, 273/2012; FEK B 3458/2012, PDF p.8 (left). Its unique regional ELSTAT counterpart is 26010607 Δημοτική Κοινότητα Λιοπράσου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020101"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καλαμπάκας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020101 Δημοτική Κοινότητα Καλαμπάκας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020102"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αύρας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020102 Δημοτική Κοινότητα Αύρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 3,
+      "community_codes": [
+        "26020103"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Βλαχάβας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020103 Δημοτική Κοινότητα Βλαχάβας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 4,
+      "community_codes": [
+        "26020109"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Σαρακήνας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020109 Δημοτική Κοινότητα Σαρακήνας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 5,
+      "community_codes": [
+        "26020501"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κλεινού is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020501 Δημοτική Κοινότητα Κλεινού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 6,
+      "community_codes": [
+        "26020502"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αηδόνος is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020502 Δημοτική Κοινότητα Αηδόνος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 7,
+      "community_codes": [
+        "26020503"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γλυκομηλέας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020503 Δημοτική Κοινότητα Γλυκομηλέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 8,
+      "community_codes": [
+        "26020504"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καλογριανής is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020504 Δημοτική Κοινότητα Καλογριανής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 9,
+      "community_codes": [
+        "26020505"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παλαιοχωρίου is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020505 Δημοτική Κοινότητα Παλαιοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 10,
+      "community_codes": [
+        "26020506"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Χρυσομηλέας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020506 Δημοτική Κοινότητα Χρυσομηλέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 11,
+      "community_codes": [
+        "26020303"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Περιστέρας is explicitly assigned to numbered seat 2, 273/2012; FEK B 3458/2012, PDF p.8 (right). Its unique regional ELSTAT counterpart is 26020303 Δημοτική Κοινότητα Περιστέρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030101"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πύλης is explicitly assigned to numbered seat 3, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030101 Δημοτική Κοινότητα Πύλης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030102"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγίου Βησσαρίωνος is explicitly assigned to numbered seat 3, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030102 Δημοτική Κοινότητα Αγίου Βησσαρίωνος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 3,
+      "community_codes": [
+        "26030103"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγίου Προκοπίου is explicitly assigned to numbered seat 3, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030103 Δημοτική Κοινότητα Αγίου Προκοπίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 4,
+      "community_codes": [
+        "26030104"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κοτρωνίου is explicitly assigned to numbered seat 3, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030104 Δημοτική Κοινότητα Κοτρωνίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 5,
+      "community_codes": [
+        "26030105"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παλαιοκαρυάς is explicitly assigned to numbered seat 3, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030105 Δημοτική Κοινότητα Παλαιοκαρυάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 6,
+      "community_codes": [
+        "26030305"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παλαιομοναστήρου is explicitly assigned to numbered seat 3, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030305 Δημοτική Κοινότητα Παλαιομοναστήρου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040101"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φαρκαδόνος is explicitly assigned to numbered seat 4, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26040101 Δημοτική Κοινότητα Φαρκαδόνος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 2,
+      "community_codes": [
+        "26040106"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κεραμιδίου is explicitly assigned to numbered seat 4, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26040106 Δημοτική Κοινότητα Κεραμιδίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040201"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Οιχαλίας is explicitly assigned to numbered seat 5, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26040201 Δημοτική Κοινότητα Οιχαλίας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 2,
+      "community_codes": [
+        "26040204"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κρήνης is explicitly assigned to numbered seat 5, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26040204 Δημοτική Κοινότητα Κρήνης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030201"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ελάτης is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (left). Its unique regional ELSTAT counterpart is 26030201 Δημοτική Κοινότητα Ελάτης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030202"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγίου Νικολάου is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030202 Δημοτική Κοινότητα Αγίου Νικολάου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 3,
+      "community_codes": [
+        "26030203"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αθαμανίας is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030203 Δημοτική Κοινότητα Αθαμανίας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 4,
+      "community_codes": [
+        "26030204"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Βροντερού is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030204 Δημοτική Κοινότητα Βροντερού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 5,
+      "community_codes": [
+        "26030205"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γαρδικίου is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030205 Δημοτική Κοινότητα Γαρδικίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 6,
+      "community_codes": [
+        "26030206"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Δέσης is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030206 Δημοτική Κοινότητα Δέσης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 7,
+      "community_codes": [
+        "26030207"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Δροσοχωρίου is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030207 Δημοτική Κοινότητα Δροσοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 8,
+      "community_codes": [
+        "26030208"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καλογήρων is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030208 Δημοτική Κοινότητα Καλογήρων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 9,
+      "community_codes": [
+        "26030209"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Νεραϊδοχωρίου is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030209 Δημοτική Κοινότητα Νεραϊδοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 10,
+      "community_codes": [
+        "26030210"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Περτουλίου is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030210 Δημοτική Κοινότητα Περτουλίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 11,
+      "community_codes": [
+        "26030211"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πύρρας is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030211 Δημοτική Κοινότητα Πύρρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 12,
+      "community_codes": [
+        "26020202"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Αγίας Παρασκευής is explicitly assigned to numbered seat 6, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26020202 Δημοτική Κοινότητα Αγίας Παρασκευής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020301"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Βασιλικής is explicitly assigned to numbered seat 7, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26020301 Δημοτική Κοινότητα Βασιλικής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020302"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Θεοπέτρας is explicitly assigned to numbered seat 7, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26020302 Δημοτική Κοινότητα Θεοπέτρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030303"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Δροσερού is explicitly assigned to numbered seat 8, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030303 Δημοτική Κοινότητα Δροσερού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030304"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μουριάς is explicitly assigned to numbered seat 8, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030304 Δημοτική Κοινότητα Μουριάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030301"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Λυγαριάς is explicitly assigned to numbered seat 9, 273/2012; FEK B 3458/2012, PDF p.9 (right). Its unique regional ELSTAT counterpart is 26030301 Δημοτική Κοινότητα Λυγαριάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030306"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πηγής is explicitly assigned to numbered seat 9, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030306 Δημοτική Κοινότητα Πηγής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 3,
+      "community_codes": [
+        "26030302"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γόμφων is explicitly assigned to numbered seat 9, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030302 Δημοτική Κοινότητα Γόμφων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020104"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Διάβας is explicitly assigned to numbered seat 10, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26020104 Δημοτική Κοινότητα Διάβας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020106"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κρύας Βρύσης is explicitly assigned to numbered seat 10, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26020106 Δημοτική Κοινότητα Κρύας Βρύσης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020105"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καστρακίου is explicitly assigned to numbered seat 11, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26020105 Δημοτική Κοινότητα Καστρακίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030601"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φήκης is explicitly assigned to numbered seat 12, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030601 Δημοτική Κοινότητα Φήκης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030602"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ελευθεροχωρίου is explicitly assigned to numbered seat 12, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030602 Δημοτική Κοινότητα Ελευθεροχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 3,
+      "community_codes": [
+        "26030603"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παραποτάμου is explicitly assigned to numbered seat 12, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030603 Δημοτική Κοινότητα Παραποτάμου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 4,
+      "community_codes": [
+        "26030604"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πιαλείας is explicitly assigned to numbered seat 12, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030604 Δημοτική Κοινότητα Πιαλείας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 5,
+      "community_codes": [
+        "26030605"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φιλύρας is explicitly assigned to numbered seat 12, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26030605 Δημοτική Κοινότητα Φιλύρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 6,
+      "community_codes": [
+        "26010304"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φωτάδας is explicitly assigned to numbered seat 12, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26010304 Δημοτική Κοινότητα Φωτάδας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020403"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αμπελοχωρίου is explicitly assigned to numbered seat 13, 273/2012; FEK B 3458/2012, PDF p.10 (left). Its unique regional ELSTAT counterpart is 26020403 Δημοτική Κοινότητα Αμπελοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020405"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καλομοίρας is explicitly assigned to numbered seat 13, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020405 Δημοτική Κοινότητα Καλομοίρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 3,
+      "community_codes": [
+        "26020406"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ματονερίου is explicitly assigned to numbered seat 13, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020406 Δημοτική Κοινότητα Ματονερίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020401"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καστανέας is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020401 Δημοτική Κοινότητα Καστανέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020402"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αμαράντου is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020402 Δημοτική Κοινότητα Αμαράντου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 3,
+      "community_codes": [
+        "26020201"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Καλλιρρόης is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020201 Δημοτική Κοινότητα Καλλιρρόης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 4,
+      "community_codes": [
+        "26020203"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Ανθούσης is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020203 Δημοτική Κοινότητα Ανθούσης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 5,
+      "community_codes": [
+        "26020204"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Καταφύτου is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020204 Δημοτική Κοινότητα Καταφύτου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 6,
+      "community_codes": [
+        "26020205"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Κρανέας is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020205 Δημοτική Κοινότητα Κρανέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 7,
+      "community_codes": [
+        "26020206"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Πολυθέας is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020206 Δημοτική Κοινότητα Πολυθέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 8,
+      "community_codes": [
+        "26020207"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Στεφανίου is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020207 Δημοτική Κοινότητα Στεφανίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 9,
+      "community_codes": [
+        "26020208"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Χαλικίου is explicitly assigned to numbered seat 14, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26020208 Δημοτική Κοινότητα Χαλικίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "26010501"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μεγάλων Καλυβίων is explicitly assigned to numbered seat 15, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26010501 Δημοτική Κοινότητα Μεγάλων Καλυβίων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 2,
+      "community_codes": [
+        "26010502"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγίας Κυριακής is explicitly assigned to numbered seat 15, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26010502 Δημοτική Κοινότητα Αγίας Κυριακής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040205"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πετρωτού is explicitly assigned to numbered seat 16, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26040205 Δημοτική Κοινότητα Πετρωτού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040202"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γεωργανάδων is explicitly assigned to numbered seat 17, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26040202 Δημοτική Κοινότητα Γεωργανάδων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 2,
+      "community_codes": [
+        "26040203"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κλοκοτού is explicitly assigned to numbered seat 17, 273/2012; FEK B 3458/2012, PDF p.10 (right). Its unique regional ELSTAT counterpart is 26040203 Δημοτική Κοινότητα Κλοκοτού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "26010701"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ριζώματος is explicitly assigned to numbered seat 18, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26010701 Δημοτική Κοινότητα Ριζώματος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 2,
+      "community_codes": [
+        "26010702"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ελληνοκάστρου is explicitly assigned to numbered seat 18, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26010702 Δημοτική Κοινότητα Ελληνοκάστρου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 3,
+      "community_codes": [
+        "26010703"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πλατάνου is explicitly assigned to numbered seat 18, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26010703 Δημοτική Κοινότητα Πλατάνου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 4,
+      "community_codes": [
+        "26010705"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Σπαθάδων is explicitly assigned to numbered seat 18, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26010705 Δημοτική Κοινότητα Σπαθάδων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 5,
+      "community_codes": [
+        "26010704"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ράξας is explicitly assigned to numbered seat 18, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26010704 Δημοτική Κοινότητα Ράξας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030106"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πετροχωρίου is explicitly assigned to numbered seat 19, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26030106 Δημοτική Κοινότητα Πετροχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030107"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ροποτού is explicitly assigned to numbered seat 19, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26030107 Δημοτική Κοινότητα Ροποτού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030701"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Στουρναραιίκων is explicitly assigned to numbered seat 20, 273/2012; FEK B 3458/2012, PDF p.11 (left). Its unique regional ELSTAT counterpart is 26030701 Δημοτική Κοινότητα Στουρναραιίκων; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "26030702"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Βαθυρρεύματος is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030702 Δημοτική Κοινότητα Βαθυρρεύματος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 2,
+      "community_codes": [
+        "26030703"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Βαλκάνου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030703 Δημοτική Κοινότητα Βαλκάνου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 3,
+      "community_codes": [
+        "26030704"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Λιβαδοχωρίου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030704 Δημοτική Κοινότητα Λιβαδοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 4,
+      "community_codes": [
+        "26030705"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μεσοχώρας is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030705 Δημοτική Κοινότητα Μεσοχώρας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 5,
+      "community_codes": [
+        "26030706"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μοσχοφύτου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030706 Δημοτική Κοινότητα Μοσχοφύτου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 6,
+      "community_codes": [
+        "26030707"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Νέας Πεύκης is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030707 Δημοτική Κοινότητα Νέας Πεύκης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 7,
+      "community_codes": [
+        "26030708"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παραμέρου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030708 Δημοτική Κοινότητα Παραμέρου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 8,
+      "community_codes": [
+        "26030709"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πολυνερίου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030709 Δημοτική Κοινότητα Πολυνερίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 9,
+      "community_codes": [
+        "26030401"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Μυροφύλλου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030401 Δημοτική Κοινότητα Μυροφύλλου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 10,
+      "community_codes": [
+        "26030501"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Νεράιδας is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030501 Δημοτική Κοινότητα Νεράιδας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 11,
+      "community_codes": [
+        "26030502"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Αρματολικού is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030502 Δημοτική Κοινότητα Αρματολικού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 12,
+      "community_codes": [
+        "26030503"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Κορυφής is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030503 Δημοτική Κοινότητα Κορυφής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 13,
+      "community_codes": [
+        "26030504"
+      ],
+      "evidence": "The complete historical district Κ.Δ.Παχτουρίου is explicitly assigned to numbered seat 21, 273/2012; FEK B 3458/2012, PDF p.11 (right). Its unique regional ELSTAT counterpart is 26030504 Δημοτική Κοινότητα Παχτουρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020701"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κονισκού is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020701 Δημοτική Κοινότητα Κονισκού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020702"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γερακαρίου is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020702 Δημοτική Κοινότητα Γερακαρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 3,
+      "community_codes": [
+        "26020703"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Καλλιθέας is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020703 Δημοτική Κοινότητα Καλλιθέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 4,
+      "community_codes": [
+        "26020704"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Λογγάς is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020704 Δημοτική Κοινότητα Λογγάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 5,
+      "community_codes": [
+        "26020705"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μαυρελίου is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020705 Δημοτική Κοινότητα Μαυρελίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 6,
+      "community_codes": [
+        "26020706"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φλαμπουρεσίου is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020706 Δημοτική Κοινότητα Φλαμπουρεσίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 7,
+      "community_codes": [
+        "26020707"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φωτεινού is explicitly assigned to numbered seat 22, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26020707 Δημοτική Κοινότητα Φωτεινού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040107"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παναγίτσας is explicitly assigned to numbered seat 23, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26040107 Δημοτική Κοινότητα Παναγίτσας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040102"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αχλαδοχωρίου is explicitly assigned to numbered seat 24, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26040102 Δημοτική Κοινότητα Αχλαδοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 2,
+      "community_codes": [
+        "26040103"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γριζάνου is explicitly assigned to numbered seat 24, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26040103 Δημοτική Κοινότητα Γριζάνου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 3,
+      "community_codes": [
+        "26040104"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Διασέλλου is explicitly assigned to numbered seat 24, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26040104 Δημοτική Κοινότητα Διασέλλου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "26040105"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ζάρκου is explicitly assigned to numbered seat 25, 273/2012; FEK B 3458/2012, PDF p.12 (left). Its unique regional ELSTAT counterpart is 26040105 Δημοτική Κοινότητα Ζάρκου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 2,
+      "community_codes": [
+        "26040108"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πηνειάδος is explicitly assigned to numbered seat 25, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26040108 Δημοτική Κοινότητα Πηνειάδος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020801"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ασπροκκλησιάς is explicitly assigned to numbered seat 26, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020801 Δημοτική Κοινότητα Ασπροκκλησιάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020805"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γάβρου is explicitly assigned to numbered seat 26, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020805 Δημοτική Κοινότητα Γάβρου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 3,
+      "community_codes": [
+        "26020808"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Σκεπαρίου is explicitly assigned to numbered seat 26, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020808 Δημοτική Κοινότητα Σκεπαρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020802"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγιοφύλλου is explicitly assigned to numbered seat 27, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020802 Δημοτική Κοινότητα Αγιοφύλλου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020804"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αχλαδέας is explicitly assigned to numbered seat 27, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020804 Δημοτική Κοινότητα Αχλαδέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020803"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Αγναντιάς is explicitly assigned to numbered seat 28, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020803 Δημοτική Κοινότητα Αγναντιάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020806"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κακοπλευρίου is explicitly assigned to numbered seat 29, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020806 Δημοτική Κοινότητα Κακοπλευρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020807"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Οξυνείας is explicitly assigned to numbered seat 30, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26020807 Δημοτική Κοινότητα Οξυνείας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "26010805"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μεγάρχης is explicitly assigned to numbered seat 31, 273/2012; FEK B 3458/2012, PDF p.12 (right). Its unique regional ELSTAT counterpart is 26010805 Δημοτική Κοινότητα Μεγάρχης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 2,
+      "community_codes": [
+        "26010802"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Διαλεκτού is explicitly assigned to numbered seat 31, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010802 Δημοτική Κοινότητα Διαλεκτού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "26010201"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μεγαλοχωρίου is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010201 Δημοτική Κοινότητα Μεγαλοχωρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 2,
+      "community_codes": [
+        "26010203"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πατουλιάς is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010203 Δημοτική Κοινότητα Πατουλιάς; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 3,
+      "community_codes": [
+        "26010204"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Χρυσαυγής is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010204 Δημοτική Κοινότητα Χρυσαυγής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 4,
+      "community_codes": [
+        "26010202"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Λόγγου is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010202 Δημοτική Κοινότητα Λόγγου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 5,
+      "community_codes": [
+        "26010503"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γλίνου is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010503 Δημοτική Κοινότητα Γλίνου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 6,
+      "community_codes": [
+        "26040301"
+      ],
+      "evidence": "The complete historical district Δ.Δ. Ταξιαρχών is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26040301 Δημοτική Κοινότητα Ταξιαρχών; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 7,
+      "community_codes": [
+        "26040302"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Νομής is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26040302 Δημοτική Κοινότητα Νομής; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 8,
+      "community_codes": [
+        "26040303"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πετροπόρου is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26040303 Δημοτική Κοινότητα Πετροπόρου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 9,
+      "community_codes": [
+        "26040304"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Σερβωτών is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26040304 Δημοτική Κοινότητα Σερβωτών; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 10,
+      "community_codes": [
+        "26040305"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Φανερωμένης is explicitly assigned to numbered seat 32, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26040305 Δημοτική Κοινότητα Φανερωμένης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "26010401"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πρίνου is explicitly assigned to numbered seat 33, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010401 Δημοτική Κοινότητα Πρίνου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 2,
+      "community_codes": [
+        "26010402"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γενεσίου is explicitly assigned to numbered seat 33, 273/2012; FEK B 3458/2012, PDF p.13 (left). Its unique regional ELSTAT counterpart is 26010402 Δημοτική Κοινότητα Γενεσίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 3,
+      "community_codes": [
+        "26010403"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Γοργογυρίου is explicitly assigned to numbered seat 33, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26010403 Δημοτική Κοινότητα Γοργογυρίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 4,
+      "community_codes": [
+        "26010404"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ξυλοπαροίκου is explicitly assigned to numbered seat 33, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26010404 Δημοτική Κοινότητα Ξυλοπαροίκου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 5,
+      "community_codes": [
+        "26010405"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Προδρόμου is explicitly assigned to numbered seat 33, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26010405 Δημοτική Κοινότητα Προδρόμου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 6,
+      "community_codes": [
+        "26010301"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Βαλτινού is explicitly assigned to numbered seat 33, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26010301 Δημοτική Κοινότητα Βαλτινού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "26020601"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Παναγίας is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020601 Δημοτική Κοινότητα Παναγίας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 2,
+      "community_codes": [
+        "26020602"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Κορυδαλλού is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020602 Δημοτική Κοινότητα Κορυδαλλού; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 3,
+      "community_codes": [
+        "26020603"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μαλακασίου is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020603 Δημοτική Κοινότητα Μαλακασίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 4,
+      "community_codes": [
+        "26020604"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Πεύκης is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020604 Δημοτική Κοινότητα Πεύκης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 5,
+      "community_codes": [
+        "26020605"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Τρυγόνος is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020605 Δημοτική Κοινότητα Τρυγόνος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 6,
+      "community_codes": [
+        "26020107"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Μεγάλης Κερασέας is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020107 Δημοτική Κοινότητα Μεγάλης Κερασέας; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 7,
+      "community_codes": [
+        "26020108"
+      ],
+      "evidence": "The complete historical district Δ.Δ.Ορθοβουνίου is explicitly assigned to numbered seat 35, 273/2012; FEK B 3458/2012, PDF p.13 (right). Its unique regional ELSTAT counterpart is 26020108 Δημοτική Κοινότητα Ορθοβουνίου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "reviewed_by": "assisted documentary and visual review; pending user approval"
+    }
+  ],
+  "accepted_anomalies": [],
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/trikala-taxi-bases.json": "25dc852497e701b463129cfc720cfd0b8be283e7f5cb4cf7e2e201115b6fc161",
+    "data/taxi-bases/datasets/trikala-taxi-base-municipal-communities.json": "86188f6fb305f3f1bcc08aa9353c4f43bc34e1de0ff6b1634bb45380c5da1b86",
+    "data/taxi-bases/datasets/trikala-taxi-base-settlements.json": "c27bfca41c74cce2f6a9c5490da808ba68adcefc61e9b54cb8d33151613ca979"
+  },
+  "approval": {
+    "approval_status": "pending_user_review"
+  }
+}

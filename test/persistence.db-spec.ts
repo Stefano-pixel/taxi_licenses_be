@@ -2,9 +2,9 @@ import 'reflect-metadata';
 import { ConfigService } from '@nestjs/config';
 import { randomBytes, randomUUID } from 'node:crypto';
 import { resolve } from 'node:path';
+import { readFile } from 'node:fs/promises';
 import { eq, inArray } from 'drizzle-orm';
 import { drizzle } from 'drizzle-orm/node-postgres';
-import { migrate } from 'drizzle-orm/node-postgres/migrator';
 import { Pool } from 'pg';
 import sharp from 'sharp';
 import type { FastifyReply, FastifyRequest } from 'fastify';
@@ -14,17 +14,17 @@ import { LicensesService } from '../src/licenses/licenses.service';
 import { UsersService } from '../src/users/users.service';
 import { AuthService } from '../src/auth/auth.service';
 import { SessionCrypto } from '../src/auth/session-crypto';
+import { AccountDeletionService } from '../src/auth/account-deletion.service';
 
-describe('PostgreSQL migrations and persistence', () => {
+describe('PostgreSQL schema and persistence', () => {
   let pool: Pool;
   let db: ReturnType<typeof drizzle<typeof schema>>;
   let licenses: LicensesService;
   let usersService: UsersService;
   let auth: AuthService;
   let crypto: SessionCrypto;
-  let cityId: number;
-  let regionId: number;
-  const cityCode = `test-${randomUUID()}`;
+  let taxiBaseId: number;
+  const taxiBaseCode = `test-${randomUUID()}`;
   const owner = randomUUID();
   const other = randomUUID();
   const userIds: string[] = [owner, other];
@@ -45,7 +45,16 @@ describe('PostgreSQL migrations and persistence', () => {
       connectionTimeoutMillis: 3000,
     });
     db = drizzle(pool, { schema });
-    await migrate(db, { migrationsFolder: resolve(__dirname, '../drizzle') });
+    const existing = await pool.query<{ table_name: string | null }>(
+      "SELECT to_regclass('public.users')::text AS table_name",
+    );
+    if (!existing.rows[0].table_name) {
+      const schemaSql = await readFile(
+        resolve(__dirname, '../database-schema.sql'),
+        'utf8',
+      );
+      await pool.query(`BEGIN;\n${schemaSql}\nCOMMIT;`);
+    }
     const database = { db } as unknown as DatabaseService;
     licenses = new LicensesService(database);
     usersService = new UsersService(database);
@@ -81,39 +90,142 @@ describe('PostgreSQL migrations and persistence', () => {
         email: `${id}@example.test`,
       })),
     );
-    const [region] = await db
-      .insert(schema.regions)
-      .values({ code: cityCode, nameEl: 'Test', nameEn: 'Test' })
-      .returning();
-    regionId = region.id;
-    const [city] = await db
-      .insert(schema.cities)
+    const [taxiBase] = await db
+      .insert(schema.taxiBases)
       .values({
-        regionId,
-        code: cityCode,
-        nameEl: 'Test city',
-        nameEn: 'Test city',
+        code: taxiBaseCode,
+        nameEl: 'Test base',
+        nameEn: 'Test base',
+        nameLatin: 'Test base',
       })
       .returning();
-    cityId = city.id;
+    taxiBaseId = taxiBase.id;
   });
 
   afterEach(() => {
     jest.restoreAllMocks();
   });
 
+  it('deletes only the requested account with all related data and blocks late logins', async () => {
+    const subject = randomUUID();
+    const account = await usersService.upsertOidcUser({
+      subject,
+      email: `${subject}@example.test`,
+      emailVerified: true,
+      firstName: 'Delete',
+      lastName: 'Test',
+    });
+    userIds.push(account.id);
+    const listing = await licenses.create(
+      {
+        taxiBaseCode,
+        status: 'active',
+        email: 'delete@example.test',
+        vehicles: [{}],
+      },
+      account.id,
+    );
+    const vehicle = listing.vehicles[0];
+    await db.insert(schema.vehiclePhotos).values({
+      vehicleId: vehicle.id,
+      slot: 0,
+      hash: 'test',
+      data: Buffer.from('test'),
+    });
+    const hash = crypto.hash(randomUUID());
+    await db.insert(schema.bffSessions).values({
+      userId: account.id,
+      sessionHash: hash,
+      accessTokenEncrypted: 'test',
+      refreshTokenEncrypted: 'test',
+      accessExpiresAt: new Date(Date.now() + 60_000),
+      refreshExpiresAt: new Date(Date.now() + 60_000),
+      expiresAt: new Date(Date.now() + 60_000),
+    });
+    const config = new ConfigService({
+      auth: {
+        keycloak: {
+          keycloakBaseUrl: 'http://identity.test',
+          realm: 'test',
+          accountClientId: 'worker',
+          accountClientSecret: 'test',
+        },
+      },
+    });
+    const worker = new AccountDeletionService(
+      { db } as unknown as DatabaseService,
+      config,
+      crypto,
+    );
+    jest.spyOn(worker, 'processPending').mockResolvedValue(undefined);
+    jest
+      .spyOn(globalThis, 'fetch')
+      .mockResolvedValueOnce(Response.json({ access_token: 'test' }))
+      .mockResolvedValueOnce(Response.json({ id: subject }));
+    try {
+      await worker.request({
+        ...usersService.toPublicUser(account),
+        keycloakSubject: subject,
+      });
+      expect(await usersService.findById(account.id)).toBeNull();
+      expect(await usersService.findById(other)).not.toBeNull();
+      expect(
+        await db
+          .select()
+          .from(schema.taxiLicenses)
+          .where(eq(schema.taxiLicenses.id, listing.id)),
+      ).toHaveLength(0);
+      expect(
+        await db
+          .select()
+          .from(schema.licenseVehicles)
+          .where(eq(schema.licenseVehicles.id, vehicle.id)),
+      ).toHaveLength(0);
+      expect(
+        await db
+          .select()
+          .from(schema.vehiclePhotos)
+          .where(eq(schema.vehiclePhotos.vehicleId, vehicle.id)),
+      ).toHaveLength(0);
+      expect(
+        await db
+          .select()
+          .from(schema.bffSessions)
+          .where(eq(schema.bffSessions.userId, account.id)),
+      ).toHaveLength(0);
+      const [job] = await db
+        .select()
+        .from(schema.accountDeletions)
+        .where(eq(schema.accountDeletions.subjectHash, crypto.hash(subject)));
+      expect(job.subjectEncrypted).not.toContain(subject);
+      await expect(
+        usersService.upsertOidcUser({
+          subject,
+          email: account.email,
+          emailVerified: true,
+          firstName: null,
+          lastName: null,
+        }),
+      ).rejects.toThrow('Account deletion has been requested');
+    } finally {
+      await db
+        .delete(schema.accountDeletions)
+        .where(eq(schema.accountDeletions.subjectHash, crypto.hash(subject)));
+    }
+  });
+
   afterAll(async () => {
     if (!pool) return;
     try {
       // Only this suite's randomly named fixtures are removed; never truncate tables.
-      if (cityId) {
+      if (taxiBaseId) {
         await db
           .delete(schema.taxiLicenses)
-          .where(eq(schema.taxiLicenses.cityId, cityId));
-        await db.delete(schema.cities).where(eq(schema.cities.id, cityId));
+          .where(eq(schema.taxiLicenses.taxiBaseId, taxiBaseId));
+        await db
+          .delete(schema.taxiBases)
+          .where(eq(schema.taxiBases.id, taxiBaseId));
       }
-      if (regionId)
-        await db.delete(schema.regions).where(eq(schema.regions.id, regionId));
       await db.delete(schema.users).where(inArray(schema.users.id, userIds));
     } finally {
       await pool.end();
@@ -123,7 +235,7 @@ describe('PostgreSQL migrations and persistence', () => {
   const create = (vehicles: { plate?: string; mileage?: number }[] = []) =>
     licenses.create(
       {
-        cityCode,
+        taxiBaseCode,
         status: 'active',
         email: 'seller@example.test',
         vehicles,
@@ -160,7 +272,7 @@ describe('PostgreSQL migrations and persistence', () => {
   it('persists independent tax choices and clears them with removed prices', async () => {
     const created = await licenses.create(
       {
-        cityCode,
+        taxiBaseCode,
         email: 'seller@example.test',
         status: 'active',
         price: 50000,
@@ -192,8 +304,8 @@ describe('PostgreSQL migrations and persistence', () => {
     const license = await create();
     expect(license).toMatchObject({
       ownerUserId: owner,
-      cityCode,
-      city: 'Test city',
+      taxiBaseCode,
+      taxiBase: 'Test base',
       issueDate: null,
       price: null,
       vehicles: [],
@@ -328,7 +440,7 @@ describe('PostgreSQL migrations and persistence', () => {
     await create();
     await create();
     await licenses.create(
-      { cityCode, status: 'inactive', telegram: 'contact' },
+      { taxiBaseCode, status: 'inactive', telegram: 'contact' },
       other,
     );
     const result = await licenses.findAll({ page: 1, limit: 2 }, owner);

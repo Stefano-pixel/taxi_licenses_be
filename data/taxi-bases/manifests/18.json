@@ -1,0 +1,3195 @@
+{
+  "version": 1,
+  "regional_unit": "18",
+  "scope": [
+    "18"
+  ],
+  "sources": [
+    {
+      "id": "source-1",
+      "path": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "sha256": "71d408b04b0aba295bc8a0eadf93f952bd19bf1d6b565fc476cccd0232aed7a8",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "Territorial seat evidence"
+    },
+    {
+      "id": "source-2",
+      "path": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "sha256": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "Territorial seat evidence"
+    },
+    {
+      "id": "source-3",
+      "path": "data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf",
+      "sha256": "20a1a9aab22a22867fcb1267e4f2391423464a30c52a7de6a0f1a4095ca06a1b",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "Territorial seat evidence"
+    },
+    {
+      "id": "source-4",
+      "path": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "sha256": "97e2d48a09fa4862a4f88bd06476a72bed4274e2c1c82247af3bb67e82fc3d32",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "Territorial seat evidence"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/ioannina-taxi-bases-pipeline-raw-v1.json",
+  "bases": "data/taxi-bases/datasets/ioannina-taxi-bases-application-v1.json",
+  "associations": "data/taxi-bases/datasets/ioannina-taxi-base-municipal-communities-application-v1.json",
+  "layout_review": {
+    "reviewed_by": "assisted review of cited official decisions; pending user approval",
+    "notes": "Application raw normalizes previously reviewed seat-community evidence; PDF verbatim audit remains separate.",
+    "source_hashes": {
+      "source-1": "71d408b04b0aba295bc8a0eadf93f952bd19bf1d6b565fc476cccd0232aed7a8",
+      "source-2": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+      "source-3": "20a1a9aab22a22867fcb1267e4f2391423464a30c52a7de6a0f1a4095ca06a1b",
+      "source-4": "97e2d48a09fa4862a4f88bd06476a72bed4274e2c1c82247af3bb67e82fc3d32"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Two communities lack positive taxi-seat assignment evidence.",
+      "Exact historical geometry is not certified, while documented administrative scope is accepted for local-development review.",
+      "Current regulatory amendment chain remains under review."
+    ],
+    "missing_documents": [
+      "Official assignment of Aetomilitsa 18060201 and Fourka 18060501 or a later complete Konitsa taxi-seat territory register.",
+      "Consolidated current regional taxi-seat register through 2026-12-23."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/ioannina-seat-territory-registry-v1.json",
+      "data/taxi-bases/reports/ioannina-verified-association-evidence.json",
+      "data/taxi-bases/reports/ioannina-unresolved-candidates.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-18001",
+      "name_el": "ΙΩΑΝΝΙΝΑ",
+      "name_en": "Ioannina",
+      "name_latin": "Ioannina"
+    },
+    "2": {
+      "code": "taxi-base-18002",
+      "name_el": "ΜΕΤΣΟΒΟ",
+      "name_en": "Metsovo",
+      "name_latin": "Metsovo"
+    },
+    "3": {
+      "code": "taxi-base-18003",
+      "name_el": "ΑΓΙΑ ΚΥΡΙΑΚΗ",
+      "name_en": "Aghia Kyriaki",
+      "name_latin": "Aghia Kyriaki"
+    },
+    "4": {
+      "code": "taxi-base-18004",
+      "name_el": "ΚΑΛΠΑΚΙ - ΑΣΠΡΑΓΓΕΛΟΙ",
+      "name_en": "Kalpaki - Asprangeloi",
+      "name_latin": "Kalpaki - Asprangeloi"
+    },
+    "5": {
+      "code": "taxi-base-18005",
+      "name_el": "ΚΑΛΕΝΤΖΙ",
+      "name_en": "Kalentzi",
+      "name_latin": "Kalentzi"
+    },
+    "6": {
+      "code": "taxi-base-18006",
+      "name_el": "ΠΡΑΜΑΝΤΑ",
+      "name_en": "Pramanta",
+      "name_latin": "Pramanta"
+    },
+    "7": {
+      "code": "taxi-base-18007",
+      "name_el": "ΠΕΤΡΟΒΟΥΝΙ",
+      "name_en": "Petrovouni",
+      "name_latin": "Petrovouni"
+    },
+    "8": {
+      "code": "taxi-base-18008",
+      "name_el": "ΚΟΝΙΤΣΑ",
+      "name_en": "Konitsa",
+      "name_latin": "Konitsa"
+    },
+    "9": {
+      "code": "taxi-base-18009",
+      "name_el": "ΔΙΣΤΡΑΤΟ",
+      "name_en": "Distrato",
+      "name_latin": "Distrato"
+    },
+    "10": {
+      "code": "taxi-base-18010",
+      "name_el": "Δ.Δ. Αγ.-Βαρβάρας",
+      "name_en": "Municipal Community of Municipal Commune of Aghia Varvara",
+      "name_latin": "Municipal Community of Municipal Commune of Aghia Varvara"
+    },
+    "11": {
+      "code": "taxi-base-18011",
+      "name_el": "Δ.Δ. Αγ.-Παρασκευής",
+      "name_en": "Municipal Community of Municipal Commune of Aghia Paraskevi",
+      "name_latin": "Municipal Community of Municipal Commune of Aghia Paraskevi"
+    },
+    "12": {
+      "code": "taxi-base-18012",
+      "name_el": "Δ.Δ. Αμαράντου",
+      "name_en": "Municipal Community of Municipal Commune of Amarantos",
+      "name_latin": "Municipal Community of Municipal Commune of Amarantos"
+    },
+    "13": {
+      "code": "taxi-base-18013",
+      "name_el": "Δ.Δ. Αρμάτων",
+      "name_en": "Municipal Community of Municipal Commune of Armata",
+      "name_latin": "Municipal Community of Municipal Commune of Armata"
+    },
+    "14": {
+      "code": "taxi-base-18014",
+      "name_el": "Δ.Δ. Γαναδιού",
+      "name_en": "Municipal Community of Municipal Commune of Ganadio",
+      "name_latin": "Municipal Community of Municipal Commune of Ganadio"
+    },
+    "15": {
+      "code": "taxi-base-18015",
+      "name_el": "Δ.Δ. Ελευθέρου",
+      "name_en": "Municipal Community of Municipal Commune of Elefthero",
+      "name_latin": "Municipal Community of Municipal Commune of Elefthero"
+    },
+    "16": {
+      "code": "taxi-base-18016",
+      "name_el": "Δ.Δ. Εξοχής",
+      "name_en": "Municipal Community of Municipal Commune of Exochi",
+      "name_latin": "Municipal Community of Municipal Commune of Exochi"
+    },
+    "17": {
+      "code": "taxi-base-18017",
+      "name_el": "Δ.Δ. Μολίστης",
+      "name_en": "Municipal Community of Municipal Commune of Molista",
+      "name_latin": "Municipal Community of Municipal Commune of Molista"
+    },
+    "18": {
+      "code": "taxi-base-18018",
+      "name_el": "Δ.Δ. Μολυβδοσκεπάστου",
+      "name_en": "Municipal Community of Municipal Commune of Molyvdoskepastos",
+      "name_latin": "Municipal Community of Municipal Commune of Molyvdoskepastos"
+    },
+    "19": {
+      "code": "taxi-base-18019",
+      "name_el": "Δ.Δ. Μοναστηρίου",
+      "name_en": "Municipal Community of Municipal Commune of Monastiri",
+      "name_latin": "Municipal Community of Municipal Commune of Monastiri"
+    },
+    "20": {
+      "code": "taxi-base-18020",
+      "name_el": "Δ.Δ. Νικάνορος",
+      "name_en": "Municipal Community of Municipal Commune of Nikanor",
+      "name_latin": "Municipal Community of Municipal Commune of Nikanor"
+    },
+    "21": {
+      "code": "taxi-base-18021",
+      "name_el": "Δ.Δ. Πάδων",
+      "name_en": "Municipal Community of Municipal Commune of Pades",
+      "name_latin": "Municipal Community of Municipal Commune of Pades"
+    },
+    "22": {
+      "code": "taxi-base-18022",
+      "name_el": "Δ.Δ. Παλαιοσελλίου",
+      "name_en": "Municipal Community of Municipal Commune of Paleosselli",
+      "name_latin": "Municipal Community of Municipal Commune of Paleosselli"
+    },
+    "23": {
+      "code": "taxi-base-18023",
+      "name_el": "Δ.Δ. Πηγής",
+      "name_en": "Municipal Community of Municipal Commune of Pigi",
+      "name_latin": "Municipal Community of Municipal Commune of Pigi"
+    },
+    "24": {
+      "code": "taxi-base-18024",
+      "name_el": "Δ.Δ. Πουρνιάς",
+      "name_en": "Municipal Community of Municipal Commune of Pournia",
+      "name_latin": "Municipal Community of Municipal Commune of Pournia"
+    },
+    "25": {
+      "code": "taxi-base-18025",
+      "name_el": "Δ.Δ. Πύργου",
+      "name_en": "Municipal Community of Municipal Commune of Pyrgos",
+      "name_latin": "Municipal Community of Municipal Commune of Pyrgos"
+    },
+    "26": {
+      "code": "taxi-base-18026",
+      "name_el": "Δ.Δ. Πυρσόγιαννη",
+      "name_en": "Municipal Community of Municipal Commune of Pyrsoyanni",
+      "name_latin": "Municipal Community of Municipal Commune of Pyrsoyanni"
+    },
+    "27": {
+      "code": "taxi-base-18027",
+      "name_el": "Δ.Δ. Ασημοχωρίου",
+      "name_en": "Municipal Community of Municipal Commune of Assimochori",
+      "name_latin": "Municipal Community of Municipal Commune of Assimochori"
+    },
+    "28": {
+      "code": "taxi-base-18028",
+      "name_el": "Δ.Δ. Βούρμπιανης",
+      "name_en": "Municipal Community of Municipal Commune of Vourbiani",
+      "name_latin": "Municipal Community of Municipal Commune of Vourbiani"
+    },
+    "29": {
+      "code": "taxi-base-18029",
+      "name_el": "Δ.Δ. Γοργοποτάμου",
+      "name_en": "Municipal Community of Municipal Commune of Gorgopotamos",
+      "name_latin": "Municipal Community of Municipal Commune of Gorgopotamos"
+    },
+    "30": {
+      "code": "taxi-base-18030",
+      "name_el": "Δ.Δ. Δροσοπηγής",
+      "name_en": "Municipal Community of Municipal Commune of Drossopigi",
+      "name_latin": "Municipal Community of Municipal Commune of Drossopigi"
+    },
+    "31": {
+      "code": "taxi-base-18031",
+      "name_el": "Δ.Δ. Καστανέας",
+      "name_en": "Municipal Community of Municipal Commune of Kastaniani",
+      "name_latin": "Municipal Community of Municipal Commune of Kastaniani"
+    },
+    "32": {
+      "code": "taxi-base-18032",
+      "name_el": "Δ.Δ. Κεφαλοχωρίου",
+      "name_en": "Municipal Community of Municipal Commune of Kefalochori",
+      "name_latin": "Municipal Community of Municipal Commune of Kefalochori"
+    },
+    "33": {
+      "code": "taxi-base-18033",
+      "name_el": "Δ.Δ. Λαγκαδά",
+      "name_en": "Municipal Community of Municipal Commune of Lagada",
+      "name_latin": "Municipal Community of Municipal Commune of Lagada"
+    },
+    "34": {
+      "code": "taxi-base-18034",
+      "name_el": "Δ.Δ. Οξυάς",
+      "name_en": "Municipal Community of Municipal Commune of Oxya",
+      "name_latin": "Municipal Community of Municipal Commune of Oxya"
+    },
+    "35": {
+      "code": "taxi-base-18035",
+      "name_el": "Δ.Δ. Πλαγιάς",
+      "name_en": "Municipal Community of Municipal Commune of Plagia",
+      "name_latin": "Municipal Community of Municipal Commune of Plagia"
+    },
+    "36": {
+      "code": "taxi-base-18036",
+      "name_el": "Δ.Δ. Πληκατίου",
+      "name_en": "Municipal Community of Municipal Commune of Plikatio",
+      "name_latin": "Municipal Community of Municipal Commune of Plikatio"
+    },
+    "37": {
+      "code": "taxi-base-18037",
+      "name_el": "Δ.Δ. Χιονάδων",
+      "name_en": "Municipal Community of Municipal Commune of Chionades",
+      "name_latin": "Municipal Community of Municipal Commune of Chionades"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "18010101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 2,
+      "community_codes": [
+        "18010102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 3,
+      "community_codes": [
+        "18010103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 4,
+      "community_codes": [
+        "18010104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 5,
+      "community_codes": [
+        "18010105"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010105. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 6,
+      "community_codes": [
+        "18010201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 7,
+      "community_codes": [
+        "18010202"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010202. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 8,
+      "community_codes": [
+        "18010203"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010203. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 9,
+      "community_codes": [
+        "18010301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 10,
+      "community_codes": [
+        "18010302"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010302. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 11,
+      "community_codes": [
+        "18010303"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010303. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 12,
+      "community_codes": [
+        "18010304"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010304. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 13,
+      "community_codes": [
+        "18010305"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010305. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 14,
+      "community_codes": [
+        "18010306"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010306. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 15,
+      "community_codes": [
+        "18010307"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010307. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 16,
+      "community_codes": [
+        "18010401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 17,
+      "community_codes": [
+        "18010501"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010501. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 18,
+      "community_codes": [
+        "18010502"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010502. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 19,
+      "community_codes": [
+        "18010503"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010503. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 20,
+      "community_codes": [
+        "18010504"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010504. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 21,
+      "community_codes": [
+        "18010505"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010505. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 22,
+      "community_codes": [
+        "18010506"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010506. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 23,
+      "community_codes": [
+        "18010507"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010507. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 24,
+      "community_codes": [
+        "18010508"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010508. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 25,
+      "community_codes": [
+        "18010509"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010509. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 26,
+      "community_codes": [
+        "18010510"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010510. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 27,
+      "community_codes": [
+        "18010511"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010511. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 28,
+      "community_codes": [
+        "18010512"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010512. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 29,
+      "community_codes": [
+        "18010513"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010513. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 30,
+      "community_codes": [
+        "18010514"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010514. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 31,
+      "community_codes": [
+        "18010601"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010601. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 32,
+      "community_codes": [
+        "18010602"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010602. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 33,
+      "community_codes": [
+        "18010603"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010603. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 34,
+      "community_codes": [
+        "18010604"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010604. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 35,
+      "community_codes": [
+        "18010605"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010605. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 36,
+      "community_codes": [
+        "18010606"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010606. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 37,
+      "community_codes": [
+        "18010607"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010607. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 38,
+      "community_codes": [
+        "18010608"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010608. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 39,
+      "community_codes": [
+        "18010609"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18010609. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 40,
+      "community_codes": [
+        "18050101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 41,
+      "community_codes": [
+        "18050102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 42,
+      "community_codes": [
+        "18050103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 43,
+      "community_codes": [
+        "18050104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 44,
+      "community_codes": [
+        "18050105"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050105. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 45,
+      "community_codes": [
+        "18050106"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050106. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 46,
+      "community_codes": [
+        "18050107"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050107. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 47,
+      "community_codes": [
+        "18050108"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050108. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 48,
+      "community_codes": [
+        "18050109"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050109. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 49,
+      "community_codes": [
+        "18050110"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050110. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 50,
+      "community_codes": [
+        "18050111"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050111. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 51,
+      "community_codes": [
+        "18050112"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050112. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 52,
+      "community_codes": [
+        "18050113"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050113. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 53,
+      "community_codes": [
+        "18050114"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050114. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 54,
+      "community_codes": [
+        "18050115"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050115. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 55,
+      "community_codes": [
+        "18050116"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050116. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 56,
+      "community_codes": [
+        "18050117"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050117. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 57,
+      "community_codes": [
+        "18050201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 58,
+      "community_codes": [
+        "18050202"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050202. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 59,
+      "community_codes": [
+        "18050203"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050203. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 60,
+      "community_codes": [
+        "18050204"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050204. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 61,
+      "community_codes": [
+        "18050205"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050205. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 62,
+      "community_codes": [
+        "18050206"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050206. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 63,
+      "community_codes": [
+        "18050207"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050207. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 64,
+      "community_codes": [
+        "18050301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 65,
+      "community_codes": [
+        "18050302"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050302. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 66,
+      "community_codes": [
+        "18050303"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050303. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 67,
+      "community_codes": [
+        "18050304"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050304. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 68,
+      "community_codes": [
+        "18050305"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050305. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 69,
+      "community_codes": [
+        "18050306"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050306. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 70,
+      "community_codes": [
+        "18050307"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050307. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 71,
+      "community_codes": [
+        "18050308"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050308. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 72,
+      "community_codes": [
+        "18050401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 73,
+      "community_codes": [
+        "18050402"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050402. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 74,
+      "community_codes": [
+        "18050403"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050403. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 75,
+      "community_codes": [
+        "18050404"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050404. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 76,
+      "community_codes": [
+        "18050405"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050405. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 77,
+      "community_codes": [
+        "18050501"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050501. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 78,
+      "community_codes": [
+        "18050502"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050502. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 79,
+      "community_codes": [
+        "18050503"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050503. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 80,
+      "community_codes": [
+        "18050504"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050504. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 81,
+      "community_codes": [
+        "18050505"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050505. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 82,
+      "community_codes": [
+        "18050506"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050506. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 83,
+      "community_codes": [
+        "18050507"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050507. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 84,
+      "community_codes": [
+        "18050508"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050508. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 85,
+      "community_codes": [
+        "18050509"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050509. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 86,
+      "community_codes": [
+        "18050510"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050510. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 87,
+      "community_codes": [
+        "18050511"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050511. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 88,
+      "community_codes": [
+        "18050512"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050512. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 89,
+      "community_codes": [
+        "18050513"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050513. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 90,
+      "community_codes": [
+        "18050514"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050514. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 91,
+      "community_codes": [
+        "18050515"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050515. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 92,
+      "community_codes": [
+        "18050516"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050516. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 93,
+      "community_codes": [
+        "18050517"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050517. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 94,
+      "community_codes": [
+        "18050518"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050518. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 95,
+      "community_codes": [
+        "18050519"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050519. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 96,
+      "community_codes": [
+        "18050520"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf p.7; ELSTAT 18050520. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "18070101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 2,
+      "community_codes": [
+        "18070102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 3,
+      "community_codes": [
+        "18070103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 4,
+      "community_codes": [
+        "18070104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 5,
+      "community_codes": [
+        "18070201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 6,
+      "community_codes": [
+        "18070202"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070202. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 7,
+      "community_codes": [
+        "18070203"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070203. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 8,
+      "community_codes": [
+        "18070204"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070204. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 9,
+      "community_codes": [
+        "18070205"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070205. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 10,
+      "community_codes": [
+        "18070206"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070206. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 11,
+      "community_codes": [
+        "18070301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.4; ELSTAT 18070301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "18030101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 2,
+      "community_codes": [
+        "18030102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 3,
+      "community_codes": [
+        "18030103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 4,
+      "community_codes": [
+        "18030104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 5,
+      "community_codes": [
+        "18030105"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030105. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 6,
+      "community_codes": [
+        "18030106"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030106. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 7,
+      "community_codes": [
+        "18030107"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030107. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 8,
+      "community_codes": [
+        "18030108"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030108. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 9,
+      "community_codes": [
+        "18030109"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030109. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 10,
+      "community_codes": [
+        "18030110"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030110. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 11,
+      "community_codes": [
+        "18030111"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030111. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 12,
+      "community_codes": [
+        "18030112"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030112. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 13,
+      "community_codes": [
+        "18030113"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030113. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 14,
+      "community_codes": [
+        "18030114"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030114. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 15,
+      "community_codes": [
+        "18030115"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030115. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 16,
+      "community_codes": [
+        "18030116"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030116. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 17,
+      "community_codes": [
+        "18030117"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030117. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 18,
+      "community_codes": [
+        "18030118"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030118. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 19,
+      "community_codes": [
+        "18030201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 20,
+      "community_codes": [
+        "18030202"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030202. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 21,
+      "community_codes": [
+        "18030203"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030203. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 22,
+      "community_codes": [
+        "18030204"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030204. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 23,
+      "community_codes": [
+        "18030205"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030205. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 24,
+      "community_codes": [
+        "18030206"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030206. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 25,
+      "community_codes": [
+        "18030207"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030207. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 26,
+      "community_codes": [
+        "18030208"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030208. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 27,
+      "community_codes": [
+        "18030209"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030209. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 28,
+      "community_codes": [
+        "18030301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 29,
+      "community_codes": [
+        "18030302"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030302. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 30,
+      "community_codes": [
+        "18030303"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030303. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 31,
+      "community_codes": [
+        "18030304"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030304. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 32,
+      "community_codes": [
+        "18030305"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030305. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 33,
+      "community_codes": [
+        "18030306"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030306. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 34,
+      "community_codes": [
+        "18030307"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030307. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 35,
+      "community_codes": [
+        "18030308"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030308. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 36,
+      "community_codes": [
+        "18030309"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030309. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 37,
+      "community_codes": [
+        "18030310"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030310. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 38,
+      "community_codes": [
+        "18030311"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030311. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 39,
+      "community_codes": [
+        "18030312"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030312. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 40,
+      "community_codes": [
+        "18030313"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030313. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 41,
+      "community_codes": [
+        "18030314"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030314. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 42,
+      "community_codes": [
+        "18030401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 43,
+      "community_codes": [
+        "18030402"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030402. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 44,
+      "community_codes": [
+        "18030403"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030403. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 45,
+      "community_codes": [
+        "18030404"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030404. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 46,
+      "community_codes": [
+        "18030405"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030405. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 47,
+      "community_codes": [
+        "18030406"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030406. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 48,
+      "community_codes": [
+        "18030407"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030407. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 49,
+      "community_codes": [
+        "18030408"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030408. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 50,
+      "community_codes": [
+        "18030409"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030409. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 51,
+      "community_codes": [
+        "18030410"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030410. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 52,
+      "community_codes": [
+        "18030411"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030411. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 53,
+      "community_codes": [
+        "18030412"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030412. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 54,
+      "community_codes": [
+        "18030413"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030413. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 55,
+      "community_codes": [
+        "18030414"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030414. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 56,
+      "community_codes": [
+        "18030415"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/dodoni-seat-merger-2022.pdf p.3,4; ELSTAT 18030415. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "18040101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 2,
+      "community_codes": [
+        "18040102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 3,
+      "community_codes": [
+        "18040103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 4,
+      "community_codes": [
+        "18040104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 5,
+      "community_codes": [
+        "18040105"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040105. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 6,
+      "community_codes": [
+        "18040106"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040106. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 7,
+      "community_codes": [
+        "18040107"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040107. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 8,
+      "community_codes": [
+        "18040108"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040108. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 9,
+      "community_codes": [
+        "18040109"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040109. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 10,
+      "community_codes": [
+        "18040110"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040110. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 11,
+      "community_codes": [
+        "18040111"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040111. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 12,
+      "community_codes": [
+        "18040112"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040112. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 13,
+      "community_codes": [
+        "18040113"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040113. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 14,
+      "community_codes": [
+        "18040114"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040114. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 15,
+      "community_codes": [
+        "18040115"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040115. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 16,
+      "community_codes": [
+        "18040201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 17,
+      "community_codes": [
+        "18040202"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040202. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 18,
+      "community_codes": [
+        "18040203"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040203. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 19,
+      "community_codes": [
+        "18040204"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040204. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 20,
+      "community_codes": [
+        "18040205"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040205. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 21,
+      "community_codes": [
+        "18040206"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040206. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 22,
+      "community_codes": [
+        "18040207"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040207. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 23,
+      "community_codes": [
+        "18040208"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040208. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 24,
+      "community_codes": [
+        "18040209"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040209. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 25,
+      "community_codes": [
+        "18040210"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040210. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 26,
+      "community_codes": [
+        "18040211"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040211. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 27,
+      "community_codes": [
+        "18040212"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040212. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 28,
+      "community_codes": [
+        "18040213"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040213. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 29,
+      "community_codes": [
+        "18040214"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040214. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 30,
+      "community_codes": [
+        "18040215"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040215. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 31,
+      "community_codes": [
+        "18040301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 32,
+      "community_codes": [
+        "18040401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 33,
+      "community_codes": [
+        "18040501"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040501. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 34,
+      "community_codes": [
+        "18040502"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040502. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 35,
+      "community_codes": [
+        "18040503"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040503. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 36,
+      "community_codes": [
+        "18040504"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040504. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 37,
+      "community_codes": [
+        "18040505"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040505. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 38,
+      "community_codes": [
+        "18040506"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040506. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 39,
+      "community_codes": [
+        "18040507"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040507. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 40,
+      "community_codes": [
+        "18040508"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040508. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 41,
+      "community_codes": [
+        "18040509"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040509. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 42,
+      "community_codes": [
+        "18040510"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040510. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 43,
+      "community_codes": [
+        "18040511"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040511. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 44,
+      "community_codes": [
+        "18040512"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18040512. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 45,
+      "community_codes": [
+        "18080101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 46,
+      "community_codes": [
+        "18080102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 47,
+      "community_codes": [
+        "18080103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 48,
+      "community_codes": [
+        "18080104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 49,
+      "community_codes": [
+        "18080105"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080105. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 50,
+      "community_codes": [
+        "18080106"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080106. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 51,
+      "community_codes": [
+        "18080107"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080107. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 52,
+      "community_codes": [
+        "18080108"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080108. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 53,
+      "community_codes": [
+        "18080201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 54,
+      "community_codes": [
+        "18080202"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080202. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 55,
+      "community_codes": [
+        "18080203"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080203. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 56,
+      "community_codes": [
+        "18080204"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080204. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 57,
+      "community_codes": [
+        "18080205"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080205. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 58,
+      "community_codes": [
+        "18080206"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080206. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 59,
+      "community_codes": [
+        "18080207"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080207. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 60,
+      "community_codes": [
+        "18080208"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080208. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 61,
+      "community_codes": [
+        "18080209"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080209. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 62,
+      "community_codes": [
+        "18080210"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080210. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 63,
+      "community_codes": [
+        "18080211"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080211. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 64,
+      "community_codes": [
+        "18080301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 65,
+      "community_codes": [
+        "18080302"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080302. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 66,
+      "community_codes": [
+        "18080303"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080303. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 67,
+      "community_codes": [
+        "18080304"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080304. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 68,
+      "community_codes": [
+        "18080305"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080305. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 69,
+      "community_codes": [
+        "18080306"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080306. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 70,
+      "community_codes": [
+        "18080307"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080307. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 71,
+      "community_codes": [
+        "18080308"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080308. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 72,
+      "community_codes": [
+        "18080309"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080309. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 73,
+      "community_codes": [
+        "18080401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 74,
+      "community_codes": [
+        "18080402"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080402. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 75,
+      "community_codes": [
+        "18080403"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080403. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 76,
+      "community_codes": [
+        "18080404"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080404. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 77,
+      "community_codes": [
+        "18080405"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080405. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 78,
+      "community_codes": [
+        "18080406"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080406. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 79,
+      "community_codes": [
+        "18080407"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080407. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 80,
+      "community_codes": [
+        "18080408"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080408. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 81,
+      "community_codes": [
+        "18080409"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080409. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 82,
+      "community_codes": [
+        "18080410"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080410. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 83,
+      "community_codes": [
+        "18080411"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080411. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 84,
+      "community_codes": [
+        "18080412"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080412. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 85,
+      "community_codes": [
+        "18080413"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080413. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 86,
+      "community_codes": [
+        "18080414"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080414. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 87,
+      "community_codes": [
+        "18080415"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080415. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 88,
+      "community_codes": [
+        "18080416"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080416. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 89,
+      "community_codes": [
+        "18080417"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080417. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 90,
+      "community_codes": [
+        "18080501"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080501. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 91,
+      "community_codes": [
+        "18080502"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080502. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 92,
+      "community_codes": [
+        "18080601"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080601. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 93,
+      "community_codes": [
+        "18080602"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080602. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 94,
+      "community_codes": [
+        "18080603"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080603. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 95,
+      "community_codes": [
+        "18080604"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf p.7,8; ELSTAT 18080604. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "18020401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 2,
+      "community_codes": [
+        "18020402"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020402. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 3,
+      "community_codes": [
+        "18020403"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020403. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 4,
+      "community_codes": [
+        "18020404"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020404. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 5,
+      "community_codes": [
+        "18020405"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020405. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 6,
+      "community_codes": [
+        "18020406"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020406. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 7,
+      "community_codes": [
+        "18020407"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020407. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 8,
+      "community_codes": [
+        "18020408"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020408. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 9,
+      "community_codes": [
+        "18020409"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020409. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "18020101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 2,
+      "community_codes": [
+        "18020102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 3,
+      "community_codes": [
+        "18020103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "18020201"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020201. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 2,
+      "community_codes": [
+        "18020301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 3,
+      "community_codes": [
+        "18020501"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020501. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 4,
+      "community_codes": [
+        "18020601"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020601. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 5,
+      "community_codes": [
+        "18020701"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020701. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 6,
+      "community_codes": [
+        "18020702"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020702. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 7,
+      "community_codes": [
+        "18020703"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020703. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 8,
+      "community_codes": [
+        "18020704"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020704. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 9,
+      "community_codes": [
+        "18020705"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020705. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 10,
+      "community_codes": [
+        "18020706"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020706. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 11,
+      "community_codes": [
+        "18020707"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020707. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 12,
+      "community_codes": [
+        "18020708"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.5; ELSTAT 18020708. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060101"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060101. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 2,
+      "community_codes": [
+        "18060104"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060104. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 3,
+      "community_codes": [
+        "18060105"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060105. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 4,
+      "community_codes": [
+        "18060111"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060111. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 5,
+      "community_codes": [
+        "18060112"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060112. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 6,
+      "community_codes": [
+        "18060113"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060113. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 7,
+      "community_codes": [
+        "18060114"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060114. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 8,
+      "community_codes": [
+        "18060115"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060115. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 9,
+      "community_codes": [
+        "18060116"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060116. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060301"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060301. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060102"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060102. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060103"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060103. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060106"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060106. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060107"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060107. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060108"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060108. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060109"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060109. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060110"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060110. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060117"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060117. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060118"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060118. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060119"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060119. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060120"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060120. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060121"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060121. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060122"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060122. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060123"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060123. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060124"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060124. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060125"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060125. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060401"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060401. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060402"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060402. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060403"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060403. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060404"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060404. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060405"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060405. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060406"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060406. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060407"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060407. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060408"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060408. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060409"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060409. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060410"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060410. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060411"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060411. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "18060412"
+      ],
+      "evidence": "explicit_full_municipality_seat_scope_cross_referenced_with_elstat_2026; data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.6; ELSTAT 18060412. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    }
+  ],
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/ioannina-taxi-bases-application-v1.json": "563508c3a2d8155f539105d3de95a2ff9003e1330c902725bf34d5653712fe25",
+    "data/taxi-bases/datasets/ioannina-taxi-base-municipal-communities-application-v1.json": "b47ff927437b2b51fbbf47cadb5593a8ee999b8cefd533e83f1e8144e4acf545"
+  }
+}

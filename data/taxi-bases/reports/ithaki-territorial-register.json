@@ -1,0 +1,35 @@
+{
+  "regional_unit": "34",
+  "seats": [
+    {
+      "sequence": 1,
+      "code": "taxi-base-34001",
+      "name_el": "Ιθάκης",
+      "name_en": "Ithaki",
+      "name_latin": "Ithaki",
+      "source_id": "ionian-fek-b-3564-2012",
+      "page": 8,
+      "position": "page 8, regional decision identified in rationale",
+      "amendments": [],
+      "rationale": "Decision 109-7/2012, FEK B3564 p8 left upper column item 3 establishes one seat for the entire municipality of Ithaki; administrative membership supports inclusion of its minor islands.",
+      "classification": "documented_merger_with_administrative_crosswalk",
+      "exclusion_check": "All seats in this regional unit compared; no competing assigned community or settlement.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred_from_license_invitation",
+      "community_codes": [
+        "34010001",
+        "34010002",
+        "34010003",
+        "34010004",
+        "34010005",
+        "34010006",
+        "34010007",
+        "34010008"
+      ],
+      "settlement_codes": []
+    }
+  ],
+  "unresolved": []
+}

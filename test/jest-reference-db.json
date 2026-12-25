@@ -1,0 +1,8 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": "reference-data.integration.ts$",
+  "testTimeout": 120000,
+  "transform": { "^.+\\.(t|j)s$": "ts-jest" }
+}

@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "regional_unit": "15",
+  "scope": [
+    "15"
+  ],
+  "sources": [
+    {
+      "id": "fek-b-2436-2012",
+      "path": "data/taxi-bases/sources/western-macedonia/fek-b-2436-2012.pdf",
+      "sha256": "a34a81d4929f51941bede97452c270bc3132f597f3ec853352ee481dcbc37743",
+      "url": "https://kastoria.pdm.gov.gr/wp-content/uploads/2017/01/fek2436-gia-TAXI-2017.pdf",
+      "date": "2012-09-06",
+      "ada": null,
+      "fek": "B 2436/2012",
+      "role": "Decision 198/2012 establishes two Grevena seats, PDF pages 4-5"
+    },
+    {
+      "id": "western-macedonia-maximum-licences-2025",
+      "path": "data/taxi-bases/sources/western-macedonia/western-macedonia-maximum-licences-2025.pdf",
+      "sha256": "46c7930451ae85602cc023b8692f4d963dd913a04f60f3e46309227060d01e08",
+      "url": "https://www.pdm.gov.gr/wp-content/uploads/2025/03/megistos-arithmos-adeion-kykloforias-edx-pdm-2025.pdf",
+      "date": "2025-03-10",
+      "ada": "ΨΑΣΥ7ΛΨ-ΗΨΗ",
+      "fek": "B 1300/2025",
+      "role": "Later regional decision confirms two municipality-wide Grevena seats"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/grevena-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/grevena-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/grevena-taxi-base-municipal-communities.json",
+  "layout_review": {
+    "reviewed_by": "Assisted visual review, pending user review",
+    "notes": "PDF page 4 identifies municipality of Grevena as seat 1 and page 5 municipality of Deskati as seat 2. Each clause explicitly includes all vehicles within the new municipality. Columns and page break reviewed visually.",
+    "source_hashes": {
+      "fek-b-2436-2012": "a34a81d4929f51941bede97452c270bc3132f597f3ec853352ee481dcbc37743",
+      "western-macedonia-maximum-licences-2025": "46c7930451ae85602cc023b8692f4d963dd913a04f60f3e46309227060d01e08"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "2012 founding decision and 2025 regional decision support two municipality-wide seats; historical territorial succession of every community has not been independently certified.",
+      "Absence of amendments after the 2025 decision is not established."
+    ],
+    "missing_documents": [
+      "Complete amendment chain after 2025.",
+      "Independent proof of historical territorial continuity for every ELSTAT 2026 community."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/grevena-visual-review.json",
+      "data/taxi-bases/reports/grevena-documentary-verification.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-1501",
+      "name_el": "Δήμος Γρεβενών",
+      "name_en": "Municipality of Grevena",
+      "name_latin": "Dimos Grevenon"
+    },
+    "2": {
+      "code": "taxi-base-1502",
+      "name_el": "Δήμος Δεσκάτης",
+      "name_en": "Municipality of Deskati",
+      "name_latin": "Dimos Deskatis"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "15010101",
+        "15010102",
+        "15010103",
+        "15010104",
+        "15010105",
+        "15010106",
+        "15010107",
+        "15010108",
+        "15010109",
+        "15010110",
+        "15010111",
+        "15010112",
+        "15010113",
+        "15010201",
+        "15010301",
+        "15010302",
+        "15010303",
+        "15010304",
+        "15010305",
+        "15010306",
+        "15010307",
+        "15010308",
+        "15010309",
+        "15010401",
+        "15010402",
+        "15010403",
+        "15010404",
+        "15010405",
+        "15010406",
+        "15010407",
+        "15010501",
+        "15010502",
+        "15010503",
+        "15010504",
+        "15010505",
+        "15010506",
+        "15010601",
+        "15010701",
+        "15010702",
+        "15010703",
+        "15010704",
+        "15010705",
+        "15010706",
+        "15010707",
+        "15010708",
+        "15010801",
+        "15010802",
+        "15010803",
+        "15010804",
+        "15010805",
+        "15010806",
+        "15010807",
+        "15010808",
+        "15010809",
+        "15010810",
+        "15010811",
+        "15010812",
+        "15010901",
+        "15011001",
+        "15011101",
+        "15011201",
+        "15011301"
+      ],
+      "evidence": "Decision 198/2012, FEK B 2436/2012, PDF page 4, explicitly defines the seat as the whole new Municipality of Grevena. ELSTAT 2026 municipality 1501 contains these 62 communities. Later 2025 decision repeats the same territorial unit.",
+      "reviewed_by": "Assisted visual and ELSTAT hierarchy review; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "15020101",
+        "15020102",
+        "15020103",
+        "15020104",
+        "15020105",
+        "15020201",
+        "15020202",
+        "15020203"
+      ],
+      "evidence": "Decision 198/2012, FEK B 2436/2012, PDF page 5, explicitly defines the seat as the whole new Municipality of Deskati. ELSTAT 2026 municipality 1502 contains these 8 communities. Later 2025 decision repeats the same territorial unit.",
+      "reviewed_by": "Assisted visual and ELSTAT hierarchy review; pending user review"
+    }
+  ],
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/grevena-taxi-bases.json": "1eadfcaf4db91177420fdd7f4c39bf155a1bf0300a293c0b235ba0271c555198",
+    "data/taxi-bases/datasets/grevena-taxi-base-municipal-communities.json": "1745fe614670931240b24113886796319d6b0338c5cfd3e1313e169dec7b5daf"
+  }
+}

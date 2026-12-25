@@ -1,0 +1,3617 @@
+{
+  "version": 1,
+  "regional_unit": "38",
+  "scope": [
+    "38"
+  ],
+  "sources": [
+    {
+      "id": "western-fek-b-2549-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202549.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2549-2012.pdf",
+      "sha256": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "bytes": 119078,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "western-fek-b-2755-2025",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250202755.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2755-2025.pdf",
+      "sha256": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "bytes": 563252,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "national-conversion-b-6582-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260206582.pdf",
+      "path": "data/taxi-bases/sources/western-greece/national-conversion-b-6582-2026.pdf",
+      "sha256": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "bytes": 604686,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/aetolia-acarnania-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/aetolia-acarnania-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/aetolia-acarnania-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/aetolia-acarnania-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-38001",
+      "name_el": "ΜΕΣΟΛΟΓΓΙΟΥ",
+      "name_en": "Messologhi",
+      "name_latin": "Messologhi"
+    },
+    "2": {
+      "code": "taxi-base-38002",
+      "name_el": "ΑΓΙΟΥ ΘΩΜΑ",
+      "name_en": "Aghios Thomas",
+      "name_latin": "Aghios Thomas"
+    },
+    "3": {
+      "code": "taxi-base-38003",
+      "name_el": "ΕΛΛΗΝΙΚΩΝ",
+      "name_en": "Ellinika",
+      "name_latin": "Ellinika"
+    },
+    "4": {
+      "code": "taxi-base-38004",
+      "name_el": "ΡΕΤΣΙΝΩΝ",
+      "name_en": "Retsina",
+      "name_latin": "Retsina"
+    },
+    "5": {
+      "code": "taxi-base-38005",
+      "name_el": "ΜΟΥΣΟΥΡΩΝ",
+      "name_en": "Moussoura",
+      "name_latin": "Moussoura"
+    },
+    "6": {
+      "code": "taxi-base-38006",
+      "name_el": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+      "name_en": "Aghios Georgios",
+      "name_latin": "Aghios Georgios"
+    },
+    "7": {
+      "code": "taxi-base-38007",
+      "name_el": "ΑΝΩ ΚΟΥΔΟΥΝΙΟΥ",
+      "name_en": "Ano Koudouni",
+      "name_latin": "Ano Koudouni"
+    },
+    "8": {
+      "code": "taxi-base-38008",
+      "name_el": "ΕΥΗΝΟΧΩΡΙΟΥ",
+      "name_en": "Evinochori",
+      "name_latin": "Evinochori"
+    },
+    "9": {
+      "code": "taxi-base-38009",
+      "name_el": "ΑΙΤΩΛΙΚΟΥ",
+      "name_en": "Etoliko",
+      "name_latin": "Etoliko"
+    },
+    "10": {
+      "code": "taxi-base-38010",
+      "name_el": "ΣΤΑΜΝΑΣ",
+      "name_en": "Stamna",
+      "name_latin": "Stamna"
+    },
+    "11": {
+      "code": "taxi-base-38011",
+      "name_el": "ΧΡΥΣΟΒΕΡΓΙΟΥ",
+      "name_en": "Chryssovergi",
+      "name_latin": "Chryssovergi"
+    },
+    "12": {
+      "code": "taxi-base-38012",
+      "name_el": "ΑΣΤΑΚΟΥ",
+      "name_en": "Astakos",
+      "name_latin": "Astakos"
+    },
+    "13": {
+      "code": "taxi-base-38013",
+      "name_el": "ΒΑΣΙΛΟΠΟΥΛΟΥ",
+      "name_en": "Vassilopoulo",
+      "name_latin": "Vassilopoulo"
+    },
+    "14": {
+      "code": "taxi-base-38014",
+      "name_el": "ΒΛΙΖΙΑΝΩΝ",
+      "name_en": "Vliziana",
+      "name_latin": "Vliziana"
+    },
+    "15": {
+      "code": "taxi-base-38015",
+      "name_el": "ΚΑΡΑΪΣΚΑΚΗ",
+      "name_en": "Karaiskakis",
+      "name_latin": "Karaiskakis"
+    },
+    "16": {
+      "code": "taxi-base-38016",
+      "name_el": "ΠΑΛΑΙΟΜΑΝΙΝΑΣ",
+      "name_en": "Paleomanina",
+      "name_latin": "Paleomanina"
+    },
+    "17": {
+      "code": "taxi-base-38017",
+      "name_el": "ΠΡΟΔΡΟΜΟΥ",
+      "name_en": "Prodromos",
+      "name_latin": "Prodromos"
+    },
+    "18": {
+      "code": "taxi-base-38018",
+      "name_el": "ΣΤΡΟΓΓΥΛΟΒΟΥΝΙΟΥ",
+      "name_en": "Strogylovounio",
+      "name_latin": "Strogylovounio"
+    },
+    "19": {
+      "code": "taxi-base-38019",
+      "name_el": "ΧΡΥΣΟΒΙΤΣΗΣ (ΑΣΤΑΚΟΥ)",
+      "name_en": "Chryssovitsa",
+      "name_latin": "Chryssovitsa"
+    },
+    "20": {
+      "code": "taxi-base-38020",
+      "name_el": "ΝΕΟΧΩΡΙΟΥ",
+      "name_en": "Neochori Messologhiou",
+      "name_latin": "Neochori Messologhiou"
+    },
+    "21": {
+      "code": "taxi-base-38021",
+      "name_el": "ΓΟΥΡΙΑΣ",
+      "name_en": "Gouria",
+      "name_latin": "Gouria"
+    },
+    "22": {
+      "code": "taxi-base-38022",
+      "name_el": "ΚΑΤΟΧΗΣ",
+      "name_en": "Katochi",
+      "name_latin": "Katochi"
+    },
+    "23": {
+      "code": "taxi-base-38023",
+      "name_el": "ΛΕΣΙΝΙΟΥ",
+      "name_en": "Lessini",
+      "name_latin": "Lessini"
+    },
+    "24": {
+      "code": "taxi-base-38024",
+      "name_el": "ΜΑΣΤΡΟΥ",
+      "name_en": "Mastro",
+      "name_latin": "Mastro"
+    },
+    "25": {
+      "code": "taxi-base-38025",
+      "name_el": "ΠΕΝΤΑΛΟΦΟΥ",
+      "name_en": "Pentalofo",
+      "name_latin": "Pentalofo"
+    },
+    "26": {
+      "code": "taxi-base-38026",
+      "name_el": "ΑΝΩ ΚΕΡΑΣΟΒΟΥ",
+      "name_en": "Ano Kerassovo",
+      "name_latin": "Ano Kerassovo"
+    },
+    "27": {
+      "code": "taxi-base-38027",
+      "name_el": "ΒΑΤΟΥ",
+      "name_en": "Vatos",
+      "name_latin": "Vatos"
+    },
+    "28": {
+      "code": "taxi-base-38028",
+      "name_el": "ΓΑΛΑΤΑ",
+      "name_en": "Galatas",
+      "name_latin": "Galatas"
+    },
+    "29": {
+      "code": "taxi-base-38029",
+      "name_el": "ΠΕΡΙΘΩΡΙΟΥ",
+      "name_en": "Perithorio",
+      "name_latin": "Perithorio"
+    },
+    "30": {
+      "code": "taxi-base-38030",
+      "name_el": "ΑΚΡΩΝ (Λιθοβουνίου)",
+      "name_en": "Akres",
+      "name_latin": "Akres"
+    },
+    "31": {
+      "code": "taxi-base-38031",
+      "name_el": "ΝΑΥΠΑΚΤΟΥ",
+      "name_en": "Nafpaktos",
+      "name_latin": "Nafpaktos"
+    },
+    "32": {
+      "code": "taxi-base-38032",
+      "name_el": "ΞΗΡΟΠΗΓΑΔΟΥ",
+      "name_en": "Xiropigado",
+      "name_latin": "Xiropigado"
+    },
+    "33": {
+      "code": "taxi-base-38033",
+      "name_el": "ΑΦΡΟΞΥΛΙΑΣ",
+      "name_en": "Afroxylia",
+      "name_latin": "Afroxylia"
+    },
+    "34": {
+      "code": "taxi-base-38034",
+      "name_el": "ΒΕΛΒΙΝΑΣ",
+      "name_en": "Velvina",
+      "name_latin": "Velvina"
+    },
+    "35": {
+      "code": "taxi-base-38035",
+      "name_el": "ΒΛΑΧΟΜΑΝΔΡΑΣ",
+      "name_en": "Vlachomandra",
+      "name_latin": "Vlachomandra"
+    },
+    "36": {
+      "code": "taxi-base-38036",
+      "name_el": "ΒΟΜΒΟΚΟΥΣ",
+      "name_en": "Vomvokou",
+      "name_latin": "Vomvokou"
+    },
+    "37": {
+      "code": "taxi-base-38037",
+      "name_el": "ΔΑΦΝΗΣ",
+      "name_en": "Dafni",
+      "name_latin": "Dafni"
+    },
+    "38": {
+      "code": "taxi-base-38038",
+      "name_el": "ΛΥΓΙΑ",
+      "name_en": "Lygias",
+      "name_latin": "Lygias"
+    },
+    "39": {
+      "code": "taxi-base-38039",
+      "name_el": "ΜΑΜΟΥΛΑΔΑΣ",
+      "name_en": "Mamoulada",
+      "name_latin": "Mamoulada"
+    },
+    "40": {
+      "code": "taxi-base-38040",
+      "name_el": "ΝΕΟΚΑΣΤΡΟΥ",
+      "name_en": "Neokastro",
+      "name_latin": "Neokastro"
+    },
+    "41": {
+      "code": "taxi-base-38041",
+      "name_el": "ΠΑΛΑΙΟΧΩΡΑΚΙΟΥ",
+      "name_en": "Paleochoraki",
+      "name_latin": "Paleochoraki"
+    },
+    "42": {
+      "code": "taxi-base-38042",
+      "name_el": "ΠΙΤΣΙΝΑΙΪΚΩΝ",
+      "name_en": "Pitsineika",
+      "name_latin": "Pitsineika"
+    },
+    "43": {
+      "code": "taxi-base-38043",
+      "name_el": "ΡΙΓΑΝΙΟΥ",
+      "name_en": "Riganio",
+      "name_latin": "Riganio"
+    },
+    "44": {
+      "code": "taxi-base-38044",
+      "name_el": "ΣΚΑΛΑΣ",
+      "name_en": "Skala",
+      "name_latin": "Skala"
+    },
+    "45": {
+      "code": "taxi-base-38045",
+      "name_el": "ΑΝΤΙΡΡΙΟΥ",
+      "name_en": "Antirrio",
+      "name_latin": "Antirrio"
+    },
+    "46": {
+      "code": "taxi-base-38046",
+      "name_el": "ΜΑΚΥΝΕΙΑΣ (ΜΑΜΜΑΚΩΣ)",
+      "name_en": "Makynia",
+      "name_latin": "Makynia"
+    },
+    "47": {
+      "code": "taxi-base-38047",
+      "name_el": "ΜΟΛΥΚΡΕΙΟΥ",
+      "name_en": "Molykrio",
+      "name_latin": "Molykrio"
+    },
+    "48": {
+      "code": "taxi-base-38048",
+      "name_el": "ΠΛΑΤΑΝΟΥ",
+      "name_en": "Platanos",
+      "name_latin": "Platanos"
+    },
+    "49": {
+      "code": "taxi-base-38049",
+      "name_el": "ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ",
+      "name_en": "Aghios Dimitrios",
+      "name_latin": "Aghios Dimitrios"
+    },
+    "50": {
+      "code": "taxi-base-38050",
+      "name_el": "ΑΡΑΧΟΒΗΣ",
+      "name_en": "Arachova",
+      "name_latin": "Arachova"
+    },
+    "51": {
+      "code": "taxi-base-38051",
+      "name_el": "ΑΧΛΑΔΟΚΑΣΤΡΟΥ",
+      "name_en": "Achladokastro",
+      "name_latin": "Achladokastro"
+    },
+    "52": {
+      "code": "taxi-base-38052",
+      "name_el": "ΔΕΝΔΡΟΧΩΡΙΟΥ",
+      "name_en": "Dendrochori",
+      "name_latin": "Dendrochori"
+    },
+    "53": {
+      "code": "taxi-base-38053",
+      "name_el": "ΚΑΣΤΑΝΕΑΣ",
+      "name_en": "Kastania",
+      "name_latin": "Kastania"
+    },
+    "54": {
+      "code": "taxi-base-38054",
+      "name_el": "ΚΛΕΠΑΣ",
+      "name_en": "Klepa",
+      "name_latin": "Klepa"
+    },
+    "55": {
+      "code": "taxi-base-38055",
+      "name_el": "ΛΙΒΑΔΑΚΙΟΥ",
+      "name_en": "Livadaki",
+      "name_latin": "Livadaki"
+    },
+    "56": {
+      "code": "taxi-base-38056",
+      "name_el": "ΝΕΟΧΩΡΙΟΥ (ΝΑΥΠΑΚΤΙΑΣ)",
+      "name_en": "Neochori Nafpaktias",
+      "name_latin": "Neochori Nafpaktias"
+    },
+    "57": {
+      "code": "taxi-base-38057",
+      "name_el": "ΠΕΡΔΙΚΟΒΡΥΣΗΣ",
+      "name_en": "Perdikovryssi",
+      "name_latin": "Perdikovryssi"
+    },
+    "58": {
+      "code": "taxi-base-38058",
+      "name_el": "ΠΕΡΙΣΤΗΣ",
+      "name_en": "Perista",
+      "name_latin": "Perista"
+    },
+    "59": {
+      "code": "taxi-base-38059",
+      "name_el": "ΧΟΜΟΡΗΣ",
+      "name_en": "Chomori",
+      "name_latin": "Chomori"
+    },
+    "60": {
+      "code": "taxi-base-38060",
+      "name_el": "ΑΝΩ ΧΩΡΑΣ",
+      "name_en": "Ano Chora",
+      "name_latin": "Ano Chora"
+    },
+    "61": {
+      "code": "taxi-base-38061",
+      "name_el": "ΑΣΠΡΙΑΣ",
+      "name_en": "Aspria",
+      "name_latin": "Aspria"
+    },
+    "62": {
+      "code": "taxi-base-38062",
+      "name_el": "ΑΜΠΕΛΑΚΙΩΤΙΣΣΗΣ",
+      "name_en": "Abelakiotissa",
+      "name_latin": "Abelakiotissa"
+    },
+    "63": {
+      "code": "taxi-base-38063",
+      "name_el": "ΑΝΑΒΡΥΤΗΣ",
+      "name_en": "Anavryti",
+      "name_latin": "Anavryti"
+    },
+    "64": {
+      "code": "taxi-base-38064",
+      "name_el": "ΓΡΑΜΜΕΝΗΣ ΟΞΥΑΣ",
+      "name_en": "Grammeni Oxya",
+      "name_latin": "Grammeni Oxya"
+    },
+    "65": {
+      "code": "taxi-base-38065",
+      "name_el": "ΓΡΗΓΟΡΙΟΥ",
+      "name_en": "Grigorio",
+      "name_latin": "Grigorio"
+    },
+    "66": {
+      "code": "taxi-base-38066",
+      "name_el": "ΕΛΑΤΟΒΡΥΣΗΣ",
+      "name_en": "Elatovryssi",
+      "name_latin": "Elatovryssi"
+    },
+    "67": {
+      "code": "taxi-base-38067",
+      "name_el": "ΕΛΑΤΟΥΣ",
+      "name_en": "Elatou",
+      "name_latin": "Elatou"
+    },
+    "68": {
+      "code": "taxi-base-38068",
+      "name_el": "ΚΑΛΛΟΝΗΣ",
+      "name_en": "Kalloni",
+      "name_latin": "Kalloni"
+    },
+    "69": {
+      "code": "taxi-base-38069",
+      "name_el": "ΚΑΤΑΦΥΓΙΟΥ",
+      "name_en": "Katafygio",
+      "name_latin": "Katafygio"
+    },
+    "70": {
+      "code": "taxi-base-38070",
+      "name_el": "ΚΑΤΩ ΧΩΡΑΣ",
+      "name_en": "Kato Chora",
+      "name_latin": "Kato Chora"
+    },
+    "71": {
+      "code": "taxi-base-38071",
+      "name_el": "ΚΕΝΤΡΙΚΗΣ",
+      "name_en": "Kentriki",
+      "name_latin": "Kentriki"
+    },
+    "72": {
+      "code": "taxi-base-38072",
+      "name_el": "ΚΟΚΚΙΝΟΧΩΡΙΟΥ",
+      "name_en": "Kokkinochori",
+      "name_latin": "Kokkinochori"
+    },
+    "73": {
+      "code": "taxi-base-38073",
+      "name_el": "ΚΡΥΟΝΕΡΙΩΝ",
+      "name_en": "Kryoneria",
+      "name_latin": "Kryoneria"
+    },
+    "74": {
+      "code": "taxi-base-38074",
+      "name_el": "ΚΥΔΩΜΕΑΣ",
+      "name_en": "Kydonea",
+      "name_latin": "Kydonea"
+    },
+    "75": {
+      "code": "taxi-base-38075",
+      "name_el": "ΛΕΥΚΑΣ",
+      "name_en": "Lefka",
+      "name_latin": "Lefka"
+    },
+    "76": {
+      "code": "taxi-base-38076",
+      "name_el": "ΛΙΜΝΙΤΣΗΣ",
+      "name_en": "Limnitsa",
+      "name_latin": "Limnitsa"
+    },
+    "77": {
+      "code": "taxi-base-38077",
+      "name_el": "ΜΑΝΔΡΙΝΗΣ",
+      "name_en": "Mandrini",
+      "name_latin": "Mandrini"
+    },
+    "78": {
+      "code": "taxi-base-38078",
+      "name_el": "ΠΟΔΟΥ",
+      "name_en": "Podos",
+      "name_latin": "Podos"
+    },
+    "79": {
+      "code": "taxi-base-38079",
+      "name_el": "ΤΕΡΨΙΘΕΑΣ",
+      "name_en": "Terpsithea",
+      "name_latin": "Terpsithea"
+    },
+    "80": {
+      "code": "taxi-base-38080",
+      "name_el": "ΣΙΜΟΥ",
+      "name_en": "Simos",
+      "name_latin": "Simos"
+    },
+    "81": {
+      "code": "taxi-base-38081",
+      "name_el": "ΑΝΘΟΦΥΤΟΥ",
+      "name_en": "Anthofyto",
+      "name_latin": "Anthofyto"
+    },
+    "82": {
+      "code": "taxi-base-38082",
+      "name_el": "ΓΑΒΡΟΥ",
+      "name_en": "Gavros",
+      "name_latin": "Gavros"
+    },
+    "83": {
+      "code": "taxi-base-38083",
+      "name_el": "ΔΟΡΒΙΤΣΙΑΣ",
+      "name_en": "Dorvitsia",
+      "name_latin": "Dorvitsia"
+    },
+    "84": {
+      "code": "taxi-base-38084",
+      "name_el": "ΕΛΕΥΘΕΡΙΑΝΗΣ",
+      "name_en": "Eleftheriani",
+      "name_latin": "Eleftheriani"
+    },
+    "85": {
+      "code": "taxi-base-38085",
+      "name_el": "ΜΗΛΕΑΣ",
+      "name_en": "Milia",
+      "name_latin": "Milia"
+    },
+    "86": {
+      "code": "taxi-base-38086",
+      "name_el": "ΣΤΥΛΙΑΣ",
+      "name_en": "Stylia",
+      "name_latin": "Stylia"
+    },
+    "87": {
+      "code": "taxi-base-38087",
+      "name_el": "ΠΑΛΑΙΟΠΥΡΓΟΥ",
+      "name_en": "Paleopyrgos",
+      "name_latin": "Paleopyrgos"
+    },
+    "88": {
+      "code": "taxi-base-38088",
+      "name_el": "ΠΟΚΙΣΤΗΣ",
+      "name_en": "Pokista",
+      "name_latin": "Pokista"
+    },
+    "89": {
+      "code": "taxi-base-38089",
+      "name_el": "ΣΤΡΑΝΩΜΗΣ",
+      "name_en": "Stranoma",
+      "name_latin": "Stranoma"
+    },
+    "90": {
+      "code": "taxi-base-38090",
+      "name_el": "ΦΑΜΙΛΑΣ",
+      "name_en": "Famila",
+      "name_latin": "Famila"
+    },
+    "91": {
+      "code": "taxi-base-38091",
+      "name_el": "ΤΡΙΚΟΡΦΟΥ",
+      "name_en": "Trikorfo",
+      "name_latin": "Trikorfo"
+    },
+    "92": {
+      "code": "taxi-base-38092",
+      "name_el": "ΑΝΩ ΒΑΣΙΛΙΚΗΣ",
+      "name_en": "Ano Vassiliki",
+      "name_latin": "Ano Vassiliki"
+    },
+    "93": {
+      "code": "taxi-base-38093",
+      "name_el": "ΒΑΣΙΛΙΚΗΣ",
+      "name_en": "Vassiliki",
+      "name_latin": "Vassiliki"
+    },
+    "94": {
+      "code": "taxi-base-38094",
+      "name_el": "ΓΑΒΡΟΛΙΜΝΗΣ",
+      "name_en": "Gavrolimni",
+      "name_latin": "Gavrolimni"
+    },
+    "95": {
+      "code": "taxi-base-38095",
+      "name_el": "ΚΑΛΑΒΡΟΥΖΗΣ",
+      "name_en": "Kalavrouza",
+      "name_latin": "Kalavrouza"
+    },
+    "96": {
+      "code": "taxi-base-38096",
+      "name_el": "ΔΙΑΣΕΛΑΚΙΟΥ",
+      "name_en": "Diassellaki",
+      "name_latin": "Diassellaki"
+    },
+    "97": {
+      "code": "taxi-base-38097",
+      "name_el": "ΠΕΡΚΟΥ",
+      "name_en": "Perkos",
+      "name_latin": "Perkos"
+    },
+    "98": {
+      "code": "taxi-base-38098",
+      "name_el": "ΑΓΡΙΝΙΟΥ",
+      "name_en": "Agrinio",
+      "name_latin": "Agrinio"
+    },
+    "99": {
+      "code": "taxi-base-38099",
+      "name_el": "ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+      "name_en": "Aghios Konstantinos",
+      "name_latin": "Aghios Konstantinos"
+    },
+    "100": {
+      "code": "taxi-base-38100",
+      "name_el": "ΔΟΚΙΜΙΟΥ",
+      "name_en": "Dokimio",
+      "name_latin": "Dokimio"
+    },
+    "101": {
+      "code": "taxi-base-38101",
+      "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "name_en": "Aghios Nikolaos Trichonidos",
+      "name_latin": "Aghios Nikolaos Trichonidos"
+    },
+    "102": {
+      "code": "taxi-base-38102",
+      "name_el": "ΚΑΛΥΒΙΩΝ",
+      "name_en": "Kalyvia",
+      "name_latin": "Kalyvia"
+    },
+    "103": {
+      "code": "taxi-base-38103",
+      "name_el": "ΚΑΜΑΡΟΥΛΑΣ",
+      "name_en": "Kamaroula",
+      "name_latin": "Kamaroula"
+    },
+    "104": {
+      "code": "taxi-base-38104",
+      "name_el": "ΣΚΟΥΤΕΣΙΑΔΑΣ",
+      "name_en": "Skoutessiada",
+      "name_latin": "Skoutessiada"
+    },
+    "105": {
+      "code": "taxi-base-38105",
+      "name_el": "ΑΓΓΕΛΟΚΑΣΤΡΟΥ",
+      "name_en": "Aghelokastro",
+      "name_latin": "Aghelokastro"
+    },
+    "106": {
+      "code": "taxi-base-38106",
+      "name_el": "ΚΛΕΙΣΟΡΡΕΥΜΑΤΩΝ",
+      "name_en": "Klissorevmata",
+      "name_latin": "Klissorevmata"
+    },
+    "107": {
+      "code": "taxi-base-38107",
+      "name_el": "ΛΥΣΙΜΑΧΕΙΑΣ",
+      "name_en": "Lyssimachia",
+      "name_latin": "Lyssimachia"
+    },
+    "108": {
+      "code": "taxi-base-38108",
+      "name_el": "ΠΑΠΠΑΔΑΤΩΝ",
+      "name_en": "Pappadates",
+      "name_latin": "Pappadates"
+    },
+    "109": {
+      "code": "taxi-base-38109",
+      "name_el": "ΜΑΤΑΡΑΓΚΑΣ",
+      "name_en": "Mataraga",
+      "name_latin": "Mataraga"
+    },
+    "110": {
+      "code": "taxi-base-38110",
+      "name_el": "ΓΡΑΜΜΑΤΙΚΟΥΣ",
+      "name_en": "Grammatikou",
+      "name_latin": "Grammatikou"
+    },
+    "111": {
+      "code": "taxi-base-38111",
+      "name_el": "ΖΕΥΓΑΡΑΚΙΟΥ",
+      "name_en": "Zevgaraki",
+      "name_latin": "Zevgaraki"
+    },
+    "112": {
+      "code": "taxi-base-38112",
+      "name_el": "ΚΑΤΩ ΚΕΡΑΣΟΒΟΥ",
+      "name_en": "Kato Kerassovo",
+      "name_latin": "Kato Kerassovo"
+    },
+    "113": {
+      "code": "taxi-base-38113",
+      "name_el": "ΚΑΙΝΟΥΡΓΙΟΥ",
+      "name_en": "Kenourgio",
+      "name_latin": "Kenourgio"
+    },
+    "114": {
+      "code": "taxi-base-38114",
+      "name_el": "ΠΑΝΑΙΤΩΛΙΟΥ",
+      "name_en": "Panetolio",
+      "name_latin": "Panetolio"
+    },
+    "115": {
+      "code": "taxi-base-38115",
+      "name_el": "ΝΕΑΣ ΑΒΟΡΑΝΗΣ",
+      "name_en": "Nea Avorani",
+      "name_latin": "Nea Avorani"
+    },
+    "116": {
+      "code": "taxi-base-38116",
+      "name_el": "ΠΡΟΣΗΛΙΩΝ",
+      "name_en": "Prossilia",
+      "name_latin": "Prossilia"
+    },
+    "117": {
+      "code": "taxi-base-38117",
+      "name_el": "ΓΑΒΑΛΟΥΣ",
+      "name_en": "Gavalou",
+      "name_latin": "Gavalou"
+    },
+    "118": {
+      "code": "taxi-base-38118",
+      "name_el": "ΑΓΙΟΥ ΑΝΔΡΕΑ",
+      "name_en": "Aghios Andreas",
+      "name_latin": "Aghios Andreas"
+    },
+    "119": {
+      "code": "taxi-base-38119",
+      "name_el": "ΔΑΦΝΙΑ",
+      "name_en": "Dafnias",
+      "name_latin": "Dafnias"
+    },
+    "120": {
+      "code": "taxi-base-38120",
+      "name_el": "ΚΑΤΩ ΜΑΚΡΥΝΟΥΣ",
+      "name_en": "Kato Makrinou",
+      "name_latin": "Kato Makrinou"
+    },
+    "121": {
+      "code": "taxi-base-38121",
+      "name_el": "ΚΑΨΟΡΑΧΗΣ",
+      "name_en": "Kapsorachi",
+      "name_latin": "Kapsorachi"
+    },
+    "122": {
+      "code": "taxi-base-38122",
+      "name_el": "ΜΑΚΡΥΝΟΥΣ (ΑΝΩ)",
+      "name_en": "Makrinou",
+      "name_latin": "Makrinou"
+    },
+    "123": {
+      "code": "taxi-base-38123",
+      "name_el": "ΜΕΣΑΡΙΣΤΗΣ",
+      "name_en": "Messarista",
+      "name_latin": "Messarista"
+    },
+    "124": {
+      "code": "taxi-base-38124",
+      "name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΜΕΣΟΛΟΓΓΙΟΥ)",
+      "name_en": "Potamoula Messologhiou",
+      "name_latin": "Potamoula Messologhiou"
+    },
+    "125": {
+      "code": "taxi-base-38125",
+      "name_el": "ΤΡΙΧΩΝΙΟΥ",
+      "name_en": "Trichonio",
+      "name_latin": "Trichonio"
+    },
+    "126": {
+      "code": "taxi-base-38126",
+      "name_el": "ΝΕΑΠΟΛΗΣ",
+      "name_en": "Neapoli",
+      "name_latin": "Neapoli"
+    },
+    "127": {
+      "code": "taxi-base-38127",
+      "name_el": "ΕΛΑΙΟΦΥΤΟΥ",
+      "name_en": "Eleofyto",
+      "name_latin": "Eleofyto"
+    },
+    "128": {
+      "code": "taxi-base-38128",
+      "name_el": "ΜΕΓΑΛΗΣ ΧΩΡΑΣ",
+      "name_en": "Megali Chora",
+      "name_latin": "Megali Chora"
+    },
+    "129": {
+      "code": "taxi-base-38129",
+      "name_el": "ΣΚΟΥΤΕΡΑΣ",
+      "name_en": "Skoutera",
+      "name_latin": "Skoutera"
+    },
+    "130": {
+      "code": "taxi-base-38130",
+      "name_el": "ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ",
+      "name_en": "Aghia Varvara",
+      "name_latin": "Aghia Varvara"
+    },
+    "131": {
+      "code": "taxi-base-38131",
+      "name_el": "ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "name_en": "Aghia Paraskevi",
+      "name_latin": "Aghia Paraskevi"
+    },
+    "132": {
+      "code": "taxi-base-38132",
+      "name_el": "ΚΑΣΤΑΝΟΥΛΑΣ",
+      "name_en": "Kastanoula",
+      "name_latin": "Kastanoula"
+    },
+    "133": {
+      "code": "taxi-base-38133",
+      "name_el": "ΚΕΡΑΣΕΑΣ",
+      "name_en": "Kerassea",
+      "name_latin": "Kerassea"
+    },
+    "134": {
+      "code": "taxi-base-38134",
+      "name_el": "ΣΙΤΟΜΕΝΩΝ",
+      "name_en": "Sitomena",
+      "name_latin": "Sitomena"
+    },
+    "135": {
+      "code": "taxi-base-38135",
+      "name_el": "ΠΑΡΑΒΟΛΑΣ",
+      "name_en": "Paravola",
+      "name_latin": "Paravola"
+    },
+    "136": {
+      "code": "taxi-base-38136",
+      "name_el": "ΑΦΡΑΤΟΥ",
+      "name_en": "Afrato",
+      "name_latin": "Afrato"
+    },
+    "137": {
+      "code": "taxi-base-38137",
+      "name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea"
+    },
+    "138": {
+      "code": "taxi-base-38138",
+      "name_el": "ΚΥΡΑ ΒΓΕΝΑΣ",
+      "name_en": "Kyra Vgena",
+      "name_latin": "Kyra Vgena"
+    },
+    "139": {
+      "code": "taxi-base-38139",
+      "name_el": "ΛΑΜΠΙΡΙΟΥ",
+      "name_en": "Labiri",
+      "name_latin": "Labiri"
+    },
+    "140": {
+      "code": "taxi-base-38140",
+      "name_el": "ΝΕΡΟΜΑΝΝΑΣ",
+      "name_en": "Neromanna",
+      "name_latin": "Neromanna"
+    },
+    "141": {
+      "code": "taxi-base-38141",
+      "name_el": "ΠΑΛΑΙΟΚΑΡΥΑΣ",
+      "name_en": "Paleokarya",
+      "name_latin": "Paleokarya"
+    },
+    "142": {
+      "code": "taxi-base-38142",
+      "name_el": "ΠΑΝΤΑΝΑΣΣΗΣ",
+      "name_en": "Pantanassa",
+      "name_latin": "Pantanassa"
+    },
+    "143": {
+      "code": "taxi-base-38143",
+      "name_el": "ΠΕΡΙΣΤΕΡΙΟΥ",
+      "name_en": "Peristeri",
+      "name_latin": "Peristeri"
+    },
+    "144": {
+      "code": "taxi-base-38144",
+      "name_el": "ΣΠΑΡΤΙΑ",
+      "name_en": "Spartias",
+      "name_latin": "Spartias"
+    },
+    "145": {
+      "code": "taxi-base-38145",
+      "name_el": "ΑΓΙΟΥ ΒΛΑΣΙΟΥ",
+      "name_en": "Aghios Vlassios",
+      "name_latin": "Aghios Vlassios"
+    },
+    "146": {
+      "code": "taxi-base-38146",
+      "name_el": "ΑΓΑΛΙΑΝΟΥ",
+      "name_en": "Agalianos",
+      "name_latin": "Agalianos"
+    },
+    "147": {
+      "code": "taxi-base-38147",
+      "name_el": "ΑΜΠΕΛΙΩΝ",
+      "name_en": "Abelia",
+      "name_latin": "Abelia"
+    },
+    "148": {
+      "code": "taxi-base-38148",
+      "name_el": "ΚΥΠΑΡΙΣΣΟΥ",
+      "name_en": "Kyparissos",
+      "name_latin": "Kyparissos"
+    },
+    "149": {
+      "code": "taxi-base-38149",
+      "name_el": "ΠΕΝΤΑΚΟΡΦΟΥ",
+      "name_en": "Pentakorfo",
+      "name_latin": "Pentakorfo"
+    },
+    "150": {
+      "code": "taxi-base-38150",
+      "name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "name_en": "Potamoula Trichonidos",
+      "name_latin": "Potamoula Trichonidos"
+    },
+    "151": {
+      "code": "taxi-base-38151",
+      "name_el": "ΣΑΡΓΙΑΔΑΣ",
+      "name_en": "Sargiada",
+      "name_latin": "Sargiada"
+    },
+    "152": {
+      "code": "taxi-base-38152",
+      "name_el": "ΣΙΔΗΡΩΝ",
+      "name_en": "Sidira",
+      "name_latin": "Sidira"
+    },
+    "153": {
+      "code": "taxi-base-38153",
+      "name_el": "ΧΟΥΝΗΣ",
+      "name_en": "Chouni",
+      "name_latin": "Chouni"
+    },
+    "154": {
+      "code": "taxi-base-38154",
+      "name_el": "ΨΗΛΟΒΡΑΧΟΥ",
+      "name_en": "Psilovrachos",
+      "name_latin": "Psilovrachos"
+    },
+    "155": {
+      "code": "taxi-base-38155",
+      "name_el": "ΣΤΡΑΤΟΥ",
+      "name_en": "Stratos",
+      "name_latin": "Stratos"
+    },
+    "156": {
+      "code": "taxi-base-38156",
+      "name_el": "ΒΟΝΙΤΣΑΣ",
+      "name_en": "Vonitsa",
+      "name_latin": "Vonitsa"
+    },
+    "157": {
+      "code": "taxi-base-38157",
+      "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΒΟΝΙΤΣΑΣ)",
+      "name_en": "Aghios Nikolaos Vonitsis & Xiromerou",
+      "name_latin": "Aghios Nikolaos Vonitsis & Xiromerou"
+    },
+    "158": {
+      "code": "taxi-base-38158",
+      "name_el": "ΔΡΥΜΟΥ",
+      "name_en": "Drymos",
+      "name_latin": "Drymos"
+    },
+    "159": {
+      "code": "taxi-base-38159",
+      "name_el": "ΟΥΡΙΟΥ",
+      "name_en": "Thyrio",
+      "name_latin": "Thyrio"
+    },
+    "160": {
+      "code": "taxi-base-38160",
+      "name_el": "ΜΟΝΑΣΤΗΡΑΚΙΟΥ",
+      "name_en": "Monastiraki",
+      "name_latin": "Monastiraki"
+    },
+    "161": {
+      "code": "taxi-base-38161",
+      "name_el": "ΠΑΛΙΑΜΠΕΛΩΝ",
+      "name_en": "Paliabela",
+      "name_latin": "Paliabela"
+    },
+    "162": {
+      "code": "taxi-base-38162",
+      "name_el": "ΚΑΤΟΥΝΑΣ",
+      "name_en": "Katouna",
+      "name_latin": "Katouna"
+    },
+    "163": {
+      "code": "taxi-base-38163",
+      "name_el": "ΑΕΤΟΥ",
+      "name_en": "Aetos",
+      "name_latin": "Aetos"
+    },
+    "164": {
+      "code": "taxi-base-38164",
+      "name_el": "ΑΧΥΡΩΝ",
+      "name_en": "Achyra",
+      "name_latin": "Achyra"
+    },
+    "165": {
+      "code": "taxi-base-38165",
+      "name_el": "ΚΟΜΠΩΤΗΣ",
+      "name_en": "Koboti",
+      "name_latin": "Koboti"
+    },
+    "166": {
+      "code": "taxi-base-38166",
+      "name_el": "ΚΟΝΟΠΙΝΑΣ",
+      "name_en": "Konopina",
+      "name_latin": "Konopina"
+    },
+    "167": {
+      "code": "taxi-base-38167",
+      "name_el": "ΤΡΥΦΟΥ",
+      "name_en": "Tryfos",
+      "name_latin": "Tryfos"
+    },
+    "168": {
+      "code": "taxi-base-38168",
+      "name_el": "ΠΑΛΑΙΡΟΥ",
+      "name_en": "Paleros",
+      "name_latin": "Paleros"
+    },
+    "169": {
+      "code": "taxi-base-38169",
+      "name_el": "ΠΕΡΑΤΙΑΣ",
+      "name_en": "Peratia",
+      "name_latin": "Peratia"
+    },
+    "170": {
+      "code": "taxi-base-38170",
+      "name_el": "ΠΛΑΓΙΑΣ",
+      "name_en": "Plagia",
+      "name_latin": "Plagia"
+    },
+    "171": {
+      "code": "taxi-base-38171",
+      "name_el": "ΠΟΓΩΝΙΑΣ",
+      "name_en": "Pogonia",
+      "name_latin": "Pogonia"
+    },
+    "172": {
+      "code": "taxi-base-38172",
+      "name_el": "ΑΜΦΙΛΟΧΙΑΣ",
+      "name_en": "Amfilochia",
+      "name_latin": "Amfilochia"
+    },
+    "173": {
+      "code": "taxi-base-38173",
+      "name_el": "ΑΜΠΕΛΑΚΙΟΥ",
+      "name_en": "Abelaki",
+      "name_latin": "Abelaki"
+    },
+    "174": {
+      "code": "taxi-base-38174",
+      "name_el": "ΑΝΟΙΞΙΑΤΙΚΟΥ",
+      "name_en": "Anixiatiko",
+      "name_latin": "Anixiatiko"
+    },
+    "175": {
+      "code": "taxi-base-38175",
+      "name_el": "ΒΑΡΕΤΑΔΑΣ",
+      "name_en": "Varetada",
+      "name_latin": "Varetada"
+    },
+    "176": {
+      "code": "taxi-base-38176",
+      "name_el": "ΚΕΧΡΙΝΙΑΣ",
+      "name_en": "Kechrinia",
+      "name_latin": "Kechrinia"
+    },
+    "177": {
+      "code": "taxi-base-38177",
+      "name_el": "ΛΟΥΤΡΟΥ",
+      "name_en": "Loutro",
+      "name_latin": "Loutro"
+    },
+    "178": {
+      "code": "taxi-base-38178",
+      "name_el": "ΜΕΓΑ ΚΑΜΠΟΥ",
+      "name_en": "Megalos Kabos",
+      "name_latin": "Megalos Kabos"
+    },
+    "179": {
+      "code": "taxi-base-38179",
+      "name_el": "ΣΑΡΔΙΝΙΩΝ",
+      "name_en": "Sardinia",
+      "name_latin": "Sardinia"
+    },
+    "180": {
+      "code": "taxi-base-38180",
+      "name_el": "ΣΠΑΡΤΟΥ",
+      "name_en": "Sparto",
+      "name_latin": "Sparto"
+    },
+    "181": {
+      "code": "taxi-base-38181",
+      "name_el": "ΣΤΑΝΟΥ",
+      "name_en": "Stanos",
+      "name_latin": "Stanos"
+    },
+    "182": {
+      "code": "taxi-base-38182",
+      "name_el": "ΧΑΛΚΙΟΠΟΥΛΩΝ",
+      "name_en": "Chalkiopouli",
+      "name_latin": "Chalkiopouli"
+    },
+    "183": {
+      "code": "taxi-base-38183",
+      "name_el": "ΑΓΡΙΔΙΟΥ",
+      "name_en": "Agridio",
+      "name_latin": "Agridio"
+    },
+    "184": {
+      "code": "taxi-base-38184",
+      "name_el": "ΑΛΕΥΡΑΔΑΣ",
+      "name_en": "Alevrada",
+      "name_latin": "Alevrada"
+    },
+    "185": {
+      "code": "taxi-base-38185",
+      "name_el": "ΑΜΟΡΓΙΑΝΩΝ",
+      "name_en": "Amorgiani",
+      "name_latin": "Amorgiani"
+    },
+    "186": {
+      "code": "taxi-base-38186",
+      "name_el": "ΒΡΟΥΒΙΑΝΩΝ",
+      "name_en": "Vrouviana",
+      "name_latin": "Vrouviana"
+    },
+    "187": {
+      "code": "taxi-base-38187",
+      "name_el": "ΓΙΑΝΝΟΠΟΥΛΩΝ",
+      "name_en": "Giannopouli",
+      "name_latin": "Giannopouli"
+    },
+    "188": {
+      "code": "taxi-base-38188",
+      "name_el": "ΕΜΠΕΣΟΥ",
+      "name_en": "Ebessos",
+      "name_latin": "Ebessos"
+    },
+    "189": {
+      "code": "taxi-base-38189",
+      "name_el": "ΜΑΛΕΣΙΑΔΑΣ",
+      "name_en": "Malessiada",
+      "name_latin": "Malessiada"
+    },
+    "190": {
+      "code": "taxi-base-38190",
+      "name_el": "ΜΠΑΜΠΑΛΙΟΥ",
+      "name_en": "Babalio",
+      "name_latin": "Babalio"
+    },
+    "191": {
+      "code": "taxi-base-38191",
+      "name_el": "ΠΑΤΙΟΠΟΥΛΟΥ",
+      "name_en": "Patiopoulo",
+      "name_latin": "Patiopoulo"
+    },
+    "192": {
+      "code": "taxi-base-38192",
+      "name_el": "ΠΕΡΔΙΚΑΚΙΟΥ",
+      "name_en": "Perdikaki",
+      "name_latin": "Perdikaki"
+    },
+    "193": {
+      "code": "taxi-base-38193",
+      "name_el": "ΠΕΤΡΩΝΑΣ",
+      "name_en": "Petrona",
+      "name_latin": "Petrona"
+    },
+    "194": {
+      "code": "taxi-base-38194",
+      "name_el": "ΠΟΔΟΓΟΡΑΣ",
+      "name_en": "Podogora",
+      "name_latin": "Podogora"
+    },
+    "195": {
+      "code": "taxi-base-38195",
+      "name_el": "ΣΤΑΘΑ",
+      "name_en": "Stathas",
+      "name_latin": "Stathas"
+    },
+    "196": {
+      "code": "taxi-base-38196",
+      "name_el": "ΤΡΙΚΛΙΝΟΥ",
+      "name_en": "Triklino",
+      "name_latin": "Triklino"
+    },
+    "197": {
+      "code": "taxi-base-38197",
+      "name_el": "ΜΕΝΙΔΙΟΥ",
+      "name_en": "Menidi",
+      "name_latin": "Menidi"
+    },
+    "198": {
+      "code": "taxi-base-38198",
+      "name_el": "ΘΕΡΜΟΥ",
+      "name_en": "Thermo",
+      "name_latin": "Thermo"
+    },
+    "199": {
+      "code": "taxi-base-38199",
+      "name_el": "ΑΒΑΡΙΚΟΥ",
+      "name_en": "Avarikos",
+      "name_latin": "Avarikos"
+    },
+    "200": {
+      "code": "taxi-base-38200",
+      "name_el": "ΑΓΙΑΣ ΣΟΦΙΑΣ",
+      "name_en": "Aghia Sofia",
+      "name_latin": "Aghia Sofia"
+    },
+    "201": {
+      "code": "taxi-base-38201",
+      "name_el": "ΑΕΤΟΠΕΤΡΑΣ",
+      "name_en": "Aetopetra",
+      "name_latin": "Aetopetra"
+    },
+    "202": {
+      "code": "taxi-base-38202",
+      "name_el": "ΑΜΒΡΑΚΙΑΣ",
+      "name_en": "Amvrakia",
+      "name_latin": "Amvrakia"
+    },
+    "203": {
+      "code": "taxi-base-38203",
+      "name_el": "ΑΝΑΛΗΨΕΩΣ",
+      "name_en": "Analipsi",
+      "name_latin": "Analipsi"
+    },
+    "204": {
+      "code": "taxi-base-38204",
+      "name_el": "ΑΡΓΥΡΟΥ ΠΗΓΑΔΙΟΥ",
+      "name_en": "Argyro Pigadi",
+      "name_latin": "Argyro Pigadi"
+    },
+    "205": {
+      "code": "taxi-base-38205",
+      "name_el": "ΔΙΠΛΑΤΑΝΟΥ",
+      "name_en": "Diplatanos",
+      "name_latin": "Diplatanos"
+    },
+    "206": {
+      "code": "taxi-base-38206",
+      "name_el": "ΔΡΥΜΩΝΟΣ",
+      "name_en": "Drymonas",
+      "name_latin": "Drymonas"
+    },
+    "207": {
+      "code": "taxi-base-38207",
+      "name_el": "ΚΑΛΟΥΔΙΟΥ",
+      "name_en": "Kaloudi",
+      "name_latin": "Kaloudi"
+    },
+    "208": {
+      "code": "taxi-base-38208",
+      "name_el": "ΚΑΤΩ ΧΡΥΣΟΒΙΤΣΗΣ",
+      "name_en": "Kato Chryssovitsa",
+      "name_latin": "Kato Chryssovitsa"
+    },
+    "209": {
+      "code": "taxi-base-38209",
+      "name_el": "ΚΟΚΚΙΝΟΒΡΥΣΗΣ",
+      "name_en": "Kokkinovryssi",
+      "name_latin": "Kokkinovryssi"
+    },
+    "210": {
+      "code": "taxi-base-38210",
+      "name_el": "ΚΟΝΙΣΚΗΣ",
+      "name_en": "Koniska",
+      "name_latin": "Koniska"
+    },
+    "211": {
+      "code": "taxi-base-38211",
+      "name_el": "ΛΕΥΚΟΥ",
+      "name_en": "Lefko",
+      "name_latin": "Lefko"
+    },
+    "212": {
+      "code": "taxi-base-38212",
+      "name_el": "ΜΥΡΤΕΑΣ",
+      "name_en": "Myrtia",
+      "name_latin": "Myrtia"
+    },
+    "213": {
+      "code": "taxi-base-38213",
+      "name_el": "ΝΕΡΟΧΩΡΙΟΥ",
+      "name_en": "Nerochori",
+      "name_latin": "Nerochori"
+    },
+    "214": {
+      "code": "taxi-base-38214",
+      "name_el": "ΠΑΜΦΙΟΥ",
+      "name_en": "Pamfio",
+      "name_latin": "Pamfio"
+    },
+    "215": {
+      "code": "taxi-base-38215",
+      "name_el": "ΠΕΤΡΟΧΩΡΙΟΥ",
+      "name_en": "Petrochori",
+      "name_latin": "Petrochori"
+    },
+    "216": {
+      "code": "taxi-base-38216",
+      "name_el": "ΣΙΤΑΡΑΛΩΝΩΝ",
+      "name_en": "Sitaralona",
+      "name_latin": "Sitaralona"
+    },
+    "217": {
+      "code": "taxi-base-38217",
+      "name_el": "ΧΑΛΙΚΙΟΥ",
+      "name_en": "Chaliki Amvrakias",
+      "name_latin": "Chaliki Amvrakias"
+    },
+    "218": {
+      "code": "taxi-base-38218",
+      "name_el": "ΧΡΥΣΟΒΙΤΣΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "name_en": "Chryssovitsa",
+      "name_latin": "Chryssovitsa"
+    },
+    "219": {
+      "code": "taxi-base-38219",
+      "name_el": "ΚΑΝΔΗΛΑΣ",
+      "name_en": "Kandila",
+      "name_latin": "Kandila"
+    },
+    "220": {
+      "code": "taxi-base-38220",
+      "name_el": "ΑΡΧΟΝΤΟΧΩΡΙΟΥ",
+      "name_en": "Archontochori",
+      "name_latin": "Archontochori"
+    },
+    "221": {
+      "code": "taxi-base-38221",
+      "name_el": "ΒΑΡΝΑΚΑ",
+      "name_en": "Varnakas",
+      "name_latin": "Varnakas"
+    },
+    "222": {
+      "code": "taxi-base-38222",
+      "name_el": "ΜΥΤΙΚΑ",
+      "name_en": "Mytikas",
+      "name_latin": "Mytikas"
+    },
+    "223": {
+      "code": "taxi-base-38223",
+      "name_el": "ΠΑΝΑΓΟΥΛΑΣ",
+      "name_en": "Panagoula",
+      "name_latin": "Panagoula"
+    },
+    "224": {
+      "code": "taxi-base-38224",
+      "name_el": "ΑΓΡΑΜΠΕΛΩΝ",
+      "name_en": "Agrabela",
+      "name_latin": "Agrabela"
+    },
+    "225": {
+      "code": "taxi-base-38225",
+      "name_el": "ΜΑΧΑΙΡΑ",
+      "name_en": "Macheras",
+      "name_latin": "Macheras"
+    },
+    "226": {
+      "code": "taxi-base-38226",
+      "name_el": "ΜΠΑΜΠΙΝΗΣ",
+      "name_en": "Babini",
+      "name_latin": "Babini"
+    },
+    "227": {
+      "code": "taxi-base-38227",
+      "name_el": "ΣΚΟΥΡΤΟΥΣ",
+      "name_en": "Skourtou",
+      "name_latin": "Skourtou"
+    },
+    "228": {
+      "code": "taxi-base-38228",
+      "name_el": "ΦΥΤΕΙΩΝ",
+      "name_en": "Fyties",
+      "name_latin": "Fyties"
+    },
+    "229": {
+      "code": "taxi-base-38229",
+      "name_el": "ΠΑΠΠΑΔΑΤΟΥ",
+      "name_en": "Pappadatos",
+      "name_latin": "Pappadatos"
+    },
+    "230": {
+      "code": "taxi-base-38230",
+      "name_el": "ΑΓΙΟΥ ΗΛΙΑ",
+      "name_en": "Aghios Ilias",
+      "name_latin": "Aghios Ilias"
+    },
+    "231": {
+      "code": "taxi-base-38231",
+      "name_el": "ΦΡΑΓΚΟΥΛΑΙΪΚΩΝ",
+      "name_en": "Fragouleika",
+      "name_latin": "Fragouleika"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010101"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38001. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010103"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38002. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010105"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38003. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010108"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38004. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010107"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38005. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010102"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38006. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010104"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38007. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010106"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38008. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010201"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38009. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010203"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38010. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010205"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38011. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070101"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38012. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070103"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38013. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070104"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38014. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070105"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38015. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070108"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38016. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070109"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38017. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070111"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38018. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070112"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38019. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010301"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38020. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010302"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38021. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010303"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38022. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010304"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38023. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010305"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38024. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010306"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38025. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020302"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38026. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030302"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38027. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060605"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38028. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060607"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38029. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020503"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38030. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060101"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38031. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060110"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38032. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060102"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38033. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060103"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38034. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060104"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38035. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060105"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38036. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060106"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38037. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060107"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38038. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060108"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38039. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060109"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38040. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060111"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38041. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060112"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38042. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060113"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38043. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060114"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38044. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060201"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38045. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060202"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38046. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060203"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38047. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060401"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38048. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060402"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38049. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060403"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38050. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060404"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38051. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060405"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38052. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060406"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38053. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060407"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38054. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060408"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38055. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060409"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38056. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060410"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38057. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060411"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38058. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060412"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38059. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060301"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38060. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060304"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38061. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060302"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38062. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060303"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38063. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060305"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38064. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060306"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38065. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060307"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38066. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060308"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38067. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060309"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38068. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060310"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38069. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060311"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38070. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060312"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38071. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060313"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38072. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060314"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38073. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060315"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38074. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. 2012 Κυδωμέας corresponds to Κυδωνέας, Law 2539 p2 same Apodotia list.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060316"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38075. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060317"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38076. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060318"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38077. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060319"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38078. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060320"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38079. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060501"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38080. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060502"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38081. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060503"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38082. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060504"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38083. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060505"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38084. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060506"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38085. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060510"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38086. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 87,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060507"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38087. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 88,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060508"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38088. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 89,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060509"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38089. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 90,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060511"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38090. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 91,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060601"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38091. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 92,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060602"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38092. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 93,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060603"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38093. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 94,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060604"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38094. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 95,
+      "district_sequence": 1,
+      "community_codes": [
+        "38060606"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38095. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 96,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050008"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38096. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 97,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050019"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38097. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 98,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020101"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38098. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 99,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020102"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38099. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 100,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020104"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38100. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 101,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020103"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38101. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 102,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020105"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38102. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 103,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020106"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38103. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 104,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020107"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38104. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 105,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020201"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38105. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 106,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020202"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38106. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 107,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020203"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38107. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 108,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020301"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38108. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 109,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020306"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38109. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 110,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020303"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38110. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 111,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020304"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38111. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 112,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020305"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38112. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 113,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020401"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38113. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 114,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020403"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38114. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 115,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020402"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38115. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 116,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020404"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38116. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 117,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020501"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38117. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 118,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020502"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38118. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 119,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020504"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38119. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 120,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020505"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38120. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 121,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020506"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38121. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 122,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020507"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38122. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 123,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020508"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38123. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 124,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020509"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38124. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 125,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020510"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38125. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 126,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020603",
+        "38020604"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38126. Unique normalized name within the source historical municipality and current ELSTAT municipal unit. Decision 102/2012 p4 expressly maintains prefectural mergers 18855/21-12-2000 and 20600/03-05-2002.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 127,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020601"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38127. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 128,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020602"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38128. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 129,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020701"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38129. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 130,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020702"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38130. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 131,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020703"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38131. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 132,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020704"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38132. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 133,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020705"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38133. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 134,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020706"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38134. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 135,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020801"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38135. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 136,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020802"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38136. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 137,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020803"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38137. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 138,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020804"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38138. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 139,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020805"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38139. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 140,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020806"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38140. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 141,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020807"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38141. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 142,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020808"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38142. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 143,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020809"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38143. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 144,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020810"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38144. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 145,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020901"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38145. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 146,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020902"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38146. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 147,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020903"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38147. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 148,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020904"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38148. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 149,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020905"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38149. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 150,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020906"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38150. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 151,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020907"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38151. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 152,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020908"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38152. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 153,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020909"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38153. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 154,
+      "district_sequence": 1,
+      "community_codes": [
+        "38020910"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38154. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 155,
+      "district_sequence": 1,
+      "community_codes": [
+        "38021001",
+        "38021002",
+        "38021003",
+        "38021004",
+        "38021005",
+        "38021006",
+        "38021007",
+        "38021008"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38155. Unique normalized name within the source historical municipality and current ELSTAT municipal unit. Decision 102/2012 p4 expressly maintains prefectural mergers 18855/21-12-2000 and 20600/03-05-2002.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 156,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030101"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38156. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 157,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030102"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38157. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 158,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030103"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38158. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 159,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030104"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38159. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. 2012 prints ΟΥΡΙΟΥ; Law 2539 p1 lists Θυρίου in Anaktorio.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 160,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030105"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38160. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 161,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030106"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38161. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 162,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030201"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38162. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 163,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030202"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38163. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 164,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030203"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38164. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 165,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030204"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38165. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 166,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030205"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38166. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 167,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030206"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38167. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 168,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030301"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38168. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 169,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030303"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38169. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 170,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030304"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38170. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 171,
+      "district_sequence": 1,
+      "community_codes": [
+        "38030305"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38171. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 172,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040101"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38172. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 173,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040102"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38173. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 174,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040103"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38174. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 175,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040104"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38175. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 176,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040105"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38176. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 177,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040106"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38177. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 178,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040107"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38178. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 179,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040108"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38179. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 180,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040109"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38180. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 181,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040110"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38181. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 182,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040201"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38182. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 183,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040202"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38183. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 184,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040203"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38184. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 185,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040204"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38185. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 186,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040205"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38186. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 187,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040206"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38187. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 188,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040207"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38188. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 189,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040208"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38189. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 190,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040209"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38190. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 191,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040210"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38191. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 192,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040211"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38192. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 193,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040212"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38193. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 194,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040213"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38194. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 195,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040214"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38195. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 196,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040215"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38196. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 197,
+      "district_sequence": 1,
+      "community_codes": [
+        "38040301",
+        "38040302"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38197. Unique normalized name within the source historical municipality and current ELSTAT municipal unit. Decision 102/2012 p4 expressly maintains prefectural mergers 18855/21-12-2000 and 20600/03-05-2002.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 198,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050001"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38198. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 199,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050002"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38199. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 200,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050003"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38200. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 201,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050004"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38201. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 202,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050005"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38202. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 203,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050006"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38203. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 204,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050007"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38204. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 205,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050009"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38205. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 206,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050010"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38206. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 207,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050011"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38207. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 208,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050012"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38208. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 209,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050013"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38209. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 210,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050014"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38210. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 211,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050015"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38211. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 212,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050016"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38212. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Μυρτέας in 1997/2012 corresponds to Μυρτιάς in ELSTAT, same Thermo hierarchy.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 213,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050017"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38213. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 214,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050018"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38214. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 215,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050020"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38215. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 216,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050021"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38216. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 217,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050022"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38217. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 218,
+      "district_sequence": 1,
+      "community_codes": [
+        "38050023"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38218. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 219,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070201"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38219. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 220,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070202"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38220. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 221,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070203"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38221. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 222,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070204"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38222. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 223,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070205"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38223. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 224,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070102"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38224. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 225,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070106"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38225. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 226,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070107"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38226. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 227,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070110"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38227. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 228,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070301"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38228. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 229,
+      "district_sequence": 1,
+      "community_codes": [
+        "38070302"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38229. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 230,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010202"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38230. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 231,
+      "district_sequence": 1,
+      "community_codes": [
+        "38010204"
+      ],
+      "evidence": "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json: taxi-base-38231. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted source and administrative reconciliation; pending user review",
+    "notes": "Territorial columns and continuation pages visually reviewed; see visual-review report. No claim that all ancillary pages were reviewed.",
+    "source_hashes": {
+      "western-fek-b-2549-2012": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "western-fek-b-2755-2025": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "national-conversion-b-6582-2026": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Whole historical districts are linked through documented administrative correspondence and the current ELSTAT hierarchy, cross-checked against every seat. This is an administrative inference, not geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to find a later amendment does not prove that none exists.",
+      "License invitations and vehicle-conversion tables are follow-up evidence, not exhaustive territorial registers. Reconstructed statutory seats do not imply zero registered taxis.",
+      "Approvals remain pending_user_review. Test approvals may exist only in the isolated copy. No project database access.",
+      "The historical source row Palaiochori under Thermo has no identified current ELSTAT community or settlement and remains excluded. Full current ELSTAT coverage does not resolve that historical row.",
+      "The 2026 conversion percentage for the municipality of Aktio-Vonitsa is not used as evidence of a territorial merger."
+    ],
+    "missing_documents": [
+      "Regional correction or historical code/territorial identification of ΠΑΛΑΙΟΧΩΡΙΟΥ under Thermo in decision 102/2012 p6."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/aetolia-acarnania-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/aetolia-acarnania-documentary-verification.json",
+      "data/taxi-bases/reports/aetolia-acarnania-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/aetolia-acarnania-taxi-bases.json": "4abc0afc881b32633340f1c867e58ed133562084b4fbac4fb6dfb90712f0bf98",
+    "data/taxi-bases/datasets/aetolia-acarnania-taxi-base-municipal-communities.json": "31ccad70eca085926e237c5a92d379924185ee58325aacad460975457c250e8f",
+    "data/taxi-bases/datasets/aetolia-acarnania-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

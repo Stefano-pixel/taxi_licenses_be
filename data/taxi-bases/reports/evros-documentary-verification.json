@@ -1,0 +1,405 @@
+{
+  "checked_at": "2026-12-18T14:43:42.707Z",
+  "source": {
+    "id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba",
+    "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/03-3d075c31bdf19a96.pdf",
+    "sha256": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba",
+    "url": "https://www.pamth.gov.gr/wp-content/uploads/2025/05/%CE%A0%CE%A1%CE%9F%CE%A3%CE%9A%CE%9B%CE%97%CE%A3%CE%97-%CE%95%CE%9A%CE%94%CE%97%CE%9B%CE%A9%CE%A3%CE%97%CE%A3-%CE%95%CE%9D%CE%94%CE%99%CE%91%CE%A6%CE%95%CE%A1%CE%9F%CE%9D%CE%A4%CE%9F%CE%A3-%CE%95%CE%94%CE%A7-2025.pdf",
+    "date": "2025-05-27",
+    "ada": null,
+    "fek": null,
+    "role": "2025 invitation: 38 bases in two transport areas; explicit districts distinguished from subordinate settlements",
+    "remote_matches_local_sha256": true
+  },
+  "reviewed_by": "Assistant documentary comparison; no user approval inferred",
+  "page_numbering": "1-based PDF pages",
+  "resolutions": [
+    {
+      "taxi_base_sequence": 3,
+      "taxi_base_code": "taxi-base-0303",
+      "taxi_base_name_el_original": "3 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΙΣΥΜΗΣ - ΑΒΑΝΤΑ",
+      "district_sequence": 2,
+      "district_name_el_original": "ΑΒΑΝΤΑ",
+      "page": 3,
+      "proposed_communities": [
+        {
+          "elstat_code": "03010102",
+          "name_el": "Δημοτική Κοινότητα Άβαντος",
+          "municipal_unit_elstat_code": "030101"
+        }
+      ],
+      "reason": "Variante flessiva Avanta/Avantos; il PDF elenca anche Avantas nella stessa sede.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "taxi_base_code": "taxi-base-0306",
+      "taxi_base_name_el_original": "6 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΦΕΡΩΝ (ΦΕΡΩΝ – ΑΡΔΑΝΙΟΥ - ΔΟΡΙΣΚΟΥ – ΚΑΒΗΣΟΥ - ΠΥΛΑΙΑΣ)",
+      "district_sequence": 4,
+      "district_name_el_original": "ΚΑΒΗΣΣΟΥ",
+      "page": 3,
+      "proposed_communities": [
+        {
+          "elstat_code": "03010304",
+          "name_el": "Δημοτική Κοινότητα Καβησού",
+          "municipal_unit_elstat_code": "030103"
+        }
+      ],
+      "reason": "Variante ortografica con sigma doppio nel corpo; intestazione con sigma singolo, coerente con ELSTAT.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "taxi_base_code": "taxi-base-0309",
+      "taxi_base_name_el_original": "9 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΕΥΚΙΜΗΣ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΛΕΥΚΙΜΗΣ",
+      "page": 4,
+      "proposed_communities": [
+        {
+          "elstat_code": "03050302",
+          "name_el": "Δημοτική Κοινότητα Λευκίμμης",
+          "municipal_unit_elstat_code": "030503"
+        }
+      ],
+      "reason": "Variante ortografica Lefkimi/Lefkimmi, nello stesso contesto amministrativo.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "taxi_base_code": "taxi-base-0310",
+      "taxi_base_name_el_original": "10 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΡΟΒΑΤΩΝΑ - ΛΥΡΑΣ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΠΡΟΒΑΤΩΝΑ",
+      "page": 4,
+      "proposed_communities": [
+        {
+          "elstat_code": "03050304",
+          "name_el": "Δημοτική Κοινότητα Προβατώνος",
+          "municipal_unit_elstat_code": "030503"
+        }
+      ],
+      "reason": "Variante flessiva Provatona/Provatonos; il PDF elenca Provatona.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "taxi_base_code": "taxi-base-0311",
+      "taxi_base_name_el_original": "11 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΟΥΦΛΙΟΥ - ΚΟΡΝΟΦΩΛΙΑΣ",
+      "district_sequence": 2,
+      "district_name_el_original": "ΚΟΡΝΟΦΩΛΙΑΣ",
+      "page": 4,
+      "proposed_communities": [
+        {
+          "elstat_code": "03050103",
+          "name_el": "Δημοτική Κοινότητα Κορνοφωλεάς",
+          "municipal_unit_elstat_code": "030501"
+        }
+      ],
+      "reason": "Variante Kornofolias/Kornofoleas; il PDF elenca anche Kornofolea.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "taxi_base_code": "taxi-base-0314",
+      "taxi_base_name_el_original": "14 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΑΜΟΘΡΑΚΗΣ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΣΑΜΟΘΡΑΚΗΣ",
+      "page": 4,
+      "proposed_communities": [
+        {
+          "elstat_code": "03040000",
+          "name_el": "Ψευδοδημοτική Κοινότητα Σαμοθράκης",
+          "municipal_unit_elstat_code": "030400"
+        }
+      ],
+      "reason": "Il PDF include Samothraki e tutti gli insediamenti dell’isola. Il codice ELSTAT identifica una pseudo-community statistica, non una comunità ordinaria.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "taxi_base_code": "taxi-base-0317",
+      "taxi_base_name_el_original": "17 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΡΖΟΥ-ΜΑΡΑΣΙΩΝ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΑΡΖΟΥΣ",
+      "page": 4,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030402",
+          "name_el": "Δημοτική Κοινότητα Άρζου",
+          "municipal_unit_elstat_code": "030304"
+        }
+      ],
+      "reason": "Il corpo riporta Arzous, mentre intestazione e insediamento riportano Arzou e Arzos.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "taxi_base_code": "taxi-base-0319",
+      "taxi_base_name_el_original": "19 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΕΝΤΑΛΟΦΟΥ - ΠΕΤΡΩΤΩΝ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΠΕΝΤΑΛΟ-ΦΟΥ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030409",
+          "name_el": "Δημοτική Κοινότητα Πενταλόφου",
+          "municipal_unit_elstat_code": "030304"
+        }
+      ],
+      "reason": "Trattino interno nel corpo Pentalo-fou; intestazione Pentalofou senza trattino, coerente con ELSTAT.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "taxi_base_code": "taxi-base-0320",
+      "taxi_base_name_el_original": "20 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΟΜΑΡΩΝ-ΘΕΡΑΠΕΙΟΥ-ΜΗΛΕΑΣ",
+      "district_sequence": 2,
+      "district_name_el_original": "ΘΕΡΑΠΕΙΟΥ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030404",
+          "name_el": "Δημοτική Κοινότητα Θεραπειό",
+          "municipal_unit_elstat_code": "030304"
+        }
+      ],
+      "reason": "Genitivo Therapeiou rispetto alla denominazione ELSTAT Therapeio.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "taxi_base_code": "taxi-base-0320",
+      "taxi_base_name_el_original": "20 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΟΜΑΡΩΝ-ΘΕΡΑΠΕΙΟΥ-ΜΗΛΕΑΣ",
+      "district_sequence": 3,
+      "district_name_el_original": "ΜΗΛΕΑΣ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030407",
+          "name_el": "Δημοτική Κοινότητα Μηλέα",
+          "municipal_unit_elstat_code": "030304"
+        }
+      ],
+      "reason": "Genitivo Mileas rispetto alla denominazione ELSTAT Milea.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "taxi_base_code": "taxi-base-0321",
+      "taxi_base_name_el_original": "21 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΥΠΡΙΝΟΥ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΚΥΠΡΙΝΟΥ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030301",
+          "name_el": "Δημοτική Κοινότητα Κυπρίνος",
+          "municipal_unit_elstat_code": "030303"
+        },
+        {
+          "elstat_code": "03030302",
+          "name_el": "Δημοτική Κοινότητα Γαλήνης",
+          "municipal_unit_elstat_code": "030303"
+        }
+      ],
+      "reason": "Genitivo Kyprinou rispetto a Kyprinos; il PDF elenca Kyprinos e Galini sotto il distretto di Kyprinos. Galini è una proposta aggiuntiva a livello community, non un distretto autonomo attestato nel PDF.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "taxi_base_code": "taxi-base-0324",
+      "taxi_base_name_el_original": "24 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030101",
+          "name_el": "Δημοτική Κοινότητα Ορεστιάδος",
+          "municipal_unit_elstat_code": "030301"
+        }
+      ],
+      "reason": "Il distretto è denominato Neas Orestiadas; il PDF elenca Orestiada, coerente nominalmente con Orestiados in ELSTAT.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "taxi_base_code": "taxi-base-0329",
+      "taxi_base_name_el_original": "29 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΒΥΣΣΑΣ - ΚΑΣΤΑΝΙΩΝ ΡΙΖΙΩΝ - ΚΑΒΥΛΗΣ – ΣΤΕΡΝΑΣ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΝΕΑΣ ΒΥΣΣΑΣ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030201",
+          "name_el": "Δημοτική Κοινότητα Νέας Βύσσης",
+          "municipal_unit_elstat_code": "030302"
+        }
+      ],
+      "reason": "Variante flessiva Neas Vyssas/Neas Vyssis nel medesimo contesto amministrativo.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "taxi_base_code": "taxi-base-0329",
+      "taxi_base_name_el_original": "29 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΒΥΣΣΑΣ - ΚΑΣΤΑΝΙΩΝ ΡΙΖΙΩΝ - ΚΑΒΥΛΗΣ – ΣΤΕΡΝΑΣ",
+      "district_sequence": 2,
+      "district_name_el_original": "ΚΑΣΤΑΝΙΩΝ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03030203",
+          "name_el": "Δημοτική Κοινότητα Καστανεών",
+          "municipal_unit_elstat_code": "030302"
+        }
+      ],
+      "reason": "Variante Kastanion/Kastaneon nella sede di Nea Vyssa.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "taxi_base_code": "taxi-base-0330",
+      "taxi_base_name_el_original": "30 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΙΔΥΜΟΤΕΙΧΟΥ - ΙΣΑΑΚΙΟΥ - ΕΛΛΗΝΟΧΩΡΙΟΥ- ΚΟΥΦΟΒΟΥΝΟΥ ΑΣΒΕΣΤΑΔΩΝ",
+      "district_sequence": 1,
+      "district_name_el_original": "ΔΙΔΥΜ/ΧΟΥ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03020101",
+          "name_el": "Δημοτική Κοινότητα Διδυμοτείχου",
+          "municipal_unit_elstat_code": "030201"
+        }
+      ],
+      "reason": "Abbreviazione Didym/chou nel corpo, sciolta in Didymoteichou nell’intestazione e Didymoteicho nell’elenco.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "taxi_base_code": "taxi-base-0331",
+      "taxi_base_name_el_original": "31 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΠΥΘΙΟΥ-ΣΟΦΙΚΟΥ-ΠΕΤΡΑΔΩΝ - ΑΣΗΜΕΝΙΟΥ-ΠΡΑΓΓΙΟΥ",
+      "district_sequence": 2,
+      "district_name_el_original": "ΣΟΦΙΚΟΥ",
+      "page": 5,
+      "proposed_communities": [
+        {
+          "elstat_code": "03020115",
+          "name_el": "Δημοτική Κοινότητα Σοφικό",
+          "municipal_unit_elstat_code": "030201"
+        }
+      ],
+      "reason": "Genitivo Sofikou rispetto a Sofiko; il PDF elenca anche Sofiko.",
+      "official_text_comparison": "original district wording and base membership confirmed against regional PDF pages 3-5",
+      "nominal_correspondence": "supported_proposal_not_exact_normalized_match",
+      "territorial_identity": "not_verified",
+      "current_regulatory_validity": "not_verified"
+    }
+  ],
+  "galini": {
+    "taxi_base_code": "taxi-base-0321",
+    "proposed_community_elstat_code": "03030302",
+    "page": 5,
+    "source_level": "settlement subordinate to Kyprinos district",
+    "target_level": "municipal community",
+    "source_relationship": "documented in 2025 PDF",
+    "territorial_succession": "not_verified"
+  },
+  "samothraki": {
+    "taxi_base_code": "taxi-base-0314",
+    "proposed_community_elstat_code": "03040000",
+    "page": 4,
+    "source_scope": "Samothraki and all settlements of the island",
+    "source_scope_documented": true,
+    "target_classification": "statistical_pseudo_community",
+    "historical_boundary_equivalence": "not_verified",
+    "pipeline_supported_without_schema_change": true
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Nominal correspondence does not prove historical territorial identity or current legal validity.",
+      "Source ADA cannot be fully read from supplied PDF text/render; left null.",
+      "16 candidate nominal resolutions and the additional Galini community proposal retained at explicit user request, without seed approval. Galini settlement/community level discrepancy and Samothraki statistical pseudo-community remain explicit; territorial continuity is not established.",
+      "Official regional URL consulted and downloaded: SHA-256 identical to archived PDF. Review confirms 2025 source wording, not historical succession or regulatory validity today. Proposed ELSTAT codes derive from local ELSTAT 2026 datasets, not from the PDF.",
+      "Research updated 2026-12-19: 2012 council decision and 2025 gazettes reviewed. Partial historic base evidence does not establish all current community boundaries. No later Evros territorial amendment identified in limited searches; current validity remains unverified. See evros-legal-history-review.json."
+    ],
+    "missing_documents": [
+      "Gazette B 2376/2012 and full B 3193/2012 / decision 378/2012, including territorial annexes.",
+      "Complete chain of later amendments or authoritative current consolidated territorial schedule.",
+      "Official historical district-to-current community boundary/succession crosswalk, particularly Galini/Kyprinos and Samothraki statistical unit.",
+      "Official-host copies or independently authenticated versions of the two 2025 gazettes."
+    ],
+    "evidence": [
+      "data/taxi-bases/datasets/evros-taxi-bases-raw.json",
+      "data/elstat/settlements.json",
+      "data/taxi-bases/reports/evros-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/evros-documentary-verification.json",
+      "data/taxi-bases/work/03/official-source-check.json",
+      "data/taxi-bases/reports/evros-legal-history-review.json",
+      "data/taxi-bases/work/03/legal-source-acquisition.json",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf"
+    ]
+  },
+  "approval_created": false,
+  "database_access": false,
+  "legal_history_review": "data/taxi-bases/reports/evros-legal-history-review.json",
+  "legal_history_summary": {
+    "nominal_correspondence": "Existing 16 resolutions and 88 proposed associations unchanged.",
+    "historical_base_structure": "Partially documented by decision 213/2012 and 2025 sources.",
+    "territorial_identity": "Not conclusively documented for all 88 ELSTAT communities. Whole-island scope for Samothraki is explicit in both 2012 and 2025, but pseudo-community boundary equivalence remains unverified. Galini requires succession/boundary evidence.",
+    "regulatory_validity": "2025 publication and correction documented; no subsequent Evros territorial change identified. Current consolidated validity remains not_verified.",
+    "seed_approval": false,
+    "database_access": false
+  },
+  "updated_at": "2026-12-19T08:56:27.193Z"
+}

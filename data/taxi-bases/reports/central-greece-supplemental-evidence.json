@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-24",
+  "project_database_access": false,
+  "evidence": [
+    {
+      "topic": "Loukissia / Anthidon",
+      "url": "https://eetaa.gr/eetaa/metaboles/nommet_details.php?id=11",
+      "page": null,
+      "section": "Κ. Λουκισίων; Δ. Χαλκιδέων",
+      "result": "EETAA records Loukissia community renamed Anthidona, FEK A92/16-05-1997, and local community renamed Anthidona, FEK A69/16-05-2017. Supports 29010202.",
+      "access": "Official web search extraction consulted; direct archive download HTTP403."
+    },
+    {
+      "topic": "Prodromos / Chostia",
+      "url": "https://eetaa.gr/eetaa/metaboles/nommet_details.php?id=10",
+      "page": null,
+      "section": "Δ. Θίσβης; Κ. Χώστιας; Κ. Προδρόμου",
+      "result": "Administrative history records Chostia renamed Elikon in 1955, Prodromos in 1956, and the local district Prodromos renamed Chostia. Current ELSTAT 28040305 includes Prodromos. Supports the historical district identity, not merely settlement proximity.",
+      "access": "Official web search extraction consulted; direct archive download HTTP403."
+    },
+    {
+      "topic": "Nea Giannitsou",
+      "url": "https://dimosmakrakomis.gov.gr/giannitsou/",
+      "page": null,
+      "section": "Γιαννιτσού",
+      "result": "Municipal history identifies current Giannitsou as Nea Giannitsou, distinguished from Palaia Giannitsou. Supports 27060304 rather than 27060309.",
+      "local_source": "data/taxi-bases/sources/central-greece/giannitsou-municipal-history.html"
+    }
+  ],
+  "search_queries": [
+    "site:pste.gov.gr έδρες ΕΔΧ Φθιώτιδας Βοιωτίας Ευβοίας Ευρυτανίας Φωκίδας",
+    "site:pste.gov.gr συνένωση εδρών Φθιώτιδας",
+    "site:pste.gov.gr συνένωση εδρών Βοιωτίας",
+    "site:pste.gov.gr συνένωση εδρών Εύβοιας",
+    "site:pste.gov.gr συνένωση εδρών Φωκίδας",
+    "site:pste.gov.gr έδρες Αγράφων ταξί συνένωση",
+    "Φουρνάς Κτημενίων συνένωση",
+    "25117 824 2026 ΕΔΧ",
+    "site:eetaa.gr Λουκισίων μετονομάζεται",
+    "site:eetaa.gr Χώστια Πρόδρομος",
+    "site:dimosmakrakomis.gov.gr Νέα Γιαννιτσού"
+  ],
+  "results": "Three explicit territorial mergers obtained: 110/2021 Efpalio, 46/2022 Agrafa, 173/2022 Fourna-Ktimenia. FEK B824/2026 authorizes license conversions and does not provide a replacement full territorial table. Search is not certification that no other amendment exists."
+}

@@ -1,0 +1,672 @@
+{
+  "regional_unit": "63",
+  "seats": [
+    {
+      "code": "taxi-base-63001",
+      "name_el": "Νησί Κέα",
+      "name_en": "Kea",
+      "name_latin": "Kea",
+      "sequence": 1,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "source_page": 3,
+      "source_text_verbatim": "Β4. Νησί Κέα:",
+      "source_position": {
+        "column": "right",
+        "x": 335,
+        "y": 396,
+        "original_clause": "B4"
+      },
+      "territorial_basis": "36/2012 clause B4",
+      "community_codes": [
+        "63010001"
+      ],
+      "settlement_codes": [
+        "6301000201",
+        "6301000202",
+        "6301000203",
+        "6301000204",
+        "6301000206",
+        "6301000207",
+        "6301000208",
+        "6301000209",
+        "6301000210",
+        "6301000211",
+        "6301000212"
+      ],
+      "evidence": [
+        {
+          "source_id": "south-aegean-fek-b-2554-2012",
+          "page": 3,
+          "clause": "36/2012 clause B4"
+        },
+        {
+          "source_id": "south-aegean-fek-b-5534-2025",
+          "pages": [
+            3,
+            4
+          ],
+          "role": "Independent seat-name corroboration, not boundary expansion"
+        }
+      ],
+      "rationale": "The2012 act assigns the whole named physical island. ELSTAT parentage identifies its communities and settlements; compare all39 seats, including independent Thirassia and the four Small Cyclades. Retain separately identified offshore islands outside the application links. Main-island administrative identity is an explicit supported inference, not exclusion alone.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-63002",
+      "name_el": "Νησί Κύθνου",
+      "name_en": "Kythnos",
+      "name_latin": "Kythnos",
+      "sequence": 2,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "source_page": 3,
+      "source_text_verbatim": "Β5. Νησί Κύθνου:",
+      "source_position": {
+        "column": "right",
+        "x": 335,
+        "y": 374,
+        "original_clause": "B5"
+      },
+      "territorial_basis": "36/2012 clause B5",
+      "community_codes": [
+        "63020001"
+      ],
+      "settlement_codes": [
+        "6302000201",
+        "6302000202",
+        "6302000203",
+        "6302000204",
+        "6302000205",
+        "6302000206",
+        "6302000207",
+        "6302000208",
+        "6302000209",
+        "6302000210",
+        "6302000212",
+        "6302000213"
+      ],
+      "evidence": [
+        {
+          "source_id": "south-aegean-fek-b-2554-2012",
+          "page": 3,
+          "clause": "36/2012 clause B5"
+        },
+        {
+          "source_id": "south-aegean-fek-b-5534-2025",
+          "pages": [
+            3,
+            4
+          ],
+          "role": "Independent seat-name corroboration, not boundary expansion"
+        }
+      ],
+      "rationale": "The2012 act assigns the whole named physical island. ELSTAT parentage identifies its communities and settlements; compare all39 seats, including independent Thirassia and the four Small Cyclades. Retain separately identified offshore islands outside the application links. Main-island administrative identity is an explicit supported inference, not exclusion alone.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    }
+  ],
+  "unresolved": [
+    {
+      "elstat_code": "6301000205",
+      "name_el": "Μακρόνησος,η (νησίς)",
+      "municipal_community_elstat_code": "63010002",
+      "population": 6,
+      "status": "unresolved_unassigned",
+      "candidate_seat": "taxi-base-63001",
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "source_page": 3,
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 407,
+      "reason": "ELSTAT explicitly identifies a separate island;2012 assigns named physical islands, while2025 municipal population is not sufficient boundary evidence. No competing positive assignment among39 named seats. Neither parentage nor exclusion alone assigns this offshore island.",
+      "document_needed": "Regional decision, territorial annex or competent transport authority clarification explicitly including this island in a named taxi seat or identifying its independent seat.",
+      "current_validity": "pending_review"
+    },
+    {
+      "elstat_code": "6302000211",
+      "name_el": "Πιπέρι,το (νησίς)",
+      "municipal_community_elstat_code": "63020002",
+      "population": 0,
+      "status": "unresolved_unassigned",
+      "candidate_seat": "taxi-base-63002",
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "source_page": 3,
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 407,
+      "reason": "ELSTAT explicitly identifies a separate island;2012 assigns named physical islands, while2025 municipal population is not sufficient boundary evidence. No competing positive assignment among39 named seats. Neither parentage nor exclusion alone assigns this offshore island.",
+      "document_needed": "Regional decision, territorial annex or competent transport authority clarification explicitly including this island in a named taxi seat or identifying its independent seat.",
+      "current_validity": "pending_review"
+    }
+  ],
+  "all_seats_compared": [
+    {
+      "code": "taxi-base-58001",
+      "name_el": "Νησί Σύρος"
+    },
+    {
+      "code": "taxi-base-59001",
+      "name_el": "Νησί Άνδρος"
+    },
+    {
+      "code": "taxi-base-70001",
+      "name_el": "Νησί Τήνος"
+    },
+    {
+      "code": "taxi-base-63001",
+      "name_el": "Νησί Κέα"
+    },
+    {
+      "code": "taxi-base-63002",
+      "name_el": "Νησί Κύθνου"
+    },
+    {
+      "code": "taxi-base-65001",
+      "name_el": "Νησί Σέριφος"
+    },
+    {
+      "code": "taxi-base-65002",
+      "name_el": "Νησί Σίφνος"
+    },
+    {
+      "code": "taxi-base-65003",
+      "name_el": "Νησί Κίμωλος"
+    },
+    {
+      "code": "taxi-base-65004",
+      "name_el": "Νησί Μήλος"
+    },
+    {
+      "code": "taxi-base-66001",
+      "name_el": "Νησί Μύκονος"
+    },
+    {
+      "code": "taxi-base-68001",
+      "name_el": "Νησί Πάρος"
+    },
+    {
+      "code": "taxi-base-67001",
+      "name_el": "Νησί Νάξος"
+    },
+    {
+      "code": "taxi-base-68002",
+      "name_el": "Νησί Αντίπαρος"
+    },
+    {
+      "code": "taxi-base-67002",
+      "name_el": "Νησί Κουφονήσι"
+    },
+    {
+      "code": "taxi-base-67003",
+      "name_el": "Νησί Δονούσας"
+    },
+    {
+      "code": "taxi-base-67004",
+      "name_el": "Νησί Ηρακλειάς"
+    },
+    {
+      "code": "taxi-base-67005",
+      "name_el": "Νησί Σχοινούσα"
+    },
+    {
+      "code": "taxi-base-67006",
+      "name_el": "Νησί Αμοργός"
+    },
+    {
+      "code": "taxi-base-60001",
+      "name_el": "Νησί Ίος"
+    },
+    {
+      "code": "taxi-base-60002",
+      "name_el": "Νησί Σίκινος"
+    },
+    {
+      "code": "taxi-base-60003",
+      "name_el": "Νησί Θήρας"
+    },
+    {
+      "code": "taxi-base-60004",
+      "name_el": "Νησί Ανάφη"
+    },
+    {
+      "code": "taxi-base-60005",
+      "name_el": "Νησί Θηρασιάς"
+    },
+    {
+      "code": "taxi-base-60006",
+      "name_el": "Νησί Φολέγανδρος"
+    },
+    {
+      "code": "taxi-base-61001",
+      "name_el": "ΚΑΛΥΜΝΟΣ"
+    },
+    {
+      "code": "taxi-base-61002",
+      "name_el": "ΑΓΑΘΟΝΗΣΙ"
+    },
+    {
+      "code": "taxi-base-61003",
+      "name_el": "ΑΣΤΥΠΑΛΑΙΑ"
+    },
+    {
+      "code": "taxi-base-61004",
+      "name_el": "ΛΕΙΨΟΙ"
+    },
+    {
+      "code": "taxi-base-61005",
+      "name_el": "ΛΕΡΟΣ"
+    },
+    {
+      "code": "taxi-base-61006",
+      "name_el": "ΠΑΤΜΟΣ"
+    },
+    {
+      "code": "taxi-base-62001",
+      "name_el": "ΚΑΡΠΑΘΟΣ"
+    },
+    {
+      "code": "taxi-base-62002",
+      "name_el": "ΚΑΣΟΣ"
+    },
+    {
+      "code": "taxi-base-64001",
+      "name_el": "ΚΩΣ"
+    },
+    {
+      "code": "taxi-base-64002",
+      "name_el": "ΝΙΣΥΡΟΣ"
+    },
+    {
+      "code": "taxi-base-69001",
+      "name_el": "ΡΟΔΟΣ"
+    },
+    {
+      "code": "taxi-base-69002",
+      "name_el": "ΜΕΓΙΣΤΗ"
+    },
+    {
+      "code": "taxi-base-69003",
+      "name_el": "ΣΥΜΗ"
+    },
+    {
+      "code": "taxi-base-69004",
+      "name_el": "ΤΗΛΟΣ"
+    },
+    {
+      "code": "taxi-base-69005",
+      "name_el": "ΧΑΛΚΗ"
+    }
+  ],
+  "competing_assignments": [],
+  "settlement_expansion": [
+    {
+      "settlement_elstat_code": "6301000101",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 462,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000102",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 13,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000103",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 26,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000104",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 30,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000105",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 11,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000106",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 59,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000107",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 13,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000108",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 43,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000109",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 21,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000110",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 16,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000111",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 47,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000112",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 18,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000113",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 73,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000114",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 3,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000115",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 39,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000116",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 2,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000117",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 55,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000118",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 3,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000119",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 60,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000120",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 167,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000121",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 11,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000122",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 3,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000123",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 8,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000124",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 20,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000125",
+      "municipal_community_elstat_code": "63010001",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 22,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000201",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 742,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000202",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 109,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000203",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 9,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000204",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 29,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000206",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 13,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000207",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 57,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000208",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 5,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000209",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 36,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000210",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 0,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000211",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 75,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6301000212",
+      "municipal_community_elstat_code": "63010002",
+      "taxi_base_code": "taxi-base-63001",
+      "population": 29,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000101",
+      "municipal_community_elstat_code": "63020001",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 621,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000102",
+      "municipal_community_elstat_code": "63020001",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 2,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000103",
+      "municipal_community_elstat_code": "63020001",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 2,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000104",
+      "municipal_community_elstat_code": "63020001",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 0,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000105",
+      "municipal_community_elstat_code": "63020001",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 89,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000201",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 399,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000202",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 22,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000203",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 5,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000204",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 3,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000205",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 20,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000206",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 2,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000207",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 37,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000208",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 5,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000209",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 1,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000210",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 349,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000212",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 2,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    },
+    {
+      "settlement_elstat_code": "6302000213",
+      "municipal_community_elstat_code": "63020002",
+      "taxi_base_code": "taxi-base-63002",
+      "population": 9,
+      "method": "documented_island_scope_with_ELSTAT_administrative_inference"
+    }
+  ]
+}

@@ -9,14 +9,19 @@ import { drizzle, NodePgDatabase } from 'drizzle-orm/node-postgres';
 import { Pool } from 'pg';
 import * as schema from './schema';
 import { databaseConfig } from '../config/database.config';
+import { join } from 'node:path';
+import { ensureReferenceData } from './reference-data';
 
 @Injectable()
 export class DatabaseService implements OnModuleInit, OnModuleDestroy {
   private readonly logger = new Logger(DatabaseService.name);
   private readonly pool: Pool;
   public readonly db: NodePgDatabase<typeof schema>;
+  private readonly environment: string | undefined;
+  private closed = false;
 
   constructor(config: ConfigService) {
+    this.environment = config.get<string>('NODE_ENV');
     this.pool = new Pool({
       ...databaseConfig(
         Object.fromEntries(
@@ -46,11 +51,26 @@ export class DatabaseService implements OnModuleInit, OnModuleDestroy {
   }
 
   async onModuleInit(): Promise<void> {
-    await this.pool.query('SELECT 1');
-    this.logger.log('Database connection established');
+    try {
+      const result = await ensureReferenceData(
+        this.pool,
+        join(__dirname, '../../data/reference-data'),
+        this.environment,
+      );
+      this.logger.warn(
+        'Dataset not legally certified; documentary review pending.',
+      );
+      this.logger.log(`Reference data ready: ${JSON.stringify(result)}`);
+    } catch (error) {
+      await this.onModuleDestroy();
+      throw error;
+    }
   }
 
   async onModuleDestroy(): Promise<void> {
-    await this.pool.end();
+    if (!this.closed) {
+      this.closed = true;
+      await this.pool.end();
+    }
   }
 }

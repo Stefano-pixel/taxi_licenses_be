@@ -1,0 +1,37 @@
+{
+  "regional_unit": "24",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "id": "magnesia-sporades-decision-88-2013",
+      "path": "data/taxi-bases/sources/thessaly/magnesia-sporades-decision-88-2013.pdf",
+      "sha256": "997fa8e09538c3a2b6dacb15c21a57b6ebd9a9463267b929ef18cb2296710a09",
+      "url": "https://www.thessaly.gov.gr/data/ps_apof/2013/%CE%A0%CE%A1%CE%91%CE%9A%CE%A4%CE%99%CE%9A%CE%9F%2008/%CE%98%CE%95%CE%9C%CE%91%2012%20%CE%9A%CE%91%CE%98%CE%9F%CE%A1%CE%99%CE%A3%CE%9C%CE%9F%CE%A3%20%CE%95%CE%94%CE%A1%CE%A9%CE%9D%20%CE%95%CE%94%CE%A7%20%CE%A0%CE%95%20%CE%9C%CE%91%CE%93%CE%9D%CE%97%CE%A3%CE%99%CE%91%CE%A3%20%CE%9A%CE%91%CE%99%20%CE%92%20%CE%A3%CE%A0%CE%9F%CE%A1%CE%91%CE%94%CE%A9%CE%9D%20%CE%A3%CE%A5%CE%9C%CE%A6%CE%A9%CE%9D%CE%91%20%CE%9C%CE%95%20%CE%A4%CE%9F%20%CE%91%CE%A1%CE%98%CE%A1%2083%20%CE%9D%204070%20%CE%A4%CE%9F%CE%A5%202012.pdf",
+      "role": "Territorial table"
+    },
+    {
+      "id": "magnesia-sporades-invitation-2024",
+      "path": "data/taxi-bases/sources/thessaly/magnesia-sporades-invitation-2024.pdf",
+      "sha256": "6227cb4a226261d495d8e18bffeaae6a67fda208a2f6f7f80e871003fb0f137c",
+      "url": "https://www.thessaly.gov.gr/data/anakoin/2024/an5619a.pdf",
+      "role": "2024 subsequent citation of founding decision"
+    }
+  ],
+  "decision": "88/2013; FEK B 1128/2013",
+  "territorial_basis": "All included districts are explicit in the territorial table. Complete-seat comparison finds no duplicate district assignment. Explicit settlement exceptions override whole-community inference.",
+  "follow_up": {
+    "source": "magnesia-sporades-invitation-2024",
+    "page": 2,
+    "result": "2024 invitation continues to cite the founding territorial decision; licensing maxima do not independently redefine boundaries."
+  },
+  "subsequent_search": "data/taxi-bases/reports/thessaly-23-26-supplemental-evidence.json",
+  "limitations": [
+    "Current regulatory validity and the complete amendment chain through 2026-12-24 have not been exhaustively certified.",
+    "Full-district to current-community relationships use administrative continuity and the complete-seat exclusion cross-check; they are not independent boundary certifications."
+  ],
+  "historical_continuity": "partial",
+  "current_validity": "not_verified",
+  "unresolved": [],
+  "approval_status": "pending_user_review",
+  "project_database_access": false
+}

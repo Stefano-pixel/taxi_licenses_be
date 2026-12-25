@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "regional_unit": "13",
+  "scope": [
+    "13"
+  ],
+  "sources": [
+    {
+      "id": "fek-b-2506-2012",
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+      "sha256": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb",
+      "url": "https://api.et.gr/apiFEK/2/2012/2506/pdf",
+      "date": "2012-09-13",
+      "ada": null,
+      "fek": "B 2506/2012",
+      "role": "Founding unified Chalkidiki taxi base, PDF pages 19-22"
+    },
+    {
+      "id": "chalkidiki-invitation-2026",
+      "path": "data/taxi-bases/sources/central-macedonia/chalkidiki-invitation-2026.pdf",
+      "sha256": "8f7c4c9a33434edf9d808f45049b388d4e425fd2cd90b29ead70c607fe694331",
+      "url": "https://www.pkm.gov.gr/wp-content/uploads/2026/04/%CE%A0%CF%81%CF%8C%CF%83%CE%BA%CE%BB%CE%B7%CF%83%CE%B7-%CE%B5%CE%BD%CE%B4%CE%B9%CE%B1%CF%86%CE%AD%CF%81%CE%BF%CE%BD%CF%84%CE%BF%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1%CE%BE%CE%AF.pdf",
+      "date": "2026-04-14",
+      "ada": null,
+      "role": "Regional invitation confirms one unified Chalkidiki base, PDF page 2"
+    },
+    {
+      "id": "chalkidiki-decision-3550-2026",
+      "path": "data/taxi-bases/sources/central-macedonia/chalkidiki-decision-3550-2026.pdf",
+      "sha256": "07776cfceed5556254f35e47861cdaeed072d3e5753a5557d0c1fdf52e65ba83",
+      "url": "https://www.pkm.gov.gr/wp-content/uploads/2026/04/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97-%CE%9A%CE%91%CE%98%CE%9F%CE%A1%CE%99%CE%A3%CE%9C%CE%9F%CE%A5-%CE%9C%CE%95%CE%93%CE%99%CE%A3%CE%A4%CE%9F%CE%A5-%CE%91%CE%A1%CE%99%CE%98%CE%9C%CE%9F%CE%A5-%CE%91%CE%94.-%CE%9A%CE%A5%CE%9A%CE%9B.-%CE%95%CE%94%CE%A7-2025.pdf",
+      "date": "2026-03-03",
+      "ada": null,
+      "role": "Regional decision 3550/2026 on maximum licences for unified Chalkidiki base"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/chalkidiki-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/chalkidiki-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/chalkidiki-taxi-base-municipal-communities.json",
+  "layout_review": {
+    "reviewed_by": "Assisted visual review of FEK pages 19-22 and regional 2026 invitation; pending user review",
+    "notes": "One base on page 19, 74 community rows on pages 20-22. Source names and page order transcribed visually.",
+    "source_hashes": {
+      "fek-b-2506-2012": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb",
+      "chalkidiki-invitation-2026": "8f7c4c9a33434edf9d808f45049b388d4e425fd2cd90b29ead70c607fe694331",
+      "chalkidiki-decision-3550-2026": "07776cfceed5556254f35e47861cdaeed072d3e5753a5557d0c1fdf52e65ba83"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "2012 founding table is scanned; strict verbatim PDF text verification is unavailable.",
+      "2026 regional sources confirm the unified base as of 14 April 2026 but do not independently certify every historical territorial boundary or absence of all later amendments."
+    ],
+    "missing_documents": [
+      "Independent territorial succession proof for historical communities.",
+      "Complete amendment chain after 2012."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/chalkidiki-visual-review.json",
+      "data/taxi-bases/reports/chalkidiki-documentary-verification.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-1301",
+      "name_el": "ΕΔΡΑ ΧΑΛΚΙΔΙΚΗΣ",
+      "name_en": "Taxi Base of Chalkidiki",
+      "name_latin": "Edra Chalkidikis"
+    }
+  },
+  "resolutions": [],
+  "accepted_anomalies": [],
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/chalkidiki-taxi-bases.json": "d4137e7013cdefad1c8c0f5a572341517e19c0fe36dbddad90d2525e8406b70e",
+    "data/taxi-bases/datasets/chalkidiki-taxi-base-municipal-communities.json": "fd17cff76ff4bce514e342b225918c7672ead1f6683eefd69f62ac4da1d10953"
+  },
+  "approval": {
+    "approval_status": "pending_user_review"
+  }
+}

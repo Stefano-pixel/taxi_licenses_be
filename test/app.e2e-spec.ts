@@ -11,11 +11,12 @@ import type { FastifyInstance, FastifyRequest } from 'fastify';
 import sharp from 'sharp';
 import { AuthController } from '../src/auth/auth.controller';
 import { AuthService } from '../src/auth/auth.service';
+import { AccountDeletionService } from '../src/auth/account-deletion.service';
 import type { AuthSession } from '../src/auth/auth.types';
 import { BffAuthGuard } from '../src/auth/guards/bff-auth.guard';
 import { SessionCrypto } from '../src/auth/session-crypto';
-import { CitiesController } from '../src/cities/cities.controller';
-import { CitiesService } from '../src/cities/cities.service';
+import { TaxiBasesController } from '../src/taxi-bases/taxi-bases.controller';
+import { TaxiBasesService } from '../src/taxi-bases/taxi-bases.service';
 import { DatabaseService } from '../src/database/database.service';
 import { LicensesController } from '../src/licenses/licenses.controller';
 import { LicensesService } from '../src/licenses/licenses.service';
@@ -50,7 +51,7 @@ const mutationHeaders = {
   'x-csrf-token': session.csrfToken,
 };
 const minimalLicense = {
-  cityCode: 'ATH',
+  taxiBaseCode: 'ATH',
   status: 'active',
   email: 'owner@example.com',
 };
@@ -73,16 +74,20 @@ describe('Fastify HTTP contract', () => {
     getPhoto: jest.fn(),
     removePhoto: jest.fn(),
   };
-  const cities = { findAll: jest.fn() };
+  const taxiBases = { findAll: jest.fn() };
   const photoProcessor = new LicensesService({} as DatabaseService);
 
   beforeAll(async () => {
     const moduleFixture = await Test.createTestingModule({
-      controllers: [AuthController, LicensesController, CitiesController],
+      controllers: [AuthController, LicensesController, TaxiBasesController],
       providers: [
         AuthService,
         SessionCrypto,
         BffAuthGuard,
+        {
+          provide: AccountDeletionService,
+          useValue: { available: true, request: jest.fn() },
+        },
         {
           provide: ConfigService,
           useValue: new ConfigService({
@@ -112,7 +117,7 @@ describe('Fastify HTTP contract', () => {
         { provide: UsersService, useValue: {} },
         { provide: DatabaseService, useValue: {} },
         { provide: LicensesService, useValue: licenses },
-        { provide: CitiesService, useValue: cities },
+        { provide: TaxiBasesService, useValue: taxiBases },
       ],
     }).compile();
     const auth = moduleFixture.get(AuthService);
@@ -166,18 +171,18 @@ describe('Fastify HTTP contract', () => {
       data: Buffer.from('photo'),
       hash: 'photo-hash',
     });
-    cities.findAll.mockResolvedValue([{ code: 'ATH', name: 'Athens' }]);
+    taxiBases.findAll.mockResolvedValue([{ code: 'ATH', name: 'Athens' }]);
   });
 
   afterAll(async () => {
     await app?.close();
   });
 
-  it('serves public listings, details and cities without a session', async () => {
+  it('serves public listings, details and taxiBases without a session', async () => {
     const responses = await Promise.all([
       http.inject({ method: 'GET', url: '/licenses?page=2&limit=5' }),
       http.inject({ method: 'GET', url: `/licenses/${LICENSE_ID}` }),
-      http.inject({ method: 'GET', url: '/cities?lang=el' }),
+      http.inject({ method: 'GET', url: '/taxi-bases?lang=el' }),
     ]);
     expect(responses.map((response) => response.statusCode)).toEqual([
       200, 200, 200,
@@ -186,9 +191,28 @@ describe('Fastify HTTP contract', () => {
       { page: 2, limit: 5 },
       undefined,
     );
-    expect(cities.findAll).toHaveBeenCalledWith('el');
+    expect(taxiBases.findAll).toHaveBeenCalledWith('el', {
+      region_elstat_code: undefined,
+      regional_unit_elstat_code: undefined,
+      municipal_community_elstat_code: undefined,
+    });
     expect(authenticate).not.toHaveBeenCalled();
     expect(responses[0].headers['x-content-type-options']).toBe('nosniff');
+  });
+
+  it('passes geographic taxi base filters to the service', async () => {
+    const response = await http.inject({
+      method: 'GET',
+      url: '/taxi-bases?lang=en&region_elstat_code=51&regional_unit_elstat_code=45&municipal_community_elstat_code=45010000',
+    });
+
+    expect(response.statusCode).toBe(200);
+    expect(taxiBases.findAll).toHaveBeenCalledWith('en', {
+      region_elstat_code: '51',
+      regional_unit_elstat_code: '45',
+      municipal_community_elstat_code: '45010000',
+    });
+    expect(authenticate).not.toHaveBeenCalled();
   });
 
   it.each([
@@ -196,7 +220,7 @@ describe('Fastify HTTP contract', () => {
     '/licenses?limit=101',
     '/licenses?mine=yes',
     '/licenses?ownerUserId=other',
-    '/cities?lang=it',
+    '/taxi-bases?lang=it',
     '/licenses/not-a-uuid',
   ])('rejects invalid query or identifier: %s', async (url) => {
     expect((await http.inject({ method: 'GET', url })).statusCode).toBe(400);
@@ -350,11 +374,11 @@ describe('Fastify HTTP contract', () => {
     { priceIncludesTax: 1 },
     { vehicles: [{ priceIncludesTax: 'true' }] },
     { ownerUserId: USER_ID },
-    { cityId: USER_ID },
+    { taxiBaseId: USER_ID },
     { price: -1 },
     { price: 1.001 },
     { status: null },
-    { cityCode: null },
+    { taxiBaseCode: null },
     { vehicles: null },
     { vehicles: [{ mileage: -1 }] },
     { vehicles: [{ mileage: 1.5 }] },
@@ -636,6 +660,57 @@ describe('Fastify HTTP contract', () => {
       csrfToken: session.csrfToken,
     });
     expect(response.headers['cache-control']).toBe('no-store');
+  });
+
+  it('protects account actions with authentication, origin, CSRF and validated actions', async () => {
+    const anonymous = await http.inject({
+      method: 'POST',
+      url: '/auth/account/action',
+      headers: { origin: FRONTEND_ORIGIN },
+      payload: { action: 'profile' },
+    });
+    expect(anonymous.statusCode).toBe(401);
+    const noCsrf = await http.inject({
+      method: 'POST',
+      url: '/auth/account/action',
+      headers: { origin: FRONTEND_ORIGIN, cookie: mutationHeaders.cookie },
+      payload: { action: 'profile' },
+    });
+    expect(noCsrf.statusCode).toBe(403);
+    const invalid = await http.inject({
+      method: 'POST',
+      url: '/auth/account/action',
+      headers: mutationHeaders,
+      payload: { action: 'delete_account', subject: 'another-user' },
+    });
+    expect(invalid.statusCode).toBe(400);
+    const valid = await http.inject({
+      method: 'POST',
+      url: '/auth/account/action',
+      headers: mutationHeaders,
+      payload: { action: 'profile', locale: 'el' },
+    });
+    expect(valid.statusCode).toBe(201);
+    const destination = new URL(valid.json<{ loginUrl: string }>().loginUrl);
+    expect(destination.searchParams.get('kc_action')).toBe('UPDATE_PROFILE');
+    expect(destination.searchParams.get('ui_locales')).toBe('el');
+  });
+
+  it('refuses deletion without a fresh identity proof or explicit confirmation', async () => {
+    const unconfirmed = await http.inject({
+      method: 'DELETE',
+      url: '/auth/account',
+      headers: mutationHeaders,
+      payload: {},
+    });
+    expect(unconfirmed.statusCode).toBe(400);
+    const stale = await http.inject({
+      method: 'DELETE',
+      url: '/auth/account',
+      headers: mutationHeaders,
+      payload: { confirmation: 'DELETE' },
+    });
+    expect(stale.statusCode).toBe(403);
   });
 
   it('sets no-store on authentication and origin failures', async () => {

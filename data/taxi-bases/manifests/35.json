@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "regional_unit": "35",
+  "scope": [
+    "35"
+  ],
+  "sources": [
+    {
+      "id": "ionian-fek-b-3564-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120203564.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-fek-b-3564-2012.pdf",
+      "sha256": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "bytes": 2686929,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official census community and settlement hierarchy; current code correspondence"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-53863-6",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/01/Ψ26Α7ΛΕ-ΦΗΣ.pdf-ΟΡΘΗ-ΕΠΑΝΑΛΛΗΨΗ_3ης-Πρόσκλησης-εκδήλωσης-ενδιαφέροντος-για-7-θέσια-9-θέσια-ΕΔΧ-TAXI.pdf-signed.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-53863-6.pdf",
+      "sha256": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "bytes": 381656,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-59164-4",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/11/63097ΛΕ-89Λ.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-59164-4.pdf",
+      "sha256": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f",
+      "bytes": 486546,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "kefallinia-merger-173-2023",
+      "url": "https://pin.gov.gr/wp-content/uploads/2023/07/173-21-2023.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/kefallinia-merger-173-2023.pdf",
+      "sha256": "527e38f5693bc511fbb2212372059b5bc9327321b26000c1b67b92eae7df1653",
+      "bytes": 1394702,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "kefallinia-merger-126-2026",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/06/126-15-2026.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/kefallinia-merger-126-2026.pdf",
+      "sha256": "272e08d6523b04856f2925fa5524e11236e847561e8100875b27ece2c6efc30c",
+      "bytes": 2513451,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "sami-merger-proposal-2025",
+      "url": "https://pin.gov.gr/wp-content/uploads/2025/08/5%CE%BF-%CE%98%CE%95%CE%9C%CE%91.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/sami-merger-proposal-2025.pdf",
+      "sha256": "a235683089cf79984079cd3e9381a987cacd15bb319ec174aa9db7b8bd9b8a1e",
+      "bytes": 673989,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/kefallinia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/kefallinia-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/kefallinia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/kefallinia-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-35001",
+      "name_el": "Αργοστολίου",
+      "name_en": "Argostoli",
+      "name_latin": "Argostoli"
+    },
+    "2": {
+      "code": "taxi-base-35002",
+      "name_el": "Παλλικής",
+      "name_en": "Paliki",
+      "name_latin": "Paliki"
+    },
+    "3": {
+      "code": "taxi-base-35003",
+      "name_el": "Σάμης",
+      "name_en": "Sami",
+      "name_latin": "Sami"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "35010101",
+        "35010102",
+        "35010103",
+        "35010104",
+        "35010105",
+        "35010106",
+        "35010107",
+        "35010108",
+        "35010109",
+        "35010110",
+        "35010111",
+        "35010201",
+        "35010202",
+        "35010203",
+        "35010204",
+        "35010205",
+        "35010206",
+        "35010207",
+        "35010208",
+        "35010209",
+        "35010210",
+        "35010211",
+        "35010301",
+        "35010302",
+        "35010303",
+        "35010304",
+        "35010305",
+        "35010306",
+        "35010307",
+        "35010308",
+        "35010309",
+        "35010310",
+        "35010311",
+        "35010401"
+      ],
+      "evidence": "data/taxi-bases/reports/kefallinia-nominal-resolution-evidence.json: taxi-base-35001. Decision 109-7/2012 p8 initially combines Argostoli, Leivatho and Omala. Adopted decision 173-21/30-06-2023 p8 adds Elio-Pronnoi. The 2026 decision 126-15 p5 expressly cites 173-21 as an amendment. This equals current municipality 3501.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "35020001",
+        "35020002",
+        "35020003",
+        "35020004",
+        "35020005",
+        "35020006",
+        "35020007",
+        "35020008",
+        "35020009",
+        "35020010",
+        "35020011",
+        "35020012",
+        "35020013",
+        "35020014",
+        "35020015"
+      ],
+      "evidence": "data/taxi-bases/reports/kefallinia-nominal-resolution-evidence.json: taxi-base-35002. Decision 109-7/2012, FEK B3564 p8 left upper column item 4 assigns the whole former municipality of Paliki, current municipal unit 350200 (municipality Lixouri).",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "35030101",
+        "35030102",
+        "35030103",
+        "35030104",
+        "35030105",
+        "35030106",
+        "35030201",
+        "35030202",
+        "35030203",
+        "35030204",
+        "35030205",
+        "35030206",
+        "35030207",
+        "35030208",
+        "35030209",
+        "35030210",
+        "35030211",
+        "35030212",
+        "35030213",
+        "35030301",
+        "35030302",
+        "35030303"
+      ],
+      "evidence": "data/taxi-bases/reports/kefallinia-nominal-resolution-evidence.json: taxi-base-35003. Decision 109-7/2012 originally established separate Sami, Erissos and Pylarei seats. Adopted decision 126-15/20-06-2026 pp5,7 merges all three into the whole current municipality of Sami (3503). The 2025 proposal alone was not treated as an approval.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Territorial FEK p8 inspected in two columns. Historical pages and adopted merger operative pages reviewed; see unit visual-review report. No claim that all ancillary pages were visually reviewed.",
+    "source_hashes": {
+      "ionian-fek-b-3564-2012": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "ionian-invitation-53863-6": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "ionian-invitation-59164-4": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f",
+      "kefallinia-merger-173-2023": "527e38f5693bc511fbb2212372059b5bc9327321b26000c1b67b92eae7df1653",
+      "kefallinia-merger-126-2026": "272e08d6523b04856f2925fa5524e11236e847561e8100875b27ece2c6efc30c",
+      "sami-merger-proposal-2025": "a235683089cf79984079cd3e9381a987cacd15bb319ec174aa9db7b8bd9b8a1e"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is supported by historical lists and the current ELSTAT hierarchy, cross-checked against every seat in the unit. This is an explicit administrative inference, not a geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to locate a later amendment does not prove that none exists.",
+      "License invitations are follow-up evidence only and are not an exhaustive territorial register. Registered taxi counts are not inferred to be zero for reconstructed statutory seats.",
+      "Approvals remain pending_user_review. Any trial authorization exists only in the isolated test copy; no project database access is authorized.",
+      "The regional council adopted mergers in 2023 and June 2026. A separate FEK publication for those amendments was not located. Their adopted territorial content is represented, while the complete enforceability/publication chain remains pending."
+    ],
+    "missing_documents": [],
+    "evidence": [
+      "data/taxi-bases/reports/kefallinia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/kefallinia-documentary-verification.json",
+      "data/taxi-bases/reports/kefallinia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/kefallinia-taxi-bases.json": "fac16fa8e5debf47e95d0303c068815108109ae221696c2ff466efa1c43e0862",
+    "data/taxi-bases/datasets/kefallinia-taxi-base-municipal-communities.json": "f5791d451c766afafb76276976057fd173075dd749da6f71b6cbbb49d81855e4",
+    "data/taxi-bases/datasets/kefallinia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

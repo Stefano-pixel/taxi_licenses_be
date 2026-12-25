@@ -1,0 +1,76 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "name_page": 7,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+          "page": 7,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΥΔΗΛΟΥ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΡΑΧΩΝ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΡΑΧΩΝ",
+      "source_text_verbatim": "ΡΑΧΩΝ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΡΑΧΩΝ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ",
+      "canonical_name_el": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ",
+      "source_text_verbatim": "ΝΩΝ ΚΟΡΣΕΩΝ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΩΝ ΚΟΡΣΕΩΝ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    }
+  ]
+}

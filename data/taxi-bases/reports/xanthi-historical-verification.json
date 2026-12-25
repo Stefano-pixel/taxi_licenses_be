@@ -1,0 +1,2342 @@
+{
+  "scope": {
+    "regional_unit_elstat_code": "06",
+    "review_date": "2026-12-10",
+    "search_scope": "File locali del progetto, incluse .tmp/greek-ota e .tmp/taxi-seats; escluse dipendenze, .git e output di compilazione. Nessuna ricerca esterna, nessuna verifica del database.",
+    "other_regional_units_processed": false
+  },
+  "conclusions": {
+    "nominal_correspondence": {
+      "status": "confirmed",
+      "districts": 37,
+      "communities": 37,
+      "coverage_percent": 100,
+      "notes": "Conferma utente e mapping già approvato; non equivale a prova territoriale."
+    },
+    "administrative_correspondence": {
+      "status": "confirmed_current_dataset",
+      "taxi_bases": 10,
+      "notes": "Verificata uguaglianza degli insiemi: ogni sede comprende tutte e sole le comunità di una singola unità municipale ELSTAT 2026."
+    },
+    "documented_territorial_continuity": {
+      "status": "incomplete_documentary_chain",
+      "definitively_verified_districts": 0,
+      "notes": "Disponibile supporto storico amministrativo derivato per 37 comunità. Mancano atti integrali di delimitazione delle sedi e una verifica primaria della successione territoriale: non certificata identità dei confini."
+    },
+    "temporal_validity": {
+      "status": "documented_in_2025_current_validity_not_established",
+      "territorial_composition_attested_on": "2025-03-14",
+      "later_local_xanthi_taxi_amendments_found": [],
+      "notes": "Nessun documento locale successivo individuato che modifichi la composizione. Assenza nel progetto non prova assenza di modifiche o validità vigente al 2026-12-10. Il registro ELSTAT 2026 non certifica la disciplina delle sedi taxi."
+    }
+  },
+  "administrative_checks": [
+    {
+      "taxi_base_sequence": 1,
+      "municipal_unit_elstat_code": "060101",
+      "municipal_unit_name_el": "Δημοτική ενότητα Ξάνθης",
+      "community_count": 3,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 2,
+      "municipal_unit_elstat_code": "060102",
+      "municipal_unit_name_el": "Δημοτική ενότητα Σταυρούπολης",
+      "community_count": 7,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 3,
+      "municipal_unit_elstat_code": "060202",
+      "municipal_unit_name_el": "Δημοτική ενότητα Αβδήρων",
+      "community_count": 4,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 4,
+      "municipal_unit_elstat_code": "060201",
+      "municipal_unit_name_el": "Δημοτική ενότητα Βιστωνίδος",
+      "community_count": 8,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 5,
+      "municipal_unit_elstat_code": "060203",
+      "municipal_unit_name_el": "Δημοτική ενότητα Σελέρου",
+      "community_count": 1,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 6,
+      "municipal_unit_elstat_code": "060301",
+      "municipal_unit_name_el": "Δημοτική ενότητα Μύκης",
+      "community_count": 3,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 7,
+      "municipal_unit_elstat_code": "060302",
+      "municipal_unit_name_el": "Δημοτική ενότητα Θερμών",
+      "community_count": 1,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 8,
+      "municipal_unit_elstat_code": "060303",
+      "municipal_unit_name_el": "Δημοτική ενότητα Κοτύλης",
+      "community_count": 1,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 9,
+      "municipal_unit_elstat_code": "060304",
+      "municipal_unit_name_el": "Δημοτική ενότητα Σατρών",
+      "community_count": 1,
+      "complete_community_set": true
+    },
+    {
+      "taxi_base_sequence": 10,
+      "municipal_unit_elstat_code": "060400",
+      "municipal_unit_name_el": "Δημοτική ενότητα Τοπείρου",
+      "community_count": 8,
+      "complete_community_set": true
+    }
+  ],
+  "primary_documents_reviewed": [
+    {
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/xanthi-taxi-bases-2025.pdf",
+      "sha256": "cdaccf4a2608a3f98262d4fc54401827349b03f8c058178b2cb944c0f8df5730",
+      "date": "2025-03-14",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "role": "Invito alla conversione delle licenze; elenco delle 10 sedi e 37 distretti. Non è il testo integrale della delibera istitutiva 213/2012."
+    },
+    {
+      "path": ".tmp/taxi-seats/xanthi-2025.pdf",
+      "sha256": "6e45d3e7d0fdd034a81186a9bf754467fe8e19f73b3e2f4a0f0ef8efed86cc7b",
+      "document": "ΦΕΚ Β΄ 1213/12.03.2025, απόφαση 57124/3470",
+      "decision_date": "2025-02-27",
+      "publication_date": "2025-03-12",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "printed_pages": [
+        10517,
+        10518
+      ],
+      "findings": [
+        "Punto 6: richiama 213/2012 (Β΄ 2376) e la modifica 378/30.10.2012 (Β΄ 3193).",
+        "Allegato: 10 unità numerate e ripartizione delle licenze; non contiene una tabella di successione dei 37 distretti né delimitazioni catastali.",
+        "Il testo dichiara efficacia dalla pubblicazione. Questo riguarda la decisione sulle licenze e non stabilisce la data di istituzione delle sedi.",
+        "È anteriore all’invito del 14 marzo, non una modifica successiva."
+      ]
+    }
+  ],
+  "historical_evidence": {
+    "provenance": "Archivio locale di progetto terzo greek-ota; CSV derivati da fonti ELSTAT. Identificativi OTA e classificazioni non sono attestazioni ufficiali autonome.",
+    "files_reviewed": [
+      {
+        "path": ".tmp/greek-ota/sources/SOURCES.md",
+        "sha256": "28b4fc87752269f7eaf505732c6dda2cf4c4cbfeb3cbac3c737be05689606d5e"
+      },
+      {
+        "path": ".tmp/greek-ota/data/SCHEMA.md",
+        "sha256": "0a8f26ee160048c9be3ce5070fb65fbffecc2d5a1cfea237eba959339d691198"
+      },
+      {
+        "path": ".tmp/greek-ota/data/KNOWN-DEFECTS.md",
+        "sha256": "c330ff1f98b0ee359199f04aa61a9a6988dab7b09210744a1f2b30527447de0d"
+      },
+      {
+        "path": ".tmp/greek-ota/data/communities.json",
+        "sha256": "75894319179cd32dd6448f157100658e6bd200bc0a05f1804ea6beb4d6f31a77"
+      },
+      {
+        "path": ".tmp/greek-ota/data/history/changes.csv",
+        "sha256": "a473c9b798527adfaea972bdd8052af6f77730b3b916f99afc1c657ef16ec4e7"
+      },
+      {
+        "path": ".tmp/greek-ota/data/history/code-history.csv",
+        "sha256": "dee3119f0898079ddf135e5203d7cc8afffc1e07e4bcdc5d88a5b867eabfd90e"
+      }
+    ],
+    "summary": {
+      "communities_with_code_history": 37,
+      "code_intervals_start": "2012-12-31",
+      "open_intervals": 37,
+      "recorded_community_changes": 75,
+      "change_types": [
+        "type_changed"
+      ]
+    },
+    "findings": [
+      "Le 37 comunità hanno intervalli di codice dal 2012-12-31 senza chiusura nel CSV; questo non prova immutabilità dei confini.",
+      "I 75 eventi derivati sono type_changed: 1 per Τοξοτών (06040008), riferimento ΦΕΚ 955/16-04-2014; 37 con ΦΕΚ 133/2018/19-07-2018; 37 con ΦΕΚ 90/2021/05-06-2021. Date as_of sono date del dataset, non automaticamente date di efficacia degli atti.",
+      "Il progetto terzo segnala limiti del corpus e della derivazione in KNOWN-DEFECTS.md. Non verificati integralmente i fogli originali, le vicende di tutti i settlements o le geometrie storiche."
+    ],
+    "per_community": [
+      {
+        "taxi_base_sequence": 1,
+        "municipal_community_elstat_code": "06010101",
+        "third_party_entity_id": "OTA-COM-00329",
+        "code_history": [
+          {
+            "id": "OTA-COM-00329",
+            "code": "06010101",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000623",
+            "id": "OTA-COM-00329",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010369",
+            "id": "OTA-COM-00329",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 1,
+        "municipal_community_elstat_code": "06010102",
+        "third_party_entity_id": "OTA-COM-00330",
+        "code_history": [
+          {
+            "id": "OTA-COM-00330",
+            "code": "06010102",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000624",
+            "id": "OTA-COM-00330",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010370",
+            "id": "OTA-COM-00330",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 1,
+        "municipal_community_elstat_code": "06010103",
+        "third_party_entity_id": "OTA-COM-00331",
+        "code_history": [
+          {
+            "id": "OTA-COM-00331",
+            "code": "06010103",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000625",
+            "id": "OTA-COM-00331",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010371",
+            "id": "OTA-COM-00331",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010201",
+        "third_party_entity_id": "OTA-COM-00332",
+        "code_history": [
+          {
+            "id": "OTA-COM-00332",
+            "code": "06010201",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000626",
+            "id": "OTA-COM-00332",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010372",
+            "id": "OTA-COM-00332",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010207",
+        "third_party_entity_id": "OTA-COM-00338",
+        "code_history": [
+          {
+            "id": "OTA-COM-00338",
+            "code": "06010207",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000632",
+            "id": "OTA-COM-00338",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010378",
+            "id": "OTA-COM-00338",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010206",
+        "third_party_entity_id": "OTA-COM-00337",
+        "code_history": [
+          {
+            "id": "OTA-COM-00337",
+            "code": "06010206",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000631",
+            "id": "OTA-COM-00337",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010377",
+            "id": "OTA-COM-00337",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010205",
+        "third_party_entity_id": "OTA-COM-00336",
+        "code_history": [
+          {
+            "id": "OTA-COM-00336",
+            "code": "06010205",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000630",
+            "id": "OTA-COM-00336",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010376",
+            "id": "OTA-COM-00336",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010204",
+        "third_party_entity_id": "OTA-COM-00335",
+        "code_history": [
+          {
+            "id": "OTA-COM-00335",
+            "code": "06010204",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000629",
+            "id": "OTA-COM-00335",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010375",
+            "id": "OTA-COM-00335",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010203",
+        "third_party_entity_id": "OTA-COM-00334",
+        "code_history": [
+          {
+            "id": "OTA-COM-00334",
+            "code": "06010203",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000628",
+            "id": "OTA-COM-00334",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010374",
+            "id": "OTA-COM-00334",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 2,
+        "municipal_community_elstat_code": "06010202",
+        "third_party_entity_id": "OTA-COM-00333",
+        "code_history": [
+          {
+            "id": "OTA-COM-00333",
+            "code": "06010202",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000627",
+            "id": "OTA-COM-00333",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010373",
+            "id": "OTA-COM-00333",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 3,
+        "municipal_community_elstat_code": "06020201",
+        "third_party_entity_id": "OTA-COM-00347",
+        "code_history": [
+          {
+            "id": "OTA-COM-00347",
+            "code": "06020201",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000641",
+            "id": "OTA-COM-00347",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010387",
+            "id": "OTA-COM-00347",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 3,
+        "municipal_community_elstat_code": "06020204",
+        "third_party_entity_id": "OTA-COM-00350",
+        "code_history": [
+          {
+            "id": "OTA-COM-00350",
+            "code": "06020204",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000644",
+            "id": "OTA-COM-00350",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010390",
+            "id": "OTA-COM-00350",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 3,
+        "municipal_community_elstat_code": "06020203",
+        "third_party_entity_id": "OTA-COM-00349",
+        "code_history": [
+          {
+            "id": "OTA-COM-00349",
+            "code": "06020203",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000643",
+            "id": "OTA-COM-00349",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010389",
+            "id": "OTA-COM-00349",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 3,
+        "municipal_community_elstat_code": "06020202",
+        "third_party_entity_id": "OTA-COM-00348",
+        "code_history": [
+          {
+            "id": "OTA-COM-00348",
+            "code": "06020202",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000642",
+            "id": "OTA-COM-00348",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010388",
+            "id": "OTA-COM-00348",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020101",
+        "third_party_entity_id": "OTA-COM-00339",
+        "code_history": [
+          {
+            "id": "OTA-COM-00339",
+            "code": "06020101",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000633",
+            "id": "OTA-COM-00339",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010379",
+            "id": "OTA-COM-00339",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020108",
+        "third_party_entity_id": "OTA-COM-00346",
+        "code_history": [
+          {
+            "id": "OTA-COM-00346",
+            "code": "06020108",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000640",
+            "id": "OTA-COM-00346",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010386",
+            "id": "OTA-COM-00346",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020107",
+        "third_party_entity_id": "OTA-COM-00345",
+        "code_history": [
+          {
+            "id": "OTA-COM-00345",
+            "code": "06020107",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000639",
+            "id": "OTA-COM-00345",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010385",
+            "id": "OTA-COM-00345",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020106",
+        "third_party_entity_id": "OTA-COM-00344",
+        "code_history": [
+          {
+            "id": "OTA-COM-00344",
+            "code": "06020106",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000638",
+            "id": "OTA-COM-00344",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010384",
+            "id": "OTA-COM-00344",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020105",
+        "third_party_entity_id": "OTA-COM-00343",
+        "code_history": [
+          {
+            "id": "OTA-COM-00343",
+            "code": "06020105",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000637",
+            "id": "OTA-COM-00343",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010383",
+            "id": "OTA-COM-00343",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020104",
+        "third_party_entity_id": "OTA-COM-00342",
+        "code_history": [
+          {
+            "id": "OTA-COM-00342",
+            "code": "06020104",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000636",
+            "id": "OTA-COM-00342",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010382",
+            "id": "OTA-COM-00342",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020103",
+        "third_party_entity_id": "OTA-COM-00341",
+        "code_history": [
+          {
+            "id": "OTA-COM-00341",
+            "code": "06020103",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000635",
+            "id": "OTA-COM-00341",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010381",
+            "id": "OTA-COM-00341",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 4,
+        "municipal_community_elstat_code": "06020102",
+        "third_party_entity_id": "OTA-COM-00340",
+        "code_history": [
+          {
+            "id": "OTA-COM-00340",
+            "code": "06020102",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000634",
+            "id": "OTA-COM-00340",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010380",
+            "id": "OTA-COM-00340",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 5,
+        "municipal_community_elstat_code": "06020301",
+        "third_party_entity_id": "OTA-COM-00351",
+        "code_history": [
+          {
+            "id": "OTA-COM-00351",
+            "code": "06020301",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000645",
+            "id": "OTA-COM-00351",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010391",
+            "id": "OTA-COM-00351",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 6,
+        "municipal_community_elstat_code": "06030101",
+        "third_party_entity_id": "OTA-COM-00352",
+        "code_history": [
+          {
+            "id": "OTA-COM-00352",
+            "code": "06030101",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000646",
+            "id": "OTA-COM-00352",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010392",
+            "id": "OTA-COM-00352",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 6,
+        "municipal_community_elstat_code": "06030103",
+        "third_party_entity_id": "OTA-COM-00354",
+        "code_history": [
+          {
+            "id": "OTA-COM-00354",
+            "code": "06030103",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000648",
+            "id": "OTA-COM-00354",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010394",
+            "id": "OTA-COM-00354",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 6,
+        "municipal_community_elstat_code": "06030102",
+        "third_party_entity_id": "OTA-COM-00353",
+        "code_history": [
+          {
+            "id": "OTA-COM-00353",
+            "code": "06030102",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000647",
+            "id": "OTA-COM-00353",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010393",
+            "id": "OTA-COM-00353",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 7,
+        "municipal_community_elstat_code": "06030201",
+        "third_party_entity_id": "OTA-COM-00355",
+        "code_history": [
+          {
+            "id": "OTA-COM-00355",
+            "code": "06030201",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000649",
+            "id": "OTA-COM-00355",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010395",
+            "id": "OTA-COM-00355",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 8,
+        "municipal_community_elstat_code": "06030301",
+        "third_party_entity_id": "OTA-COM-00356",
+        "code_history": [
+          {
+            "id": "OTA-COM-00356",
+            "code": "06030301",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000650",
+            "id": "OTA-COM-00356",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010396",
+            "id": "OTA-COM-00356",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 9,
+        "municipal_community_elstat_code": "06030401",
+        "third_party_entity_id": "OTA-COM-00357",
+        "code_history": [
+          {
+            "id": "OTA-COM-00357",
+            "code": "06030401",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000651",
+            "id": "OTA-COM-00357",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010397",
+            "id": "OTA-COM-00357",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040008",
+        "third_party_entity_id": "OTA-COM-00365",
+        "code_history": [
+          {
+            "id": "OTA-COM-00365",
+            "code": "06040008",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000028",
+            "id": "OTA-COM-00365",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 955/16-04-2014",
+            "as_of": "2014-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2014_00_2015_01_F_GR.xls — ΦΕΚ 955/16-04-2014 (91)",
+            "source_code": "91",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-000659",
+            "id": "OTA-COM-00365",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010405",
+            "id": "OTA-COM-00365",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040007",
+        "third_party_entity_id": "OTA-COM-00364",
+        "code_history": [
+          {
+            "id": "OTA-COM-00364",
+            "code": "06040007",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000658",
+            "id": "OTA-COM-00364",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010404",
+            "id": "OTA-COM-00364",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040006",
+        "third_party_entity_id": "OTA-COM-00363",
+        "code_history": [
+          {
+            "id": "OTA-COM-00363",
+            "code": "06040006",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000657",
+            "id": "OTA-COM-00363",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010403",
+            "id": "OTA-COM-00363",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040005",
+        "third_party_entity_id": "OTA-COM-00362",
+        "code_history": [
+          {
+            "id": "OTA-COM-00362",
+            "code": "06040005",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000656",
+            "id": "OTA-COM-00362",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010402",
+            "id": "OTA-COM-00362",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040004",
+        "third_party_entity_id": "OTA-COM-00361",
+        "code_history": [
+          {
+            "id": "OTA-COM-00361",
+            "code": "06040004",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000655",
+            "id": "OTA-COM-00361",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010401",
+            "id": "OTA-COM-00361",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040003",
+        "third_party_entity_id": "OTA-COM-00360",
+        "code_history": [
+          {
+            "id": "OTA-COM-00360",
+            "code": "06040003",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000654",
+            "id": "OTA-COM-00360",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010400",
+            "id": "OTA-COM-00360",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040002",
+        "third_party_entity_id": "OTA-COM-00359",
+        "code_history": [
+          {
+            "id": "OTA-COM-00359",
+            "code": "06040002",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000653",
+            "id": "OTA-COM-00359",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010399",
+            "id": "OTA-COM-00359",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      },
+      {
+        "taxi_base_sequence": 10,
+        "municipal_community_elstat_code": "06040001",
+        "third_party_entity_id": "OTA-COM-00358",
+        "code_history": [
+          {
+            "id": "OTA-COM-00358",
+            "code": "06040001",
+            "valid_from": "2012-12-31",
+            "valid_until": "",
+            "provenance": "register",
+            "confidence": "high"
+          }
+        ],
+        "recorded_changes": [
+          {
+            "change_id": "CHG-000652",
+            "id": "OTA-COM-00358",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 133/2018/19-07-2018",
+            "as_of": "2019-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls — ΦΕΚ 133/2018/19-07-2018 (93)",
+            "source_code": "93",
+            "provenance": "smd02",
+            "confidence": "high"
+          },
+          {
+            "change_id": "CHG-010398",
+            "id": "OTA-COM-00358",
+            "role": "continuing",
+            "change_type": "type_changed",
+            "predecessor_ids": "",
+            "successor_ids": "",
+            "fek": "ΦΕΚ 90/2021/05-06-2021",
+            "as_of": "2021-12-31",
+            "source": "smd02:A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls — ΦΕΚ 90/2021/05-06-2021 (94)",
+            "source_code": "94",
+            "provenance": "smd02",
+            "confidence": "high"
+          }
+        ],
+        "territorial_continuity_status": "not_definitively_verified",
+        "evidence_level": "third_party_derived_history_not_independent_boundary_proof"
+      }
+    ],
+    "available_source_inventory": [
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-1991.xls",
+        "sha256": "53a301eba212e9e0ead859f2065e30dc634917dead7863ee609ea5562040b0ef",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2001.xls",
+        "sha256": "21179bf2850b986a39445ab704609e6aba239b55c0a7068be2e058d399ed1651",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2002.xls",
+        "sha256": "7bd7e522cff21588ca41b8058403ab9ba0d3b77c2b4ae732bfa1e80735e8a603",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2003.xls",
+        "sha256": "f5f27a19d2a656818c246293e73ab1f79e190177f960e6e6d0914c42a1ce0c8e",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2004.xls",
+        "sha256": "c66932acced8c4acad167aba7e8adb983a2bde39d91b0496cd8f5b978ac8584e",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2005.xls",
+        "sha256": "f19f2a657d092aab31987baac6b80942e71ca79324d383f561c4b42776656120",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2006.xls",
+        "sha256": "35c81a5dd2eb87b0ffab70aca48386e4c43b503df7ecdb499056bad840a2a712",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2007.xls",
+        "sha256": "3898d3374c35e579f21848c72ad828431f8402c8283221d885337673643d2187",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2008.xls",
+        "sha256": "3f1bf68bff647345b29c0febf8e4e27538cedcf2c7b4254d6f394ff98969317f",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2009.xls",
+        "sha256": "58f400411db81b36f5eb9c4760b5ca4536995b65569c1eb6d793ad1c0f3785b5",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2010.xls",
+        "sha256": "532b7165087b1124dfadf2c1ba77fdbeeead67506d35043f7d12d52b6f12a37f",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2011-metaboles.xls",
+        "sha256": "56bd56710fb1b773a7c010dafe8b036b71645828d0020134e438aeefd15b9511",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2011.xls",
+        "sha256": "1874619bf2b5753b0870c59dac55732a1826b7f1001ebe85403e93c3de177ea3",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2012.xls",
+        "sha256": "8376061d247453a87d059847550e307706de1d101367332baf1035b551cdbe31",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2013.xls",
+        "sha256": "26bd0434f63913905ca76ad9f9f40bf7b50e78b63aee091f4ac159a33466c97b",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2014.xls",
+        "sha256": "0bd7338fd88e18524caba8e3905837eabdc5a0a28d41b8791704bb211f336348",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2015.xls",
+        "sha256": "e39cd79f09dcbaa2c1a94b0df2f8a59a98fa14f1f426111e99e940a1e52f1585",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2016.xls",
+        "sha256": "30431c244f445b48687e4fa29aa2b3501b7b6945847331e016026bb3c9248d3e",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2017.xls",
+        "sha256": "369bd774eff06da69affb6ef93205cab281f88db4a4dc0ef638810e3fdf6e390",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2018.xls",
+        "sha256": "787f686084e61837ee652f0de0963e1d8e0f049aba22e6d7d2923ac6e52a1762",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2019.xls",
+        "sha256": "68b6773fe8564049e68e2979ed85909ec3dc9dab8d7eed99b3f7fb0106057439",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2020.xls",
+        "sha256": "42c09777bfabb24aefdc787b3f16fc031c2c0b3df994a1eeddf298c68d73641b",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2021.xls",
+        "sha256": "0578c8f6734fc885c0fee70b9ee0d0fe960d2c07042a027f69b1eed47cf00d7e",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2022.xls",
+        "sha256": "726c487a52a65367b19836a96f8e7b40975780a2f65e8e9f32d6fe9185d9293f",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2023.xls",
+        "sha256": "f0a5b80a8675b8abe73ce3aa52b5e20c38740015db6c87efd2af4288b56f8298",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2024.xls",
+        "sha256": "872ba21dbb3325ae6a78512c771ca93e612e87ced900d3b47fd28da709cea4b4",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2025.xls",
+        "sha256": "eea48ea369a7466626c01e0fcec5f5210024574e6bea2f93ed943dd1627d1542",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/ska01/ska01-2026.xls",
+        "sha256": "1480e1bf3c7a55bd319007b50d160d17a06db2e784cd8f9fab0b21b5fa960552",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_1991_00_2001_F_GR.xls",
+        "sha256": "263ab9272a830b977535fa2233ae5e533b904fce45f7042569102fefb6287738",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2002_01_F_GR.xls",
+        "sha256": "414d0ec0b939380d41612079005effc5ec57bd98dc6bed651b014c038f9a7dd4",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2003_01_F_GR.xls",
+        "sha256": "56b55eb775dda5ac69c3c54b1c5bfb162a279b8a7b921c43a331bc748d2a1a20",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2004_01_F_GR.xls",
+        "sha256": "c2066f48b9ff7d5155a9d10eae7fb67a6cfd1d7e3f110b79432495f5347a4855",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2005_01_F_GR.xls",
+        "sha256": "d6657182065392eaa2c2e1e49edfcf263c22cf570b3840e1c263bb20df40f859",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2006_01_F_GR.xls",
+        "sha256": "ca11a075f7fd9507f2ea17ce5a0bbe4c87c8416b921b7b41655c647c93a28d2b",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2007_01_F_GR.xls",
+        "sha256": "6013757fba2f3c4fe714e6cc080f45f805da4b59184c0ed3ab0feaf5d559f08c",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2008_01_F_GR.xls",
+        "sha256": "a9fabea458936f1e0867953a0e29d58e6938fa0f87b05926ee6c2b9c5d7470df",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2009_01_F_GR.xls",
+        "sha256": "9b7dd504f40b2058cff183d2149f0731447c6cda1cd23b4ffbce9908310c9f8c",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2010_F_GR.xls",
+        "sha256": "b6e1c6df95821d15c0863fbde5ea627a50902b3c49095fee22a25829061dab1c",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2001_00_2011_F_GR.xls",
+        "sha256": "aae19ad4ef49981b89cfde6dc6addf5eb498adfc9b1133c75206c3d63f09d7e8",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2002_00_2003_01_F_GR.xls",
+        "sha256": "ba2b52a0d723b3f7c82a2dad4325e306fd191d2915f54237dd8fd8e6fba738f6",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2003_00_2004_01_F_GR.xls",
+        "sha256": "427a7e365bf0c4d7157710fa7d831c6851c40ad3430384ae5dadfca92dace2f4",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2004_00_2005_01_F_GR.xls",
+        "sha256": "98406df2d998c23c3c9bf0800e6d8a5f8c3b2c25deabd823ee82b9514c1c9dd1",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2005_00_2006_01_F_GR.xls",
+        "sha256": "c7ac4ee60d4d55a98e7237e8ea099a32da4a347ccfd89fcb11901b6222194418",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2006_00_2007_01_F_GR.xls",
+        "sha256": "ae4d00fd28d2156efe05660c65daa230aa634584f2b44f37fafb90774cdca6c6",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2007_00_2008_01_F_GR.xls",
+        "sha256": "83654853992fef7d2679d8f6ba0f1b3d8cac07d5c9bccb7725f487b8f3661349",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2008_00_2009_01_F_GR.xls",
+        "sha256": "87ebe9404707a00a5acb84d75a98b17e9c6361a97cb4859cfa13a06d78c6b5fa",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2009_00_2010_F_GR.xls",
+        "sha256": "f720d5e37cfd469e339b9d7dcc95009ef9daaf47702385e36ebaeee3cb6bf39a",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2010_00_2011_01_F_GR.xls",
+        "sha256": "19eda6e1f20e00e55369f65e146d9face7c3b4f6b99e6834b7d036f192bd73bc",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2011_00_2012_01_F_GR.xls",
+        "sha256": "749b872b939141c3ee7a80869b56b9fa6c2b2f9fe69b8e803f9593261ed8060d",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2012_00_2013_01_F_GR.xls",
+        "sha256": "27a6e9cc214bf8b4f1def74010f0fa7ae093237a3f318cb027d0a45ae4d46447",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2013_00_2014_01_F_GR.xls",
+        "sha256": "236205c53f65528d5da902d5bde580d3e1ad91ba4650836440d003867ddf182a",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2014_00_2015_01_F_GR.xls",
+        "sha256": "cc70502a3f5f84eff410bb268766b27daa267942b29503d3a2c864f73bab1279",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2015_00_2016_01_F_GR.xls",
+        "sha256": "a164c2553abae61afa67bf51a8cc466b26d2e4c133e4104794bcb1a45528ea50",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2016_00_2017_01_F_GR.xls",
+        "sha256": "bbf5eea750920319b02e8f9c077da58343b8e8b8def89f76868c139645175c77",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2017_00_2018_01_F_GR.xls",
+        "sha256": "be5c6cc0e9303c4dcf1f78b82a6f6c243b2279c88c9f3c59bd50839c11848a3b",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2018_00_2019_01_F_GR.xls",
+        "sha256": "b855d28a88f585122cfdef72551ddc145d0c36e15f3fb082b40340bd95eef7eb",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2019_00_2020_01_F_GR.xls",
+        "sha256": "1d8c1da194b4aa7dacf723d2899134ecf221463ce12e90a58208903715c1901c",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2020_00_2021_01_F_GR.xls",
+        "sha256": "d19d36936ff59a5520aab3f93c9eb570dd4617b73dd44ac69825d5ef71cc9a68",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2021_00_2022_01_F_GR.xls",
+        "sha256": "6f31e6faacfa5ae62665b4dba11a9a70534773505f5625e3c3d4ee8960d339cd",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2022_00_2023_01_F_GR.xls",
+        "sha256": "b5da5df889485a21100e3f66cadf911a13d6e35ede6d3816edd26fa0ef445d22",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2023_00_2024_01_F_GR.xls",
+        "sha256": "c94893027252032e831e8d29c28fb83c078e1a25eea35a4547374dbff2d9b8a9",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2024_00_2025_01_F_GR.xls",
+        "sha256": "6fa95290873c308182dd49ee7892dd6d63a0d9637b1fae518f2b2257a109f1d6",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/A1202_SMD02_TS_AN_00_2025_00_2026_01_F_GR.xls",
+        "sha256": "beb2d3316d4d91197730dde488179200a69c7ee8a70854b25b3aa7d65e7c942a",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/smd02/kal2011_kal2022_gr.xlsx",
+        "sha256": "f6d73377f0bc2c4cc962dbf0c9f2ffdf4a3e5f767aea4904218c419a5730b65a",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/census2021/mon_plith_2021.xlsx",
+        "sha256": "149f9e52c6db9c279de56211de323bf452e1427f8063a7cb1a0b06bf34deb019",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/census2021/MON_PLI_DHM_KOIN_2021.xlsx",
+        "sha256": "aa6c5ed4fdb3e1c0d761d88ed3440b4f69ad1ce4d2adf4584afa93f03997449d",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      },
+      {
+        "path": ".tmp/greek-ota/sources/census2021/MON_PLI_DHM_OIKISN_2021.xlsx",
+        "sha256": "7bca25fef57294a7b9a75531658d530187622e03e084460082de3d6be79d5534",
+        "review": "Inventariato; foglio originale non analizzato integralmente in questo controllo. Evidenza storica esaminata nei CSV derivati."
+      }
+    ]
+  },
+  "missing_documents": [
+    {
+      "reference": "213/2012, ΦΕΚ Β΄ 2376/27-08-2012",
+      "status": "full_text_not_found_locally",
+      "needed_for": "Definizione originaria delle sedi di Xanthi, allegati territoriali e significato dei distretti richiamati."
+    },
+    {
+      "reference": "378/30.10.2012, ΦΕΚ Β΄ 3193",
+      "status": "full_text_not_found_locally",
+      "needed_for": "Accertare esattamente quali sedi e territori modifica; il richiamo del 2025 non ne riproduce il contenuto."
+    },
+    {
+      "reference": "Atti amministrativi di successione e delimitazione dei 37 distretti; testi integrali richiamati dalle variazioni ELSTAT, inclusi ΦΕΚ 955/16-04-2014, ΦΕΚ 133/2018/19-07-2018, ΦΕΚ 90/2021/05-06-2021 e disposizioni applicabili di Ν.3852/2010 (Α΄87)",
+      "status": "references_or_statistical_tables_present_full_legal_texts_not_found",
+      "needed_for": "Distinguere cambi di denominazione/tipo da variazioni territoriali. Servono allegati o attestazione ufficiale di continuità, con eventuali trasferimenti di settlements e confini."
+    },
+    {
+      "reference": "Raccolta completa di modifiche, rettifiche, revoche o sospensioni delle sedi di Xanthi successive al 14-03-2025 fino alla data di verifica, oppure attestazione aggiornata dell’autorità competente",
+      "status": "not_present_locally",
+      "needed_for": "Accertare validità temporale corrente e composizione vigente; estremi degli eventuali atti non determinabili dai file disponibili."
+    }
+  ],
+  "remaining_verification": [
+    "Verificare direttamente le righe pertinenti delle serie SKA01/SMD02 già archiviate e gli eventuali trasferimenti di settlements: questi file sono presenti, non mancanti.",
+    "Confrontare la delimitazione originaria e la modifica del 2012 con gli atti amministrativi successivi o una certificazione ufficiale di continuità."
+  ],
+  "limitations": [
+    "Nessuna conclusione di immutabilità territoriale ricavata dalla sola coincidenza nominale, dai codici stabili o dall’uguaglianza degli insiemi attuali.",
+    "Nessuna verifica esterna della vigenza; conclusioni limitate al corpus locale."
+  ],
+  "preserved_inputs": [
+    {
+      "path": "data/taxi-bases/datasets/xanthi-taxi-bases-mapping.json",
+      "sha256": "1677c9c063732ccd046de2677f272b6a0b8e01cde121a9faa23f968c2b3845c5"
+    },
+    {
+      "path": "data/taxi-bases/datasets/xanthi-taxi-bases-raw.json",
+      "sha256": "6c049259ba17adc901481ccb83127094932cfb2d6c7f6e45b2c6b454a6f32790"
+    },
+    {
+      "path": "data/taxi-bases/reports/xanthi-reconciliation.json",
+      "sha256": "e1e54e31496a61d9c6b66c43bcc95273fad54550899ab00e4ab71b8f2df2ce4c"
+    },
+    {
+      "path": "data/elstat/regions.json",
+      "sha256": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38"
+    },
+    {
+      "path": "data/elstat/regional_units.json",
+      "sha256": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605"
+    },
+    {
+      "path": "data/elstat/municipalities.json",
+      "sha256": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7"
+    },
+    {
+      "path": "data/elstat/municipal_units.json",
+      "sha256": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8"
+    },
+    {
+      "path": "data/elstat/municipal_communities.json",
+      "sha256": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6"
+    },
+    {
+      "path": "data/elstat/settlements.json",
+      "sha256": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091"
+    }
+  ]
+}

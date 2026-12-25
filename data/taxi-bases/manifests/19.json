@@ -1,0 +1,1362 @@
+{
+  "version": 1,
+  "regional_unit": "19",
+  "scope": [
+    "19"
+  ],
+  "sources": [
+    {
+      "id": "decision-2012",
+      "path": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "sha256": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "Territorial and administrative evidence; see Arta review reports"
+    },
+    {
+      "id": "eetaa-2014",
+      "path": "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf",
+      "sha256": "838d6d44117ba0638e874a59881b3525c6f85e2c51fc9c34ba29bbeb3cd3b807",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": "B 955/2014",
+      "role": "Territorial and administrative evidence; see Arta review reports"
+    },
+    {
+      "id": "amendment-2019",
+      "path": "data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf",
+      "sha256": "a7745f8bff84f736e1663aa9ebc9e0def7724c3491c5de451dc16000ce6f94dd",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": "B 1232/2019",
+      "role": "Territorial and administrative evidence; see Arta review reports"
+    },
+    {
+      "id": "elstat-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": "B 2090/2024",
+      "role": "Territorial and administrative evidence; see Arta review reports"
+    },
+    {
+      "id": "invitation-2025",
+      "path": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+      "sha256": "223d71b74481892beed732a81fc1b24b2995d026e5d4317a7b2196570194cc2b",
+      "url": null,
+      "date": "2025-05-27",
+      "ada": null,
+      "fek": null,
+      "role": "Territorial and administrative evidence; see Arta review reports"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/arta-taxi-bases-pipeline-raw-v2.json",
+  "bases": "data/taxi-bases/datasets/arta-taxi-bases-application-v2.json",
+  "associations": "data/taxi-bases/datasets/arta-taxi-base-municipal-communities-application-v2.json",
+  "settlement_associations": "data/taxi-bases/datasets/arta-taxi-base-settlements-application-v2.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-19010",
+      "settlement_elstat_code": "1904010101",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΠΕΤΑ; 2025 seat 10 p.3; ELSTAT settlement 1904010101 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19001",
+      "settlement_elstat_code": "1904010102",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΑΡΤΑ; 2025 seat 1 p.2; ELSTAT settlement 1904010102 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19001",
+      "settlement_elstat_code": "1904010103",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΑΡΤΑ; 2025 seat 1 p.2; ELSTAT settlement 1904010103 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19001",
+      "settlement_elstat_code": "1904010104",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΑΡΤΑ; 2025 seat 1 p.2; ELSTAT settlement 1904010104 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19010",
+      "settlement_elstat_code": "1904010105",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΠΕΤΑ; 2025 seat 10 p.3; ELSTAT settlement 1904010105 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19018",
+      "settlement_elstat_code": "1904010106",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΝΕΟΧΩΡΑΚΙ; 2025 seat 18 p.3; ELSTAT settlement 1904010106 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19019",
+      "settlement_elstat_code": "1904010107",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΠΟΥΡΝΑΡΙ; 2025 seat 19 p.3; ELSTAT settlement 1904010107 in community 19040101. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19010",
+      "settlement_elstat_code": "1904010201",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΠΕΤΑ; 2025 seat 10 p.3; ELSTAT settlement 1904010201 in community 19040102. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19020",
+      "settlement_elstat_code": "1904010202",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΑ; 2025 seat 20 p.3; ELSTAT settlement 1904010202 in community 19040102. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19010",
+      "settlement_elstat_code": "1904010203",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΠΕΤΑ; 2025 seat 10 p.3; ELSTAT settlement 1904010203 in community 19040102. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19021",
+      "settlement_elstat_code": "1904010204",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΜΕΓΚΛΑ; 2025 seat 21 p.3; ELSTAT settlement 1904010204 in community 19040102. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19010",
+      "settlement_elstat_code": "1904010205",
+      "source_id": "decision-2012",
+      "source_page": 13,
+      "evidence": "2012 seat ΠΕΤΑ; 2025 seat 10 p.3; ELSTAT settlement 1904010205 in community 19040102. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19001",
+      "settlement_elstat_code": "1901030201",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΑΡΤΑ; 2025 seat 1 p.2; ELSTAT settlement 1901030201 in community 19010302. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19004",
+      "settlement_elstat_code": "1901030202",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΚΟΡΦΟΒΟΥΝΙ; 2025 seat 4 p.2; ELSTAT settlement 1901030202 in community 19010302. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19001",
+      "settlement_elstat_code": "1901030301",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΑΡΤΑ; 2025 seat 1 p.2; ELSTAT settlement 1901030301 in community 19010303. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19003",
+      "settlement_elstat_code": "1901030302",
+      "source_id": "decision-2012",
+      "source_page": 12,
+      "evidence": "2012 seat ΚΑΜΠΗ; 2025 seat 3 p.2; ELSTAT settlement 1901030302 in community 19010303. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19024",
+      "settlement_elstat_code": "1902020101",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ; 2025 seat 24 p.4; ELSTAT settlement 1902020101 in community 19020201. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19024",
+      "settlement_elstat_code": "1902020102",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ; 2025 seat 24 p.4; ELSTAT settlement 1902020102 in community 19020201. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19026",
+      "settlement_elstat_code": "1902020103",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ (διατηρούμενη έδρα); 2025 seat 26 p.4; ELSTAT settlement 1902020103 in community 19020201. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19026",
+      "settlement_elstat_code": "1902020104",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ (διατηρούμενη έδρα); 2025 seat 26 p.4; ELSTAT settlement 1902020104 in community 19020201. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19026",
+      "settlement_elstat_code": "1902020105",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ (διατηρούμενη έδρα); 2025 seat 26 p.4; ELSTAT settlement 1902020105 in community 19020201. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19026",
+      "settlement_elstat_code": "1902020106",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ (διατηρούμενη έδρα); 2025 seat 26 p.4; ELSTAT settlement 1902020106 in community 19020201. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19024",
+      "settlement_elstat_code": "1902020301",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ; 2025 seat 24 p.4; ELSTAT settlement 1902020301 in community 19020203. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19028",
+      "settlement_elstat_code": "1902020302",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΚΛΕΙΔΙ (διατηρούμενη έδρα); 2025 seat 28 p.4; ELSTAT settlement 1902020302 in community 19020203. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19028",
+      "settlement_elstat_code": "1902020303",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΚΛΕΙΔΙ (διατηρούμενη έδρα); 2025 seat 28 p.4; ELSTAT settlement 1902020303 in community 19020203. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19028",
+      "settlement_elstat_code": "1902020304",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΚΛΕΙΔΙ (διατηρούμενη έδρα); 2025 seat 28 p.4; ELSTAT settlement 1902020304 in community 19020203. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19024",
+      "settlement_elstat_code": "1902020305",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ; 2025 seat 24 p.4; ELSTAT settlement 1902020305 in community 19020203. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19025",
+      "settlement_elstat_code": "1902020306",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΣΚΟΥΛΗΚΑΡΙΑ; 2025 seat 25 p.4; ELSTAT settlement 1902020306 in community 19020203. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19024",
+      "settlement_elstat_code": "1902020401",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΔΙΑΣΕΛΛΟ; 2025 seat 24 p.4; ELSTAT settlement 1902020401 in community 19020204. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19029",
+      "settlement_elstat_code": "1902020402",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΠΕΤΡΑ (διατηρούμενη έδρα); 2025 seat 29 p.4; ELSTAT settlement 1902020402 in community 19020204. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-19029",
+      "settlement_elstat_code": "1902020403",
+      "source_id": "decision-2012",
+      "source_page": 14,
+      "evidence": "2012 seat ΠΕΤΡΑ (διατηρούμενη έδρα); 2025 seat 29 p.4; ELSTAT settlement 1902020403 in community 19020204. historical_assignment_corroborated_by_2025_invitation_pending_full_amendment_chain",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted source review; pending user approval",
+    "notes": "2012 territorial table pp.12-15 and 2025 seat list pp.2-5 compared with ELSTAT hierarchy. PDF verbatim audit remains separate and pending.",
+    "source_hashes": {
+      "decision-2012": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+      "eetaa-2014": "838d6d44117ba0638e874a59881b3525c6f85e2c51fc9c34ba29bbeb3cd3b807",
+      "amendment-2019": "a7745f8bff84f736e1663aa9ebc9e0def7724c3491c5de451dc16000ce6f94dd",
+      "elstat-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "invitation-2025": "223d71b74481892beed732a81fc1b24b2995d026e5d4317a7b2196570194cc2b"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is documented for the emitted links; exact historical geometry is not certified.",
+      "Current legal validity after the 2025 invitation has not been exhaustively certified."
+    ],
+    "missing_documents": [
+      "Consolidated official territorial amendment register or later decision through 2026-12-23."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/arta-2025-territorial-audit-v2.json",
+      "data/taxi-bases/reports/arta-settlement-seat-evidence.json",
+      "data/taxi-bases/reports/arta-post-2025-normative-search.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-19001",
+      "name_el": "ΕΔΡΑ ΑΡΤΑ",
+      "name_en": "Taxi base of Arta",
+      "name_latin": "Edra Arta"
+    },
+    "2": {
+      "code": "taxi-base-19002",
+      "name_el": "ΕΔΡΑ ΑΝΕΖΑ",
+      "name_en": "Taxi base of Aneza",
+      "name_latin": "Edra Aneza"
+    },
+    "3": {
+      "code": "taxi-base-19003",
+      "name_el": "ΕΔΡΑ ΚΑΜΠΗ",
+      "name_en": "Taxi base of Kabi",
+      "name_latin": "Edra Kabi"
+    },
+    "4": {
+      "code": "taxi-base-19004",
+      "name_el": "ΕΔΡΑ ΚΟΡΦΟΒΟΥΝΙ",
+      "name_en": "Taxi base of Korfovounio",
+      "name_latin": "Edra Korfovounio"
+    },
+    "5": {
+      "code": "taxi-base-19005",
+      "name_el": "ΕΔΡΑ ΧΑΛΚΙΑΔΕΣ",
+      "name_en": "Taxi base of Chalkiades",
+      "name_latin": "Edra Chalkiades"
+    },
+    "6": {
+      "code": "taxi-base-19006",
+      "name_el": "ΕΔΡΑ ΑΓΙΟΣ ΣΠΥΡΙΔΩΝΑΣ",
+      "name_en": "Taxi base of Aghios Spyridonas",
+      "name_latin": "Edra Aghios Spyridonas"
+    },
+    "7": {
+      "code": "taxi-base-19007",
+      "name_el": "ΕΔΡΑ ΡΟΔΑΥΓΗ",
+      "name_en": "Taxi base of Rodavgi",
+      "name_latin": "Edra Rodavgi"
+    },
+    "8": {
+      "code": "taxi-base-19008",
+      "name_el": "ΕΔΡΑ ΦΑΝΕΡΩΜΕΝΗ",
+      "name_en": "Taxi base of Faneromeni",
+      "name_latin": "Edra Faneromeni"
+    },
+    "9": {
+      "code": "taxi-base-19009",
+      "name_el": "ΕΔΡΑ ΚΟΡΩΝΗΣΙΑ",
+      "name_en": "Taxi base of Koronissia",
+      "name_latin": "Edra Koronissia"
+    },
+    "10": {
+      "code": "taxi-base-19010",
+      "name_el": "ΕΔΡΑ ΠΕΤΑ",
+      "name_en": "Taxi base of Peta",
+      "name_latin": "Edra Peta"
+    },
+    "11": {
+      "code": "taxi-base-19011",
+      "name_el": "ΕΔΡΑ ΝΕΟΧΩΡΙ",
+      "name_en": "Taxi base of Neochori",
+      "name_latin": "Edra Neochori"
+    },
+    "12": {
+      "code": "taxi-base-19012",
+      "name_el": "ΕΔΡΑ ΚΟΜΜΕΝΟ",
+      "name_en": "Taxi base of Kommeno",
+      "name_latin": "Edra Kommeno"
+    },
+    "13": {
+      "code": "taxi-base-19013",
+      "name_el": "ΕΔΡΑ ΚΟΜΠΟΤΙ",
+      "name_en": "Taxi base of Koboti",
+      "name_latin": "Edra Koboti"
+    },
+    "14": {
+      "code": "taxi-base-19014",
+      "name_el": "ΕΔΡΑ ΣΕΛΛΑΔΕΣ",
+      "name_en": "Taxi base of Sellades",
+      "name_latin": "Edra Sellades"
+    },
+    "15": {
+      "code": "taxi-base-19015",
+      "name_el": "ΕΔΡΑ ΦΩΤΕΙΝΟ",
+      "name_en": "Taxi base of Fotino",
+      "name_latin": "Edra Fotino"
+    },
+    "16": {
+      "code": "taxi-base-19016",
+      "name_el": "ΕΔΡΑ ΜΕΓΑΡΧΗ",
+      "name_en": "Taxi base of Megarchi",
+      "name_latin": "Edra Megarchi"
+    },
+    "17": {
+      "code": "taxi-base-19017",
+      "name_el": "ΕΔΡΑ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗ",
+      "name_en": "Taxi base of Aghia Paraskevi",
+      "name_latin": "Edra Aghia Paraskevi"
+    },
+    "18": {
+      "code": "taxi-base-19018",
+      "name_el": "ΕΔΡΑ ΝΕΟΧΩΡΑΚΙ",
+      "name_en": "Taxi base of Neochoraki",
+      "name_latin": "Edra Neochoraki"
+    },
+    "19": {
+      "code": "taxi-base-19019",
+      "name_el": "ΕΔΡΑ ΠΟΥΡΝΑΡΙ",
+      "name_en": "Taxi base of Pournari",
+      "name_latin": "Edra Pournari"
+    },
+    "20": {
+      "code": "taxi-base-19020",
+      "name_el": "ΕΔΡΑ ΔΙΑΣΈΛΛΑ",
+      "name_en": "Taxi base of Diassella",
+      "name_latin": "Edra Diassella"
+    },
+    "21": {
+      "code": "taxi-base-19021",
+      "name_el": "ΕΔΡΑ ΜΕΓΚΛΑ",
+      "name_en": "Taxi base of Megla",
+      "name_latin": "Edra Megla"
+    },
+    "22": {
+      "code": "taxi-base-19022",
+      "name_el": "ΕΔΡΑ ΑΣΤΡΟΧΩΡΙ",
+      "name_en": "Taxi base of Astrochori",
+      "name_latin": "Edra Astrochori"
+    },
+    "23": {
+      "code": "taxi-base-19023",
+      "name_el": "ΕΔΡΑ ΑΝΩ ΚΑΛΕΝΤΙΝΗ",
+      "name_en": "Taxi base of Ano Kalentini",
+      "name_latin": "Edra Ano Kalentini"
+    },
+    "24": {
+      "code": "taxi-base-19024",
+      "name_el": "ΕΔΡΑ ΔΙΆΣΕΛΛΟ",
+      "name_en": "Taxi base of Diassello",
+      "name_latin": "Edra Diassello"
+    },
+    "25": {
+      "code": "taxi-base-19025",
+      "name_el": "ΕΔΡΑ ΣΚΟΥΛΗΚΑΡΙΑ",
+      "name_en": "Taxi base of Skoulikaria",
+      "name_latin": "Edra Skoulikaria"
+    },
+    "26": {
+      "code": "taxi-base-19026",
+      "name_el": "ΕΔΡΑ ΔΙΑΣΈΛΛΑ",
+      "name_en": "Taxi base of Diassello",
+      "name_latin": "Edra Diassello"
+    },
+    "27": {
+      "code": "taxi-base-19027",
+      "name_el": "ΕΔΡΑ ΔΗΜΑΡΙΌ",
+      "name_en": "Taxi base of Dimario",
+      "name_latin": "Edra Dimario"
+    },
+    "28": {
+      "code": "taxi-base-19028",
+      "name_el": "ΕΔΡΑ ΚΛΕΙΔΙ",
+      "name_en": "Taxi base of Klidi",
+      "name_latin": "Edra Klidi"
+    },
+    "29": {
+      "code": "taxi-base-19029",
+      "name_el": "ΕΔΡΑ ΠΕΤΡΑ",
+      "name_en": "Taxi base of Petra",
+      "name_latin": "Edra Petra"
+    },
+    "30": {
+      "code": "taxi-base-19030",
+      "name_el": "ΕΔΡΑ ΔΙΧΟΜΟΊΡΙ",
+      "name_en": "Taxi base of Dichomirio",
+      "name_latin": "Edra Dichomirio"
+    },
+    "31": {
+      "code": "taxi-base-19031",
+      "name_el": "ΕΔΡΑ ΡΕΤΣΙΑΝΑ",
+      "name_en": "Taxi base of Retsiana",
+      "name_latin": "Edra Retsiana"
+    },
+    "32": {
+      "code": "taxi-base-19032",
+      "name_el": "ΕΔΡΑ ΕΛΑΤΗ",
+      "name_en": "Taxi base of Elati",
+      "name_latin": "Edra Elati"
+    },
+    "33": {
+      "code": "taxi-base-19033",
+      "name_el": "ΕΔΡΑ ΚΑΣΤΑΝΕΑ",
+      "name_en": "Taxi base of Kastania",
+      "name_latin": "Edra Kastania"
+    },
+    "34": {
+      "code": "taxi-base-19034",
+      "name_el": "ΕΔΡΑ ΜΗΛΙΑΝΑ",
+      "name_en": "Taxi base of Miliana",
+      "name_latin": "Edra Miliana"
+    },
+    "35": {
+      "code": "taxi-base-19035",
+      "name_el": "ΕΔΡΑ ΠΗΓΕΣ",
+      "name_en": "Taxi base of Piges",
+      "name_latin": "Edra Piges"
+    },
+    "36": {
+      "code": "taxi-base-19036",
+      "name_el": "ΑΘΑΜΑΝΙΟ",
+      "name_en": "Taxi base of Athamanio",
+      "name_latin": "Edra Athamanio"
+    },
+    "37": {
+      "code": "taxi-base-19037",
+      "name_el": "ΒΟΥΡΓΑΡΕΛΙ",
+      "name_en": "Taxi base of Vourgareli",
+      "name_latin": "Edra Vourgareli"
+    },
+    "38": {
+      "code": "taxi-base-19038",
+      "name_el": "ΤΕΤΡΑΚΩΜΟ",
+      "name_en": "Taxi base of Tetrakomo",
+      "name_latin": "Edra Tetrakomo"
+    },
+    "39": {
+      "code": "taxi-base-19039",
+      "name_el": "ΕΔΡΑ ΑΓΝΑΝΤΑ",
+      "name_en": "Taxi base of Agnanta",
+      "name_latin": "Edra Agnanta"
+    },
+    "40": {
+      "code": "taxi-base-19040",
+      "name_el": "ΕΔΡΑ ΓΡΑΙΚΙΚΟ",
+      "name_en": "Taxi base of Grekiko",
+      "name_latin": "Edra Grekiko"
+    },
+    "41": {
+      "code": "taxi-base-19041",
+      "name_el": "ΕΔΡΑ ΚΑΤΑΡΡΑΚΤΗΣ",
+      "name_en": "Taxi base of Katarraktis",
+      "name_latin": "Edra Katarraktis"
+    },
+    "42": {
+      "code": "taxi-base-19042",
+      "name_el": "ΕΔΡΑ ΚΟΥΚΚΟΥΛΙΑ",
+      "name_en": "Taxi base of Koukkoulia",
+      "name_latin": "Edra Koukkoulia"
+    },
+    "43": {
+      "code": "taxi-base-19043",
+      "name_el": "ΕΔΡΑ ΚΤΙΣΤΑΔΕΣ",
+      "name_en": "Taxi base of Ktistades",
+      "name_latin": "Edra Ktistades"
+    },
+    "44": {
+      "code": "taxi-base-19044",
+      "name_el": "ΕΔΡΑ ΛΕΠΙΑΝΑ",
+      "name_en": "Taxi base of Lepiana",
+      "name_latin": "Edra Lepiana"
+    },
+    "45": {
+      "code": "taxi-base-19045",
+      "name_el": "ΕΔΡΑ ΜΙΚΡΟΣΠΗΛΙΑ",
+      "name_en": "Taxi base of Mikrospilia",
+      "name_latin": "Edra Mikrospilia"
+    },
+    "46": {
+      "code": "taxi-base-19046",
+      "name_el": "ΕΔΡΑ ΡΑΜΙΑ",
+      "name_en": "Taxi base of Ramia",
+      "name_latin": "Edra Ramia"
+    },
+    "47": {
+      "code": "taxi-base-19047",
+      "name_el": "ΕΔΡΑ ΑΝΕΜΟΡΡΑΧΗ",
+      "name_en": "Taxi base of Anemorrachi",
+      "name_latin": "Edra Anemorrachi"
+    },
+    "48": {
+      "code": "taxi-base-19048",
+      "name_el": "ΕΔΡΑ ΔΙΣΤΡΑΤΟ",
+      "name_en": "Taxi base of Distrato",
+      "name_latin": "Edra Distrato"
+    },
+    "49": {
+      "code": "taxi-base-19049",
+      "name_el": "ΕΔΡΑ ΚΑΤΩ ΑΘΑΜΑΝΙΟ",
+      "name_en": "Taxi base of Kato Athamanio",
+      "name_latin": "Edra Kato Athamanio"
+    },
+    "50": {
+      "code": "taxi-base-19050",
+      "name_el": "ΕΔΡΑ ΚΑΤΩ ΚΑΛΕΝΤΙΝΗ",
+      "name_en": "Taxi base of Kato Kalentini",
+      "name_latin": "Edra Kato Kalentini"
+    },
+    "51": {
+      "code": "taxi-base-19051",
+      "name_el": "ΕΔΡΑ ΚΑΨΑΛΑ",
+      "name_en": "Taxi base of Kapsala",
+      "name_latin": "Edra Kapsala"
+    },
+    "52": {
+      "code": "taxi-base-19052",
+      "name_el": "ΕΔΡΑ ΚΕΝΤΡΙΚΟ",
+      "name_en": "Taxi base of Kentriko",
+      "name_latin": "Edra Kentriko"
+    },
+    "53": {
+      "code": "taxi-base-19053",
+      "name_el": "ΕΔΡΑ ΚΥΨΕΛΗ",
+      "name_en": "Taxi base of Kypseli",
+      "name_latin": "Edra Kypseli"
+    },
+    "54": {
+      "code": "taxi-base-19054",
+      "name_el": "ΕΔΡΑ ΜΕΛΙΣΣΟΥΡΓΟΙ",
+      "name_en": "Taxi base of Melissourgi",
+      "name_latin": "Edra Melissourgi"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010101"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.115",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 2,
+      "community_codes": [
+        "19010301"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 3,
+      "community_codes": [
+        "19010102"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.115; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 4,
+      "community_codes": [
+        "19010103"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.115; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 5,
+      "community_codes": [
+        "19010104"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.115; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 6,
+      "community_codes": [
+        "19010505"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 7,
+      "community_codes": [
+        "19010506"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 8,
+      "community_codes": [
+        "19010207"
+      ],
+      "evidence": "documented_2019_merger: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf p.6; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2; undefined p.undefined",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 9,
+      "community_codes": [
+        "19010206"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 10,
+      "community_codes": [
+        "19010202"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 11,
+      "community_codes": [
+        "19010504"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010201"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 2,
+      "community_codes": [
+        "19010203"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 3,
+      "community_codes": [
+        "19010204"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 4,
+      "community_codes": [
+        "19010209"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010401"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 2,
+      "community_codes": [
+        "19010403"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 3,
+      "community_codes": [
+        "19010404"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010304"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010501"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 2,
+      "community_codes": [
+        "19010503"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010208"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 2,
+      "community_codes": [
+        "19010502"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.2",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010406"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 2,
+      "community_codes": [
+        "19010405"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 3,
+      "community_codes": [
+        "19010407"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 4,
+      "community_codes": [
+        "19010402"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010408"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.117; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "19010205"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.12; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.47; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.116; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040203"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 2,
+      "community_codes": [
+        "19040201"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 3,
+      "community_codes": [
+        "19040205"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040301"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 2,
+      "community_codes": [
+        "19040206"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 3,
+      "community_codes": [
+        "19040207"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 4,
+      "community_codes": [
+        "19040204"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040401"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.124; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040402"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.124; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040403"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.124; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040103"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "19040202"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.13; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020301"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 2,
+      "community_codes": [
+        "19020305"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 3,
+      "community_codes": [
+        "19020304"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.3",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020101"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.118; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 2,
+      "community_codes": [
+        "19020102"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.118; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020205"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020202"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.118; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020103"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.118; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020104"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.118; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020302"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020303"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020306"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.119; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "19020307"
+      ],
+      "evidence": "retained_district_seat_plus_administrative_bridge: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.14; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.48; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.120; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030102"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.120; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 2,
+      "community_codes": [
+        "19030301"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.4",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030101"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.120; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 2,
+      "community_codes": [
+        "19030111"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030110"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 2,
+      "community_codes": [
+        "19030112"
+      ],
+      "evidence": "explicit_territory_plus_administrative_bridge: The 2012 decision assigns the named district to this seat; 2014 lists the corresponding community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation lists the territory again. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030201"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030202"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030203"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030204"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030205"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030206"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030207"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030208"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.122",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030103"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.120",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030104"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.120",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030105"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.120",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030106"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030107"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030108"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030109"
+      ],
+      "evidence": "previously_documented: 2012 district assignment and 2025 seat territory/heading agree; ELSTAT code identifies the current community. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.15; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.121",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "19030401"
+      ],
+      "evidence": "documented_2019_addition: The 2012 decision retains/names the historical district seat; 2014 lists the same named community in the same municipality, ELSTAT 2024 gives its present code, and the 2025 invitation retains the named seat. Sources: data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf p.null; data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf p.6; data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf p.49; data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf p.123; data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf p.5; undefined p.undefined",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    }
+  ],
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/arta-taxi-bases-application-v2.json": "138bd5f85016f5585bbf76e33e8594813727318583906aa3b8764d7fbc6bdb62",
+    "data/taxi-bases/datasets/arta-taxi-base-municipal-communities-application-v2.json": "ef258df5bca34b685aa37d61660c416715fe167413a9caa0b2ace26c34e91cfc",
+    "data/taxi-bases/datasets/arta-taxi-base-settlements-application-v2.json": "09bc4c40a8c5c4c09ab56d96c9bcef4024b2047b3bf9aabab0f9688ed5730a71"
+  }
+}

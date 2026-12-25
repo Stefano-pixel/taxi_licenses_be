@@ -1,0 +1,266 @@
+{
+  "regional_unit": "22",
+  "rows": 165,
+  "explicit_settlement_rows": 276,
+  "cross_community_unique_name_mismatches": [
+    {
+      "seat": 17,
+      "page": 11,
+      "district": "Δ.Δ.Αιγάνης",
+      "district_community": "22050402",
+      "source_settlement": "Κουλούρα,η",
+      "settlement": {
+        "elstat_code": "2205040302",
+        "parent_community_elstat_code": "22050403",
+        "name_el": "Κουλούρα,η"
+      },
+      "current_parent_community_seat": 16,
+      "classification": "community_divided_between_seats"
+    },
+    {
+      "seat": 17,
+      "page": 11,
+      "district": "Δ.Δ.Αιγάνης",
+      "district_community": "22050402",
+      "source_settlement": "Μαθητικαί Κατασκηνώσεις,αι",
+      "settlement": {
+        "elstat_code": "2205040303",
+        "parent_community_elstat_code": "22050403",
+        "name_el": "Μαθητικαί Κατασκηνώσεις,αι"
+      },
+      "current_parent_community_seat": 16,
+      "classification": "community_divided_between_seats"
+    },
+    {
+      "seat": 17,
+      "page": 11,
+      "district": "Δ.Δ.Αιγάνης",
+      "district_community": "22050402",
+      "source_settlement": "Παραλία Κουλούρας,η",
+      "settlement": {
+        "elstat_code": "2205040304",
+        "parent_community_elstat_code": "22050403",
+        "name_el": "Παραλία Κουλούρας,η"
+      },
+      "current_parent_community_seat": 16,
+      "classification": "community_divided_between_seats"
+    },
+    {
+      "seat": 22,
+      "page": 11,
+      "district": "Δ.Δ.Στεφανοβούνου",
+      "district_community": "22030108",
+      "source_settlement": "Αετορράχη,η",
+      "settlement": {
+        "elstat_code": "2203010103",
+        "parent_community_elstat_code": "22030101",
+        "name_el": "Αετορράχη,η"
+      },
+      "current_parent_community_seat": null,
+      "classification": "community_divided_between_seats"
+    },
+    {
+      "seat": 30,
+      "page": 12,
+      "district": "Δ.Δ.Φλαμπούρου",
+      "district_community": "22030607",
+      "source_settlement": "Σπαρμός,ο",
+      "settlement": {
+        "elstat_code": "2203060502",
+        "parent_community_elstat_code": "22030605",
+        "name_el": "Σπαρμός,ο"
+      },
+      "current_parent_community_seat": 30,
+      "classification": "same_seat_different_historical_district"
+    },
+    {
+      "seat": 40,
+      "page": 14,
+      "district": "Δ.Δ.Αργυροπουλείου",
+      "district_community": "22060102",
+      "source_settlement": "Λυγαριά,η",
+      "settlement": {
+        "elstat_code": "2206010103",
+        "parent_community_elstat_code": "22060101",
+        "name_el": "Λυγαριά,η"
+      },
+      "current_parent_community_seat": 39,
+      "classification": "community_divided_between_seats"
+    }
+  ],
+  "missing_current_children": [
+    {
+      "seat": 1,
+      "page": 8,
+      "community_elstat_code": "22020402",
+      "absent": [
+        {
+          "elstat_code": "2202040205",
+          "name_el": "Μέλια,τα"
+        },
+        {
+          "elstat_code": "2202040206",
+          "name_el": "Οστροβός,ο"
+        }
+      ]
+    },
+    {
+      "seat": 1,
+      "page": 8,
+      "community_elstat_code": "22020403",
+      "absent": [
+        {
+          "elstat_code": "2202040304",
+          "name_el": "Μετόχια,τα"
+        }
+      ]
+    },
+    {
+      "seat": 4,
+      "page": 9,
+      "community_elstat_code": "22020202",
+      "absent": [
+        {
+          "elstat_code": "2202020202",
+          "name_el": "Αγία Παρασκευή,η"
+        }
+      ]
+    },
+    {
+      "seat": 5,
+      "page": 9,
+      "community_elstat_code": "22020204",
+      "absent": [
+        {
+          "elstat_code": "2202020403",
+          "name_el": "Στρίντζιος,ο"
+        }
+      ]
+    },
+    {
+      "seat": 6,
+      "page": 9,
+      "community_elstat_code": "22040303",
+      "absent": [
+        {
+          "elstat_code": "2204030302",
+          "name_el": "Κάτω Καλαμάκιον,το"
+        }
+      ]
+    },
+    {
+      "seat": 8,
+      "page": 9,
+      "community_elstat_code": "22040105",
+      "absent": [
+        {
+          "elstat_code": "2204010502",
+          "name_el": "Καλόν Νερό,το"
+        },
+        {
+          "elstat_code": "2204010503",
+          "name_el": "Σοφόν,το"
+        }
+      ]
+    },
+    {
+      "seat": 16,
+      "page": 11,
+      "community_elstat_code": "22050403",
+      "absent": [
+        {
+          "elstat_code": "2205040302",
+          "name_el": "Κουλούρα,η"
+        },
+        {
+          "elstat_code": "2205040303",
+          "name_el": "Μαθητικαί Κατασκηνώσεις,αι"
+        },
+        {
+          "elstat_code": "2205040304",
+          "name_el": "Παραλία Κουλούρας,η"
+        }
+      ]
+    },
+    {
+      "seat": 17,
+      "page": 11,
+      "community_elstat_code": "22050402",
+      "absent": [
+        {
+          "elstat_code": "2205040202",
+          "name_el": "Καστρί Λουτρό,το"
+        }
+      ]
+    },
+    {
+      "seat": 30,
+      "page": 13,
+      "community_elstat_code": "22030605",
+      "absent": [
+        {
+          "elstat_code": "2203060502",
+          "name_el": "Σπαρμός,ο"
+        }
+      ]
+    },
+    {
+      "seat": 31,
+      "page": 13,
+      "community_elstat_code": "22030403",
+      "absent": [
+        {
+          "elstat_code": "2203040301",
+          "name_el": "Συκαμινέα,η"
+        }
+      ]
+    },
+    {
+      "seat": 38,
+      "page": 14,
+      "community_elstat_code": "22070201",
+      "absent": [
+        {
+          "elstat_code": "2207020104",
+          "name_el": "Μικρό Ευύδριο,το"
+        }
+      ]
+    },
+    {
+      "seat": 39,
+      "page": 14,
+      "community_elstat_code": "22060101",
+      "absent": [
+        {
+          "elstat_code": "2206010103",
+          "name_el": "Λυγαριά,η"
+        },
+        {
+          "elstat_code": "2206010104",
+          "name_el": "Περαχώρα,η"
+        }
+      ]
+    },
+    {
+      "seat": 45,
+      "page": 15,
+      "community_elstat_code": "22010202",
+      "absent": [
+        {
+          "elstat_code": "2201020201",
+          "name_el": "Φάλαννα,η"
+        },
+        {
+          "elstat_code": "2201020202",
+          "name_el": "Δασοχώριον,το"
+        }
+      ]
+    }
+  ],
+  "divided_communities": [
+    "22050403",
+    "22030101",
+    "22060101"
+  ],
+  "note": "Machine comparison only; duplicate names and later administrative changes require source-context review."
+}

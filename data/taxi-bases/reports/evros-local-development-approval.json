@@ -1,0 +1,50 @@
+{
+  "regional_unit": "03",
+  "approved_by": "User - explicit provisional local development approval in conversation",
+  "purpose": "local_development",
+  "provisional": true,
+  "bases": 38,
+  "associations": 88,
+  "nominal_verification_by": "Assistant analysis documented in the conversation and documentary reports",
+  "accepted_limitations": [
+    "historical_continuity",
+    "current_validity"
+  ],
+  "special_cases": {
+    "galini": "03030302 remains a proposed community association under Kyprinos; the PDF describes a settlement. Territorial succession remains unverified.",
+    "samothraki": "03040000 remains a statistical pseudo-community. Whole-island source scope does not independently certify historical boundary equivalence."
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Nominal correspondence does not prove historical territorial identity or current legal validity.",
+      "Source ADA cannot be fully read from supplied PDF text/render; left null.",
+      "16 candidate nominal resolutions and the additional Galini community proposal retained at explicit user request, without seed approval. Galini settlement/community level discrepancy and Samothraki statistical pseudo-community remain explicit; territorial continuity is not established.",
+      "Official regional URL consulted and downloaded: SHA-256 identical to archived PDF. Review confirms 2025 source wording, not historical succession or regulatory validity today. Proposed ELSTAT codes derive from local ELSTAT 2026 datasets, not from the PDF.",
+      "Research updated 2026-12-19: 2012 council decision and 2025 gazettes reviewed. Partial historic base evidence does not establish all current community boundaries. No later Evros territorial amendment identified in limited searches; current validity remains unverified. See evros-legal-history-review.json."
+    ],
+    "missing_documents": [
+      "Gazette B 2376/2012 and full B 3193/2012 / decision 378/2012, including territorial annexes.",
+      "Complete chain of later amendments or authoritative current consolidated territorial schedule.",
+      "Official historical district-to-current community boundary/succession crosswalk, particularly Galini/Kyprinos and Samothraki statistical unit.",
+      "Official-host copies or independently authenticated versions of the two 2025 gazettes."
+    ],
+    "evidence": [
+      "data/taxi-bases/datasets/evros-taxi-bases-raw.json",
+      "data/elstat/settlements.json",
+      "data/taxi-bases/reports/evros-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/evros-documentary-verification.json",
+      "data/taxi-bases/work/03/official-source-check.json",
+      "data/taxi-bases/reports/evros-legal-history-review.json",
+      "data/taxi-bases/work/03/legal-source-acquisition.json",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf"
+    ]
+  },
+  "seed_authorized_for_automatic_execution": false,
+  "database_access": false
+}

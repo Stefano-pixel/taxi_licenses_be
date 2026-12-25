@@ -1,0 +1,40 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΔΗΜΟΣ ΛΗΜΝΟΥ",
+      "canonical_name_el": "ΔΗΜΟΣ ΛΗΜΝΟΥ",
+      "source_text_verbatim": "ΛΗΜΝΟΥ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΗΜΝΟΥ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΔΗΜΟΣ ΑΓ. ΕΥΣΤΡΑΤΙΟΥ",
+      "canonical_name_el": "ΔΗΜΟΣ ΑΓ. ΕΥΣΤΡΑΤΙΟΥ",
+      "source_text_verbatim": "ΑΓ. ΕΥΣΤΡΑΤΙΟΥ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓ. ΕΥΣΤΡΑΤΙΟΥ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    }
+  ]
+}

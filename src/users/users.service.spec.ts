@@ -25,6 +25,7 @@ describe('UsersService OIDC account linking', () => {
   function fixture(existing: User | null, emailMatches: User[]) {
     const results = jest
       .fn<Promise<User[]>, []>()
+      .mockResolvedValueOnce([])
       .mockResolvedValueOnce(existing ? [existing] : [])
       .mockResolvedValueOnce(emailMatches);
     const set = jest.fn((profile: Partial<User>) => ({

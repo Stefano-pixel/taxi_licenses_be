@@ -1,0 +1,238 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΜΥΤΙΛΗΝΗΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΜΥΤΙΛΗΝΗΣ",
+      "source_text_verbatim": "ΜΥΤΙΛΗΝΗΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΥΤΙΛΗΝΗΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓ. ΠΑΡΑΣΚΕΥΗΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓ. ΠΑΡΑΣΚΕΥΗΣ",
+      "source_text_verbatim": "ΑΓ. ΠΑΡΑΣΚΕΥΗΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓ. ΠΑΡΑΣΚΕΥΗΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΑΣΟΥ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΑΣΟΥ",
+      "source_text_verbatim": "ΑΓΙΑΣΟΥ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΑΣΟΥ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΓΕΡΑΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΓΕΡΑΣ",
+      "source_text_verbatim": "ΓΕΡΑΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΕΡΑΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΡΕΣΟΥ−ΑΝΤΙΣΣΗΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΡΕΣΟΥ−ΑΝΤΙΣΣΗΣ",
+      "source_text_verbatim": "ΕΡΕΣΟΥ−ΑΝΤΙΣΣΗΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΡΕΣΟΥ−ΑΝΤΙΣΣΗΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΕΡΓΕΤΟΥΛΑ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΕΡΓΕΤΟΥΛΑ",
+      "source_text_verbatim": "ΕΥΕΡΓΕΤΟΥΛΑ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΥΕΡΓΕΤΟΥΛΑ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΚΑΛΛΟΝΗΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΚΑΛΛΟΝΗΣ",
+      "source_text_verbatim": "ΚΑΛΛΟΝΗΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΛΟΝΗΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΛΟΥΤΡ. ΘΕΡΜΗΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΛΟΥΤΡ. ΘΕΡΜΗΣ",
+      "source_text_verbatim": "ΛΟΥΤΡ. ΘΕΡΜΗΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΟΥΤΡ. ΘΕΡΜΗΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΜΑΝΤΑΜΑΔΟΥ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΜΑΝΤΑΜΑΔΟΥ",
+      "source_text_verbatim": "ΜΑΝΤΑΜΑΔΟΥ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΝΤΑΜΑΔΟΥ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΜΗΘΥΜΝΑΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΜΗΘΥΜΝΑΣ",
+      "source_text_verbatim": "ΜΗΘΥΜΝΑΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΗΘΥΜΝΑΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΠΕΤΡΑΣ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΠΕΤΡΑΣ",
+      "source_text_verbatim": "ΠΕΤΡΑΣ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΤΡΑΣ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΠΛΩΜΑΡΙΟΥ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΠΛΩΜΑΡΙΟΥ",
+      "source_text_verbatim": "ΠΛΩΜΑΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΛΩΜΑΡΙΟΥ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΠΟΛΙΧΝΙΤΟΥ",
+      "canonical_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΠΟΛΙΧΝΙΤΟΥ",
+      "source_text_verbatim": "ΠΟΛΙΧΝΙΤΟΥ",
+      "name_page": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΛΙΧΝΙΤΟΥ",
+          "page": 6,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    }
+  ]
+}

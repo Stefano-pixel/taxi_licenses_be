@@ -1,0 +1,1264 @@
+{
+  "regional_unit": "21",
+  "role": "application_seat_territory_evidence_register",
+  "approval_status": "pending_user_review",
+  "seats": 31,
+  "community_associations": 72,
+  "unresolved": [],
+  "links": [
+    {
+      "taxi_base_code": "taxi-base-21003",
+      "seat_name_el": "ΤΗΝ ΠΡΕΒΕΖΑ",
+      "historical_member_sequences": [
+        1
+      ],
+      "community_elstat_code": "21010101",
+      "community_name_el": "Δημοτική Κοινότητα Πρεβέζης",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Πρέβεζας",
+      "additional_source_rows": [
+        {
+          "historical_seat_sequence": 1,
+          "source_district_name_el": "Άγιος Θωμάς",
+          "source_2012_page": 16,
+          "source_followup_page": null,
+          "administrative_history_evidence": null
+        },
+        {
+          "historical_seat_sequence": 1,
+          "source_district_name_el": "Ψαθάκι",
+          "source_2012_page": 16,
+          "source_followup_page": null,
+          "administrative_history_evidence": null
+        }
+      ],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21003",
+      "seat_name_el": "ΤΗΝ ΠΡΕΒΕΖΑ",
+      "historical_member_sequences": [
+        1
+      ],
+      "community_elstat_code": "21010103",
+      "community_name_el": "Δημοτική Κοινότητα Μύτικα",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Μύτικα",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21004",
+      "seat_name_el": "ΤΟ ΒΡΑΧΟ",
+      "historical_member_sequences": [
+        2
+      ],
+      "community_elstat_code": "21010202",
+      "community_name_el": "Δημοτική Κοινότητα Βράχου",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Βράχου (Λυγιά)",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21004",
+      "seat_name_el": "ΤΟ ΒΡΑΧΟ",
+      "historical_member_sequences": [
+        2
+      ],
+      "community_elstat_code": "21010210",
+      "community_name_el": "Δημοτική Κοινότητα Χειμαδιού",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Χειμαδιού",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21004",
+      "seat_name_el": "ΤΟ ΒΡΑΧΟ",
+      "historical_member_sequences": [
+        2
+      ],
+      "community_elstat_code": "21010209",
+      "community_name_el": "Δημοτική Κοινότητα Ριζών",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Ριζών",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21005",
+      "seat_name_el": "ΤΟ ΛΟΥΡΟ",
+      "historical_member_sequences": [
+        3
+      ],
+      "community_elstat_code": "21010301",
+      "community_name_el": "Δημοτική Κοινότητα Λούρου",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Λούρου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21005",
+      "seat_name_el": "ΤΟ ΛΟΥΡΟ",
+      "historical_member_sequences": [
+        3
+      ],
+      "community_elstat_code": "21010308",
+      "community_name_el": "Δημοτική Κοινότητα Στεφάνης",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Σταφάνη",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21005",
+      "seat_name_el": "ΤΟ ΛΟΥΡΟ",
+      "historical_member_sequences": [
+        3
+      ],
+      "community_elstat_code": "21010302",
+      "community_name_el": "Δημοτική Κοινότητα Άνω Ράχη",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Άνω Ράχης",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21005",
+      "seat_name_el": "ΤΟ ΛΟΥΡΟ",
+      "historical_member_sequences": [
+        3
+      ],
+      "community_elstat_code": "21010304",
+      "community_name_el": "Δημοτική Κοινότητα Κοτσανοπούλου",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Κοτσανόπουλου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21005",
+      "seat_name_el": "ΤΟ ΛΟΥΡΟ",
+      "historical_member_sequences": [
+        3
+      ],
+      "community_elstat_code": "21010305",
+      "community_name_el": "Δημοτική Κοινότητα Νέου Σφηνωτού",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Νέου Σφηνωτού",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21006",
+      "seat_name_el": "ΤΗ ΝΕΑ ΣΙΝΩΠΗ",
+      "historical_member_sequences": [
+        4
+      ],
+      "community_elstat_code": "21010208",
+      "community_name_el": "Δημοτική Κοινότητα Νέας Σινώπης",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Νέας Σινώπης",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21006",
+      "seat_name_el": "ΤΗ ΝΕΑ ΣΙΝΩΠΗ",
+      "historical_member_sequences": [
+        4
+      ],
+      "community_elstat_code": "21010204",
+      "community_name_el": "Δημοτική Κοινότητα Καμαρίνας",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Καμαρίνας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21006",
+      "seat_name_el": "ΤΗ ΝΕΑ ΣΙΝΩΠΗ",
+      "historical_member_sequences": [
+        4
+      ],
+      "community_elstat_code": "21010205",
+      "community_name_el": "Δημοτική Κοινότητα Κρυοπηγής",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Κρυοπηγής",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21007",
+      "seat_name_el": "Καναλίου",
+      "historical_member_sequences": [
+        5
+      ],
+      "community_elstat_code": "21010201",
+      "community_name_el": "Δημοτική Κοινότητα Καναλίου",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Καναλίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21008",
+      "seat_name_el": "Νέας Σαμψούντας",
+      "historical_member_sequences": [
+        6
+      ],
+      "community_elstat_code": "21010207",
+      "community_name_el": "Δημοτική Κοινότητα Νέας Σαμψούντος",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Νέας Σαμψούντας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21009",
+      "seat_name_el": "Ωρωπού",
+      "historical_member_sequences": [
+        7
+      ],
+      "community_elstat_code": "21010310",
+      "community_name_el": "Δημοτική Κοινότητα Ωρωπού",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Ωρωπού",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21010",
+      "seat_name_el": "Βρυσούλας",
+      "historical_member_sequences": [
+        8
+      ],
+      "community_elstat_code": "21010303",
+      "community_name_el": "Δημοτική Κοινότητα Βρυσούλας",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Βρυσούλας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21011",
+      "seat_name_el": "Φλαμπούρων",
+      "historical_member_sequences": [
+        11
+      ],
+      "community_elstat_code": "21010105",
+      "community_name_el": "Δημοτική Κοινότητα Φλαμπούρων",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Φλαμπούρων",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21012",
+      "seat_name_el": "Ρευματιάς",
+      "historical_member_sequences": [
+        12
+      ],
+      "community_elstat_code": "21010306",
+      "community_name_el": "Δημοτική Κοινότητα Ρευματιάς",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Ρευματιάς",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21013",
+      "seat_name_el": "Τρικάστρου",
+      "historical_member_sequences": [
+        13
+      ],
+      "community_elstat_code": "21010309",
+      "community_name_el": "Δημοτική Κοινότητα Τρικάστρου",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Τρικάστου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21014",
+      "seat_name_el": "Σκιαδά",
+      "historical_member_sequences": [
+        14
+      ],
+      "community_elstat_code": "21010307",
+      "community_name_el": "Δημοτική Κοινότητα Σκιαδά",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Σκιαδά",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21015",
+      "seat_name_el": "ΤΟ ΜΕΣΟΠΟΤΑΜΟ",
+      "historical_member_sequences": [
+        15
+      ],
+      "community_elstat_code": "21030117",
+      "community_name_el": "Δημοτική Κοινότητα Μεσοποτάμου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Μεσοποτάμου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21015",
+      "seat_name_el": "ΤΟ ΜΕΣΟΠΟΤΑΜΟ",
+      "historical_member_sequences": [
+        15
+      ],
+      "community_elstat_code": "21030106",
+      "community_name_el": "Δημοτική Κοινότητα Βαλανιδοράχης",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Βαλανιδορράχης",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21015",
+      "seat_name_el": "ΤΟ ΜΕΣΟΠΟΤΑΜΟ",
+      "historical_member_sequences": [
+        15
+      ],
+      "community_elstat_code": "21030103",
+      "community_name_el": "Δημοτική Κοινότητα Αμμουδιάς",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Αμμουδιάς",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030101",
+      "community_name_el": "Δημοτική Κοινότητα Καναλλακίου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Καναλακίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030109",
+      "community_name_el": "Δημοτική Κοινότητα Δεσποτικού",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Δεσποτικού",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030116",
+      "community_name_el": "Δημοτική Κοινότητα Λούτσης",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Λούτσας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030114",
+      "community_name_el": "Δημοτική Κοινότητα Κουκκουλίου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Κουκουλίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030120",
+      "community_name_el": "Δημοτική Κοινότητα Σκεπαστού",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Σκεπαστού",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030107",
+      "community_name_el": "Δημοτική Κοινότητα Βαλανιδούσσας",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Βαλανιδούσας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030102",
+      "community_name_el": "Δημοτική Κοινότητα Αηδονιάς",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Αηδονιάς",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030104",
+      "community_name_el": "Δημοτική Κοινότητα Άνω Σκαφιδωτής",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Άνω Σκαφιδωτής",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21030112",
+      "community_name_el": "Δημοτική Κοινότητα Κορυφούλας",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Κορυφούλας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21010203",
+      "community_name_el": "Δημοτική Κοινότητα Εκκλησιών",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Εκκλησιών",
+      "additional_source_rows": [],
+      "administrative_history_evidence": {
+        "url": "https://eetaa.gr/eetaa/metaboles/oikmet_details.php?id=17272",
+        "finding": "Ekklisies moved from Zaloggo to Preveza in 2010; the 2012 taxi decision explicitly lists it under Kanalaki.",
+        "kind": "cross_municipality_taxi_seat"
+      },
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21016",
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "community_elstat_code": "21010206",
+      "community_name_el": "Δημοτική Κοινότητα Μυρσίνης",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Μυρσίνης",
+      "additional_source_rows": [],
+      "administrative_history_evidence": {
+        "url": "https://eetaa.gr/eetaa/metaboles/oikmet_details.php?id=17297",
+        "additional_url": "https://eetaa.gr/eetaa/metaboles/dkmet_details.php?id=3624",
+        "finding": "Myrsini belonged to Zaloggo before its 2010 transfer to Preveza; the 2012 taxi decision explicitly lists it under Kanalaki.",
+        "kind": "cross_municipality_taxi_seat"
+      },
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030115",
+      "community_name_el": "Δημοτική Κοινότητα Κυψέλης",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Κυψέλης",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030113",
+      "community_name_el": "Δημοτική Κοινότητα Κορώνης",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Κορώνης",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030105",
+      "community_name_el": "Δημοτική Κοινότητα Αχερουσίας",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Αχερουσίας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030108",
+      "community_name_el": "Δημοτική Κοινότητα Βουβοποτάμου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Βουβοποτάμου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030121",
+      "community_name_el": "Δημοτική Κοινότητα Σταυροχωρίου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Σταυροχωρίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030111",
+      "community_name_el": "Δημοτική Κοινότητα Καστρίου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Καστρίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030119",
+      "community_name_el": "Δημοτική Κοινότητα Ναρκίσσου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Ναρκίσσου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21017",
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "community_elstat_code": "21030118",
+      "community_name_el": "Δημοτική Κοινότητα Μουζακαιίκων",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Μουζακαιϊκων",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21018",
+      "seat_name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "historical_member_sequences": [
+        18
+      ],
+      "community_elstat_code": "21030201",
+      "community_name_el": "Δημοτική Κοινότητα Πάργας",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Πάργας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21018",
+      "seat_name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "historical_member_sequences": [
+        18
+      ],
+      "community_elstat_code": "21030202",
+      "community_name_el": "Δημοτική Κοινότητα Αγιάς",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Αγιάς",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21018",
+      "seat_name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "historical_member_sequences": [
+        18
+      ],
+      "community_elstat_code": "21030203",
+      "community_name_el": "Δημοτική Κοινότητα Ανθούσης",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Ανθούσας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21018",
+      "seat_name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "historical_member_sequences": [
+        18
+      ],
+      "community_elstat_code": "21030204",
+      "community_name_el": "Δημοτική Κοινότητα Λιβαδαρίου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Λιβαδαρίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21019",
+      "seat_name_el": "Θεμέλιου",
+      "historical_member_sequences": [
+        19
+      ],
+      "community_elstat_code": "21030110",
+      "community_name_el": "Δημοτική Κοινότητα Θεμέλου",
+      "source_id": "decision-2012",
+      "source_page": 17,
+      "source_district_name_el": "Θεμέλου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21020",
+      "seat_name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "historical_member_sequences": [
+        20
+      ],
+      "community_elstat_code": "21020201",
+      "community_name_el": "Δημοτική Κοινότητα Γοργομύλου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Γοργόμυλου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21020",
+      "seat_name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "historical_member_sequences": [
+        20
+      ],
+      "community_elstat_code": "21020203",
+      "community_name_el": "Δημοτική Κοινότητα Τσαγκαροπούλου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Τσαγκαρόπουλου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21020",
+      "seat_name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "historical_member_sequences": [
+        20
+      ],
+      "community_elstat_code": "21020103",
+      "community_name_el": "Δημοτική Κοινότητα Γυμνοτόπου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Γυμνοτόπου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21020",
+      "seat_name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "historical_member_sequences": [
+        20
+      ],
+      "community_elstat_code": "21020202",
+      "community_name_el": "Δημοτική Κοινότητα Ανωγείου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Ανωγείου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21021",
+      "seat_name_el": "ΤΗΝ ΠΑΝΑΓΙΑ",
+      "historical_member_sequences": [
+        21
+      ],
+      "community_elstat_code": "21020108",
+      "community_name_el": "Δημοτική Κοινότητα Παναγίας",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Παναγιά",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21021",
+      "seat_name_el": "ΤΗΝ ΠΑΝΑΓΙΑ",
+      "historical_member_sequences": [
+        21
+      ],
+      "community_elstat_code": "21020105",
+      "community_name_el": "Δημοτική Κοινότητα Κερασώνος",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Κερασώνα",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21021",
+      "seat_name_el": "ΤΗΝ ΠΑΝΑΓΙΑ",
+      "historical_member_sequences": [
+        21
+      ],
+      "community_elstat_code": "21020106",
+      "community_name_el": "Δημοτική Κοινότητα Κλεισούρας",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Κλεισούρας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21022",
+      "seat_name_el": "ΤΗ ΦΙΛΙΠΠΙΑΔΑ",
+      "historical_member_sequences": [
+        22
+      ],
+      "community_elstat_code": "21020101",
+      "community_name_el": "Δημοτική Κοινότητα Φιλιππιάδος",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Φιλιππιάδας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21022",
+      "seat_name_el": "ΤΗ ΦΙΛΙΠΠΙΑΔΑ",
+      "historical_member_sequences": [
+        22
+      ],
+      "community_elstat_code": "21020110",
+      "community_name_el": "Δημοτική Κοινότητα Ρωμιάς",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Ρωμιάς",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21023",
+      "seat_name_el": "ΤΟΝ ΆΓΙΟ ΓΕΩΡΓΙΟ",
+      "historical_member_sequences": [
+        23
+      ],
+      "community_elstat_code": "21020102",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Γεωργίου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Αγίου Γεωργίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21023",
+      "seat_name_el": "ΤΟΝ ΆΓΙΟ ΓΕΩΡΓΙΟ",
+      "historical_member_sequences": [
+        23
+      ],
+      "community_elstat_code": "21020104",
+      "community_name_el": "Δημοτική Κοινότητα Δρυοφύτου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Δρυοφύτου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21024",
+      "seat_name_el": "ΤΟ ΡΙΖΟΒΟΥΝΙ",
+      "historical_member_sequences": [
+        24
+      ],
+      "community_elstat_code": "21020308",
+      "community_name_el": "Δημοτική Κοινότητα Ριζοβουνίου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Ριζοβουνίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21024",
+      "seat_name_el": "ΤΟ ΡΙΖΟΒΟΥΝΙ",
+      "historical_member_sequences": [
+        24
+      ],
+      "community_elstat_code": "21020303",
+      "community_name_el": "Δημοτική Κοινότητα Γαλατά",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Γαλατά",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21025",
+      "seat_name_el": "ΤΟΝ ΆΣΣΟ",
+      "historical_member_sequences": [
+        25
+      ],
+      "community_elstat_code": "21020302",
+      "community_name_el": "Δημοτική Κοινότητα Άσσου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Άσσου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21025",
+      "seat_name_el": "ΤΟΝ ΆΣΣΟ",
+      "historical_member_sequences": [
+        25
+      ],
+      "community_elstat_code": "21020305",
+      "community_name_el": "Δημοτική Κοινότητα Νικολιτσίου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Νικολιτσίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21026",
+      "seat_name_el": "Πέτρας",
+      "historical_member_sequences": [
+        26
+      ],
+      "community_elstat_code": "21020109",
+      "community_name_el": "Δημοτική Κοινότητα Πέτρας",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Πέτρας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21027",
+      "seat_name_el": "Κερασούντας",
+      "historical_member_sequences": [
+        27
+      ],
+      "community_elstat_code": "21020107",
+      "community_name_el": "Δημοτική Κοινότητα Νέας Κερασούντος",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Κερασούντας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": {
+        "url": "https://eetaa.gr/eetaa/metaboles/dkmet_details.php?id=5207",
+        "finding": "EETAA traces Nea Kerasounta to the historical community of Nea Kerasountos; the 2012 taxi decision places Kerasounta in Ziros and separately places Kerasōna (21020105) under Panagia.",
+        "kind": "historical_name_qualified_by_separate_2012_seat"
+      },
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21028",
+      "seat_name_el": "Κρανέας",
+      "historical_member_sequences": [
+        28
+      ],
+      "community_elstat_code": "21020401",
+      "community_name_el": "Δημοτική Κοινότητα Κρανέας",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Κρανέας",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21029",
+      "seat_name_el": "Θεσπρωτικού",
+      "historical_member_sequences": [
+        29
+      ],
+      "community_elstat_code": "21020301",
+      "community_name_el": "Δημοτική Κοινότητα Θεσπρωτικού",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Θεσπρωτικού",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21030",
+      "seat_name_el": "Μελιανών",
+      "historical_member_sequences": [
+        30
+      ],
+      "community_elstat_code": "21020304",
+      "community_name_el": "Δημοτική Κοινότητα Μελιανών",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Μελιανών",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21031",
+      "seat_name_el": "Πολυσταφύλλου",
+      "historical_member_sequences": [
+        31
+      ],
+      "community_elstat_code": "21020307",
+      "community_name_el": "Δημοτική Κοινότητα Πολυσταφύλου",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Πολυστάφυλλου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21032",
+      "seat_name_el": "Παππαδάτων",
+      "historical_member_sequences": [
+        32
+      ],
+      "community_elstat_code": "21020306",
+      "community_name_el": "Δημοτική Κοινότητα Παππαδατών",
+      "source_id": "decision-2012",
+      "source_page": 18,
+      "source_district_name_el": "Παππαδάτων",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21001",
+      "seat_name_el": "ΜΙΧΑΛΙΤΣΙ",
+      "historical_member_sequences": [
+        9,
+        10
+      ],
+      "community_elstat_code": "21010104",
+      "community_name_el": "Δημοτική Κοινότητα Νικοπόλεως",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Νικοπόλεως",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-21001",
+      "seat_name_el": "ΜΙΧΑΛΙΤΣΙ",
+      "historical_member_sequences": [
+        9,
+        10
+      ],
+      "community_elstat_code": "21010102",
+      "community_name_el": "Δημοτική Κοινότητα Μιχαλιτσίου",
+      "source_id": "decision-2012",
+      "source_page": 16,
+      "source_district_name_el": "Μιχαλιτσίου",
+      "additional_source_rows": [],
+      "administrative_history_evidence": null,
+      "amendment_source": null,
+      "territorial_evidence_status": "sufficient_for_local_seed_review",
+      "current_regulatory_validity": "pending_review"
+    }
+  ]
+}

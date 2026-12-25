@@ -1,0 +1,38 @@
+{
+  "regional_unit": "09",
+  "resolutions": [
+    {
+      "taxi_base_sequence": 3,
+      "taxi_base_code": "taxi-base-0903",
+      "source_name_el": "ΑΚΡΙΤΑ",
+      "source_page": 5,
+      "community_elstat_code": "09010302",
+      "elstat_name_el": "Δημοτική Κοινότητα Ακρίτας",
+      "resolution_type": "documented_nominal_variant",
+      "evidence": "FEK B 2506/2012 PDF page 5, Kilkis seat 3, shows ΑΚΡΙΤΑ. ELSTAT 2026 09010302 names Δημοτική Κοινότητα Ακρίτας; the grammatical form differs. Territorial succession remains unverified.",
+      "historical_identity_verified": false
+    },
+    {
+      "taxi_base_sequence": 39,
+      "taxi_base_code": "taxi-base-0939",
+      "source_name_el": "ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ",
+      "source_page": 6,
+      "community_elstat_code": "09010502",
+      "elstat_name_el": "Δημοτική Κοινότητα Αγίας Παρασκευής",
+      "resolution_type": "documented_nominal_variant",
+      "evidence": "FEK B 2506/2012 PDF page 6, Kilkis seat 39, shows ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ. ELSTAT 2026 09010502 names Δημοτική Κοινότητα Αγίας Παρασκευής; the grammatical form differs. Territorial succession remains unverified.",
+      "historical_identity_verified": false
+    },
+    {
+      "taxi_base_sequence": 66,
+      "taxi_base_code": "taxi-base-0966",
+      "source_name_el": "ΣΤΑΘΗΣ",
+      "source_page": 6,
+      "community_elstat_code": "09020306",
+      "elstat_name_el": "Δημοτική Κοινότητα Στάθη",
+      "resolution_type": "documented_nominal_variant",
+      "evidence": "FEK B 2506/2012 PDF page 6, Kilkis seat 66, shows ΣΤΑΘΗΣ. ELSTAT 2026 09020306 names Δημοτική Κοινότητα Στάθη; the grammatical form differs. Territorial succession remains unverified.",
+      "historical_identity_verified": false
+    }
+  ]
+}

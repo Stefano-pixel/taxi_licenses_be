@@ -1,0 +1,1442 @@
+{
+  "regional_unit": "56",
+  "associations": [
+    {
+      "taxi_base_code": "taxi-base-56001",
+      "elstat_code": "56010101",
+      "name_el": "Δημοτική Κοινότητα Σαμίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΑΜΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Σαμίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 116,
+        "y": 520
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 386,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 10,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56002",
+      "elstat_code": "56010102",
+      "name_el": "Δημοτική Κοινότητα Αγίου Κωνσταντίνου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+      "source_text_verbatim": "Δ.Δ. Αγίου Κωνσταντίνου",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 88,
+        "y": 493
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56003",
+      "elstat_code": "56010103",
+      "name_el": "Δημοτική Κοινότητα Αμπέλου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΑΜΠΕΛΟΥ",
+      "source_text_verbatim": "Δ.Δ. Αμπέλου",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 113,
+        "y": 466
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56004",
+      "elstat_code": "56010104",
+      "name_el": "Δημοτική Κοινότητα Βαθέος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΒΑΘΕΩΣ",
+      "source_text_verbatim": "Δ.Δ. Βαθέος",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 116,
+        "y": 440
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 20,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56005",
+      "elstat_code": "56010105",
+      "name_el": "Δημοτική Κοινότητα Βουρλιωτών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΒΟΥΡΛΙΩΤΩΝ",
+      "source_text_verbatim": "Δ.Δ. Βουρλιωτών",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 106,
+        "y": 413
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56006",
+      "elstat_code": "56010106",
+      "name_el": "Δημοτική Κοινότητα Κοκκαρίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΚΚΑΡΙΟΥ",
+      "source_text_verbatim": "Δ.Δ. Κοκκαρίου",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 109,
+        "y": 381
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56007",
+      "elstat_code": "56010107",
+      "name_el": "Δημοτική Κοινότητα Μανολατών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΑΝΟΛΑΤΩΝ",
+      "source_text_verbatim": "Δ.Δ. Μανολατών",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 107,
+        "y": 349
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56008",
+      "elstat_code": "56010108",
+      "name_el": "Δημοτική Κοινότητα Παλαιοκάστρου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΑΛΑΙΟΚΑΣΤΡΟΥ",
+      "source_text_verbatim": "Δ.Δ. Παλαιοκάστρου",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 98,
+        "y": 323
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 387,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56009",
+      "elstat_code": "56010109",
+      "name_el": "Δημοτική Κοινότητα Σταυρινήδων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560101",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΤΑΥΡΙΝΗΔΩΝ",
+      "source_text_verbatim": "Δ.Δ. Σταυρινήδων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 104,
+        "y": 296
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56010",
+      "elstat_code": "56020101",
+      "name_el": "Δημοτική Κοινότητα Καρλοβασίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΑΡΛΟΒΑΣΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Καρλοβασίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 103,
+        "y": 254
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56011",
+      "elstat_code": "56020102",
+      "name_el": "Δημοτική Κοινότητα Αγίων Θεοδώρων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΑΓΙΩΝ ΘΕΟΔΩΡΩΝ",
+      "source_text_verbatim": "Δ.Δ. Αγίων Θεοδώρων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 94,
+        "y": 227
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56012",
+      "elstat_code": "56020103",
+      "name_el": "Δημοτική Κοινότητα Δρακαίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΔΡΑΚΑΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Δρακαίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 111,
+        "y": 201
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56013",
+      "elstat_code": "56020104",
+      "name_el": "Δημοτική Κοινότητα Καστανέας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΑΣΤΑΝΕΑΣ",
+      "source_text_verbatim": "Δ.Δ. Καστανέας",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 108,
+        "y": 174
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56014",
+      "elstat_code": "56020105",
+      "name_el": "Δημοτική Κοινότητα Κονταιίκων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΝΤΑΙΙΚΩΝ",
+      "source_text_verbatim": "Δ.Δ. Κονταιίκων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 108,
+        "y": 148
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56015",
+      "elstat_code": "56020106",
+      "name_el": "Δημοτική Κοινότητα Κοντακαιίκων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΝΤΑΚΑΙΙΚΩΝ",
+      "source_text_verbatim": "Δ.Δ. Κοντακαίικων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 103,
+        "y": 121
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": "Accent placement differs from current Κοντακαιίκων; letters and hierarchy identical.",
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56016",
+      "elstat_code": "56020107",
+      "name_el": "Δημοτική Κοινότητα Κοσμαδαίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΣΜΑΔΑΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Κοσμαδαίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "left",
+        "x": 105,
+        "y": 94
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56017",
+      "elstat_code": "56020108",
+      "name_el": "Δημοτική Κοινότητα Λέκας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΛΕΚΑ",
+      "source_text_verbatim": "Δ.Δ. Λέκας",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 363,
+        "y": 742
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56018",
+      "elstat_code": "56020109",
+      "name_el": "Δημοτική Κοινότητα Πλατάνου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΛΑΤΑΝΟΥ",
+      "source_text_verbatim": "Δ.Δ. Πλατάνου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 355,
+        "y": 715
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56019",
+      "elstat_code": "56020110",
+      "name_el": "Δημοτική Κοινότητα Υδρούσσης",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560201",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΥΔΡΟΥΣΣΗΣ",
+      "source_text_verbatim": "Δ.Δ. Υδρούσσης",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 352,
+        "y": 688
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56020",
+      "elstat_code": "56020201",
+      "name_el": "Δημοτική Κοινότητα Μαραθοκάμπου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560202",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΑΡΑΘΟΚΑΜΠΟΥ",
+      "source_text_verbatim": "Δ.Δ. Μαραθοκάμπου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 343,
+        "y": 635
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 9,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56021",
+      "elstat_code": "56020202",
+      "name_el": "Δημοτική Κοινότητα Καλλιθέας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560202",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΑΛΛΙΘΕΑΣ",
+      "source_text_verbatim": "Δ.Δ. Καλλιθέας",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 354,
+        "y": 609
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56022",
+      "elstat_code": "56020203",
+      "name_el": "Δημοτική Κοινότητα Κουμαιίκων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560202",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΥΜΑΙΙΚΩΝ",
+      "source_text_verbatim": "Δ.Δ. Κουμαιίκων",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 352,
+        "y": 582
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56023",
+      "elstat_code": "56020204",
+      "name_el": "Δημοτική Κοινότητα Νεοχωρίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560202",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΝΕΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "Δ.Δ. Νεοχωρίου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 353,
+        "y": 556
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56024",
+      "elstat_code": "56020205",
+      "name_el": "Δημοτική Κοινότητα Σκουραιίκων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5602",
+      "municipal_unit_elstat_code": "560202",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΚΟΥΡΑΙΙΚΩΝ",
+      "source_text_verbatim": "Δ.Δ. Σκουραιίκων",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 350,
+        "y": 529
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56025",
+      "elstat_code": "56010201",
+      "name_el": "Δημοτική Κοινότητα Πυθαγορείου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΥΘΑΓΟΡΕΙΟΥ",
+      "source_text_verbatim": "Δ.Δ. Πυθαγορείου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 349,
+        "y": 487
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56026",
+      "elstat_code": "56010202",
+      "name_el": "Δημοτική Κοινότητα Κουμαραδαίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΥΜΑΡΑΔΑΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Κουμαραδαίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 345,
+        "y": 460
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56027",
+      "elstat_code": "56010203",
+      "name_el": "Δημοτική Κοινότητα Μαυρατζαίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΑΥΡΑΤΖΑΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Μαυρατζαίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 348,
+        "y": 434
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56028",
+      "elstat_code": "56010204",
+      "name_el": "Δημοτική Κοινότητα Μεσογείου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΕΣΟΓΕΙΟΥ",
+      "source_text_verbatim": "Δ.Δ. Μεσογείου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 353,
+        "y": 407
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56029",
+      "elstat_code": "56010205",
+      "name_el": "Δημοτική Κοινότητα Μύλων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΥΛΩΝ",
+      "source_text_verbatim": "Δ.Δ. Μύλων",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 362,
+        "y": 380
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56030",
+      "elstat_code": "56010206",
+      "name_el": "Δημοτική Κοινότητα Μυτιληνιών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΥΤΙΛΗΝΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Μυτιληνιών",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 353,
+        "y": 354
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56031",
+      "elstat_code": "56010207",
+      "name_el": "Δημοτική Κοινότητα Παγώνδου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΑΓΩΝΔΟΥ",
+      "source_text_verbatim": "Δ.Δ. Παγώνδου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 354,
+        "y": 327
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56032",
+      "elstat_code": "56010208",
+      "name_el": "Δημοτική Κοινότητα Πανδρόσου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΑΝΔΡΟΣΟΥ",
+      "source_text_verbatim": "Δ.Δ. Πανδρόσου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 352,
+        "y": 301
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56033",
+      "elstat_code": "56010209",
+      "name_el": "Δημοτική Κοινότητα Πύργου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΥΡΓΟΥ",
+      "source_text_verbatim": "Δ.Δ. Πύργου",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 360,
+        "y": 274
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56034",
+      "elstat_code": "56010210",
+      "name_el": "Δημοτική Κοινότητα Σπαθαραίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΠΑΘΑΡΑΙΩΝ",
+      "source_text_verbatim": "Δ.Δ. Σπαθαραίων",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 350,
+        "y": 248
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 388,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 10,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-56035",
+      "elstat_code": "56010211",
+      "name_el": "Δημοτική Κοινότητα Χώρας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5601",
+      "municipal_unit_elstat_code": "560102",
+      "source_name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΧΩΡΑΣ",
+      "source_text_verbatim": "Δ.Δ. Χώρας",
+      "source_page": 7,
+      "source_position": {
+        "column": "right",
+        "x": 362,
+        "y": 221
+      },
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 389,
+      "resolution_type": "direct_district_with_administrative_continuity",
+      "territorial_basis": "district",
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    }
+  ],
+  "unresolved": [],
+  "approval_status": "pending_user_review"
+}

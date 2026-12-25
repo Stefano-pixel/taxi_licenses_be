@@ -1,0 +1,59 @@
+{
+  "regional_unit": "19",
+  "status": "pending_review",
+  "chronological_evidence": [
+    {
+      "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "page": 12,
+      "year": 2012,
+      "result": "original Arta district-seat arrangement; continues on pages 13-15"
+    },
+    {
+      "source": "data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf",
+      "page": 6,
+      "year": 2019,
+      "result": "Rachi merged into Arta; Melissourgoi seat established"
+    },
+    {
+      "source": "data/taxi-bases/sources/epirus/epirus-amendments-fek-b-2085-2021.pdf",
+      "page": 6,
+      "year": 2021,
+      "result": "recites the 2019 Arta amendment; operative change concerns Ioannina"
+    },
+    {
+      "source": "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf",
+      "page": 2,
+      "year": 2025,
+      "result": "27 May invitation expressly lists seats then existing under 2012 decision as modified by FEK B 1232/2019; territorial list on pages 2-5"
+    },
+    {
+      "source": "data/taxi-bases/sources/epirus/epirus-seat-mergers-fek-b-6242-2025.pdf",
+      "page": 7,
+      "year": 2025,
+      "result": "November 2025 act concerns Ioannina (Pogoni/Zagori) and recites amendment chain; no Arta territorial change in the reviewed operative text"
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:php.gov.gr Άρτας έδρες ΕΔΧ τροποποίηση 2025 2026",
+      "result": "No later Arta seat-composition act identified"
+    },
+    {
+      "query": "site:diavgeia.gov.gr Άρτας έδρες ΕΔΧ τροποποίηση 2026",
+      "result": "No later Arta seat-composition act identified"
+    },
+    {
+      "query": "site:et.gr Άρτας έδρες ταξί 2025 τροποποίηση",
+      "result": "No later Arta seat-composition act identified"
+    },
+    {
+      "query": "Περιφερειακή Ενότητα Άρτας έδρες 2026 ΕΔΧ",
+      "result": "No later Arta seat-composition act identified"
+    }
+  ],
+  "conclusion": "The documented seat composition is supported through the 27 May 2025 invitation. Search did not establish an exhaustive amendment chain through December 2026, so current legal validity remains pending review.",
+  "missing_for_certification": "A current official consolidated seat-composition decision or an authoritative complete amendment register through the intended seed date.",
+  "approval_status": "pending_user_review",
+  "database_access": false,
+  "seed_executed": false
+}

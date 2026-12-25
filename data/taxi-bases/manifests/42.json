@@ -1,0 +1,1851 @@
+{
+  "version": 1,
+  "regional_unit": "42",
+  "scope": [
+    "42"
+  ],
+  "sources": [
+    {
+      "id": "peloponnese-decision-340-2013",
+      "url": "https://diavgeia.gov.gr/doc/ΒΛ9Ω7Λ1-ΡΒΧ",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf",
+      "sha256": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "bytes": 321785,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-conversion-2026",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2026/11/PROSKLISI-EKDILOSIS-ENDIAFERONTOS-ANTIKATASTASI-EDCH-TAXI-SE-POLYTHESIA-Ps6OS7L1-M3A.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf",
+      "sha256": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "bytes": 686407,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/corinthia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/corinthia-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/corinthia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/corinthia-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-42001",
+      "name_el": "Κορίνθου",
+      "name_en": "Korinthos",
+      "name_latin": "Korinthos"
+    },
+    "2": {
+      "code": "taxi-base-42002",
+      "name_el": "Αρχαίας Κορίνθου",
+      "name_en": "Archea Korinthos",
+      "name_latin": "Archea Korinthos"
+    },
+    "3": {
+      "code": "taxi-base-42003",
+      "name_el": "Εξαμιλίων",
+      "name_en": "Examilia",
+      "name_latin": "Examilia"
+    },
+    "4": {
+      "code": "taxi-base-42004",
+      "name_el": "Ξυλοκερίζης",
+      "name_en": "Xylokeriza",
+      "name_latin": "Xylokeriza"
+    },
+    "5": {
+      "code": "taxi-base-42005",
+      "name_el": "Σολομού",
+      "name_en": "Solomos",
+      "name_latin": "Solomos"
+    },
+    "6": {
+      "code": "taxi-base-42006",
+      "name_el": "Περιγιαλίου",
+      "name_en": "Perigiali",
+      "name_latin": "Perigiali"
+    },
+    "7": {
+      "code": "taxi-base-42007",
+      "name_el": "Άσσου",
+      "name_en": "Assos",
+      "name_latin": "Assos"
+    },
+    "8": {
+      "code": "taxi-base-42008",
+      "name_el": "Κάτω Άσσου",
+      "name_en": "Kato Assos",
+      "name_latin": "Kato Assos"
+    },
+    "9": {
+      "code": "taxi-base-42009",
+      "name_el": "Λεχαίου",
+      "name_en": "Lecheo",
+      "name_latin": "Lecheo"
+    },
+    "10": {
+      "code": "taxi-base-42010",
+      "name_el": "ΑΘΙΚΙΩΝ-ΑΓΙΟΥ ΙΩΑΝΝΗ",
+      "name_en": "Athikia - Aghios Ioannis",
+      "name_latin": "Athikia - Aghios Ioannis"
+    },
+    "11": {
+      "code": "taxi-base-42011",
+      "name_el": "Γαλατακίου",
+      "name_en": "Galataki",
+      "name_latin": "Galataki"
+    },
+    "12": {
+      "code": "taxi-base-42012",
+      "name_el": "Κατακαλίου",
+      "name_en": "Katakali",
+      "name_latin": "Katakali"
+    },
+    "13": {
+      "code": "taxi-base-42013",
+      "name_el": "ΣΟΦΙΚΟΥ-ΚΟΡΦΟΥ",
+      "name_en": "Sofiko - Korfos",
+      "name_latin": "Sofiko - Korfos"
+    },
+    "14": {
+      "code": "taxi-base-42014",
+      "name_el": "Αγγελοκάστρου",
+      "name_en": "Aghelokastro",
+      "name_latin": "Aghelokastro"
+    },
+    "15": {
+      "code": "taxi-base-42015",
+      "name_el": "Χιλιομοδίου",
+      "name_en": "Chiliomodi",
+      "name_latin": "Chiliomodi"
+    },
+    "16": {
+      "code": "taxi-base-42016",
+      "name_el": "Αγιονορίου",
+      "name_en": "Aghionori",
+      "name_latin": "Aghionori"
+    },
+    "17": {
+      "code": "taxi-base-42017",
+      "name_el": "Αγίου Βασιλείου",
+      "name_en": "Aghios Vassilios",
+      "name_latin": "Aghios Vassilios"
+    },
+    "18": {
+      "code": "taxi-base-42018",
+      "name_el": "Κλένιας",
+      "name_en": "Klenia",
+      "name_latin": "Klenia"
+    },
+    "19": {
+      "code": "taxi-base-42019",
+      "name_el": "Κουταλά",
+      "name_en": "Koutalas",
+      "name_latin": "Koutalas"
+    },
+    "20": {
+      "code": "taxi-base-42020",
+      "name_el": "Στεφανίου",
+      "name_en": "Stefani",
+      "name_latin": "Stefani"
+    },
+    "21": {
+      "code": "taxi-base-42021",
+      "name_el": "ΖΕΥΓΟΛΑΤΕΙΟΥ-ΒΟΧΑΙΚΟΥ-ΕΥΑΓΓΕΛΙΣΤΡΙΑΣ-ΜΠΟΛΑΤΙΟΥ-ΣΟΥΛΗΝΑΡΙΟΥ-ΧΑΛΚΕΙΟΥ-ΚΑΛΕΝΤΖΙΟΥ",
+      "name_en": "Zevgolatio - Vochaiko - Evaghelistria - Bolati - Soulinari - Chalkio",
+      "name_latin": "Zevgolatio - Vochaiko - Evaghelistria - Bolati - Soulinari - Chalkio"
+    },
+    "22": {
+      "code": "taxi-base-42022",
+      "name_el": "Βραχατίου",
+      "name_en": "Vrachati",
+      "name_latin": "Vrachati"
+    },
+    "23": {
+      "code": "taxi-base-42023",
+      "name_el": "Βέλου",
+      "name_en": "Velo",
+      "name_latin": "Velo"
+    },
+    "24": {
+      "code": "taxi-base-42024",
+      "name_el": "Ελληνοχωρίου",
+      "name_en": "Ellinochori",
+      "name_latin": "Ellinochori"
+    },
+    "25": {
+      "code": "taxi-base-42025",
+      "name_el": "Κοκκωνίου",
+      "name_en": "Kokkoni",
+      "name_latin": "Kokkoni"
+    },
+    "26": {
+      "code": "taxi-base-42026",
+      "name_el": "Κρηνών",
+      "name_en": "Krines",
+      "name_latin": "Krines"
+    },
+    "27": {
+      "code": "taxi-base-42027",
+      "name_el": "Νεράντζης",
+      "name_en": "Nerantza",
+      "name_latin": "Nerantza"
+    },
+    "28": {
+      "code": "taxi-base-42028",
+      "name_el": "Πουλλίτσης",
+      "name_en": "Poullitsa",
+      "name_latin": "Poullitsa"
+    },
+    "29": {
+      "code": "taxi-base-42029",
+      "name_el": "Στιμάγκας",
+      "name_en": "Stimaga",
+      "name_latin": "Stimaga"
+    },
+    "30": {
+      "code": "taxi-base-42030",
+      "name_el": "Ταρσινών",
+      "name_en": "Tarsina",
+      "name_latin": "Tarsina"
+    },
+    "31": {
+      "code": "taxi-base-42031",
+      "name_el": "Λουτρακίου Περαχώρας",
+      "name_en": "Loutraki-Perachora",
+      "name_latin": "Loutraki-Perachora"
+    },
+    "32": {
+      "code": "taxi-base-42032",
+      "name_el": "Ισθμίας",
+      "name_en": "Isthmia",
+      "name_latin": "Isthmia"
+    },
+    "33": {
+      "code": "taxi-base-42033",
+      "name_el": "Πισίων",
+      "name_en": "Pissia",
+      "name_latin": "Pissia"
+    },
+    "34": {
+      "code": "taxi-base-42034",
+      "name_el": "Αγίων Θεοδώρων",
+      "name_en": "Aghii Theodori",
+      "name_latin": "Aghii Theodori"
+    },
+    "35": {
+      "code": "taxi-base-42035",
+      "name_el": "Νεμέας",
+      "name_en": "Nemea",
+      "name_latin": "Nemea"
+    },
+    "36": {
+      "code": "taxi-base-42036",
+      "name_el": "Αηδονίων",
+      "name_en": "Aidonia",
+      "name_latin": "Aidonia"
+    },
+    "37": {
+      "code": "taxi-base-42037",
+      "name_el": "Αρχαίας Νεμέας",
+      "name_en": "Archea Nemea",
+      "name_latin": "Archea Nemea"
+    },
+    "38": {
+      "code": "taxi-base-42038",
+      "name_el": "Αρχαίων Κλεωνών",
+      "name_en": "Archees Kleones",
+      "name_latin": "Archees Kleones"
+    },
+    "39": {
+      "code": "taxi-base-42039",
+      "name_el": "Γαλατά",
+      "name_en": "Galatas",
+      "name_latin": "Galatas"
+    },
+    "40": {
+      "code": "taxi-base-42040",
+      "name_el": "Δάφνης",
+      "name_en": "Dafni",
+      "name_latin": "Dafni"
+    },
+    "41": {
+      "code": "taxi-base-42041",
+      "name_el": "Καστρακίου",
+      "name_en": "Kastraki",
+      "name_latin": "Kastraki"
+    },
+    "42": {
+      "code": "taxi-base-42042",
+      "name_el": "Κουτσίου",
+      "name_en": "Koutsio",
+      "name_latin": "Koutsio"
+    },
+    "43": {
+      "code": "taxi-base-42043",
+      "name_el": "Λεοντίου",
+      "name_en": "Leontio",
+      "name_latin": "Leontio"
+    },
+    "44": {
+      "code": "taxi-base-42044",
+      "name_el": "Πετρίου",
+      "name_en": "Petri",
+      "name_latin": "Petri"
+    },
+    "45": {
+      "code": "taxi-base-42045",
+      "name_el": "Ξυλοκάστρου",
+      "name_en": "Xylokastro",
+      "name_latin": "Xylokastro"
+    },
+    "46": {
+      "code": "taxi-base-42046",
+      "name_el": "Άνω Τρικάλων",
+      "name_en": "Ano Trikala",
+      "name_latin": "Ano Trikala"
+    },
+    "47": {
+      "code": "taxi-base-42047",
+      "name_el": "Γελινιατίκων",
+      "name_en": "Geliniatika",
+      "name_latin": "Geliniatika"
+    },
+    "48": {
+      "code": "taxi-base-42048",
+      "name_el": "Δένδρου",
+      "name_en": "Dendro",
+      "name_latin": "Dendro"
+    },
+    "49": {
+      "code": "taxi-base-42049",
+      "name_el": "Ζεμενού",
+      "name_en": "Zemeno",
+      "name_latin": "Zemeno"
+    },
+    "50": {
+      "code": "taxi-base-42050",
+      "name_el": "Θαλερού",
+      "name_en": "Thalero",
+      "name_latin": "Thalero"
+    },
+    "51": {
+      "code": "taxi-base-42051",
+      "name_el": "Θροφαρίου",
+      "name_en": "Throfari",
+      "name_latin": "Throfari"
+    },
+    "52": {
+      "code": "taxi-base-42052",
+      "name_el": "Καμαρίου",
+      "name_en": "Kamari",
+      "name_latin": "Kamari"
+    },
+    "53": {
+      "code": "taxi-base-42053",
+      "name_el": "Καρυάς",
+      "name_en": "Karya",
+      "name_latin": "Karya"
+    },
+    "54": {
+      "code": "taxi-base-42054",
+      "name_el": "Κάτω Λουτρού",
+      "name_en": "Kato Loutro",
+      "name_latin": "Kato Loutro"
+    },
+    "55": {
+      "code": "taxi-base-42055",
+      "name_el": "Κάτω Συνοικίας Τρικάλων",
+      "name_en": "Kato Synikia Trikalon",
+      "name_latin": "Kato Synikia Trikalon"
+    },
+    "56": {
+      "code": "taxi-base-42056",
+      "name_el": "Κορφιωτίσσης",
+      "name_en": "Korfiotissa",
+      "name_latin": "Korfiotissa"
+    },
+    "57": {
+      "code": "taxi-base-42057",
+      "name_el": "Λαγκαδαιίκων",
+      "name_en": "Lagadeika",
+      "name_latin": "Lagadeika"
+    },
+    "58": {
+      "code": "taxi-base-42058",
+      "name_el": "Μάννας",
+      "name_en": "Manna",
+      "name_latin": "Manna"
+    },
+    "59": {
+      "code": "taxi-base-42059",
+      "name_el": "Μελισσίου",
+      "name_en": "Melissi",
+      "name_latin": "Melissi"
+    },
+    "60": {
+      "code": "taxi-base-42060",
+      "name_el": "Μέσης Συνοικίας Τρικάλων",
+      "name_en": "Messi Synikia Trikalon",
+      "name_latin": "Messi Synikia Trikalon"
+    },
+    "61": {
+      "code": "taxi-base-42061",
+      "name_el": "Νέων Βρυσουλών",
+      "name_en": "Nees Vryssoules",
+      "name_latin": "Nees Vryssoules"
+    },
+    "62": {
+      "code": "taxi-base-42062",
+      "name_el": "Ξανθοχωρίου",
+      "name_en": "Xanthochori",
+      "name_latin": "Xanthochori"
+    },
+    "63": {
+      "code": "taxi-base-42063",
+      "name_el": "Παναριτίου",
+      "name_en": "Panariti",
+      "name_latin": "Panariti"
+    },
+    "64": {
+      "code": "taxi-base-42064",
+      "name_el": "Πελλήνης",
+      "name_en": "Pellini",
+      "name_latin": "Pellini"
+    },
+    "65": {
+      "code": "taxi-base-42065",
+      "name_el": "Πιτσών",
+      "name_en": "Pitsa",
+      "name_latin": "Pitsa"
+    },
+    "66": {
+      "code": "taxi-base-42066",
+      "name_el": "Ρεθίου",
+      "name_en": "Rethio",
+      "name_latin": "Rethio"
+    },
+    "67": {
+      "code": "taxi-base-42067",
+      "name_el": "Ρίζης",
+      "name_en": "Riza",
+      "name_latin": "Riza"
+    },
+    "68": {
+      "code": "taxi-base-42068",
+      "name_el": "Σοφιανών",
+      "name_en": "Sofiana",
+      "name_latin": "Sofiana"
+    },
+    "69": {
+      "code": "taxi-base-42069",
+      "name_el": "Στυλίων",
+      "name_en": "Stylia",
+      "name_latin": "Stylia"
+    },
+    "70": {
+      "code": "taxi-base-42070",
+      "name_el": "Συκέας",
+      "name_en": "Sykia",
+      "name_latin": "Sykia"
+    },
+    "71": {
+      "code": "taxi-base-42071",
+      "name_el": "ΔΕΡΒΕΝΙΟΥ-ΛΥΓΙΑΣ",
+      "name_en": "Derveni - Lygia",
+      "name_latin": "Derveni - Lygia"
+    },
+    "72": {
+      "code": "taxi-base-42072",
+      "name_el": "Ελληνικού",
+      "name_en": "Elliniko",
+      "name_latin": "Elliniko"
+    },
+    "73": {
+      "code": "taxi-base-42073",
+      "name_el": "Ευρωστίνης Ροζενών",
+      "name_en": "Evrostina-Rozena",
+      "name_latin": "Evrostina-Rozena"
+    },
+    "74": {
+      "code": "taxi-base-42074",
+      "name_el": "Καλλιθέας",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea"
+    },
+    "75": {
+      "code": "taxi-base-42075",
+      "name_el": "Λυκοποριάς",
+      "name_en": "Lykoporia",
+      "name_latin": "Lykoporia"
+    },
+    "76": {
+      "code": "taxi-base-42076",
+      "name_el": "Πύργου",
+      "name_en": "Pyrgos",
+      "name_latin": "Pyrgos"
+    },
+    "77": {
+      "code": "taxi-base-42077",
+      "name_el": "Σαρανταπήχου",
+      "name_en": "Sarantapicho",
+      "name_latin": "Sarantapicho"
+    },
+    "78": {
+      "code": "taxi-base-42078",
+      "name_el": "Στομίου",
+      "name_en": "Stomio",
+      "name_latin": "Stomio"
+    },
+    "79": {
+      "code": "taxi-base-42079",
+      "name_el": "Χελυδορέου",
+      "name_en": "Chelydoreo",
+      "name_latin": "Chelydoreo"
+    },
+    "80": {
+      "code": "taxi-base-42080",
+      "name_el": "ΚΙΑΤΟΥ-ΠΑΣΙΟΥ",
+      "name_en": "Sikyona - Kiato - Passio",
+      "name_latin": "Sikyona - Kiato - Passio"
+    },
+    "81": {
+      "code": "taxi-base-42081",
+      "name_el": "Αρχαίας Σικυώνας - Βασιλικού",
+      "name_en": "Arhea Sikyona - Vassiliko",
+      "name_latin": "Arhea Sikyona - Vassiliko"
+    },
+    "82": {
+      "code": "taxi-base-42082",
+      "name_el": "Βελίνης",
+      "name_en": "Velina",
+      "name_latin": "Velina"
+    },
+    "83": {
+      "code": "taxi-base-42083",
+      "name_el": "Γονούσσης",
+      "name_en": "Gonoussa",
+      "name_latin": "Gonoussa"
+    },
+    "84": {
+      "code": "taxi-base-42084",
+      "name_el": "Διμηνιού",
+      "name_en": "Diminio",
+      "name_latin": "Diminio"
+    },
+    "85": {
+      "code": "taxi-base-42085",
+      "name_el": "Κάτω Διμηνιού",
+      "name_en": "Kato Diminio",
+      "name_latin": "Kato Diminio"
+    },
+    "86": {
+      "code": "taxi-base-42086",
+      "name_el": "Κλημεντίου",
+      "name_en": "Klimenti",
+      "name_latin": "Klimenti"
+    },
+    "87": {
+      "code": "taxi-base-42087",
+      "name_el": "Κρυονερίου",
+      "name_en": "Kryoneri",
+      "name_latin": "Kryoneri"
+    },
+    "88": {
+      "code": "taxi-base-42088",
+      "name_el": "Λαλιώτου",
+      "name_en": "Laliotis",
+      "name_latin": "Laliotis"
+    },
+    "89": {
+      "code": "taxi-base-42089",
+      "name_el": "Μεγάλου Βάλτου",
+      "name_en": "Megas Valtos",
+      "name_latin": "Megas Valtos"
+    },
+    "90": {
+      "code": "taxi-base-42090",
+      "name_el": "Μικρού Βάλτου",
+      "name_en": "Mikros Valtos",
+      "name_latin": "Mikros Valtos"
+    },
+    "91": {
+      "code": "taxi-base-42091",
+      "name_el": "Μουλκίου",
+      "name_en": "Moulki",
+      "name_latin": "Moulki"
+    },
+    "92": {
+      "code": "taxi-base-42092",
+      "name_el": "Μποζικά",
+      "name_en": "Bozikas",
+      "name_latin": "Bozikas"
+    },
+    "93": {
+      "code": "taxi-base-42093",
+      "name_el": "Παραδεισίου",
+      "name_en": "Paradissi",
+      "name_latin": "Paradissi"
+    },
+    "94": {
+      "code": "taxi-base-42094",
+      "name_el": "Σουλίου",
+      "name_en": "Souli",
+      "name_latin": "Souli"
+    },
+    "95": {
+      "code": "taxi-base-42095",
+      "name_el": "Τιτάνης",
+      "name_en": "Titani",
+      "name_latin": "Titani"
+    },
+    "96": {
+      "code": "taxi-base-42096",
+      "name_el": "Καλιανών",
+      "name_en": "Kaliani",
+      "name_latin": "Kaliani"
+    },
+    "97": {
+      "code": "taxi-base-42097",
+      "name_el": "Ασπροκάμπου",
+      "name_en": "Asprokabos",
+      "name_latin": "Asprokabos"
+    },
+    "98": {
+      "code": "taxi-base-42098",
+      "name_el": "Δροσοπηγής",
+      "name_en": "Drossopigi",
+      "name_latin": "Drossopigi"
+    },
+    "99": {
+      "code": "taxi-base-42099",
+      "name_el": "Καισαρίου",
+      "name_en": "Kessari",
+      "name_latin": "Kessari"
+    },
+    "100": {
+      "code": "taxi-base-42100",
+      "name_el": "Καστανέας",
+      "name_en": "Kastania",
+      "name_latin": "Kastania"
+    },
+    "101": {
+      "code": "taxi-base-42101",
+      "name_el": "Κεφαλαρίου",
+      "name_en": "Kefalari",
+      "name_latin": "Kefalari"
+    },
+    "102": {
+      "code": "taxi-base-42102",
+      "name_el": "Κυλλήνης",
+      "name_en": "Kyllini",
+      "name_latin": "Kyllini"
+    },
+    "103": {
+      "code": "taxi-base-42103",
+      "name_el": "Λαύκας",
+      "name_en": "Lafka",
+      "name_latin": "Lafka"
+    },
+    "104": {
+      "code": "taxi-base-42104",
+      "name_el": "Στυμφαλίας",
+      "name_en": "Stymfalia",
+      "name_latin": "Stymfalia"
+    },
+    "105": {
+      "code": "taxi-base-42105",
+      "name_el": "Ψαρίου",
+      "name_en": "Psari",
+      "name_latin": "Psari"
+    },
+    "106": {
+      "code": "taxi-base-42106",
+      "name_el": "Γκούρας",
+      "name_en": "Goura",
+      "name_latin": "Goura"
+    },
+    "107": {
+      "code": "taxi-base-42107",
+      "name_el": "Αρχαίας Φενεού",
+      "name_en": "Archea Feneos",
+      "name_latin": "Archea Feneos"
+    },
+    "108": {
+      "code": "taxi-base-42108",
+      "name_el": "Κάτω Ταρσού",
+      "name_en": "Kato Tarsos",
+      "name_latin": "Kato Tarsos"
+    },
+    "109": {
+      "code": "taxi-base-42109",
+      "name_el": "Ματίου",
+      "name_en": "Mati",
+      "name_latin": "Mati"
+    },
+    "110": {
+      "code": "taxi-base-42110",
+      "name_el": "Μεσινού",
+      "name_en": "Messino",
+      "name_latin": "Messino"
+    },
+    "111": {
+      "code": "taxi-base-42111",
+      "name_el": "Μοσιάς",
+      "name_en": "Mossia",
+      "name_latin": "Mossia"
+    },
+    "112": {
+      "code": "taxi-base-42112",
+      "name_el": "Πανοράματος",
+      "name_en": "Panorama",
+      "name_latin": "Panorama"
+    },
+    "113": {
+      "code": "taxi-base-42113",
+      "name_el": "Στενού",
+      "name_en": "Steno",
+      "name_latin": "Steno"
+    },
+    "114": {
+      "code": "taxi-base-42114",
+      "name_el": "Φενεού",
+      "name_en": "Feneos",
+      "name_latin": "Feneos"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010101"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42001. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010102"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42002. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010103"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42003. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010104"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42004. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010105"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42005. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010201"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42006. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010202"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42007. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010203"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42008. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010204"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42009. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010301",
+        "42010302"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42010. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010303"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42011. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010304"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42012. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010401",
+        "42010403"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42013. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010402"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42014. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010501"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42015. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010502"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42016. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010503"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42017. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010504"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42018. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010505"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42019. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "42010506"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42020. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020101",
+        "42020102",
+        "42020104",
+        "42020105",
+        "42020106",
+        "42020107"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42021. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments. Kalentzi 4202010102 is a settlement already inside Zevgolatio 42020101, not an additional community.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020103"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42022. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020201"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42023. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020202"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42024. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020203"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42025. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020204"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42026. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020205"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42027. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020206"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42028. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020207"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42029. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "42020208"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42030. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "42030101"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42031. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "42030102"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42032. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "42030103"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42033. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "42030201"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42034. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040001"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42035. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040002"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42036. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040003"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42037. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040004"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42038. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040005"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42039. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040006"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42040. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040007"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42041. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040008"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42042. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040009"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42043. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "42040010"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42044. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050101"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42045. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050102"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42046. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050103"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42047. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050104"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42048. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050105"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42049. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050106"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42050. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050107"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42051. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050108"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42052. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050109"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42053. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050110"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42054. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050111"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42055. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050112"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42056. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050113"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42057. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050114"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42058. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050115"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42059. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050116"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42060. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050117"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42061. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050118"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42062. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050119"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42063. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050120"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42064. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050121"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42065. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050122"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42066. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050123"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42067. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050124"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42068. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050125"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42069. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050126"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42070. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050201",
+        "42050205"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42071. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050202"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42072. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050203"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42073. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050204"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42074. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050206"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42075. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050207"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42076. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050208"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42077. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050209"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42078. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "42050210"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42079. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060101",
+        "42060115"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42080. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060102"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42081. Archaia Sikyona is expressly a separate seat in the adopted table; current ELSTAT community 42060102 bears both Archaia Sikyona and Vasiliko. It is distinct from Sikyona-Kiato 42060101. Municipal corroboration: https://kiato.gov.gr/arxaia-sikyon/",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060103"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42082. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060104"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42083. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060105"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42084. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060106"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42085. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060107"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42086. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 87,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060108"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42087. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 88,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060109"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42088. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 89,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060110"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42089. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 90,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060111"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42090. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 91,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060112"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42091. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 92,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060113"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42092. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 93,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060114"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42093. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 94,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060116"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42094. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 95,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060117"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42095. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 96,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060201"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42096. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 97,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060202"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42097. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 98,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060203"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42098. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 99,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060204"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42099. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 100,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060205"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42100. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 101,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060206"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42101. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 102,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060207"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42102. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 103,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060208"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42103. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 104,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060209"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42104. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 105,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060210"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42105. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 106,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060301"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42106. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 107,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060302"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42107. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 108,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060303"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42108. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 109,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060304"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42109. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 110,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060305"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42110. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 111,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060306"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42111. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 112,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060307"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42112. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 113,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060308"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42113. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 114,
+      "district_sequence": 1,
+      "community_codes": [
+        "42060309"
+      ],
+      "evidence": "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json: taxi-base-42114. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Adopted2013 decision p27, merger paragraphs and ambiguous table cells visually inspected. Exact canonical/verbatim separation retained. See visual review and historical crosswalk.",
+    "source_hashes": {
+      "peloponnese-decision-340-2013": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "peloponnese-conversion-2026": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+      "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+      "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+      "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+      "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+      "Kalentzi is a settlement within Zevgolatio, not a seventh independent community in the adopted merger. Deferred merger requests on p8 were not applied."
+    ],
+    "missing_documents": [],
+    "evidence": [
+      "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/corinthia-documentary-verification.json",
+      "data/taxi-bases/reports/corinthia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/corinthia-taxi-bases.json": "bad7293087d6e25c372b4823e4ab72de18a3f762cc7098cbac42b69fce99ecf2",
+    "data/taxi-bases/datasets/corinthia-taxi-base-municipal-communities.json": "77ab629d50c3dccf3dc36fe4bb95cb4d6f0d69d77ee66a7005652e078745f712",
+    "data/taxi-bases/datasets/corinthia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

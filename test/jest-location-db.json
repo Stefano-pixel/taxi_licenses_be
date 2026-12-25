@@ -1,0 +1,9 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": "location-search.integration.ts$",
+  "testTimeout": 120000,
+  "transform": { "^.+\\.(t|j)s$": ["ts-jest", {"tsconfig":{"module":"CommonJS","moduleResolution":"Node","resolvePackageJsonExports":false,"allowJs":true}}] },
+  "transformIgnorePatterns": ["node_modules/(?!(@fastify/middie/node_modules/)?path-to-regexp/)"]
+}

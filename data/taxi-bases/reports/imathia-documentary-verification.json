@@ -1,0 +1,23 @@
+{
+  "regional_unit": "08",
+  "founding_source": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+  "later_source": "data/taxi-bases/sources/central-macedonia/imathia-invitation-2023.pdf",
+  "founding_seats": {
+    "individual": 58,
+    "merged": 4,
+    "total": 62
+  },
+  "nominal_territories": 68,
+  "administrative_match": "proposed_pending_user_review",
+  "historical_continuity": "partial_not_certified",
+  "current_validity": "not_verified",
+  "limitations": [
+    "FEK B 2506/2012 establishes seat composition at its date; matching names and ELSTAT 2026 hierarchy do not by themselves prove unchanged historical territory.",
+    "2023 invitation confirms continuing use of decision 284/2012 for licensing, but is not a complete amendment chain or proof of current validity in 2026.",
+    "The founding FEK table is scanned; PDF text extraction does not expose the territorial rows. Visual review of rendered pages supports this transcription; documentary text-verbatim check remains pending."
+  ],
+  "missing_documents": [
+    "Consolidated current seat decision and all amendments after decision 284/2012.",
+    "Boundary/succession evidence for former local districts to 2026 communities."
+  ]
+}

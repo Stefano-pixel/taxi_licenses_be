@@ -1,0 +1,883 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΕΔΡΑ ΑΡΤΑ",
+      "name_page": 2,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Άρτας",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Γραμμενίτσας",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Κ. Κεραμάτων",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ. Κ. Κωστακιών",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ. Κ. Λιμίνης",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ. Κ. Κιρκιζάτων",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ. Κ. Ρόκκας",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ. Κ. Ράχης",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ. Κ. Πολύδροσου",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ. Κ. Βίγλας",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ. Κ. Καλοβάτου",
+          "page": 2,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΕΔΡΑ ΑΝΕΖΑ",
+      "name_page": 2,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Ανέζας",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Γαβριάς",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Κ. Καλογερικού",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ. Κ. Ψαθοτοπίου",
+          "page": 2,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΕΔΡΑ ΚΑΜΠΗ",
+      "name_page": 2,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Αμμοτόπου",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Καμπής",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Κ. Παντανάσσης",
+          "page": 2,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΕΔΡΑ ΚΟΡΦΟΒΟΥΝΙ",
+      "name_page": 2,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Κορφοβουνίου",
+          "page": 2,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "ΕΔΡΑ ΧΑΛΚΙΑΔΕΣ",
+      "name_page": 2,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Χαλκιάδων",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Καλαμιάς",
+          "page": 2,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "ΕΔΡΑ ΑΓΙΟΣ ΣΠΥΡΙΔΩΝΑΣ",
+      "name_page": 2,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Στρογυλλής",
+          "page": 2,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΕΔΡΑ ΑΓΙΟΣ ΣΠΥΡΙΔΩΝΑΣ",
+          "page": 2,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "ΕΔΡΑ ΡΟΔΑΥΓΗ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Ροδαυγής",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Πιστιανών",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Κ. Σκούπας",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ. Κ. Δαφνωτής",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "ΕΔΡΑ ΦΑΝΕΡΩΜΕΝΗ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΦΑΝΕΡΩΜΕΝΗ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "ΕΔΡΑ ΚΟΡΩΝΗΣΙΑ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΟΡΩΝΗΣΙΑ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "ΕΔΡΑ ΠΕΤΑ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 11,
+      "name_el": "ΕΔΡΑ ΝΕΟΧΩΡΙ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Ακροποταμιάς",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Νεοχωρίου",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Κ. Παχυκάλαμου",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "ΕΔΡΑ ΚΟΜΜΕΝΟ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Κομμένου",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Περάνθης",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Δ. Συκεών",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ. Κ. Λουτροτόπου",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "ΕΔΡΑ ΚΟΜΠΟΤΙ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΟΜΠΟΤΙ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "ΕΔΡΑ ΣΕΛΛΑΔΕΣ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΣΕΛΛΑΔΕΣ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "ΕΔΡΑ ΦΩΤΕΙΝΟ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΦΩΤΕΙΝΟ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "ΕΔΡΑ ΜΕΓΑΡΧΗ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΜΕΓΑΡΧΗ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "ΕΔΡΑ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗ",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "ΕΔΡΑ ΝΕΟΧΩΡΑΚΙ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 19,
+      "name_el": "ΕΔΡΑ ΠΟΥΡΝΑΡΙ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 20,
+      "name_el": "ΕΔΡΑ ΔΙΑΣΈΛΛΑ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 21,
+      "name_el": "ΕΔΡΑ ΜΕΓΚΛΑ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 22,
+      "name_el": "ΕΔΡΑ ΑΣΤΡΟΧΩΡΙ",
+      "name_page": 3,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Αστροχωρίου",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Μεσοπύργου",
+          "page": 3,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ. Κ. Μεγαλόχαρης",
+          "page": 3,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "ΕΔΡΑ ΑΝΩ ΚΑΛΕΝΤΙΝΗ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Άνω Καλεντίνης",
+          "page": 4,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Βελεντζικού",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "ΕΔΡΑ ΔΙΆΣΕΛΛΟ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 25,
+      "name_el": "ΕΔΡΑ ΣΚΟΥΛΗΚΑΡΙΑ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Σκουληκαριάς",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "ΕΔΡΑ ΔΙΑΣΈΛΛΑ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 27,
+      "name_el": "ΕΔΡΑ ΔΗΜΑΡΙΌ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΔΗΜΑΡΙΌ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "ΕΔΡΑ ΚΛΕΙΔΙ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 29,
+      "name_el": "ΕΔΡΑ ΠΕΤΡΑ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": []
+    },
+    {
+      "sequence": 30,
+      "name_el": "ΕΔΡΑ ΔΙΧΟΜΟΊΡΙ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΔΙΧΟΜΟΊΡΙ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "ΕΔΡΑ ΡΕΤΣΙΑΝΑ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΡΕΤΣΙΑΝΑ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "name_el": "ΕΔΡΑ ΕΛΑΤΗ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΕΛΑΤΗ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "name_el": "ΕΔΡΑ ΚΑΣΤΑΝΕΑ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΑΣΤΑΝΕΑ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "name_el": "ΕΔΡΑ ΜΗΛΙΑΝΑ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΜΗΛΙΑΝΑ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "name_el": "ΕΔΡΑ ΠΗΓΕΣ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΠΗΓΕΣ",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "name_el": "ΑΘΑΜΑΝΙΟ",
+      "name_page": 4,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Αθαμανίου",
+          "page": 4,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Θεοδωριάνων",
+          "page": 4,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "name_el": "ΒΟΥΡΓΑΡΕΛΙ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Βουργαρελίου",
+          "page": 5,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Παλαιοκατούνου",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "name_el": "ΤΕΤΡΑΚΩΜΟ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ. Κ. Μεσούντας",
+          "page": 5,
+          "source_id": "invitation-2025"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ. Κ. Τετρακώμου",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "name_el": "ΕΔΡΑ ΑΓΝΑΝΤΑ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΑΓΝΑΝΤΑ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 40,
+      "name_el": "ΕΔΡΑ ΓΡΑΙΚΙΚΟ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΓΡΑΙΚΙΚΟ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "name_el": "ΕΔΡΑ ΚΑΤΑΡΡΑΚΤΗΣ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΑΤΑΡΡΑΚΤΗΣ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "name_el": "ΕΔΡΑ ΚΟΥΚΚΟΥΛΙΑ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΟΥΚΚΟΥΛΙΑ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "name_el": "ΕΔΡΑ ΚΤΙΣΤΑΔΕΣ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΤΙΣΤΑΔΕΣ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "name_el": "ΕΔΡΑ ΛΕΠΙΑΝΑ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΛΕΠΙΑΝΑ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "name_el": "ΕΔΡΑ ΜΙΚΡΟΣΠΗΛΙΑ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΜΙΚΡΟΣΠΗΛΙΑ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "name_el": "ΕΔΡΑ ΡΑΜΙΑ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΡΑΜΙΑ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "name_el": "ΕΔΡΑ ΑΝΕΜΟΡΡΑΧΗ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΑΝΕΜΟΡΡΑΧΗ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 48,
+      "name_el": "ΕΔΡΑ ΔΙΣΤΡΑΤΟ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΔΙΣΤΡΑΤΟ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 49,
+      "name_el": "ΕΔΡΑ ΚΑΤΩ ΑΘΑΜΑΝΙΟ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΑΤΩ ΑΘΑΜΑΝΙΟ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 50,
+      "name_el": "ΕΔΡΑ ΚΑΤΩ ΚΑΛΕΝΤΙΝΗ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΑΤΩ ΚΑΛΕΝΤΙΝΗ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 51,
+      "name_el": "ΕΔΡΑ ΚΑΨΑΛΑ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΑΨΑΛΑ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 52,
+      "name_el": "ΕΔΡΑ ΚΕΝΤΡΙΚΟ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΕΝΤΡΙΚΟ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 53,
+      "name_el": "ΕΔΡΑ ΚΥΨΕΛΗ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΚΥΨΕΛΗ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 54,
+      "name_el": "ΕΔΡΑ ΜΕΛΙΣΣΟΥΡΓΟΙ",
+      "name_page": 5,
+      "source_id": "invitation-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΔΡΑ ΜΕΛΙΣΣΟΥΡΓΟΙ",
+          "page": 5,
+          "source_id": "invitation-2025"
+        }
+      ]
+    }
+  ]
+}

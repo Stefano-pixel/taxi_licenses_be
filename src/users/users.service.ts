@@ -5,7 +5,8 @@ import {
 } from '@nestjs/common';
 import { and, eq, isNull, sql } from 'drizzle-orm';
 import { DatabaseService } from '../database/database.service';
-import { users, type User } from '../database/schema';
+import { accountDeletions, users, type User } from '../database/schema';
+import { createHash } from 'node:crypto';
 
 export type PublicUser = Pick<User, 'id' | 'email' | 'firstName' | 'lastName'>;
 
@@ -44,6 +45,18 @@ export class UsersService {
         await tx.execute(
           sql`select pg_advisory_xact_lock(hashtextextended(${identity.subject}, 0))`,
         );
+        const [deleted] = await tx
+          .select()
+          .from(accountDeletions)
+          .where(
+            eq(
+              accountDeletions.subjectHash,
+              createHash('sha256').update(identity.subject).digest('hex'),
+            ),
+          )
+          .limit(1);
+        if (deleted)
+          throw new ForbiddenException('Account deletion has been requested');
         const [existing] = await tx
           .select()
           .from(users)

@@ -3,8 +3,9 @@ import type { LicenseStatus } from './dto/create-license.dto';
 export type LicenseResponse = {
   id: string;
   ownerUserId: string | null;
-  cityCode: string;
-  city: string;
+  taxiBaseId: number;
+  taxiBaseCode: string;
+  taxiBase: string;
   email: string | null;
   phone: string | null;
   facebook: string | null;

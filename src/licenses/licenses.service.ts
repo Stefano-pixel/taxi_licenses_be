@@ -21,7 +21,7 @@ import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import { DatabaseService } from '../database/database.service';
 import {
-  cities,
+  taxiBases,
   licenseVehicles,
   taxiLicenses,
   vehiclePhotos,
@@ -31,6 +31,7 @@ import { CreateLicenseDto, VehicleDto } from './dto/create-license.dto';
 import { UpdateLicenseDto } from './dto/update-license.dto';
 import { ListLicensesQueryDto } from './dto/list-licenses-query.dto';
 import type { LicenseResponse } from './license-response';
+import { locationFilter } from '../taxi-bases/location-filter';
 
 // metadata() invokes native loaders before format validation. Block SVG at the
 // loader boundary, including uploads disguised with an allowed Content-Type.
@@ -84,7 +85,7 @@ export class LicensesService {
         .insert(taxiLicenses)
         .values({
           ...data,
-          cityId: data.cityId!,
+          taxiBaseId: data.taxiBaseId!,
           status: dto.status,
           ownerUserId: userId,
         })
@@ -96,6 +97,8 @@ export class LicensesService {
 
   async findAll(query: ListLicensesQueryDto, userId?: string) {
     const { page, limit } = query;
+    if (query.location && query.taxiBase)
+      throw new BadRequestException('Select one location or taxi seat');
     if (
       query.minPrice !== undefined &&
       query.maxPrice !== undefined &&
@@ -107,7 +110,8 @@ export class LicensesService {
     }
     const where = and(
       userId ? eq(taxiLicenses.ownerUserId, userId) : undefined,
-      query.city ? eq(cities.code, query.city) : undefined,
+      query.taxiBase ? eq(taxiBases.code, query.taxiBase) : undefined,
+      locationFilter(query.location),
       query.status ? eq(taxiLicenses.status, query.status) : undefined,
       query.minPrice !== undefined
         ? gte(taxiLicenses.price, query.minPrice.toFixed(2))
@@ -122,18 +126,26 @@ export class LicensesService {
         const [{ total }] = await tx
           .select({ total: count() })
           .from(taxiLicenses)
-          .innerJoin(cities, eq(cities.id, taxiLicenses.cityId))
+          .innerJoin(taxiBases, eq(taxiBases.id, taxiLicenses.taxiBaseId))
           .where(where);
         const rows = await tx
           .select({
             license: taxiLicenses,
-            city: cities.nameEn,
-            cityCode: cities.code,
+            taxiBase: this.displayName(query.lang),
+            taxiBaseCode: taxiBases.code,
           })
           .from(taxiLicenses)
-          .innerJoin(cities, eq(cities.id, taxiLicenses.cityId))
+          .innerJoin(taxiBases, eq(taxiBases.id, taxiLicenses.taxiBaseId))
           .where(where)
-          .orderBy(desc(taxiLicenses.createdAt), desc(taxiLicenses.id))
+          .orderBy(
+            ...(query.sort === 'price_asc'
+              ? [sql`${taxiLicenses.price} asc nulls last`]
+              : query.sort === 'price_desc'
+                ? [sql`${taxiLicenses.price} desc nulls last`]
+                : []),
+            desc(taxiLicenses.createdAt),
+            desc(taxiLicenses.id),
+          )
           .limit(limit)
           .offset((page - 1) * limit);
         return { items: await this.serialize(tx, rows), total, page, limit };
@@ -142,11 +154,14 @@ export class LicensesService {
     );
   }
 
-  findOne(id: string) {
-    return this.databaseService.db.transaction((tx) => this.readOne(tx, id), {
-      isolationLevel: 'repeatable read',
-      accessMode: 'read only',
-    });
+  findOne(id: string, lang: 'el' | 'en' | 'latin' = 'en') {
+    return this.databaseService.db.transaction(
+      (tx) => this.readOne(tx, id, lang),
+      {
+        isolationLevel: 'repeatable read',
+        accessMode: 'read only',
+      },
+    );
   }
 
   async update(id: string, dto: UpdateLicenseDto, userId: string) {
@@ -405,14 +420,14 @@ export class LicensesService {
     dto: CreateLicenseDto | UpdateLicenseDto,
   ): Promise<Partial<NewTaxiLicense>> {
     const data: Partial<NewTaxiLicense> = {};
-    if (dto.cityCode !== undefined) {
-      const [city] = await db
-        .select({ id: cities.id })
-        .from(cities)
-        .where(eq(cities.code, dto.cityCode))
+    if (dto.taxiBaseCode !== undefined) {
+      const [taxiBase] = await db
+        .select({ id: taxiBases.id })
+        .from(taxiBases)
+        .where(eq(taxiBases.code, dto.taxiBaseCode))
         .limit(1);
-      if (!city) throw new BadRequestException('Select a valid city');
-      data.cityId = city.id;
+      if (!taxiBase) throw new BadRequestException('Select a valid taxi base');
+      data.taxiBaseId = taxiBase.id;
     }
     for (const field of contactFields)
       if (dto[field] !== undefined) data[field] = dto[field];
@@ -451,15 +466,29 @@ export class LicensesService {
     }
   }
 
-  private async readOne(db: Connection, id: string) {
+  private displayName(lang: 'el' | 'en' | 'latin' = 'en') {
+    const [display, original] =
+      lang === 'el'
+        ? [taxiBases.displayNameEl, taxiBases.nameEl]
+        : lang === 'latin'
+          ? [taxiBases.displayNameLatin, taxiBases.nameLatin]
+          : [taxiBases.displayNameEn, taxiBases.nameEn];
+    return sql<string>`coalesce(nullif(btrim(${display}), ''), ${original})`;
+  }
+
+  private async readOne(
+    db: Connection,
+    id: string,
+    lang: 'el' | 'en' | 'latin' = 'en',
+  ) {
     const rows = await db
       .select({
         license: taxiLicenses,
-        city: cities.nameEn,
-        cityCode: cities.code,
+        taxiBase: this.displayName(lang),
+        taxiBaseCode: taxiBases.code,
       })
       .from(taxiLicenses)
-      .innerJoin(cities, eq(cities.id, taxiLicenses.cityId))
+      .innerJoin(taxiBases, eq(taxiBases.id, taxiLicenses.taxiBaseId))
       .where(eq(taxiLicenses.id, id))
       .limit(1);
     if (!rows.length) throw new NotFoundException('License not found');
@@ -468,7 +497,7 @@ export class LicensesService {
 
   private async serialize(
     db: Connection,
-    rows: { license: TaxiLicense; city: string; cityCode: string }[],
+    rows: { license: TaxiLicense; taxiBase: string; taxiBaseCode: string }[],
   ): Promise<LicenseResponse[]> {
     if (!rows.length) return [];
     const vehicles = await db
@@ -530,10 +559,10 @@ export class LicensesService {
       });
       grouped.set(vehicle.licenseId, list);
     }
-    return rows.map(({ license, city, cityCode }) => ({
+    return rows.map(({ license, taxiBase, taxiBaseCode }) => ({
       ...license,
-      city,
-      cityCode,
+      taxiBase,
+      taxiBaseCode,
       price: license.price === null ? null : Number(license.price),
       vehicles: grouped.get(license.id) ?? [],
     }));

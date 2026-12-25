@@ -1,0 +1,384 @@
+{
+  "regional_unit": "54",
+  "associations": [
+    {
+      "taxi_base_code": "taxi-base-54001",
+      "elstat_code": "54010101",
+      "name_el": "Δημοτική Κοινότητα Αγίου Κηρύκου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540101",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 381,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 20,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54001",
+      "elstat_code": "54010102",
+      "name_el": "Δημοτική Κοινότητα Περδικίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540101",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54001",
+      "elstat_code": "54010103",
+      "name_el": "Δημοτική Κοινότητα Χρυσοστόμου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540101",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54002",
+      "elstat_code": "54010201",
+      "name_el": "Δημοτική Κοινότητα Ευδήλου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 8,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54002",
+      "elstat_code": "54010202",
+      "name_el": "Δημοτική Κοινότητα Αρεθούσης",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54002",
+      "elstat_code": "54010203",
+      "name_el": "Δημοτική Κοινότητα Δάφνης",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54002",
+      "elstat_code": "54010204",
+      "name_el": "Δημοτική Κοινότητα Καραβοστάμου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54002",
+      "elstat_code": "54010205",
+      "name_el": "Δημοτική Κοινότητα Μαγγανίτου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 382,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54002",
+      "elstat_code": "54010206",
+      "name_el": "Δημοτική Κοινότητα Φραντάτου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540102",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 383,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 8,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54003",
+      "elstat_code": "54010301",
+      "name_el": "Δημοτική Κοινότητα Ραχών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540103",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΡΑΧΩΝ",
+      "source_text_verbatim": "ΡΑΧΩΝ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 383,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 13,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54003",
+      "elstat_code": "54010302",
+      "name_el": "Δημοτική Κοινότητα Αγίου Πολυκάρπου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540103",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΡΑΧΩΝ",
+      "source_text_verbatim": "ΡΑΧΩΝ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 383,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 9,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54003",
+      "elstat_code": "54010303",
+      "name_el": "Δημοτική Κοινότητα Καρκιναγρίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5401",
+      "municipal_unit_elstat_code": "540103",
+      "source_name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΡΑΧΩΝ",
+      "source_text_verbatim": "ΡΑΧΩΝ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 383,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit",
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-54004",
+      "elstat_code": "54020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Φούρνων Κορσεών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5402",
+      "municipal_unit_elstat_code": "540200",
+      "source_name_el": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ",
+      "source_text_verbatim": "ΝΩΝ ΚΟΡΣΕΩΝ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 383,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipality",
+      "rationale": "The minor-island table in decision114/2012 expressly names the municipality as the seat; Limnos is additionally unified by87/2012 on the same page. Its ELSTAT communities and subordinate settlements are included by administrative scope, not island proximity.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 22,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    }
+  ],
+  "unresolved": [],
+  "approval_status": "pending_user_review"
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "regional_unit": "37",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T16:39:35.508Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/achaia-taxi-base-municipal-communities.json": "52210fcbcc5aa70fede5605f43bf0651675e502722b3a3742605e59327dbd91f",
+    "data/taxi-bases/datasets/achaia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/taxi-bases/datasets/achaia-taxi-bases-raw.json": "9ffb505e8bdda2ae4917ed2766e4c2e2c58bd337143637d1c7e65404589c702b",
+    "data/taxi-bases/datasets/achaia-taxi-bases-v2.json": "53932641fb3a2726ac17514fc8b33be681d8d369c05e40a7256738b29c60a2ad",
+    "data/taxi-bases/manifests/37.json": "07c75e947750dcfaf2ace2f12424913d9c840e67989621b17e741e855b1d7d8e",
+    "data/taxi-bases/reports/achaia-documentary-verification.json": "61f7c93c033326141ba0324a303b385f248ea5693e0b0a58e368fcfee8f0a278",
+    "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json": "f15eeac1d14dd9961a0f697a2e998095d4fbab81e749c025f60bfbea0cac3806",
+    "data/taxi-bases/reports/achaia-territorial-register.json": "8b4c6e83f5d058dd576c1cd64b6cc5091ac3db9bc8fecad0b036abdb3ce51a48",
+    "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/western-greece/achaia-invitation-2015.pdf": "f429281eb94061fde3223c6e05c799018ae3731b3936e5a91249d256c5ae4f63",
+    "data/taxi-bases/sources/western-greece/national-conversion-b-6582-2026.pdf": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+    "data/taxi-bases/sources/western-greece/western-fek-b-2549-2012.pdf": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+    "data/taxi-bases/sources/western-greece/western-fek-b-2755-2025.pdf": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Whole historical districts are linked through documented administrative correspondence and the current ELSTAT hierarchy, cross-checked against every seat. This is an administrative inference, not geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to find a later amendment does not prove that none exists.",
+      "License invitations and vehicle-conversion tables are follow-up evidence, not exhaustive territorial registers. Reconstructed statutory seats do not imply zero registered taxis.",
+      "Approvals remain pending_user_review. Test approvals may exist only in the isolated copy. No project database access.",
+      "The constitutive merger act for Erineos with Aigio-Diakopto-Sympoliteia has not been recovered. Their combined seat is expressly listed in the adopted regional FEK B2755/2025 p3 and national FEK B6582/2026 p3.",
+      "Twenty historical Farron/Tritaia seats are statutory administrative reconstructions, not entries inferred from a license invitation."
+    ],
+    "missing_documents": [
+      "Constitutive regional act and publication merging Erineos with Aigio-Diakopto-Sympoliteia, subsequently listed together in 2025 and 2026."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/achaia-documentary-verification.json",
+      "data/taxi-bases/reports/achaia-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

@@ -1,0 +1,605 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Δίου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δίου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Αγίου Σπυρίδωνος",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγίου Σπυρίδωνος",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Βροντούς",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βροντούς",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Καρίτσης",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καρίτσης",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Κονταριωτίσσης",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κονταριωτίσσης",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "Δήμος Λιτοχώρου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Λιτοχώρου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "Κολινδρού",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κολινδρού",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "Καστανέας",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καστανέας",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "Λιβαδίου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λιβαδίου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "Ρυακίων",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ρυακίων",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "Αιγινίου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αιγινίου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "Καταχά",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καταχά",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "Μακρυγιάλου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μακρυγιάλου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "Μεθώνης",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μεθώνης",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "Νέας Αγαθουπόλεως",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νέας Αγαθουπόλεως",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "Παλαιού Ελευθεροχωρίου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Παλαιού Ελευθεροχωρίου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "Κορινού",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κορινού",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "Κούκκου",
+      "name_page": 11,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κούκκου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "Σεβαστής",
+      "name_page": 12,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σεβαστής",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "Βρίας",
+      "name_page": 12,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βρίας",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "Ελατοχωρίου",
+      "name_page": 12,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ελατοχωρίου",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "Ρητίνης",
+      "name_page": 12,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ρητίνης",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "ΕΔΡΑ ΠΥΔΝΑΣ",
+      "name_page": 12,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αλωνίων",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Παλαιοστάνης",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Πύδνας",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Σφενδαμίου",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1103"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "ΕΔΡΑ ΠΕΤΡΑΣ",
+      "name_page": 12,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγίου Δημητρίου",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Λόφου",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Μηλιάς",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Μοσχοχωρίου",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Φωτεινών",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "ΕΔΡΑ ΕΛΑΦΙΝΑΣ",
+      "name_page": 13,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αρωνά",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Ελάφου",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Εξοχής",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Καταλωνίων",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Λαγορράχης",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Μοσχοποτάμου",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Παλαιού Κεραμιδίου",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Τριλόφου",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "ΕΔΡΑ ΑΝΑΤΟΛΙΚΟΥ ΟΛΥΜΠΟΥ",
+      "name_page": 13,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λεπτοκαρυάς",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Παντελεήμονος",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Πλαταμώνος",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Πόρων",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Σκοτίνης",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "ΕΔΡΑ ΚΑΤΕΡΙΝΗΣ",
+      "name_page": 13,
+      "source_id": "fek-b-2506-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καλλιθέας",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Παραλίας",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Περιστάσεως",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κατερίνης",
+          "page": 13,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Κάτω Αγίου Ιωάννου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Νέας Τραπεζούντος",
+          "page": 12,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Γανοχώρας",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Άνω Αγίου Ιωάννου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Σβορώνου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Νεοκαισαρείας",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1101"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Νέας Εφέσου",
+          "page": 11,
+          "source_id": "fek-b-2506-2012",
+          "municipality_elstat_code": "1102"
+        }
+      ]
+    }
+  ]
+}

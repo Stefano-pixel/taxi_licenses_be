@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "regional_unit": "23",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T13:56:08.275Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/taxi-bases/datasets/karditsa-taxi-base-municipal-communities.json": "b1417c728fca5f4ab29985b55821cd73dc4b21581ba5231b97bb33cab3adf77f",
+    "data/taxi-bases/datasets/karditsa-taxi-bases-raw.json": "a5d2eb1d5563396f1800636116d472a16f8b4dbe730a03fe1fa917bed021a6ce",
+    "data/taxi-bases/datasets/karditsa-taxi-bases.json": "007d62d37622581a2c72c5208e9efcc8a91111744fe1cc455331957d05126201",
+    "data/taxi-bases/manifests/23.json": "412a863d1a6a19fff6a630456f14c4047fcab814b56c1aba7a0564b603236222",
+    "data/taxi-bases/reports/karditsa-documentary-verification.json": "bc0307d7cd950156b2af6ac037a16b529b0797783f207a18bd2bac2453af747b",
+    "data/taxi-bases/reports/karditsa-nominal-resolution-evidence.json": "f4ad62d69f3625644acd663b5ec1350d71f8e9791e4de7c603803a6300d19425",
+    "data/taxi-bases/reports/thessaly-23-26-supplemental-evidence.json": "3871ede4df5afbca6008dd7c668a952f3f40a58de99873688559b75bd54a3af2",
+    "data/taxi-bases/sources/thessaly/karditsa-invitation-2024.pdf": "0cb7e525ed5a2833e42abbc28f5e89190b3c855f501346f11500440370a81029",
+    "data/taxi-bases/sources/thessaly/karditsa-seat-decision-2013.pdf": "01b1d3c5913314aeaea8408d55acc5e5a0647aeb0d136511c6b5dcfbe89aa39a"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and the complete amendment chain through 2026-12-24 have not been exhaustively certified.",
+      "Full-district to current-community relationships use administrative continuity and the complete-seat exclusion cross-check; they are not independent boundary certifications.",
+      "The 2024 invitation p.1 lists 3/2013 but p.2 explicitly cites 13/2013. The territorial source is FEK B313/2013.",
+      "Agioi Apostoloi occurs in more than one historical context; no cross-parent link is inferred from its name alone."
+    ],
+    "missing_documents": [],
+    "evidence": [
+      "data/taxi-bases/reports/karditsa-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/karditsa-documentary-verification.json",
+      "data/taxi-bases/reports/thessaly-23-26-supplemental-evidence.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

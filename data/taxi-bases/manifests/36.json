@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "regional_unit": "36",
+  "scope": [
+    "36"
+  ],
+  "sources": [
+    {
+      "id": "ionian-fek-b-3564-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120203564.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-fek-b-3564-2012.pdf",
+      "sha256": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "bytes": 2686929,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official census community and settlement hierarchy; current code correspondence"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-53863-6",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/01/Ψ26Α7ΛΕ-ΦΗΣ.pdf-ΟΡΘΗ-ΕΠΑΝΑΛΛΗΨΗ_3ης-Πρόσκλησης-εκδήλωσης-ενδιαφέροντος-για-7-θέσια-9-θέσια-ΕΔΧ-TAXI.pdf-signed.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-53863-6.pdf",
+      "sha256": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "bytes": 381656,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-59164-4",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/11/63097ΛΕ-89Λ.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-59164-4.pdf",
+      "sha256": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f",
+      "bytes": 486546,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/lefkada-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/lefkada-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/lefkada-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/lefkada-taxi-base-settlements.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-36008",
+      "settlement_elstat_code": "3601040101",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 54,
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: 3601040101. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), Law 2539/1997 article 1 and circular A24679/2067 paragraph 2 preserve a territorial seat for the historical community, independently of registered taxis. No acquired merger includes this historical district. Law 2539 p54 section 34.6 separately identifies the former communities Kalamos and Episkopi. They now form community 36010401, so only the individually identified eponymous settlement is linked. Formikoula has no demonstrated pre-merger parent and is excluded. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-36009",
+      "settlement_elstat_code": "3601040102",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 54,
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: 3601040102. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), Law 2539/1997 article 1 and circular A24679/2067 paragraph 2 preserve a territorial seat for the historical community, independently of registered taxis. No acquired merger includes this historical district. Law 2539 p54 section 34.6 separately identifies the former communities Kalamos and Episkopi. They now form community 36010401, so only the individually identified eponymous settlement is linked. Formikoula has no demonstrated pre-merger parent and is excluded. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-36001",
+      "name_el": "Απολλωνίων",
+      "name_en": "Apollonii",
+      "name_latin": "Apollonii"
+    },
+    "2": {
+      "code": "taxi-base-36002",
+      "name_el": "Ελλομένου",
+      "name_en": "Ellomeno",
+      "name_latin": "Ellomeno"
+    },
+    "3": {
+      "code": "taxi-base-36003",
+      "name_el": "Καρυάς",
+      "name_en": "Karya",
+      "name_latin": "Karya"
+    },
+    "4": {
+      "code": "taxi-base-36004",
+      "name_el": "Λευκάδας",
+      "name_en": "Lefkada",
+      "name_latin": "Lefkada"
+    },
+    "5": {
+      "code": "taxi-base-36005",
+      "name_el": "Σφακιωτών",
+      "name_en": "Sfakiotes",
+      "name_latin": "Sfakiotes"
+    },
+    "6": {
+      "code": "taxi-base-36006",
+      "name_el": "Μεγανησίου",
+      "name_en": "Meganissi",
+      "name_latin": "Meganissi"
+    },
+    "7": {
+      "code": "taxi-base-36007",
+      "name_el": "Καστού",
+      "name_en": "Kastos",
+      "name_latin": "Kastos"
+    },
+    "8": {
+      "code": "taxi-base-36008",
+      "name_el": "Καλάμου",
+      "name_en": "Kalamos",
+      "name_latin": "Kalamos"
+    },
+    "9": {
+      "code": "taxi-base-36009",
+      "name_el": "Επισκοπής",
+      "name_en": "Episkopi",
+      "name_latin": "Episkopi"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "36010201",
+        "36010202",
+        "36010203",
+        "36010204",
+        "36010205",
+        "36010206",
+        "36010207",
+        "36010208",
+        "36010209",
+        "36010210",
+        "36010211",
+        "36010212",
+        "36010213"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36001. Decision 110-7/2012, FEK B3564 p8 left lower column assigns the whole named former municipality. Current ELSTAT municipal-unit membership provides the administrative crosswalk, including minor islands where the whole municipality is explicitly assigned.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "36010301",
+        "36010302",
+        "36010303",
+        "36010304",
+        "36010305",
+        "36010306",
+        "36010307",
+        "36010308",
+        "36010309"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36002. Decision 110-7/2012, FEK B3564 p8 left lower column assigns the whole named former municipality. Current ELSTAT municipal-unit membership provides the administrative crosswalk, including minor islands where the whole municipality is explicitly assigned.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "36010501",
+        "36010502",
+        "36010503"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36003. Decision 110-7/2012, FEK B3564 p8 left lower column assigns the whole named former municipality. Current ELSTAT municipal-unit membership provides the administrative crosswalk, including minor islands where the whole municipality is explicitly assigned.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "36010101",
+        "36010102",
+        "36010103",
+        "36010104",
+        "36010105",
+        "36010106",
+        "36010107",
+        "36010108"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36004. Decision 110-7/2012, FEK B3564 p8 left lower column assigns the whole named former municipality. Current ELSTAT municipal-unit membership provides the administrative crosswalk, including minor islands where the whole municipality is explicitly assigned.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "36010701",
+        "36010702",
+        "36010703",
+        "36010704",
+        "36010705",
+        "36010706",
+        "36010707"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36005. Decision 110-7/2012, FEK B3564 p8 left lower column assigns the whole named former municipality. Current ELSTAT municipal-unit membership provides the administrative crosswalk, including minor islands where the whole municipality is explicitly assigned.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "36020001",
+        "36020002",
+        "36020003"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36006. Decision 110-7/2012, FEK B3564 p8 left lower column assigns the whole named former municipality. Current ELSTAT municipal-unit membership provides the administrative crosswalk, including minor islands where the whole municipality is explicitly assigned.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "36010601"
+      ],
+      "evidence": "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json: taxi-base-36007. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), Law 2539/1997 article 1 and circular A24679/2067 paragraph 2 preserve a territorial seat for the historical community, independently of registered taxis. No acquired merger includes this historical district. Law 2539 p54 section 34C leaves Kastos unchanged; decision 110-7 does not include it in another seat.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Territorial FEK p8 inspected in two columns. Historical pages and adopted merger operative pages reviewed; see unit visual-review report. No claim that all ancillary pages were visually reviewed.",
+    "source_hashes": {
+      "ionian-fek-b-3564-2012": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "ionian-invitation-53863-6": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "ionian-invitation-59164-4": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is supported by historical lists and the current ELSTAT hierarchy, cross-checked against every seat in the unit. This is an explicit administrative inference, not a geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to locate a later amendment does not prove that none exists.",
+      "License invitations are follow-up evidence only and are not an exhaustive territorial register. Registered taxi counts are not inferred to be zero for reconstructed statutory seats.",
+      "Approvals remain pending_user_review. Any trial authorization exists only in the isolated test copy; no project database access is authorized."
+    ],
+    "missing_documents": [
+      "Pre-1997 official settlement allocation to Kalamos or Episkopi, or an explicit taxi territorial decision."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/lefkada-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/lefkada-documentary-verification.json",
+      "data/taxi-bases/reports/lefkada-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/lefkada-taxi-bases.json": "d79a6d90db85789e2151d85ade48c0f62c53fc8bc5d4f0779bc367ed8ba35e96",
+    "data/taxi-bases/datasets/lefkada-taxi-base-municipal-communities.json": "a5f78ec3ad128285d86be9aa66e841a1f7232b31a46dcabbe475d9eee5463019",
+    "data/taxi-bases/datasets/lefkada-taxi-base-settlements.json": "b791f48480924caaafae85dc2d6717612ac76d585fd1dc85cd5e680fa144df5d"
+  }
+}

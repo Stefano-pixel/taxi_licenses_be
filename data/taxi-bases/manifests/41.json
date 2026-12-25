@@ -1,0 +1,1256 @@
+{
+  "version": 1,
+  "regional_unit": "41",
+  "scope": [
+    "41"
+  ],
+  "sources": [
+    {
+      "id": "peloponnese-decision-340-2013",
+      "url": "https://diavgeia.gov.gr/doc/ΒΛ9Ω7Λ1-ΡΒΧ",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf",
+      "sha256": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "bytes": 321785,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-conversion-2026",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2026/11/PROSKLISI-EKDILOSIS-ENDIAFERONTOS-ANTIKATASTASI-EDCH-TAXI-SE-POLYTHESIA-Ps6OS7L1-M3A.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf",
+      "sha256": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "bytes": 686407,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/argolis-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/argolis-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/argolis-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/argolis-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-41001",
+      "name_el": "Ναυπλιέων",
+      "name_en": "Nafplio",
+      "name_latin": "Nafplio"
+    },
+    "2": {
+      "code": "taxi-base-41002",
+      "name_el": "Αρίας",
+      "name_en": "Aria",
+      "name_latin": "Aria"
+    },
+    "3": {
+      "code": "taxi-base-41003",
+      "name_el": "Λευκακίων",
+      "name_en": "Lefkakia",
+      "name_latin": "Lefkakia"
+    },
+    "4": {
+      "code": "taxi-base-41004",
+      "name_el": "Πυργιωτίκων",
+      "name_en": "Pyrgiotika",
+      "name_latin": "Pyrgiotika"
+    },
+    "5": {
+      "code": "taxi-base-41005",
+      "name_el": "Δρεπάνου",
+      "name_en": "Drepano",
+      "name_latin": "Drepano"
+    },
+    "6": {
+      "code": "taxi-base-41006",
+      "name_el": "Ασίνης",
+      "name_en": "Assini",
+      "name_latin": "Assini"
+    },
+    "7": {
+      "code": "taxi-base-41007",
+      "name_el": "Ιρίων",
+      "name_en": "Iria",
+      "name_latin": "Iria"
+    },
+    "8": {
+      "code": "taxi-base-41008",
+      "name_el": "Καρνεζαίικων",
+      "name_en": "Karnezeika",
+      "name_latin": "Karnezeika"
+    },
+    "9": {
+      "code": "taxi-base-41009",
+      "name_el": "Τολού",
+      "name_en": "Tolo",
+      "name_latin": "Tolo"
+    },
+    "10": {
+      "code": "taxi-base-41010",
+      "name_el": "Αγίας Τριάδας",
+      "name_en": "Aghia Triada",
+      "name_latin": "Aghia Triada"
+    },
+    "11": {
+      "code": "taxi-base-41011",
+      "name_el": "Ανυφίου",
+      "name_en": "Anyfio",
+      "name_latin": "Anyfio"
+    },
+    "12": {
+      "code": "taxi-base-41012",
+      "name_el": "Αραχναίου",
+      "name_en": "Arachneo",
+      "name_latin": "Arachneo"
+    },
+    "13": {
+      "code": "taxi-base-41013",
+      "name_el": "Αργολικού",
+      "name_en": "Argoliko",
+      "name_latin": "Argoliko"
+    },
+    "14": {
+      "code": "taxi-base-41014",
+      "name_el": "Ηραίου",
+      "name_en": "Ireo",
+      "name_latin": "Ireo"
+    },
+    "15": {
+      "code": "taxi-base-41015",
+      "name_el": "Μάνεση",
+      "name_en": "Manessis",
+      "name_latin": "Manessis"
+    },
+    "16": {
+      "code": "taxi-base-41016",
+      "name_el": "Μιδέας",
+      "name_en": "Midea",
+      "name_latin": "Midea"
+    },
+    "17": {
+      "code": "taxi-base-41017",
+      "name_el": "Παναρίτη",
+      "name_en": "Panaritis",
+      "name_latin": "Panaritis"
+    },
+    "18": {
+      "code": "taxi-base-41018",
+      "name_el": "Πουλλακίδας",
+      "name_en": "Poullakida",
+      "name_latin": "Poullakida"
+    },
+    "19": {
+      "code": "taxi-base-41019",
+      "name_el": "Νέας Τίρυνθας",
+      "name_en": "Nea Tiryntha",
+      "name_latin": "Nea Tiryntha"
+    },
+    "20": {
+      "code": "taxi-base-41020",
+      "name_el": "Αγίου Αδριανού",
+      "name_en": "Aghios Adrianos",
+      "name_latin": "Aghios Adrianos"
+    },
+    "21": {
+      "code": "taxi-base-41021",
+      "name_el": "Νέου Ροεινού",
+      "name_en": "Neo Roino",
+      "name_latin": "Neo Roino"
+    },
+    "22": {
+      "code": "taxi-base-41022",
+      "name_el": "Άργους",
+      "name_en": "Argos",
+      "name_latin": "Argos"
+    },
+    "23": {
+      "code": "taxi-base-41023",
+      "name_el": "Δαλαμανάρας",
+      "name_en": "Dalamanara",
+      "name_latin": "Dalamanara"
+    },
+    "24": {
+      "code": "taxi-base-41024",
+      "name_el": "Ελληνικού",
+      "name_en": "Elliniko",
+      "name_latin": "Elliniko"
+    },
+    "25": {
+      "code": "taxi-base-41025",
+      "name_el": "Ήρας",
+      "name_en": "Ira",
+      "name_latin": "Ira"
+    },
+    "26": {
+      "code": "taxi-base-41026",
+      "name_el": "Ινάχου",
+      "name_en": "Inachos",
+      "name_latin": "Inachos"
+    },
+    "27": {
+      "code": "taxi-base-41027",
+      "name_el": "Κεφαλαρίου",
+      "name_en": "Kefalari",
+      "name_latin": "Kefalari"
+    },
+    "28": {
+      "code": "taxi-base-41028",
+      "name_el": "Κουρτακίου",
+      "name_en": "Kourtakio",
+      "name_latin": "Kourtakio"
+    },
+    "29": {
+      "code": "taxi-base-41029",
+      "name_el": "Λάλουκα",
+      "name_en": "Laloukas",
+      "name_latin": "Laloukas"
+    },
+    "30": {
+      "code": "taxi-base-41030",
+      "name_el": "Πυργέλλας",
+      "name_en": "Pyrgella",
+      "name_latin": "Pyrgella"
+    },
+    "31": {
+      "code": "taxi-base-41031",
+      "name_el": "Σκοτεινής",
+      "name_en": "Skotini",
+      "name_latin": "Skotini"
+    },
+    "32": {
+      "code": "taxi-base-41032",
+      "name_el": "Αγίου Νικολάου",
+      "name_en": "Aghios Nikolaos",
+      "name_latin": "Aghios Nikolaos"
+    },
+    "33": {
+      "code": "taxi-base-41033",
+      "name_el": "Αλέας",
+      "name_en": "Alea",
+      "name_latin": "Alea"
+    },
+    "34": {
+      "code": "taxi-base-41034",
+      "name_el": "Φρουσιούνας",
+      "name_en": "Froussiouna",
+      "name_latin": "Froussiouna"
+    },
+    "35": {
+      "code": "taxi-base-41035",
+      "name_el": "Αχλαδοκάμπου",
+      "name_en": "Achladokabos",
+      "name_latin": "Achladokabos"
+    },
+    "36": {
+      "code": "taxi-base-41036",
+      "name_el": "Κουτσοποδίου",
+      "name_en": "Koutsopodi",
+      "name_latin": "Koutsopodi"
+    },
+    "37": {
+      "code": "taxi-base-41037",
+      "name_el": "Βρουστίου",
+      "name_en": "Vroustio",
+      "name_latin": "Vroustio"
+    },
+    "38": {
+      "code": "taxi-base-41038",
+      "name_el": "Μαλαντρενίου",
+      "name_en": "Malandreni",
+      "name_latin": "Malandreni"
+    },
+    "39": {
+      "code": "taxi-base-41039",
+      "name_el": "Σχινοχωρίου",
+      "name_en": "Schinochori",
+      "name_latin": "Schinochori"
+    },
+    "40": {
+      "code": "taxi-base-41040",
+      "name_el": "Μύλων",
+      "name_en": "Myli",
+      "name_latin": "Myli"
+    },
+    "41": {
+      "code": "taxi-base-41041",
+      "name_el": "Ανδρίτσης",
+      "name_en": "Andritsa",
+      "name_latin": "Andritsa"
+    },
+    "42": {
+      "code": "taxi-base-41042",
+      "name_el": "Κιβερίου",
+      "name_en": "Kiveri",
+      "name_latin": "Kiveri"
+    },
+    "43": {
+      "code": "taxi-base-41043",
+      "name_el": "Σκαφιδακίου",
+      "name_en": "Skafidaki",
+      "name_latin": "Skafidaki"
+    },
+    "44": {
+      "code": "taxi-base-41044",
+      "name_el": "Λυρκείας",
+      "name_en": "Lyrkia",
+      "name_latin": "Lyrkia"
+    },
+    "45": {
+      "code": "taxi-base-41045",
+      "name_el": "Γυμνού",
+      "name_en": "Gymno",
+      "name_latin": "Gymno"
+    },
+    "46": {
+      "code": "taxi-base-41046",
+      "name_el": "Καπαρελλίου",
+      "name_en": "Kaparelli",
+      "name_latin": "Kaparelli"
+    },
+    "47": {
+      "code": "taxi-base-41047",
+      "name_el": "Καρυάς",
+      "name_en": "Karya",
+      "name_latin": "Karya"
+    },
+    "48": {
+      "code": "taxi-base-41048",
+      "name_el": "Κεφαλοβρύσου",
+      "name_en": "Kefalovrysso",
+      "name_latin": "Kefalovrysso"
+    },
+    "49": {
+      "code": "taxi-base-41049",
+      "name_el": "Νεοχωρίου",
+      "name_en": "Neochori",
+      "name_latin": "Neochori"
+    },
+    "50": {
+      "code": "taxi-base-41050",
+      "name_el": "Στέρνας",
+      "name_en": "Sterna",
+      "name_latin": "Sterna"
+    },
+    "51": {
+      "code": "taxi-base-41051",
+      "name_el": "Φρεγκαίνης",
+      "name_en": "Fregena",
+      "name_latin": "Fregena"
+    },
+    "52": {
+      "code": "taxi-base-41052",
+      "name_el": "Μυκηνών",
+      "name_en": "Mykines",
+      "name_latin": "Mykines"
+    },
+    "53": {
+      "code": "taxi-base-41053",
+      "name_el": "Λιμνών",
+      "name_en": "Limnes",
+      "name_latin": "Limnes"
+    },
+    "54": {
+      "code": "taxi-base-41054",
+      "name_el": "Μοναστηρακίου",
+      "name_en": "Monastiraki",
+      "name_latin": "Monastiraki"
+    },
+    "55": {
+      "code": "taxi-base-41055",
+      "name_el": "Μπόρσα",
+      "name_en": "Borsas",
+      "name_latin": "Borsas"
+    },
+    "56": {
+      "code": "taxi-base-41056",
+      "name_el": "Νέου Ηραίου",
+      "name_en": "Neo Ireo",
+      "name_latin": "Neo Ireo"
+    },
+    "57": {
+      "code": "taxi-base-41057",
+      "name_el": "Προσύμνης",
+      "name_en": "Prossymna",
+      "name_latin": "Prossymna"
+    },
+    "58": {
+      "code": "taxi-base-41058",
+      "name_el": "Φιχτίου",
+      "name_en": "Fichti",
+      "name_latin": "Fichti"
+    },
+    "59": {
+      "code": "taxi-base-41059",
+      "name_el": "Νέας Κίου",
+      "name_en": "Nea Kios",
+      "name_latin": "Nea Kios"
+    },
+    "60": {
+      "code": "taxi-base-41060",
+      "name_el": "Ασκληπιείου",
+      "name_en": "Asklipiio",
+      "name_latin": "Asklipiio"
+    },
+    "61": {
+      "code": "taxi-base-41061",
+      "name_el": "Αγίου Δημητρίου",
+      "name_en": "Aghios Dimitrios",
+      "name_latin": "Aghios Dimitrios"
+    },
+    "62": {
+      "code": "taxi-base-41062",
+      "name_el": "Αδαμίου",
+      "name_en": "Adamio",
+      "name_latin": "Adamio"
+    },
+    "63": {
+      "code": "taxi-base-41063",
+      "name_el": "Αρκαδικού",
+      "name_en": "Arkadiko",
+      "name_latin": "Arkadiko"
+    },
+    "64": {
+      "code": "taxi-base-41064",
+      "name_el": "Αρχαίας Επιδαύρου",
+      "name_en": "Archea Epidavros",
+      "name_latin": "Archea Epidavros"
+    },
+    "65": {
+      "code": "taxi-base-41065",
+      "name_el": "Δημαίνης",
+      "name_en": "Dimena",
+      "name_latin": "Dimena"
+    },
+    "66": {
+      "code": "taxi-base-41066",
+      "name_el": "Νέας Επιδαύρου",
+      "name_en": "Nea Epidavros",
+      "name_latin": "Nea Epidavros"
+    },
+    "67": {
+      "code": "taxi-base-41067",
+      "name_el": "Τραχειάς",
+      "name_en": "Trachia",
+      "name_latin": "Trachia"
+    },
+    "68": {
+      "code": "taxi-base-41068",
+      "name_el": "Κρανιδίου",
+      "name_en": "Kranidi",
+      "name_latin": "Kranidi"
+    },
+    "69": {
+      "code": "taxi-base-41069",
+      "name_el": "Διδύμων",
+      "name_en": "Didyma",
+      "name_latin": "Didyma"
+    },
+    "70": {
+      "code": "taxi-base-41070",
+      "name_el": "Κοιλάδος",
+      "name_en": "Kilada",
+      "name_latin": "Kilada"
+    },
+    "71": {
+      "code": "taxi-base-41071",
+      "name_el": "Πορτοχελίου",
+      "name_en": "Portocheli",
+      "name_latin": "Portocheli"
+    },
+    "72": {
+      "code": "taxi-base-41072",
+      "name_el": "Φούρνων",
+      "name_en": "Fourni",
+      "name_latin": "Fourni"
+    },
+    "73": {
+      "code": "taxi-base-41073",
+      "name_el": "Ερμιόνης",
+      "name_en": "Ermioni",
+      "name_latin": "Ermioni"
+    },
+    "74": {
+      "code": "taxi-base-41074",
+      "name_el": "Ηλιοκάστρου",
+      "name_en": "Iliokastro",
+      "name_latin": "Iliokastro"
+    },
+    "75": {
+      "code": "taxi-base-41075",
+      "name_el": "Θερμησίας",
+      "name_en": "Thermissia",
+      "name_latin": "Thermissia"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010101"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41001. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010102"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41002. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010103"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41003. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010104"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41004. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010201"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41005. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010202"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41006. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010203"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41007. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010204"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41008. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010205"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41009. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010301"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41010. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010302"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41011. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010303"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41012. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010304"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41013. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010305"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41014. Heraio under Midea in the 2013 table p19, distinct from Neo Heraio of Mykines on p18.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010306"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41015. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010307"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41016. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010308"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41017. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010309"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41018. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010401"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41019. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010402"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41020. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "41010403"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41021. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020101"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41022. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020102"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41023. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020103"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41024. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020104"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41025. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020105"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41026. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020106"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41027. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020107"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41028. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020108"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41029. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020109"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41030. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020201"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41031. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020202"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41032. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020203"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41033. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020204"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41034. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020301"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41035. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020401"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41036. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020402"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41037. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020403"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41038. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020404"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41039. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020501"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41040. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020502"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41041. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020503"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41042. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020504"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41043. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020601"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41044. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020602"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41045. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020603"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41046. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020604"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41047. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020605"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41048. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020606"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41049. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020607"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41050. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020608"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41051. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020701"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41052. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020702"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41053. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020703"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41054. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020704"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41055. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020705"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41056. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020706"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41057. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020707"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41058. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "41020801"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41059. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030101"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41060. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030102"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41061. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030103"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41062. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030104"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41063. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030201"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41064. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030202"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41065. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030203"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41066. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "41030204"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41067. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040101"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41068. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040102"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41069. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040103"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41070. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040104"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41071. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040105"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41072. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040201"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41073. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040202"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41074. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "41040203"
+      ],
+      "evidence": "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json: taxi-base-41075. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Adopted2013 decision p27, merger paragraphs and ambiguous table cells visually inspected. Exact canonical/verbatim separation retained. See visual review and historical crosswalk.",
+    "source_hashes": {
+      "peloponnese-decision-340-2013": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "peloponnese-conversion-2026": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+      "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+      "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+      "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+      "No user approval or project database access. Any test approval is confined to the isolated temporary repository."
+    ],
+    "missing_documents": [],
+    "evidence": [
+      "data/taxi-bases/reports/argolis-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/argolis-documentary-verification.json",
+      "data/taxi-bases/reports/argolis-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/argolis-taxi-bases.json": "8493e56f7fdd2d84625f33a2df4831285e9cbb5affd0e4819496bfbc47b94cf7",
+    "data/taxi-bases/datasets/argolis-taxi-base-municipal-communities.json": "7018de968a39bce0cb2581da4832cee18b207180dcc8d315fc6ad2ec6c1e1993",
+    "data/taxi-bases/datasets/argolis-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

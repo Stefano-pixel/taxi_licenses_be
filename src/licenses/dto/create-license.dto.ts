@@ -102,7 +102,7 @@ export class CreateLicenseDto {
   @IsString()
   @IsNotEmpty()
   @MaxLength(100)
-  cityCode!: string;
+  taxiBaseCode!: string;
 
   @Transform(optionalText)
   @IsOptional()

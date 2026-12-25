@@ -1,0 +1,2299 @@
+{
+  "regional_unit": "56",
+  "seats": [
+    {
+      "code": "taxi-base-56001",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΑΜΙΩΝ",
+      "name_en": "Samos",
+      "name_latin": "Samos",
+      "sequence": 1,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Σαμίων",
+      "source_position": {
+        "column": "left",
+        "x": 116,
+        "y": 520
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010101"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56002",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+      "name_en": "Aghios Konstantinos",
+      "name_latin": "Aghios Konstantinos",
+      "sequence": 2,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Αγίου Κωνσταντίνου",
+      "source_position": {
+        "column": "left",
+        "x": 88,
+        "y": 493
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010102"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56003",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΑΜΠΕΛΟΥ",
+      "name_en": "Abelos",
+      "name_latin": "Abelos",
+      "sequence": 3,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Αμπέλου",
+      "source_position": {
+        "column": "left",
+        "x": 113,
+        "y": 466
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010103"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56004",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΒΑΘΕΩΣ",
+      "name_en": "Vathy",
+      "name_latin": "Vathy",
+      "sequence": 4,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Βαθέος",
+      "source_position": {
+        "column": "left",
+        "x": 116,
+        "y": 440
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010104"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56005",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΒΟΥΡΛΙΩΤΩΝ",
+      "name_en": "Vourliotes",
+      "name_latin": "Vourliotes",
+      "sequence": 5,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Βουρλιωτών",
+      "source_position": {
+        "column": "left",
+        "x": 106,
+        "y": 413
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010105"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56006",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΚΚΑΡΙΟΥ",
+      "name_en": "Kokkari",
+      "name_latin": "Kokkari",
+      "sequence": 6,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Κοκκαρίου",
+      "source_position": {
+        "column": "left",
+        "x": 109,
+        "y": 381
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010106"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56007",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΑΝΟΛΑΤΩΝ",
+      "name_en": "Manolates",
+      "name_latin": "Manolates",
+      "sequence": 7,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Μανολατών",
+      "source_position": {
+        "column": "left",
+        "x": 107,
+        "y": 349
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010107"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56008",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΑΛΑΙΟΚΑΣΤΡΟΥ",
+      "name_en": "Paleokastro",
+      "name_latin": "Paleokastro",
+      "sequence": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Παλαιοκάστρου",
+      "source_position": {
+        "column": "left",
+        "x": 98,
+        "y": 323
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010108"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56009",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΤΑΥΡΙΝΗΔΩΝ",
+      "name_en": "Stavrinides",
+      "name_latin": "Stavrinides",
+      "sequence": 9,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Σταυρινήδων",
+      "source_position": {
+        "column": "left",
+        "x": 104,
+        "y": 296
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010109"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56010",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΑΡΛΟΒΑΣΙΩΝ",
+      "name_en": "Karlovassi",
+      "name_latin": "Karlovassi",
+      "sequence": 10,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Καρλοβασίων",
+      "source_position": {
+        "column": "left",
+        "x": 103,
+        "y": 254
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020101"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56011",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΑΓΙΩΝ ΘΕΟΔΩΡΩΝ",
+      "name_en": "Aghii Theodori",
+      "name_latin": "Aghii Theodori",
+      "sequence": 11,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Αγίων Θεοδώρων",
+      "source_position": {
+        "column": "left",
+        "x": 94,
+        "y": 227
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020102"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56012",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΔΡΑΚΑΙΩΝ",
+      "name_en": "Drakei",
+      "name_latin": "Drakei",
+      "sequence": 12,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Δρακαίων",
+      "source_position": {
+        "column": "left",
+        "x": 111,
+        "y": 201
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020103"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56013",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΑΣΤΑΝΕΑΣ",
+      "name_en": "Kastania",
+      "name_latin": "Kastania",
+      "sequence": 13,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Καστανέας",
+      "source_position": {
+        "column": "left",
+        "x": 108,
+        "y": 174
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020104"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56014",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΝΤΑΙΙΚΩΝ",
+      "name_en": "Konteika",
+      "name_latin": "Konteika",
+      "sequence": 14,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Κονταιίκων",
+      "source_position": {
+        "column": "left",
+        "x": 108,
+        "y": 148
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020105"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56015",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΝΤΑΚΑΙΙΚΩΝ",
+      "name_en": "Kontakeika",
+      "name_latin": "Kontakeika",
+      "sequence": 15,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Κοντακαίικων",
+      "source_position": {
+        "column": "left",
+        "x": 103,
+        "y": 121
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020106"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56016",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΣΜΑΔΑΙΩΝ",
+      "name_en": "Kosmadei",
+      "name_latin": "Kosmadei",
+      "sequence": 16,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Κοσμαδαίων",
+      "source_position": {
+        "column": "left",
+        "x": 105,
+        "y": 94
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020107"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56017",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΛΕΚΑ",
+      "name_en": "Leka",
+      "name_latin": "Leka",
+      "sequence": 17,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Λέκας",
+      "source_position": {
+        "column": "right",
+        "x": 363,
+        "y": 742
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020108"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56018",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΛΑΤΑΝΟΥ",
+      "name_en": "Platanos",
+      "name_latin": "Platanos",
+      "sequence": 18,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Πλατάνου",
+      "source_position": {
+        "column": "right",
+        "x": 355,
+        "y": 715
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020109"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56019",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΥΔΡΟΥΣΣΗΣ",
+      "name_en": "Ydroussa",
+      "name_latin": "Ydroussa",
+      "sequence": 19,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Υδρούσσης",
+      "source_position": {
+        "column": "right",
+        "x": 352,
+        "y": 688
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020110"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560201"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56020",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΑΡΑΘΟΚΑΜΠΟΥ",
+      "name_en": "Marathokabos",
+      "name_latin": "Marathokabos",
+      "sequence": 20,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Μαραθοκάμπου",
+      "source_position": {
+        "column": "right",
+        "x": 343,
+        "y": 635
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020201"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560202"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56021",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΑΛΛΙΘΕΑΣ",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea",
+      "sequence": 21,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Καλλιθέας",
+      "source_position": {
+        "column": "right",
+        "x": 354,
+        "y": 609
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020202"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560202"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56022",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΥΜΑΙΙΚΩΝ",
+      "name_en": "Koumeika",
+      "name_latin": "Koumeika",
+      "sequence": 22,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Κουμαιίκων",
+      "source_position": {
+        "column": "right",
+        "x": 352,
+        "y": 582
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020203"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560202"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56023",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΝΕΟΧΩΡΙΟΥ",
+      "name_en": "Neochori",
+      "name_latin": "Neochori",
+      "sequence": 23,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Νεοχωρίου",
+      "source_position": {
+        "column": "right",
+        "x": 353,
+        "y": 556
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020204"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560202"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56024",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΚΟΥΡΑΙΙΚΩΝ",
+      "name_en": "Skoureika",
+      "name_latin": "Skoureika",
+      "sequence": 24,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Σκουραιίκων",
+      "source_position": {
+        "column": "right",
+        "x": 350,
+        "y": 529
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56020205"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560202"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56025",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΥΘΑΓΟΡΕΙΟΥ",
+      "name_en": "Pythagorio",
+      "name_latin": "Pythagorio",
+      "sequence": 25,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Πυθαγορείου",
+      "source_position": {
+        "column": "right",
+        "x": 349,
+        "y": 487
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010201"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56026",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΚΟΥΜΑΡΑΔΑΙΩΝ",
+      "name_en": "Koumaradei",
+      "name_latin": "Koumaradei",
+      "sequence": 26,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Κουμαραδαίων",
+      "source_position": {
+        "column": "right",
+        "x": 345,
+        "y": 460
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010202"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56027",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΑΥΡΑΤΖΑΙΩΝ",
+      "name_en": "Mavratzei",
+      "name_latin": "Mavratzei",
+      "sequence": 27,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Μαυρατζαίων",
+      "source_position": {
+        "column": "right",
+        "x": 348,
+        "y": 434
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010203"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56028",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΕΣΟΓΕΙΟΥ",
+      "name_en": "Messogio",
+      "name_latin": "Messogio",
+      "sequence": 28,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Μεσογείου",
+      "source_position": {
+        "column": "right",
+        "x": 353,
+        "y": 407
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010204"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56029",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΥΛΩΝ",
+      "name_en": "Myli",
+      "name_latin": "Myli",
+      "sequence": 29,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Μύλων",
+      "source_position": {
+        "column": "right",
+        "x": 362,
+        "y": 380
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010205"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56030",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΜΥΤΙΛΗΝΙΩΝ",
+      "name_en": "Mytilinii",
+      "name_latin": "Mytilinii",
+      "sequence": 30,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Μυτιληνιών",
+      "source_position": {
+        "column": "right",
+        "x": 353,
+        "y": 354
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010206"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56031",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΑΓΩΝΔΟΥ",
+      "name_en": "Pagondas",
+      "name_latin": "Pagondas",
+      "sequence": 31,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Παγώνδου",
+      "source_position": {
+        "column": "right",
+        "x": 354,
+        "y": 327
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010207"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56032",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΑΝΔΡΟΣΟΥ",
+      "name_en": "Pandrosso",
+      "name_latin": "Pandrosso",
+      "sequence": 32,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Πανδρόσου",
+      "source_position": {
+        "column": "right",
+        "x": 352,
+        "y": 301
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010208"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56033",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΠΥΡΓΟΥ",
+      "name_en": "Pyrgos",
+      "name_latin": "Pyrgos",
+      "sequence": 33,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Πύργου",
+      "source_position": {
+        "column": "right",
+        "x": 360,
+        "y": 274
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010209"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56034",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΣΠΑΘΑΡΑΙΩΝ",
+      "name_en": "Spatharei",
+      "name_latin": "Spatharei",
+      "sequence": 34,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Σπαθαραίων",
+      "source_position": {
+        "column": "right",
+        "x": 350,
+        "y": 248
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010210"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-56035",
+      "name_el": "ΤΟΠΙΚΗ ΚΟΙΝΟΤΗΤΑ ΧΩΡΑΣ",
+      "name_en": "Chora",
+      "name_latin": "Chora",
+      "sequence": 35,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "Δ.Δ. Χώρας",
+      "source_position": {
+        "column": "right",
+        "x": 362,
+        "y": 221
+      },
+      "territorial_basis": "district",
+      "community_codes": [
+        "56010211"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "560102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        },
+        {
+          "source_id": "law-4600-2019",
+          "pages": [
+            72,
+            73
+          ],
+          "effect": "Municipal parent reassignment only"
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly retains and lists this district as a separate community seat. Exact accent-insensitive name match within the identified Samos municipal unit and ELSTAT hierarchy; no competing seat or documented settlement split. Modern subordinate settlements follow that whole community.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    }
+  ],
+  "unresolved": [],
+  "all_seats_compared": true,
+  "competing_assignments": [],
+  "settlement_expansion": [
+    {
+      "settlement_elstat_code": "5601010101",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 5900,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010102",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010103",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010104",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 18,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010105",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 16,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010106",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010107",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010108",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010109",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010110",
+      "municipal_community_elstat_code": "56010101",
+      "taxi_base_code": "taxi-base-56001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010201",
+      "municipal_community_elstat_code": "56010102",
+      "taxi_base_code": "taxi-base-56002",
+      "population": 319,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010202",
+      "municipal_community_elstat_code": "56010102",
+      "taxi_base_code": "taxi-base-56002",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010301",
+      "municipal_community_elstat_code": "56010103",
+      "taxi_base_code": "taxi-base-56003",
+      "population": 170,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010302",
+      "municipal_community_elstat_code": "56010103",
+      "taxi_base_code": "taxi-base-56003",
+      "population": 15,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010303",
+      "municipal_community_elstat_code": "56010103",
+      "taxi_base_code": "taxi-base-56003",
+      "population": 35,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010401",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 1718,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010402",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 137,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010403",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 44,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010404",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 36,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010405",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 19,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010406",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 106,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010407",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 53,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010408",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 371,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010409",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 16,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010410",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 351,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010411",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 186,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010412",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 170,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010413",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 38,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010414",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 115,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010415",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 41,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010416",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 165,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010417",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 30,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010418",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 30,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010419",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 23,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010420",
+      "municipal_community_elstat_code": "56010104",
+      "taxi_base_code": "taxi-base-56004",
+      "population": 118,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010501",
+      "municipal_community_elstat_code": "56010105",
+      "taxi_base_code": "taxi-base-56005",
+      "population": 369,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010502",
+      "municipal_community_elstat_code": "56010105",
+      "taxi_base_code": "taxi-base-56005",
+      "population": 15,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010503",
+      "municipal_community_elstat_code": "56010105",
+      "taxi_base_code": "taxi-base-56005",
+      "population": 71,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010504",
+      "municipal_community_elstat_code": "56010105",
+      "taxi_base_code": "taxi-base-56005",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010601",
+      "municipal_community_elstat_code": "56010106",
+      "taxi_base_code": "taxi-base-56006",
+      "population": 933,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010701",
+      "municipal_community_elstat_code": "56010107",
+      "taxi_base_code": "taxi-base-56007",
+      "population": 78,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010702",
+      "municipal_community_elstat_code": "56010107",
+      "taxi_base_code": "taxi-base-56007",
+      "population": 1,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010801",
+      "municipal_community_elstat_code": "56010108",
+      "taxi_base_code": "taxi-base-56008",
+      "population": 527,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010802",
+      "municipal_community_elstat_code": "56010108",
+      "taxi_base_code": "taxi-base-56008",
+      "population": 10,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010803",
+      "municipal_community_elstat_code": "56010108",
+      "taxi_base_code": "taxi-base-56008",
+      "population": 6,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010804",
+      "municipal_community_elstat_code": "56010108",
+      "taxi_base_code": "taxi-base-56008",
+      "population": 76,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010805",
+      "municipal_community_elstat_code": "56010108",
+      "taxi_base_code": "taxi-base-56008",
+      "population": 61,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010806",
+      "municipal_community_elstat_code": "56010108",
+      "taxi_base_code": "taxi-base-56008",
+      "population": 48,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601010901",
+      "municipal_community_elstat_code": "56010109",
+      "taxi_base_code": "taxi-base-56009",
+      "population": 42,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020101",
+      "municipal_community_elstat_code": "56010201",
+      "taxi_base_code": "taxi-base-56025",
+      "population": 1277,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020102",
+      "municipal_community_elstat_code": "56010201",
+      "taxi_base_code": "taxi-base-56025",
+      "population": 38,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020103",
+      "municipal_community_elstat_code": "56010201",
+      "taxi_base_code": "taxi-base-56025",
+      "population": 88,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020104",
+      "municipal_community_elstat_code": "56010201",
+      "taxi_base_code": "taxi-base-56025",
+      "population": 135,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020201",
+      "municipal_community_elstat_code": "56010202",
+      "taxi_base_code": "taxi-base-56026",
+      "population": 92,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020202",
+      "municipal_community_elstat_code": "56010202",
+      "taxi_base_code": "taxi-base-56026",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020301",
+      "municipal_community_elstat_code": "56010203",
+      "taxi_base_code": "taxi-base-56027",
+      "population": 231,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020302",
+      "municipal_community_elstat_code": "56010203",
+      "taxi_base_code": "taxi-base-56027",
+      "population": 37,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020303",
+      "municipal_community_elstat_code": "56010203",
+      "taxi_base_code": "taxi-base-56027",
+      "population": 1,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020401",
+      "municipal_community_elstat_code": "56010204",
+      "taxi_base_code": "taxi-base-56028",
+      "population": 112,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020501",
+      "municipal_community_elstat_code": "56010205",
+      "taxi_base_code": "taxi-base-56029",
+      "population": 232,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020601",
+      "municipal_community_elstat_code": "56010206",
+      "taxi_base_code": "taxi-base-56030",
+      "population": 1778,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020602",
+      "municipal_community_elstat_code": "56010206",
+      "taxi_base_code": "taxi-base-56030",
+      "population": 2,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020603",
+      "municipal_community_elstat_code": "56010206",
+      "taxi_base_code": "taxi-base-56030",
+      "population": 2,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020604",
+      "municipal_community_elstat_code": "56010206",
+      "taxi_base_code": "taxi-base-56030",
+      "population": 47,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020605",
+      "municipal_community_elstat_code": "56010206",
+      "taxi_base_code": "taxi-base-56030",
+      "population": 41,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020701",
+      "municipal_community_elstat_code": "56010207",
+      "taxi_base_code": "taxi-base-56031",
+      "population": 497,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020702",
+      "municipal_community_elstat_code": "56010207",
+      "taxi_base_code": "taxi-base-56031",
+      "population": 804,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020703",
+      "municipal_community_elstat_code": "56010207",
+      "taxi_base_code": "taxi-base-56031",
+      "population": 42,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020801",
+      "municipal_community_elstat_code": "56010208",
+      "taxi_base_code": "taxi-base-56032",
+      "population": 83,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601020901",
+      "municipal_community_elstat_code": "56010209",
+      "taxi_base_code": "taxi-base-56033",
+      "population": 340,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021001",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 156,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021002",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 7,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021003",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 2,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021004",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 2,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021005",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 14,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021006",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021007",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 21,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021008",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 3,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021009",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021010",
+      "municipal_community_elstat_code": "56010210",
+      "taxi_base_code": "taxi-base-56034",
+      "population": 6,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021101",
+      "municipal_community_elstat_code": "56010211",
+      "taxi_base_code": "taxi-base-56035",
+      "population": 1321,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5601021102",
+      "municipal_community_elstat_code": "56010211",
+      "taxi_base_code": "taxi-base-56035",
+      "population": 87,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010101",
+      "municipal_community_elstat_code": "56020101",
+      "taxi_base_code": "taxi-base-56010",
+      "population": 7141,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010102",
+      "municipal_community_elstat_code": "56020101",
+      "taxi_base_code": "taxi-base-56010",
+      "population": 172,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010103",
+      "municipal_community_elstat_code": "56020101",
+      "taxi_base_code": "taxi-base-56010",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010104",
+      "municipal_community_elstat_code": "56020101",
+      "taxi_base_code": "taxi-base-56010",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010105",
+      "municipal_community_elstat_code": "56020101",
+      "taxi_base_code": "taxi-base-56010",
+      "population": 21,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010201",
+      "municipal_community_elstat_code": "56020102",
+      "taxi_base_code": "taxi-base-56011",
+      "population": 93,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010301",
+      "municipal_community_elstat_code": "56020103",
+      "taxi_base_code": "taxi-base-56012",
+      "population": 75,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010302",
+      "municipal_community_elstat_code": "56020103",
+      "taxi_base_code": "taxi-base-56012",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010401",
+      "municipal_community_elstat_code": "56020104",
+      "taxi_base_code": "taxi-base-56013",
+      "population": 130,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010501",
+      "municipal_community_elstat_code": "56020105",
+      "taxi_base_code": "taxi-base-56014",
+      "population": 292,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010601",
+      "municipal_community_elstat_code": "56020106",
+      "taxi_base_code": "taxi-base-56015",
+      "population": 552,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010602",
+      "municipal_community_elstat_code": "56020106",
+      "taxi_base_code": "taxi-base-56015",
+      "population": 250,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010603",
+      "municipal_community_elstat_code": "56020106",
+      "taxi_base_code": "taxi-base-56015",
+      "population": 52,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010604",
+      "municipal_community_elstat_code": "56020106",
+      "taxi_base_code": "taxi-base-56015",
+      "population": 72,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010605",
+      "municipal_community_elstat_code": "56020106",
+      "taxi_base_code": "taxi-base-56015",
+      "population": 150,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010606",
+      "municipal_community_elstat_code": "56020106",
+      "taxi_base_code": "taxi-base-56015",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010701",
+      "municipal_community_elstat_code": "56020107",
+      "taxi_base_code": "taxi-base-56016",
+      "population": 64,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010702",
+      "municipal_community_elstat_code": "56020107",
+      "taxi_base_code": "taxi-base-56016",
+      "population": 8,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010801",
+      "municipal_community_elstat_code": "56020108",
+      "taxi_base_code": "taxi-base-56017",
+      "population": 412,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010802",
+      "municipal_community_elstat_code": "56020108",
+      "taxi_base_code": "taxi-base-56017",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602010901",
+      "municipal_community_elstat_code": "56020109",
+      "taxi_base_code": "taxi-base-56018",
+      "population": 340,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602011001",
+      "municipal_community_elstat_code": "56020110",
+      "taxi_base_code": "taxi-base-56019",
+      "population": 355,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020101",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 884,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020102",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 32,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020103",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 30,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020104",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 14,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020105",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 454,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020106",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 26,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020107",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 230,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020108",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 10,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020109",
+      "municipal_community_elstat_code": "56020201",
+      "taxi_base_code": "taxi-base-56020",
+      "population": 1,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020201",
+      "municipal_community_elstat_code": "56020202",
+      "taxi_base_code": "taxi-base-56021",
+      "population": 143,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020301",
+      "municipal_community_elstat_code": "56020203",
+      "taxi_base_code": "taxi-base-56022",
+      "population": 302,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020302",
+      "municipal_community_elstat_code": "56020203",
+      "taxi_base_code": "taxi-base-56022",
+      "population": 19,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020303",
+      "municipal_community_elstat_code": "56020203",
+      "taxi_base_code": "taxi-base-56022",
+      "population": 11,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020401",
+      "municipal_community_elstat_code": "56020204",
+      "taxi_base_code": "taxi-base-56023",
+      "population": 52,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020501",
+      "municipal_community_elstat_code": "56020205",
+      "taxi_base_code": "taxi-base-56024",
+      "population": 112,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020502",
+      "municipal_community_elstat_code": "56020205",
+      "taxi_base_code": "taxi-base-56024",
+      "population": 39,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020503",
+      "municipal_community_elstat_code": "56020205",
+      "taxi_base_code": "taxi-base-56024",
+      "population": 26,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5602020504",
+      "municipal_community_elstat_code": "56020205",
+      "taxi_base_code": "taxi-base-56024",
+      "population": 16,
+      "method": "whole_assigned_community_administrative_expansion"
+    }
+  ]
+}

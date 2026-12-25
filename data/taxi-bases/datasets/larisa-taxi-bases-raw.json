@@ -1,0 +1,1521 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "1 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 8,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αγιάς",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αετολόφου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Ανάβρας",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Γερακαρίου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Ελάφου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Μεγαλοβρύσου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Μεταξοχωρίου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Νερομύλων",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Ποταμιάς",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ.Σωτηρίτσης",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ.Μελιβοίας",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Δ.Δ.Σκήτης",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 13,
+          "name_el": "Δ.Δ.Σκλήθρου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 14,
+          "name_el": "Δ.Δ.Δήμητρας",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 15,
+          "name_el": "Δ.Δ.Αμυγδαλής",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 16,
+          "name_el": "Δ.Δ.Ανατολής",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 17,
+          "name_el": "Δ.Δ.Καστρίου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 18,
+          "name_el": "Δ.Δ.Μαρμαρίνης",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "3 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 8,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Στομίου",
+          "page": 8,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "4 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 9,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Καρίτσης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "5 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 9,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ομολίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Παλαιοπύργου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "6 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 9,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Κιλελέρ (Κυψέλης)",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αγναντερής",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Καλαμακίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Μελίσσης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Νέου Περιβολίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "7 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 9,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αρμενίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Μεγάλου Μοναστηρίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Νίκης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Σωτηρίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "8 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 9,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Νέας Λεύκης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Νέων Καρυών",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Χαράς",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Διλόφου Λαρίσης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Ζαππείου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Μοσχοχωρίου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Μύρων",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "9 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 9,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Πλατυκάμπου",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Γαλήνης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Γλαύκης",
+          "page": 9,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Ελευθερίου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Μελίας",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Μελισσοχωρίου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Ναμάτων",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Ομορφοχωρίου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "10 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 10,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Χάλκης",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "11 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 10,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αγίων Αναργύρων",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αγίου Γεωργίου Λαρίσης",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Βουναίνων",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Δοξαρά",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Κραννώνος",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Κυπαρίσσου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Μαυροβουνίου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Μικρού Βουνού",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Ψυχικού",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "12Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "12Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "12 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 10,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κ.Δ.Αμπελακίων",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κ.Δ.Τεμπών",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "13Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "13Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "13 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 10,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Μακρυχωρίου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Ελατείας",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Ευαγγελισμού Λαρίσης",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Παραποτάμου",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "14Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "14Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "14 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 10,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Γόννων",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Ιτέας",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "15Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "15Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "15 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 10,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Καλλιπεύκης",
+          "page": 10,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "16Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "16Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "16 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Πυργετού",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "17Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "17Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "17 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αιγάνης",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "18Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "18Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "18 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ραψάνης",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "19Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "19Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "19 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Συκουρίου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Καλοχωρίου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Κυψελοχωρίου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Νέσσωνος",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Όσσης",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Πουρναρίου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Σπηλιάς",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "20Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "20Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "20 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Δρυμού",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "21Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "21Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "21 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Βαλανίδας",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κεφαλοβρύσου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "22Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "22Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "22 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Γαλανόβρυσης",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Στεφανοβούνου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "23Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "23Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "23 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ευαγγελισμού Ελασσόνος",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Παλαιοκάστρου",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "24Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "24Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "24 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 11,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Τσαριτσάνης",
+          "page": 11,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "25Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "25Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "25 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 12,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Βλαχογιαννίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Μεσοχωρίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Μεγάλου Ελευθεροχωρίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κ.Δ.Βερδικούσσης",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Πραιτωρίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "26Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "26Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "26 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 12,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αμουρίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "27Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "27Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "27 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 12,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Δομενίκου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Μαγούλας",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "28Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "28Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "28 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 12,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Σαρανταπόρου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αζώρου (Βουβάλας)",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Γερανίων",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Γιαννωτών",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Λυκουδίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Μηλέας",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Τσαπουρνιάς",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "29Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "29Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "29 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 12,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Συκέας",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "30Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "30Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "30 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 12,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Κοκκινοπηλού",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Πυθίου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Φλαμπούρου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Καλλιθέας Ελασσόνος",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Κοκκινογείου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Λόφου",
+          "page": 12,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Ολυμπιάδος",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "31Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "31Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "31 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 13,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κ.Δ.Καρυάς",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κ.Δ.Κρυόβρυσης",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Κ.Δ.Συκαμινέας",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "name_el": "32Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "32Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "32 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 13,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Λιβαδίου",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Δολίχης",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "name_el": "33Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "33Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "33 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 13,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Κρανέας Ελασσόνος",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "name_el": "34Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "34Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "34 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 13,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Λουτρού Ελασσόνος",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Άκρης",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "name_el": "35Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "35Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "35 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 13,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Φαρσάλων",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αχιλλείου",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Βρυσιών",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "name_el": "36Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "36Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "36 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 13,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Βαμβακούς",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αμπελείας",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Δασολόφου",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Ερετρίας",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Ζωοδόχου Πηγής",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Κάτω Βασιλικών",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Νεράιδας",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Πολυδαμείου",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Ρευματιάς",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ.Σιτοχώρου",
+          "page": 13,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ.Σκοτούσσης",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Δ.Δ.Χαλκιάδων",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "name_el": "37Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "37Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "37 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 14,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ναρθακίου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Δένδρων Φαρσάλων",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Διλόφου Φαρσάλων",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Καλλιθέας Φαρσάλων",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Σκοπιάς",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "name_el": "38Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "38Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "38 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 14,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Μεγάλου Ευυδρίου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αγίου Γεωργίου Φαρσάλων",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Βασιλή",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Κατωχωρίου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Κρήνης",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Πολυνερίου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Σταυρού",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Υπερείας",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "name_el": "39Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "39Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "39 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 14,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": []
+    },
+    {
+      "sequence": 40,
+      "name_el": "40Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "40Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "40 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 14,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αργυροπουλείου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "name_el": "41Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "41Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "41 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 14,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Δαμασίου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "name_el": "42Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "42Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "42 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 14,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Δένδρων Τυρνάβου",
+          "page": 14,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "name_el": "43Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "43Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "43 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 15,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Αμπελώνα",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Βρυοτόπου",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Δελερίων",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "name_el": "44Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "44Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "44 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 15,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ροδιάς",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "name_el": "45Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "45Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "45 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 15,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Φαλάννης",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "name_el": "46Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "46Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "46 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 15,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Λαρίσης",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Τερψιθέας",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Γιάννουλης",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Νικαίας",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "name_el": "47Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "47Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "47 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_page": 15,
+      "source_id": "seat-table-2019",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "The PDF extraction separates the ordinal eta from its number.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Κοιλάδος",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αμυγδαλέας",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Ελευθερών",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Κουτσοχέρου",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Λουτρού Λαρίσης",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Μάνδρας",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Ραχούλας",
+          "page": 15,
+          "source_id": "seat-table-2019"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Κέρκυρα",
+      "canonical_name_el": "Κέρκυρα",
+      "source_text_verbatim": "Κέρκυρα",
+      "name_page": 8,
+      "source_id": "ionian-fek-b-3564-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κέρκυρα",
+          "page": 8,
+          "source_id": "ionian-fek-b-3564-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Παξών",
+      "canonical_name_el": "Παξών",
+      "source_text_verbatim": "Παξών",
+      "name_page": 8,
+      "source_id": "ionian-fek-b-3564-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Παξών",
+          "page": 8,
+          "source_id": "ionian-fek-b-3564-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Ερεικούσσης",
+      "canonical_name_el": "Ερεικούσσης",
+      "source_text_verbatim": "Ερεικούσσης",
+      "name_page": 40,
+      "source_id": "law-2539-1997-institutional-text",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ερεικούσσης",
+          "page": 40,
+          "source_id": "law-2539-1997-institutional-text"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Μαθρακίου",
+      "canonical_name_el": "Μαθρακίου",
+      "source_text_verbatim": "Μαθρακίου",
+      "name_page": 40,
+      "source_id": "law-2539-1997-institutional-text",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μαθρακίου",
+          "page": 40,
+          "source_id": "law-2539-1997-institutional-text"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Οθωνών",
+      "canonical_name_el": "Οθωνών",
+      "source_text_verbatim": "Οθωνών",
+      "name_page": 40,
+      "source_id": "law-2539-1997-institutional-text",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Οθωνών",
+          "page": 40,
+          "source_id": "law-2539-1997-institutional-text"
+        }
+      ]
+    }
+  ]
+}

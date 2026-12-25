@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "regional_unit": "01",
+  "scope": [
+    "01"
+  ],
+  "sources": [
+    {
+      "id": "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/rhodope-213-2012.pdf",
+      "sha256": "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "official territorial source"
+    },
+    {
+      "id": "7e622439ac82bc44fadcbc74a0e19cc4eac7f5cc433c29ed143af41a5fec564d",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/rhodope-invitation-2025.pdf",
+      "sha256": "7e622439ac82bc44fadcbc74a0e19cc4eac7f5cc433c29ed143af41a5fec564d",
+      "url": null,
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "role": "official territorial source"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/rhodope-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/rhodope-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/rhodope-taxi-base-municipal-communities-v2.json",
+  "layout_review": {
+    "reviewed_by": "Visual review",
+    "notes": "Columns and page continuations reviewed; seat headings and territories checked.",
+    "source_hashes": {
+      "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8": "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8",
+      "7e622439ac82bc44fadcbc74a0e19cc4eac7f5cc433c29ed143af41a5fec564d": "7e622439ac82bc44fadcbc74a0e19cc4eac7f5cc433c29ed143af41a5fec564d"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Historical territorial continuity is not certified.",
+      "Current regulatory validity is not certified."
+    ],
+    "missing_documents": [],
+    "evidence": []
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-0101",
+      "name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "1st Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "1I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "2": {
+      "code": "taxi-base-0102",
+      "name_el": "2Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "2nd Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "2I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "3": {
+      "code": "taxi-base-0103",
+      "name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "3rd Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "3I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "4": {
+      "code": "taxi-base-0104",
+      "name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "4th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "4I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "5": {
+      "code": "taxi-base-0105",
+      "name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "5th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "5I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "6": {
+      "code": "taxi-base-0106",
+      "name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "6th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "6I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "7": {
+      "code": "taxi-base-0107",
+      "name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "7th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "7I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "8": {
+      "code": "taxi-base-0108",
+      "name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "8th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "8I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "9": {
+      "code": "taxi-base-0109",
+      "name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "9th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "9I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "10": {
+      "code": "taxi-base-0110",
+      "name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "10th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "10I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "11": {
+      "code": "taxi-base-0111",
+      "name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "11th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "11I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "12": {
+      "code": "taxi-base-0112",
+      "name_el": "12Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "12th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "12I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "13": {
+      "code": "taxi-base-0113",
+      "name_el": "13Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "13th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "13I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "14": {
+      "code": "taxi-base-0114",
+      "name_el": "14Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "14th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "14I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "15": {
+      "code": "taxi-base-0115",
+      "name_el": "15Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "15th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "15I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "16": {
+      "code": "taxi-base-0116",
+      "name_el": "16Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "16th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "16I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "17": {
+      "code": "taxi-base-0117",
+      "name_el": "17Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "17th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "17I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "18": {
+      "code": "taxi-base-0118",
+      "name_el": "18Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "18th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "18I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "19": {
+      "code": "taxi-base-0119",
+      "name_el": "19Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "19th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "19I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "20": {
+      "code": "taxi-base-0120",
+      "name_el": "20Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "20th Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "20I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "21": {
+      "code": "taxi-base-0121",
+      "name_el": "21Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "21st Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "21I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "22": {
+      "code": "taxi-base-0122",
+      "name_el": "22Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "22nd Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "22I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    },
+    "23": {
+      "code": "taxi-base-0123",
+      "name_el": "23Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "name_en": "23rd Administrative Unit for Public-Use Passenger Vehicles, Regional Unit Rhodope",
+      "name_latin": "23I DIOIKITIKI MONADA E.D.CH. P.E. RHODOPIS"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 4,
+      "community_codes": [
+        "01010108"
+      ],
+      "evidence": "data/taxi-bases/sources/eastern-macedonia-and-thrace/rhodope-213-2012.pdf, PDF page 17: district ΚΙΚΙΔΙΟΥ in original seat 1; ELSTAT 2026: 01010108 (Δημοτική Κοινότητα Κηκιδίου, unit 010101). Nominal and administrative candidate; historical territorial identity remains unverified.",
+      "reviewed_by": "analysis-assisted review"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 9,
+      "community_codes": [
+        "01010106"
+      ],
+      "evidence": "data/taxi-bases/sources/eastern-macedonia-and-thrace/rhodope-213-2012.pdf, PDF page 17: district ΚΑΛΧΑ in original seat 1; ELSTAT 2026: 01010106 (Δημοτική Κοινότητα Κάλχαντος, unit 010101). Nominal and administrative candidate; historical territorial identity remains unverified.",
+      "reviewed_by": "analysis-assisted review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 2,
+      "community_codes": [
+        "01020101"
+      ],
+      "evidence": "data/taxi-bases/sources/eastern-macedonia-and-thrace/rhodope-213-2012.pdf, PDF page 18: district ΦΙΛΥΡΑΣ in original seat 4; ELSTAT 2026: 01020101 (Δημοτική Κοινότητα Φιλλύρας, unit 010201). Nominal and administrative candidate; historical territorial identity remains unverified.",
+      "reviewed_by": "analysis-assisted review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "01040102"
+      ],
+      "evidence": "data/taxi-bases/sources/eastern-macedonia-and-thrace/rhodope-213-2012.pdf, PDF page 19: district ΑΜΦΙΩΝ in original seat 9; ELSTAT 2026: 01040102 (Δημοτική Κοινότητα Αμφίας, unit 010401). Nominal and administrative candidate; historical territorial identity remains unverified.",
+      "reviewed_by": "analysis-assisted review"
+    }
+  ],
+  "accepted_anomalies": [
+    {
+      "key": "historical_continuity",
+      "reason": "Accepted for local development only; limitation retained."
+    },
+    {
+      "key": "current_validity",
+      "reason": "Accepted for local development only; limitation retained."
+    },
+    {
+      "key": "coverage",
+      "reason": "The 2012 territorial schedule lists fewer historical districts than the 90 current ELSTAT communities. The 31 current communities absent from the source remain unassigned; no associations were inferred to force full coverage."
+    }
+  ],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/rhodope-taxi-bases.json": "27d72524e56d6cfbed3528728ba465dbe3de22336a10c222d424c2bebd69495d",
+    "data/taxi-bases/datasets/rhodope-taxi-base-municipal-communities-v2.json": "786c7a5174ef63ae11d4f6692abe6f22b671f719d8741c5c77ee4ac0e27a8340"
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "1 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 13,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΒΟΛΟΥ",
+          "page": 13,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240101"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΝΕΑΣ ΙΩΝΙΑΣ",
+          "page": 13,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240108"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΓΛΑΦΥΡΩΝ",
+          "page": 13,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240108"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "2 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 14,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΑΓΡΙΑΣ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240102"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΔΡΑΚΕΙΑΣ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240102"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΑΝΩ ΛΕΧΩΝΙΩΝ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240104"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΑΓΙΟΥ ΒΛΑΣΙΟΥ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240104"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΑΓΙΟΥ ΛΑΥΡΕΝΤΙΟΥ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240104"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. ΚΑΤΩ ΛΕΧΩΝΙΩΝ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240104"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. ΜΗΛΕΩΝ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240403"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ ΝΗΛΕΙΑΣ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240403"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. ΒΥΖΙΤΣΗΣ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240403"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ. ΚΑΛΩΝ ΝΕΡΩΝ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240403"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ. ΠΙΝΑΚΑΤΩΝ",
+          "page": 14,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240403"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "3 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 15,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΑΡΓΑΛΑΣΤΗΣ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΜΕΤΟΧΙΟΥ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240401"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΞΙΝΟΒΡΥΣΗΣ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240401"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΛΑΥΚΟΥ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240404"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΜΗΛΙΝΗΣ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240404"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. ΠΡΟΜΥΡΙΟΥ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240404"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. ΝΕΟΧΩΡΙΟΥ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240402"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. ΑΦΕΤΩΝ",
+          "page": 15,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240402"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. ΚΑΛΑΜΑΚΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240402"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ. ΛΑΜΠΙΝΟΥΣ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240402"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ. ΣΥΚΗΣ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240402"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Κ.Δ. ΤΡΙΚΕΡΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240405"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "4 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 16,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΖΑΓΟΡΑΣ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240301"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΜΑΚΡΥΡΡΑΧΗΣ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240301"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΠΟΥΡΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240301"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΤΣΑΓΚΑΡΑΔΑΣ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240302"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ ΠΗΛΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240302"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. ΑΝΗΛΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240302"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. ΚΙΣΣΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240302"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. ΜΟΥΡΕΣΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240302"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. ΞΟΡΥΧΤΙΟΥ",
+          "page": 16,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240302"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "5 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 17,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΑΛΜΥΡΟΥ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΑΝΘΟΤΟΠΟΥ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΕΥΞΕΙΝΟΥΠΟΛΕΩΣ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΚΟΚΚΩΤΩΝ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΚΡΟΚΙΟΥ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. ΚΩΦΩΝ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. ΠΛΑΤΑΝΟΥ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. ΦΥΛΑΚΗΣ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240201"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "6 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 17,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΣΟΥΡΠΗΣ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240204"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΑΓΙΑΣ ΤΡΙΑΔΟΣ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240204"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΑΓΙΟΥ ΙΩΑΝΝΟΥ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240204"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΑΜΑΛΙΑΠΟΛΕΩΣ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240204"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΒΡΥΝΑΙΝΑΣ",
+          "page": 17,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240204"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. ΔΡΥΜΩΝΟΣ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240204"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. ΠΤΕΛΕΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240203"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. ΑΓΙΩΝ ΘΕΟΔΩΡΩΝ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240203"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. ΑΧΙΛΛΕΙΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240203"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "7 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 18,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΑΝΩ ΒΟΛΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240105"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.ΑΓΙΟΥ ΟΝΟΥΦΡΙΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240105"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΑΝΑΚΑΣΙΑΣ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240105"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΠΟΡΤΑΡΙΑΣ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240109"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΑΛΛΗΣ ΜΕΡΙΑΣ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240109"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. ΚΑΤΩΧΩΡΙΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240109"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. ΣΤΑΓΙΑΤΩΝ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240109"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Κ.Δ. ΜΑΚΡΙΝΙΤΣΗΣ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240106"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "8 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 18,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΣΤΕΦΑΝΟΒΙΚΕΙΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240502"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΚΑΝΑΛΙΩΝ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240502"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΚΕΡΑΣΕΑΣ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240502"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΡΙΖΟΜΥΛΟΥ",
+          "page": 18,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240502"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "9 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 19,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΔΙΜΗΝΙΟΥ",
+          "page": 19,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240103"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΣΕΣΚΛΟΥ",
+          "page": 19,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240103"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "13 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 20,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κ.Δ. Ανάβρας",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240202"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "14 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 20,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΝΕΑΣ ΑΓΧΙΑΛΟΥ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240107"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΑΙΔΙΝΙΟΥ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240107"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΜΙΚΡΟΘΗΒΩΝ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240107"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "15 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 20,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. ΒΕΛΕΣΤΙΝΟΥ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240501"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ ΦΕΡΩΝ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240501"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. ΑΕΡΙΝΟΥ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240501"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. ΜΙΚΡΟΥ ΠΕΡΙΒΟΛΑΚΙΟΥ",
+          "page": 20,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240501"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. ΠΕΡΙΒΛΕΠΤΟΥ",
+          "page": 21,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240501"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "canonical_name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_text_verbatim": "16 η   ΔΙΟΙΚΗΤΙΚΗ   ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "source_id": "magnesia-sporades-decision-88-2013",
+      "name_page": 21,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κ.Δ. ΚΕΡΑΜΙΔΙΟΥ",
+          "page": 21,
+          "source_id": "magnesia-sporades-decision-88-2013",
+          "municipal_unit_elstat_code": "240503"
+        }
+      ]
+    }
+  ]
+}

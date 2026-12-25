@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "regional_unit": "32",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T15:35:52.078Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/corfu-taxi-base-municipal-communities.json": "f23933ca455ed6312cd05e5aa95d5f30787d8bef3d3abc5c7a30ce8de9396b78",
+    "data/taxi-bases/datasets/corfu-taxi-base-settlements.json": "76b8679e8262cd7bc3bfe93f9ab1d89632567fdfc2b262dd7d5c3a0653f4c049",
+    "data/taxi-bases/datasets/corfu-taxi-bases-raw.json": "44d6eb080c1229d78e403d79f2f70798d1dd812fb4dd8053e7e1a33bfdb38404",
+    "data/taxi-bases/datasets/corfu-taxi-bases.json": "c921a81d21d1b365915ff67b8f4872ebbdc7b25b428a81d2b0ef4f4c04212165",
+    "data/taxi-bases/manifests/32.json": "97d16946fa8404a62d6b9e432ed65c7d56d0ccd00aeeb7ddebbd51585db12018",
+    "data/taxi-bases/reports/corfu-documentary-verification.json": "cb7718eee0a2e1482cf592bf74e6c9d06b82d0214bfb071c625f58ded6b16e8b",
+    "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json": "7e54066978587fd62a36436368cddaf655e9536179218f8b0e0fd7ecc8d6a725",
+    "data/taxi-bases/reports/corfu-territorial-register.json": "3dbcd25958573fb45ed0eb1ed83352c74cf6bc6d76558079b8c925ef45321817",
+    "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/ionian-islands/ionian-fek-b-3564-2012.pdf": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+    "data/taxi-bases/sources/ionian-islands/ionian-invitation-53863-6.pdf": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+    "data/taxi-bases/sources/ionian-islands/ionian-invitation-59164-4.pdf": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is supported by historical lists and the current ELSTAT hierarchy, cross-checked against every seat in the unit. This is an explicit administrative inference, not a geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to locate a later amendment does not prove that none exists.",
+      "License invitations are follow-up evidence only and are not an exhaustive territorial register. Registered taxi counts are not inferred to be zero for reconstructed statutory seats.",
+      "Approvals remain pending_user_review. Any trial authorization exists only in the isolated test copy; no project database access is authorized."
+    ],
+    "missing_documents": [
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/corfu-documentary-verification.json",
+      "data/taxi-bases/reports/corfu-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

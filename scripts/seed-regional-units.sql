@@ -86,24 +86,3 @@ ON CONFLICT (code) DO UPDATE SET
   name_el = EXCLUDED.name_el,
   name_en = EXCLUDED.name_en,
   updated_at = now();
-
--- Preserve the existing listing codes while attaching their legacy seats to
--- the correct regional unit. Official seat imports can safely upsert them later.
-WITH city_units(city_code, unit_code) AS (
-  VALUES
-  ('F_HUyuU','45'),('ReB7Cpi','51'),('eXf2tZ9','47'),('YdDyGin','07'),
-  ('xFX7UPa','12'),('wvk3zzD','11'),('ES-KxOg','14'),('gfKvqC0','17'),
-  ('XTDmO8e','15'),('3DmcPz-','18'),('zVsoY04','19'),('6PmhjVN','21'),
-  ('OJ_UiiV','22'),('5EVOMEQ','24'),('qoJHlmL','26'),('_CBhPV-','37'),
-  ('quWqNxD','38'),('7ayxoFf','38'),('A63EDuc','27'),('YzeRsnB','28'),
-  ('irMEHaD','29'),('MQn6y6D','40'),('KSgCO2-','44'),('0P_GZi2','43'),
-  ('UvM6dba','53'),('bsefThy','57'),('o6xNmKP','56'),('WpmM_wq','58'),
-  ('2FCpxuA','69'),('1opunl0','64'),('iCH5GLD','71'),('h_xrFWg','74'),
-  ('jevlbYN','73'),('gzDbTeo','32'),('G8aOYAO','33'),('XLMDARj','35'),
-  ('QCiVa9M','05'),('J4HrTkR','03'),('g2hXIWX','01')
-)
-UPDATE cities
-SET regional_unit_id = regional_units.id, updated_at = now()
-FROM city_units
-JOIN regional_units ON regional_units.code = city_units.unit_code
-WHERE cities.code = city_units.city_code;

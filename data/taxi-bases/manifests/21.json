@@ -1,0 +1,903 @@
+{
+  "version": 1,
+  "regional_unit": "21",
+  "scope": [
+    "21"
+  ],
+  "sources": [
+    {
+      "id": "decision-2012",
+      "path": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "sha256": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+      "url": null,
+      "date": "2012-07-25",
+      "ada": null,
+      "fek": "B 2393/2012",
+      "role": "Territorial seat evidence"
+    },
+    {
+      "id": "amendment-2025",
+      "path": "data/taxi-bases/sources/epirus/preveza-seat-merger-2025.pdf",
+      "sha256": "ae3a8baad706366d0ae094feb36ab7da014b790c65c93048b69ec9af756819b2",
+      "url": null,
+      "date": "2025-08-12",
+      "ada": null,
+      "fek": "B 6242/2025",
+      "role": "Territorial seat evidence"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/preveza-taxi-bases-pipeline-raw-v1.json",
+  "bases": "data/taxi-bases/datasets/preveza-taxi-bases-application-v1.json",
+  "associations": "data/taxi-bases/datasets/preveza-taxi-base-municipal-communities-application-v1.json",
+  "layout_review": {
+    "reviewed_by": "assisted review of 2012 territorial table and published amendment; pending user approval",
+    "notes": "Application raw is a row-by-row normalized registry derived from cited reviewed source rows, not a verbatim PDF export. PDF text audit remains separate.",
+    "source_hashes": {
+      "decision-2012": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4",
+      "amendment-2025": "ae3a8baad706366d0ae094feb36ab7da014b790c65c93048b69ec9af756819b2"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence accepted where the entire historic district is identified; exact historical geometry not certified.",
+      "Current regulatory validity and complete later amendment chain not exhaustively certified."
+    ],
+    "missing_documents": [
+      "Consolidated current regional taxi-seat register or later territorial amendments through 2026-12-23."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/preveza-seat-territory-registry-v1.json",
+      "data/taxi-bases/reports/preveza-territorial-row-reconciliation.json",
+      "data/taxi-bases/reports/preveza-per-seat-normative-review.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-21003",
+      "name_el": "ΤΗΝ ΠΡΕΒΕΖΑ",
+      "name_en": "Preveza",
+      "name_latin": "Preveza"
+    },
+    "2": {
+      "code": "taxi-base-21004",
+      "name_el": "ΤΟ ΒΡΑΧΟ",
+      "name_en": "Vrachos",
+      "name_latin": "Vrachos"
+    },
+    "3": {
+      "code": "taxi-base-21005",
+      "name_el": "ΤΟ ΛΟΥΡΟ",
+      "name_en": "Louros",
+      "name_latin": "Louros"
+    },
+    "4": {
+      "code": "taxi-base-21006",
+      "name_el": "ΤΗ ΝΕΑ ΣΙΝΩΠΗ",
+      "name_en": "Nea Sinopi",
+      "name_latin": "Nea Sinopi"
+    },
+    "5": {
+      "code": "taxi-base-21007",
+      "name_el": "Καναλίου",
+      "name_en": "Kanali",
+      "name_latin": "Kanali"
+    },
+    "6": {
+      "code": "taxi-base-21008",
+      "name_el": "Νέας Σαμψούντας",
+      "name_en": "Nea Sampsous",
+      "name_latin": "Nea Sampsous"
+    },
+    "7": {
+      "code": "taxi-base-21009",
+      "name_el": "Ωρωπού",
+      "name_en": "Oropos",
+      "name_latin": "Oropos"
+    },
+    "8": {
+      "code": "taxi-base-21010",
+      "name_el": "Βρυσούλας",
+      "name_en": "Vryssoula",
+      "name_latin": "Vryssoula"
+    },
+    "9": {
+      "code": "taxi-base-21011",
+      "name_el": "Φλαμπούρων",
+      "name_en": "Flaboura",
+      "name_latin": "Flaboura"
+    },
+    "10": {
+      "code": "taxi-base-21012",
+      "name_el": "Ρευματιάς",
+      "name_en": "Revmatia",
+      "name_latin": "Revmatia"
+    },
+    "11": {
+      "code": "taxi-base-21013",
+      "name_el": "Τρικάστρου",
+      "name_en": "Trikastro",
+      "name_latin": "Trikastro"
+    },
+    "12": {
+      "code": "taxi-base-21014",
+      "name_el": "Σκιαδά",
+      "name_en": "Skiadas",
+      "name_latin": "Skiadas"
+    },
+    "13": {
+      "code": "taxi-base-21015",
+      "name_el": "ΤΟ ΜΕΣΟΠΟΤΑΜΟ",
+      "name_en": "Messopotamo",
+      "name_latin": "Messopotamo"
+    },
+    "14": {
+      "code": "taxi-base-21016",
+      "name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "name_en": "Kanallaki",
+      "name_latin": "Kanallaki"
+    },
+    "15": {
+      "code": "taxi-base-21017",
+      "name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "name_en": "Kastri",
+      "name_latin": "Kastri"
+    },
+    "16": {
+      "code": "taxi-base-21018",
+      "name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "name_en": "Parga",
+      "name_latin": "Parga"
+    },
+    "17": {
+      "code": "taxi-base-21019",
+      "name_el": "Θεμέλιου",
+      "name_en": "Themelo",
+      "name_latin": "Themelo"
+    },
+    "18": {
+      "code": "taxi-base-21020",
+      "name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "name_en": "Gorgomylos",
+      "name_latin": "Gorgomylos"
+    },
+    "19": {
+      "code": "taxi-base-21021",
+      "name_el": "ΤΗΝ ΠΑΝΑΓΙΑ",
+      "name_en": "Panaghia",
+      "name_latin": "Panaghia"
+    },
+    "20": {
+      "code": "taxi-base-21022",
+      "name_el": "ΤΗ ΦΙΛΙΠΠΙΑΔΑ",
+      "name_en": "Filippiada",
+      "name_latin": "Filippiada"
+    },
+    "21": {
+      "code": "taxi-base-21023",
+      "name_el": "ΤΟΝ ΆΓΙΟ ΓΕΩΡΓΙΟ",
+      "name_en": "Aghios Georgios",
+      "name_latin": "Aghios Georgios"
+    },
+    "22": {
+      "code": "taxi-base-21024",
+      "name_el": "ΤΟ ΡΙΖΟΒΟΥΝΙ",
+      "name_en": "Rizovounio",
+      "name_latin": "Rizovounio"
+    },
+    "23": {
+      "code": "taxi-base-21025",
+      "name_el": "ΤΟΝ ΆΣΣΟ",
+      "name_en": "Assos",
+      "name_latin": "Assos"
+    },
+    "24": {
+      "code": "taxi-base-21026",
+      "name_el": "Πέτρας",
+      "name_en": "Petra",
+      "name_latin": "Petra"
+    },
+    "25": {
+      "code": "taxi-base-21027",
+      "name_el": "Κερασούντας",
+      "name_en": "Nea Kerassous",
+      "name_latin": "Nea Kerassous"
+    },
+    "26": {
+      "code": "taxi-base-21028",
+      "name_el": "Κρανέας",
+      "name_en": "Kranea",
+      "name_latin": "Kranea"
+    },
+    "27": {
+      "code": "taxi-base-21029",
+      "name_el": "Θεσπρωτικού",
+      "name_en": "Thesprotiko",
+      "name_latin": "Thesprotiko"
+    },
+    "28": {
+      "code": "taxi-base-21030",
+      "name_el": "Μελιανών",
+      "name_en": "Meliana",
+      "name_latin": "Meliana"
+    },
+    "29": {
+      "code": "taxi-base-21031",
+      "name_el": "Πολυσταφύλλου",
+      "name_en": "Polystafylo",
+      "name_latin": "Polystafylo"
+    },
+    "30": {
+      "code": "taxi-base-21032",
+      "name_el": "Παππαδάτων",
+      "name_en": "Pappadates",
+      "name_latin": "Pappadates"
+    },
+    "31": {
+      "code": "taxi-base-21001",
+      "name_el": "ΜΙΧΑΛΙΤΣΙ",
+      "name_en": "Michalitsi",
+      "name_latin": "Michalitsi"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010101"
+      ],
+      "evidence": "Reviewed territorial row Πρέβεζας p.16; Άγιος Θωμάς p.16; Ψαθάκι p.16; decision-2012 p.16; ELSTAT 21010101; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 2,
+      "community_codes": [
+        "21010103"
+      ],
+      "evidence": "Reviewed territorial row Μύτικα p.16; decision-2012 p.16; ELSTAT 21010103; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010202"
+      ],
+      "evidence": "Reviewed territorial row Βράχου (Λυγιά) p.16; decision-2012 p.16; ELSTAT 21010202; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 2,
+      "community_codes": [
+        "21010210"
+      ],
+      "evidence": "Reviewed territorial row Χειμαδιού p.16; decision-2012 p.16; ELSTAT 21010210; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 3,
+      "community_codes": [
+        "21010209"
+      ],
+      "evidence": "Reviewed territorial row Ριζών p.16; decision-2012 p.16; ELSTAT 21010209; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010301"
+      ],
+      "evidence": "Reviewed territorial row Λούρου p.16; decision-2012 p.16; ELSTAT 21010301; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 2,
+      "community_codes": [
+        "21010308"
+      ],
+      "evidence": "Reviewed territorial row Σταφάνη p.16; decision-2012 p.16; ELSTAT 21010308; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 3,
+      "community_codes": [
+        "21010302"
+      ],
+      "evidence": "Reviewed territorial row Άνω Ράχης p.16; decision-2012 p.16; ELSTAT 21010302; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 4,
+      "community_codes": [
+        "21010304"
+      ],
+      "evidence": "Reviewed territorial row Κοτσανόπουλου p.16; decision-2012 p.16; ELSTAT 21010304; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 5,
+      "community_codes": [
+        "21010305"
+      ],
+      "evidence": "Reviewed territorial row Νέου Σφηνωτού p.16; decision-2012 p.16; ELSTAT 21010305; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010208"
+      ],
+      "evidence": "Reviewed territorial row Νέας Σινώπης p.16; decision-2012 p.16; ELSTAT 21010208; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 2,
+      "community_codes": [
+        "21010204"
+      ],
+      "evidence": "Reviewed territorial row Καμαρίνας p.16; decision-2012 p.16; ELSTAT 21010204; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 3,
+      "community_codes": [
+        "21010205"
+      ],
+      "evidence": "Reviewed territorial row Κρυοπηγής p.16; decision-2012 p.16; ELSTAT 21010205; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010201"
+      ],
+      "evidence": "Reviewed territorial row Καναλίου p.16; decision-2012 p.16; ELSTAT 21010201; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010207"
+      ],
+      "evidence": "Reviewed territorial row Νέας Σαμψούντας p.16; decision-2012 p.16; ELSTAT 21010207; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010310"
+      ],
+      "evidence": "Reviewed territorial row Ωρωπού p.16; decision-2012 p.16; ELSTAT 21010310; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010303"
+      ],
+      "evidence": "Reviewed territorial row Βρυσούλας p.16; decision-2012 p.16; ELSTAT 21010303; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010105"
+      ],
+      "evidence": "Reviewed territorial row Φλαμπούρων p.16; decision-2012 p.16; ELSTAT 21010105; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010306"
+      ],
+      "evidence": "Reviewed territorial row Ρευματιάς p.16; decision-2012 p.16; ELSTAT 21010306; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010309"
+      ],
+      "evidence": "Reviewed territorial row Τρικάστου p.16; decision-2012 p.16; ELSTAT 21010309; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010307"
+      ],
+      "evidence": "Reviewed territorial row Σκιαδά p.16; decision-2012 p.16; ELSTAT 21010307; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "21030117"
+      ],
+      "evidence": "Reviewed territorial row Μεσοποτάμου p.17; decision-2012 p.17; ELSTAT 21030117; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 2,
+      "community_codes": [
+        "21030106"
+      ],
+      "evidence": "Reviewed territorial row Βαλανιδορράχης p.17; decision-2012 p.17; ELSTAT 21030106; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 3,
+      "community_codes": [
+        "21030103"
+      ],
+      "evidence": "Reviewed territorial row Αμμουδιάς p.17; decision-2012 p.17; ELSTAT 21030103; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "21030101"
+      ],
+      "evidence": "Reviewed territorial row Καναλακίου p.17; decision-2012 p.17; ELSTAT 21030101; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 2,
+      "community_codes": [
+        "21030109"
+      ],
+      "evidence": "Reviewed territorial row Δεσποτικού p.17; decision-2012 p.17; ELSTAT 21030109; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 3,
+      "community_codes": [
+        "21030116"
+      ],
+      "evidence": "Reviewed territorial row Λούτσας p.17; decision-2012 p.17; ELSTAT 21030116; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 4,
+      "community_codes": [
+        "21030114"
+      ],
+      "evidence": "Reviewed territorial row Κουκουλίου p.17; decision-2012 p.17; ELSTAT 21030114; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 5,
+      "community_codes": [
+        "21030120"
+      ],
+      "evidence": "Reviewed territorial row Σκεπαστού p.17; decision-2012 p.17; ELSTAT 21030120; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 6,
+      "community_codes": [
+        "21030107"
+      ],
+      "evidence": "Reviewed territorial row Βαλανιδούσας p.17; decision-2012 p.17; ELSTAT 21030107; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 7,
+      "community_codes": [
+        "21030102"
+      ],
+      "evidence": "Reviewed territorial row Αηδονιάς p.17; decision-2012 p.17; ELSTAT 21030102; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 8,
+      "community_codes": [
+        "21030104"
+      ],
+      "evidence": "Reviewed territorial row Άνω Σκαφιδωτής p.17; decision-2012 p.17; ELSTAT 21030104; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 9,
+      "community_codes": [
+        "21030112"
+      ],
+      "evidence": "Reviewed territorial row Κορυφούλας p.17; decision-2012 p.17; ELSTAT 21030112; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 10,
+      "community_codes": [
+        "21010203"
+      ],
+      "evidence": "Reviewed territorial row Εκκλησιών p.17; decision-2012 p.17; ELSTAT 21010203; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 11,
+      "community_codes": [
+        "21010206"
+      ],
+      "evidence": "Reviewed territorial row Μυρσίνης p.17; decision-2012 p.17; ELSTAT 21010206; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "21030115"
+      ],
+      "evidence": "Reviewed territorial row Κυψέλης p.17; decision-2012 p.17; ELSTAT 21030115; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 2,
+      "community_codes": [
+        "21030113"
+      ],
+      "evidence": "Reviewed territorial row Κορώνης p.17; decision-2012 p.17; ELSTAT 21030113; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 3,
+      "community_codes": [
+        "21030105"
+      ],
+      "evidence": "Reviewed territorial row Αχερουσίας p.17; decision-2012 p.17; ELSTAT 21030105; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 4,
+      "community_codes": [
+        "21030108"
+      ],
+      "evidence": "Reviewed territorial row Βουβοποτάμου p.17; decision-2012 p.17; ELSTAT 21030108; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 5,
+      "community_codes": [
+        "21030121"
+      ],
+      "evidence": "Reviewed territorial row Σταυροχωρίου p.17; decision-2012 p.17; ELSTAT 21030121; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 6,
+      "community_codes": [
+        "21030111"
+      ],
+      "evidence": "Reviewed territorial row Καστρίου p.17; decision-2012 p.17; ELSTAT 21030111; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 7,
+      "community_codes": [
+        "21030119"
+      ],
+      "evidence": "Reviewed territorial row Ναρκίσσου p.17; decision-2012 p.17; ELSTAT 21030119; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 8,
+      "community_codes": [
+        "21030118"
+      ],
+      "evidence": "Reviewed territorial row Μουζακαιϊκων p.17; decision-2012 p.17; ELSTAT 21030118; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "21030201"
+      ],
+      "evidence": "Reviewed territorial row Πάργας p.17; decision-2012 p.17; ELSTAT 21030201; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 2,
+      "community_codes": [
+        "21030202"
+      ],
+      "evidence": "Reviewed territorial row Αγιάς p.17; decision-2012 p.17; ELSTAT 21030202; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 3,
+      "community_codes": [
+        "21030203"
+      ],
+      "evidence": "Reviewed territorial row Ανθούσας p.17; decision-2012 p.17; ELSTAT 21030203; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 4,
+      "community_codes": [
+        "21030204"
+      ],
+      "evidence": "Reviewed territorial row Λιβαδαρίου p.17; decision-2012 p.17; ELSTAT 21030204; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "21030110"
+      ],
+      "evidence": "Reviewed territorial row Θεμέλου p.17; decision-2012 p.17; ELSTAT 21030110; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020201"
+      ],
+      "evidence": "Reviewed territorial row Γοργόμυλου p.18; decision-2012 p.18; ELSTAT 21020201; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 2,
+      "community_codes": [
+        "21020203"
+      ],
+      "evidence": "Reviewed territorial row Τσαγκαρόπουλου p.18; decision-2012 p.18; ELSTAT 21020203; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 3,
+      "community_codes": [
+        "21020103"
+      ],
+      "evidence": "Reviewed territorial row Γυμνοτόπου p.18; decision-2012 p.18; ELSTAT 21020103; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 4,
+      "community_codes": [
+        "21020202"
+      ],
+      "evidence": "Reviewed territorial row Ανωγείου p.18; decision-2012 p.18; ELSTAT 21020202; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020108"
+      ],
+      "evidence": "Reviewed territorial row Παναγιά p.18; decision-2012 p.18; ELSTAT 21020108; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 2,
+      "community_codes": [
+        "21020105"
+      ],
+      "evidence": "Reviewed territorial row Κερασώνα p.18; decision-2012 p.18; ELSTAT 21020105; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 3,
+      "community_codes": [
+        "21020106"
+      ],
+      "evidence": "Reviewed territorial row Κλεισούρας p.18; decision-2012 p.18; ELSTAT 21020106; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020101"
+      ],
+      "evidence": "Reviewed territorial row Φιλιππιάδας p.18; decision-2012 p.18; ELSTAT 21020101; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 2,
+      "community_codes": [
+        "21020110"
+      ],
+      "evidence": "Reviewed territorial row Ρωμιάς p.18; decision-2012 p.18; ELSTAT 21020110; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020102"
+      ],
+      "evidence": "Reviewed territorial row Αγίου Γεωργίου p.18; decision-2012 p.18; ELSTAT 21020102; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 2,
+      "community_codes": [
+        "21020104"
+      ],
+      "evidence": "Reviewed territorial row Δρυοφύτου p.18; decision-2012 p.18; ELSTAT 21020104; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020308"
+      ],
+      "evidence": "Reviewed territorial row Ριζοβουνίου p.18; decision-2012 p.18; ELSTAT 21020308; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 2,
+      "community_codes": [
+        "21020303"
+      ],
+      "evidence": "Reviewed territorial row Γαλατά p.18; decision-2012 p.18; ELSTAT 21020303; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020302"
+      ],
+      "evidence": "Reviewed territorial row Άσσου p.18; decision-2012 p.18; ELSTAT 21020302; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 2,
+      "community_codes": [
+        "21020305"
+      ],
+      "evidence": "Reviewed territorial row Νικολιτσίου p.18; decision-2012 p.18; ELSTAT 21020305; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020109"
+      ],
+      "evidence": "Reviewed territorial row Πέτρας p.18; decision-2012 p.18; ELSTAT 21020109; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020107"
+      ],
+      "evidence": "Reviewed territorial row Κερασούντας p.18; decision-2012 p.18; ELSTAT 21020107; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020401"
+      ],
+      "evidence": "Reviewed territorial row Κρανέας p.18; decision-2012 p.18; ELSTAT 21020401; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020301"
+      ],
+      "evidence": "Reviewed territorial row Θεσπρωτικού p.18; decision-2012 p.18; ELSTAT 21020301; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020304"
+      ],
+      "evidence": "Reviewed territorial row Μελιανών p.18; decision-2012 p.18; ELSTAT 21020304; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020307"
+      ],
+      "evidence": "Reviewed territorial row Πολυστάφυλλου p.18; decision-2012 p.18; ELSTAT 21020307; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "21020306"
+      ],
+      "evidence": "Reviewed territorial row Παππαδάτων p.18; decision-2012 p.18; ELSTAT 21020306; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "21010104"
+      ],
+      "evidence": "Reviewed territorial row Νικοπόλεως p.16; decision-2012 p.16; ELSTAT 21010104; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 2,
+      "community_codes": [
+        "21010102"
+      ],
+      "evidence": "Reviewed territorial row Μιχαλιτσίου p.16; decision-2012 p.16; ELSTAT 21010102; sufficient_for_local_seed_review. Current validity pending.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    }
+  ],
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/preveza-taxi-bases-application-v1.json": "24c53233b70b373d2b5384b34a6a9f080f363e7bb8add357ce7954ca7eef319a",
+    "data/taxi-bases/datasets/preveza-taxi-base-municipal-communities-application-v1.json": "7b1bed309364c34c83376c40a0a4542cd029d8839e8c25330465668be112c711"
+  }
+}

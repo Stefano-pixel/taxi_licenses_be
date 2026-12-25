@@ -39,7 +39,15 @@ type ProviderTokens = {
   refreshExpiresIn?: number;
 };
 
-type OidcAttempt = { state: string; verifier: string; expiresAt: number };
+export type AccountAction = 'profile' | 'password' | 'delete';
+type OidcAttempt = {
+  state: string;
+  verifier: string;
+  expiresAt: number;
+  action?: AccountAction;
+  subject?: string;
+  sessionHash?: string;
+};
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -74,7 +82,9 @@ export class AuthService {
     return `${this.issuer}/protocol/openid-connect/${path}`;
   }
 
-  private internalEndpoint(path: 'token' | 'userinfo' | 'logout'): string {
+  private internalEndpoint(
+    path: 'token' | 'userinfo' | 'logout' | 'token/introspect',
+  ): string {
     const { keycloakBaseUrl, internalKeycloakBaseUrl, realm } =
       this.keycloakCfg;
     const baseUrl = internalKeycloakBaseUrl ?? keycloakBaseUrl;
@@ -88,6 +98,35 @@ export class AuthService {
 
   private clearSessionCookie(res?: FastifyReply): void {
     res?.clearCookie(this.cookieCfg.sessionCookieName, this.cookieOptions());
+    res?.clearCookie(this.deletionCookieName, this.cookieOptions());
+  }
+
+  private get deletionCookieName() {
+    return this.cookieCfg.secure ? '__Host-taxi_delete' : 'taxi_delete';
+  }
+
+  deletionApproved(req: FastifyRequest, subject: string): boolean {
+    try {
+      const sealed = req.cookies?.[this.deletionCookieName];
+      if (!sealed) return false;
+      const proof: unknown = JSON.parse(
+        this.crypto.decrypt(sealed, 'account-deletion'),
+      );
+      return (
+        isRecord(proof) &&
+        proof.subject === subject &&
+        proof.sessionHash === this.sessionHash(req) &&
+        typeof proof.expiresAt === 'number' &&
+        proof.expiresAt > Date.now()
+      );
+    } catch {
+      return false;
+    }
+  }
+
+  clearAccountCookies(res: FastifyReply) {
+    this.clearSessionCookie(res);
+    this.clearOidcCookie(res);
   }
 
   private clearOidcCookie(res: FastifyReply): void {
@@ -128,6 +167,7 @@ export class AuthService {
     req: FastifyRequest,
     res: FastifyReply,
     requestedLocale?: string,
+    account?: { action: AccountAction; subject: string },
   ): string {
     // Prevent another site resetting a login attempt. Top-level same-site
     // navigation without an Origin header remains supported.
@@ -140,6 +180,10 @@ export class AuthService {
       state,
       verifier,
       expiresAt: Date.now() + 600_000,
+      ...(account && {
+        ...account,
+        sessionHash: this.sessionHash(req) ?? undefined,
+      }),
     };
     res.setCookie(
       this.cookieCfg.oidcCookieName,
@@ -160,6 +204,16 @@ export class AuthService {
       code_challenge_method: 'S256',
       ui_locales: requestedLocale === 'el' ? 'el' : 'en',
     });
+    if (account) {
+      params.set('prompt', 'login');
+      params.set('max_age', '0');
+      if (account.action !== 'delete') {
+        params.set(
+          'kc_action',
+          account.action === 'profile' ? 'UPDATE_PROFILE' : 'UPDATE_PASSWORD',
+        );
+      }
+    }
     return `${this.endpoint('auth')}?${params.toString()}`;
   }
 
@@ -213,6 +267,24 @@ export class AuthService {
       // Userinfo is read from the configured issuer over a server connection;
       // identity is never taken from an unverified JWT payload or browser input.
       const identity = await this.fetchIdentity(tokens.accessToken);
+      if (attempt.action === 'delete') {
+        // Browser parameters are editable: prompt=login alone is not proof of
+        // reauthentication. Ask the trusted provider for the actual auth time.
+        await this.verifyRecentAuthentication(
+          tokens.accessToken,
+          identity.subject,
+          attempt.expiresAt - 600_000,
+        );
+      }
+      if (
+        attempt.action &&
+        (identity.subject !== attempt.subject ||
+          attempt.sessionHash !== this.sessionHash(req))
+      ) {
+        throw new ForbiddenException(
+          'Account action must use the same signed-in account',
+        );
+      }
       const user = await this.usersService.upsertOidcUser(identity);
       const now = Date.now();
       const hardExpiry = new Date(
@@ -251,6 +323,20 @@ export class AuthService {
         ...this.cookieOptions(),
         maxAge: Math.floor((hardExpiry.getTime() - now) / 1000),
       });
+      if (attempt.action === 'delete') {
+        res.setCookie(
+          this.deletionCookieName,
+          this.crypto.encrypt(
+            JSON.stringify({
+              subject: identity.subject,
+              sessionHash,
+              expiresAt: now + 300_000,
+            }),
+            'account-deletion',
+          ),
+          { ...this.cookieOptions(), maxAge: 300 },
+        );
+      }
     } catch (error: unknown) {
       await this.revokeProviderToken(tokens.refreshToken);
       throw error;
@@ -435,7 +521,7 @@ export class AuthService {
   }
 
   private async providerFetch(
-    path: 'token' | 'userinfo' | 'logout',
+    path: 'token' | 'userinfo' | 'logout' | 'token/introspect',
     init: RequestInit,
   ): Promise<Response> {
     try {
@@ -505,6 +591,40 @@ export class AuthService {
       expiresIn: payload.expires_in,
       refreshExpiresIn: payload.refresh_expires_in,
     };
+  }
+
+  private async verifyRecentAuthentication(
+    accessToken: string,
+    subject: string,
+    requestedAt: number,
+  ) {
+    const response = await this.providerFetch('token/introspect', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        token: accessToken,
+        token_type_hint: 'access_token',
+        client_id: this.keycloakCfg.clientId,
+        client_secret: this.keycloakCfg.clientSecret,
+      }),
+    });
+    const claims: unknown = await response.json().catch(() => null);
+    if (
+      !response.ok ||
+      !isRecord(claims) ||
+      claims.active !== true ||
+      claims.sub !== subject ||
+      claims.client_id !== this.keycloakCfg.clientId ||
+      typeof claims.auth_time !== 'number' ||
+      !Number.isFinite(claims.auth_time) ||
+      claims.auth_time < Math.floor(requestedAt / 1000) ||
+      claims.auth_time < Math.floor(Date.now() / 1000) - 300 ||
+      claims.auth_time > Math.floor(Date.now() / 1000) + 5
+    ) {
+      throw new ForbiddenException(
+        'Fresh authentication is required to delete an account',
+      );
+    }
   }
 
   private async fetchIdentity(accessToken: string): Promise<OidcIdentity> {

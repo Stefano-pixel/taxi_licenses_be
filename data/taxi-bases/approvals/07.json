@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "regional_unit": "07",
+  "approved_by": "User - explicit local seed authorization on 2026-12-20",
+  "approved_at": "2026-12-20T09:41:45.564Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/taxi-bases/datasets/thessaloniki-taxi-base-municipal-communities.json": "d33f0153ea83384ffb5443bc849cd2de971194203b3a9162e817a083778a1dd7",
+    "data/taxi-bases/datasets/thessaloniki-taxi-bases-raw.json": "bdbf0db56ba0a0f1512a3ea9065e8cd48b6109a7864bfe3fd5f7ee03bda86201",
+    "data/taxi-bases/datasets/thessaloniki-taxi-bases.json": "635f4b82b31ecf5019f27e05b0bbb20712eb8c437e348206703a1d4c7c4e7604",
+    "data/taxi-bases/manifests/07.json": "a3482812f3f84dca70b5eb86b7eabea6eb0406a9588c92f97d92b521112168db",
+    "data/taxi-bases/reports/thessaloniki-documentary-verification.json": "9e31f884b53fcb50dafb790b6ef7c3e489834d690ae8179ca1dfa28d2eac6a69",
+    "data/taxi-bases/reports/thessaloniki-nominal-resolution-evidence.json": "56a232905da2fd65c914848c44741297a1ff7f0ffabebc9f326c37291707676b",
+    "data/taxi-bases/sources/central-macedonia/thessaloniki-decision-87-2012.pdf": "db7f42ed90e36e617a12b5132966637b28396581d1b35407fac228866465fb53",
+    "data/taxi-bases/sources/central-macedonia/thessaloniki-taxi-bases-2025.pdf": "9f31591a40dc791b289f2dc9dacc493e36f1fa23fbe5218d2f7474cf47fb0abc"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "2012 decision establishes territorial composition at that date; ELSTAT 2026 nominal/administrative mapping does not prove unchanged historical boundaries.",
+      "2025 invitation lists licensed seats but is not a full amendment chain or proof that all 65 seats remain legally current."
+    ],
+    "missing_documents": [
+      "Complete subsequent amendments to decision 87/2012 and current official consolidated seat list.",
+      "Boundary/succession documents confirming continuity of all former local districts to ELSTAT 2026 communities."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/thessaloniki-documentary-verification.json",
+      "data/taxi-bases/reports/thessaloniki-nominal-resolution-evidence.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

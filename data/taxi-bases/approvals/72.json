@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "regional_unit": "72",
+  "approved_by": "user",
+  "approved_at": "2026-12-25T00:09:40.107Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/lasithi-taxi-base-municipal-communities.json": "27824dbbd7b60cedd44a1343286470535fb9b5c353437131bb6ba4dee76a8edd",
+    "data/taxi-bases/datasets/lasithi-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/taxi-bases/datasets/lasithi-taxi-bases-raw.json": "1ad6a2dfa155fef084553ce592d94f0f9fe36b710bddb4839e688ea935dee5ad",
+    "data/taxi-bases/datasets/lasithi-taxi-bases.json": "1db8cce42086141a259efc97f88bfb482af0a8ac0b5772f37606dd88eb9514fd",
+    "data/taxi-bases/manifests/72.json": "4060789c6a1a358fdf2b569f0672b8a33cf86f081d4a0e35844ea69e3b1ceadc",
+    "data/taxi-bases/reports/lasithi-documentary-verification.json": "85673acc79fe0a23cc40d79f99752adc5dd6f1fa03f5f6480a7e11faa874c0ff",
+    "data/taxi-bases/reports/lasithi-nominal-resolution-evidence.json": "9478d6eff678b5ff491ceabc9298789d2b14e429856790c0fa2238cb7eeb4035",
+    "data/taxi-bases/reports/lasithi-territorial-register.json": "a4d78e2bbbe97cc2916285a885555131f7d30fae5faf2ef141cf52bcb5c13355",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/crete/crete-fek-b-2060-2012.pdf": "4ef114b7b435926a8821b97d8ea14c5fdcf4e1fd56b6c7cee1a5f9691df7d263",
+    "data/taxi-bases/sources/crete/crete-fek-b-2080-2012.pdf": "4c1175efdfb2fa1506fb4e2d3e16426127ef1eeb67ade98d2202b7209db54062",
+    "data/taxi-bases/sources/crete/crete-fek-b-462-2026.pdf": "44dad1f46a5ae90eb0cf4a1b323c6073c94621b2769efb6d73adfdd37a6519d7",
+    "data/taxi-bases/sources/crete/sitia-law-4257-2014.pdf": "eeea586c4d55aceeffd2a9ca8cca42c2888f4dc5571be65b1799ba270343040a",
+    "data/taxi-bases/sources/crete/sitia-pd-105-2011.pdf": "30a80a01e7fdf3e800ab464c42e8d906c6a81a5ef5361903adf0ed958a39c024",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Territories derive from published decisions82-85/2012 and adopted amendments40/2014,115/2022,104/2024. The2026 capacity act corroborates24 seats but is not used as the sole boundary source.",
+      "ELSTAT descendants of expressly assigned whole municipalities or municipal units are administrative inferences. All24 scopes were compared; no competing assignment or demonstrated community split was found. Exclusion alone was not used.",
+      "Full administrative coverage does not certify geometric boundaries, road accessibility, taxi availability, stands, airport rights, fares or maritime services. Offshore islands remain administrative descendants where the act assigns the entire municipality, unlike a physical-island-only definition.",
+      "No further adopted territorial amendment was located in the bounded official-source search through2026-12-25. Exhaustive current validity and every historical boundary change remain pending review. Later vehicle replacement notices do not modify territorial seats.",
+      "The2026 Rethymno invitation erroneously cites84/2012 B2080; the actual territorial decision is83/2012 B2060, correctly cited in FEKB462/2026. The original published acts control this reconstruction.",
+      "Licence counts are not inferred from absence. Gavdos is a documented EDX seat even though the2026 table records zero metered TAXI and two EIDMISTH; no licence inventory is seeded.",
+      "Original approvals remain pending_user_review. Only disposable-copy test approvals may be created; project and production databases are not accessed."
+    ],
+    "missing_documents": [
+      "Exhaustive confirmation of the subsequent territorial amendment chain through2026-12-25."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/lasithi-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/lasithi-documentary-verification.json",
+      "data/taxi-bases/reports/lasithi-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

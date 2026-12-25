@@ -1,0 +1,3098 @@
+{
+  "regional_unit": "30",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "id": "central-greece-decision-90-2012",
+      "url": "https://diavgeia.gov.gr/doc/Β4Λ17ΛΗ-Α0Ε",
+      "path": "data/taxi-bases/sources/central-greece/central-greece-decision-90-2012.pdf",
+      "sha256": "0969d8d96f19fcecd886ffdab594260a77a76ec118b68e4f8cf7e1c63e88e148",
+      "bytes": 105436,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "regional-invitation-2022-a",
+      "url": "https://pste.gov.gr/wp-content/uploads/2022/02/ΨΦ4Β7ΛΗ-ΡΡΚ.pdf",
+      "path": "data/taxi-bases/sources/central-greece/regional-invitation-2022-a.pdf",
+      "sha256": "99e9cf72fddec5e163a952cd25d310d6c9c6c0766246c57806ce2ebb8214dddd",
+      "bytes": 320335,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "evrytania-fourna-ktimenia-merger-173-2022",
+      "url": "https://diavgeia.gov.gr/doc/63ΜΡ7ΛΗ-Κ96",
+      "path": "data/taxi-bases/sources/central-greece/evrytania-fourna-ktimenia-merger-173-2022.pdf",
+      "sha256": "635be6cf82c24d87803c5aa447e3ba1378a3d55424833fea334ecff36b45ed41",
+      "bytes": 372918,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "evrytania-agrafa-merger-46-2022",
+      "url": "https://diavgeia.gov.gr/doc/6ΠΚ57ΛΗ-Ξ1Ψ",
+      "path": "data/taxi-bases/sources/central-greece/evrytania-agrafa-merger-46-2022.pdf",
+      "sha256": "1b98a05c39551251565600342df34955f8f74053647dd53eca734e37eddf826f",
+      "bytes": 336308,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "evrytania-maxima-2024",
+      "url": "https://diavgeia.gov.gr/doc/9ΟΓΓ7ΛΗ-1ΨΧ",
+      "path": "data/taxi-bases/sources/central-greece/evrytania-maxima-2024.pdf",
+      "sha256": "7a41fcf72020cdf898b2d1540e67f3bf7ec464d6dc3e7594f18eecd260e0fd39",
+      "bytes": 145214,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "evrytania-invitation-2024",
+      "url": "https://pste.gov.gr/wp-content/uploads/2024/06/προσκληση-χορηγησησ-νεων-αδειων-εδχ.pdf",
+      "path": "data/taxi-bases/sources/central-greece/evrytania-invitation-2024.pdf",
+      "sha256": "a93778eec630c50fdf6cb2b0f0ef5ad1e5237725d3b4c67fdf4634c48ae89c51",
+      "bytes": 139604,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "central-greece-gis-155-2016",
+      "url": "https://diavgeia.gov.gr/doc/6Ξ8Ψ7ΛΗ-ΞΡ5",
+      "path": "data/taxi-bases/sources/central-greece/central-greece-gis-155-2016.pdf",
+      "sha256": "06237fa1ac4b70cde6ca9f9eaa18494911a5bb1a4b5d9ccb622384dcbc3250f5",
+      "bytes": 258315,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "gis-contract-amendment-2017",
+      "url": "https://pste.gov.gr/wp-content/uploads/Ω7Ξ67ΛΗ-ΧΟΙ-ΟΡΘΗ-ΕΠΑΝΑΛΗΨΗ.pdf",
+      "path": "data/taxi-bases/sources/central-greece/gis-contract-amendment-2017.pdf",
+      "sha256": "35d169bc9b4e67cdcf107db2014abbd8b7e7040db1e99b44097ddbb4a6aadf3a",
+      "bytes": 921867,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official census community and settlement hierarchy; current code correspondence"
+    }
+  ],
+  "limitations": [
+    "The acquired 90/2012 decision maintains existing seats; its detailed territorial annex remains missing. Diavgeia decision metadata lists no attachments. The additional seats are a statutory/administrative reconstruction, not a transcription of the missing annex.",
+    "Article 83(2) of Law 4070/2012, Article 2(4) of Law 3463/2006 and circular A24679/2067 support territorial seats independently of registered taxis. Not appearing in an invitation does not establish zero registered vehicles.",
+    "Former-community to current-community identity is a supported administrative inference using historical membership, current ELSTAT hierarchy and a complete cross-seat exclusion check. Geometrical certification is not required in the absence of a concrete contradiction.",
+    "GIS decision 155/2016 and the 2017 contract amendment concern a study, not operative territorial mergers. The acquired later invitations describe delivered study stages; the complete deliverables and territorial annex were not obtained. Unapproved study proposals are not applied.",
+    "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Only acquired operative merger decisions are applied; no guarantee is made that no further amendment exists.",
+    "Current regulatory validity and exhaustive amendment-chain completeness through 2026-12-24 are not certified.",
+    "Current ELSTAT administrative hierarchy and complete-table exclusion checks support whole-district continuity; geographical proximity and population alone never establish an assignment.",
+    "January 2022 ten-seat table superseded for Agrafa and Fourna by decisions 46/2022 and 173/2022. Both decisions explicitly adopt administrative boundaries; 2024 invitation corroborates the merged seats.",
+    "2024 invitation contains a 2023 deadline in the body. It is retained as a source inconsistency and is not used to date the merger."
+  ],
+  "as_of": "2026-12-24",
+  "operative_mergers": [
+    {
+      "source": "evrytania-fourna-ktimenia-merger-173-2022",
+      "page": 4,
+      "seat": "taxi-base-30004",
+      "community_codes": [
+        "30010301",
+        "30010302",
+        "30010303",
+        "30010304",
+        "30010305",
+        "30010306",
+        "30010601",
+        "30010602",
+        "30010603"
+      ]
+    },
+    {
+      "source": "evrytania-agrafa-merger-46-2022",
+      "page": 4,
+      "seat": "taxi-base-30005",
+      "community_codes": [
+        "30020101",
+        "30020102",
+        "30020103",
+        "30020104",
+        "30020105",
+        "30020106",
+        "30020201",
+        "30020202",
+        "30020203",
+        "30020204",
+        "30020205",
+        "30020206",
+        "30020207",
+        "30020301",
+        "30020302",
+        "30020303",
+        "30020304",
+        "30020305",
+        "30020306",
+        "30020307",
+        "30020401",
+        "30020402",
+        "30020403",
+        "30020404",
+        "30020405",
+        "30020501",
+        "30020502",
+        "30020503",
+        "30020504",
+        "30020505",
+        "30020506",
+        "30020507"
+      ]
+    }
+  ],
+  "retired_source_rows": [
+    {
+      "source_sequence": 4,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΦΟΥΡΝΑΣ",
+      "reason": "Merged by 173/2022"
+    },
+    {
+      "source_sequence": 5,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΓΡΑΝΙΤΣΑΣ",
+      "reason": "Merged by 46/2022"
+    },
+    {
+      "source_sequence": 6,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΚΕΔΡΑ",
+      "reason": "Merged by 46/2022"
+    },
+    {
+      "source_sequence": 7,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΔΥΤ. ΦΡΑΓΚΙΣΤΑΣ",
+      "reason": "Merged by 46/2022"
+    },
+    {
+      "source_sequence": 8,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΒΙΝΙΑΝΗΣ",
+      "reason": "Merged by 46/2022"
+    },
+    {
+      "source_sequence": 9,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΝΕΟΥ ΑΡΓΥΡΙΟΥ",
+      "reason": "Merged by 46/2022"
+    },
+    {
+      "source_sequence": 10,
+      "source": "regional-invitation-2022-a",
+      "page": 3,
+      "name_el": "ΡΑΠΤΟΠΟΥΛΟΥ",
+      "reason": "Merged by 46/2022"
+    }
+  ],
+  "search_report": "data/taxi-bases/reports/central-greece-supplemental-evidence.json",
+  "approval_status": "pending_user_review",
+  "project_database_access": false,
+  "revision": "v2 statutory district reconstruction",
+  "historical_basis": [
+    {
+      "source_id": "law-2539-1997",
+      "pages": [
+        1
+      ],
+      "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+    },
+    {
+      "source_id": "law-2539-1997-institutional-text",
+      "pages": [
+        79,
+        80
+      ],
+      "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+    },
+    {
+      "source_id": "law-3463-2006",
+      "pages": [
+        1
+      ],
+      "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+    },
+    {
+      "source_id": "law-4070-2012",
+      "pages": [
+        61,
+        62
+      ],
+      "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+    },
+    {
+      "source_id": "ministerial-circular-24679-2012",
+      "pages": [
+        2
+      ],
+      "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+    },
+    {
+      "source_id": "central-greece-decision-90-2012",
+      "pages": [
+        2
+      ],
+      "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+    }
+  ],
+  "new_associations": [
+    {
+      "taxi_base_code": "taxi-base-30006",
+      "source_name_el": "Αγίας Βλαχέρνης",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010102",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Αγίας Βλαχέρνης",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 204,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Αγίας Βλαχέρνης",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010102, PDF p.204, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30007",
+      "source_name_el": "Αγίου Ανδρέου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010103",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Αγίου Ανδρέου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 204,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Αγίου Ανδρέου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010103, PDF p.204, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30008",
+      "source_name_el": "Αγίου Νικολάου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010104",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Αγίου Νικολάου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 204,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Αγίου Νικολάου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010104, PDF p.204, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30009",
+      "source_name_el": "Βουτύρου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010105",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Βουτύρου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Βουτύρου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010105, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30010",
+      "source_name_el": "Καλεσμένου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010106",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Καλεσμένου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Καλεσμένου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010106, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30011",
+      "source_name_el": "Κορυσχάδων",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010107",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Κορυσχάδων",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Κορυσχάδων",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010107, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30012",
+      "source_name_el": "Μυρίκης",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010108",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Μυρίκης",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Μυρίκης",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010108, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30013",
+      "source_name_el": "Παππαρουσίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010109",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Παππαρουσίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Παππαρουσίου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010109, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30014",
+      "source_name_el": "Παυλόπουλου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010110",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Παυλοπούλου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Παυλόπουλου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010110, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30015",
+      "source_name_el": "Σελλών",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010111",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Σελλών",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Σελλών",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010111, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30016",
+      "source_name_el": "Στενώματος",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010112",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Στενώματος",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Στενώματος",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010112, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30017",
+      "source_name_el": "Στεφανίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010113",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Στεφανίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Στεφανίου",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010113, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30018",
+      "source_name_el": "Φιδακίων",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010114",
+      "municipal_unit_elstat_code": "300101",
+      "elstat_name_el": "Δημοτική Κοινότητα Φιδακίων",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Φιδακίων",
+        "article": "1.13.6",
+        "historical_municipality": "Καρπενησίου",
+        "context": "13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.6, law-2539-1997-institutional-text, PDF p.20: 13.6. Δήμος Καρπενησίου αποτελούμενος από το δήμο Καρπενησίου και τις\nκοινότητες: 1. Αγίας Βλαχέρνης, 2. Αγίου Ανδρέου, 3. Αγίου Νικολάου, 4.\nΒουτύρου, 5. Καλεσμένου, 6. Κορυσχάδων, 7. Μυρίκης. 8. Παππαρουσίου, 9.\nΠαυλόπουλου, 10. Σελλών, 11. Στενώματος, 12. Στεφανίου, 13. Φιδακίων, οι\nοποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Καρπενήσι του τέως\nδήμου Καρπενησίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010114, PDF p.205, identifies the same community within Δημοτική ενότητα Καρπενησίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30019",
+      "source_name_el": "Κρικέλλου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010201",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Κρικέλλου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Κρικέλλου",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010201, PDF p.205, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30020",
+      "source_name_el": "'Αμπλιανης",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010202",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Άμπλιανης",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "'Αμπλιανης",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010202, PDF p.205, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30021",
+      "source_name_el": "Δομνίστης",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010203",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Δομνίστης",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Δομνίστης",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010203, PDF p.205, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30022",
+      "source_name_el": "Μεσοκώμης",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010204",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Μεσοκώμης",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Μεσοκώμης",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010204, PDF p.205, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30023",
+      "source_name_el": "Ροσκάς",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010205",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Ροσκάς",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Ροσκάς",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010205, PDF p.205, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30024",
+      "source_name_el": "Στάβλων",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010206",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Στάβλων",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 205,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Στάβλων",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010206, PDF p.205, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30025",
+      "source_name_el": "Ψιανών",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 20,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010207",
+      "municipal_unit_elstat_code": "300102",
+      "elstat_name_el": "Δημοτική Κοινότητα Ψιανών",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 20,
+        "verbatim": "Ψιανών",
+        "article": "1.13.5",
+        "historical_municipality": "Δομνίστας",
+        "context": "13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.5, law-2539-1997-institutional-text, PDF p.20: 13.5. Δήμος Δομνίστας αποτελούμενος από τις κοινότητες: 1. 'Αμπλιανης\n(Σταυροπηγίου). 2. Δομνίστης, 3. Κρικέλλου, 4. Μεσοκώμης, 5. Ροσκάς, 6.\nΣτάβλων, 7. Ψιανών, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός\nΚρίκελλο της τέως κοινότητας Κρικέλου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010207, PDF p.206, identifies the same community within Δημοτική ενότητα Δομνίστας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30026",
+      "source_name_el": "Ανιάδας",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010402",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Ανιάδας",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Ανιάδας",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010402, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30027",
+      "source_name_el": "Δερματίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010403",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Δερματίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Δερματίου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010403, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30028",
+      "source_name_el": "Καρίτσης Καρπενησίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010404",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Καρίτσης Καρπενησίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Καρίτσης Καρπενησίου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010404, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30029",
+      "source_name_el": "Κλαυσίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010405",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Κλαυσίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Κλαυσίου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010405, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30030",
+      "source_name_el": "Mικρoύ\nΧωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010406",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Μικρού Χωρίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Mικρoύ\nΧωρίου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010406, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30031",
+      "source_name_el": "Μουζίλου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010407",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Μουζίλου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Μουζίλου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010407, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30032",
+      "source_name_el": "Νοστίμου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010408",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Νοστίμου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Νοστίμου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010408, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30033",
+      "source_name_el": "Συγκρέλλου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010409",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Συγκρέλλου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Συγκρέλλου",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010409, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30034",
+      "source_name_el": "Χελιδόνος",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010410",
+      "municipal_unit_elstat_code": "300104",
+      "elstat_name_el": "Δημοτική Κοινότητα Χελιδόνος",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 206,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Χελιδόνος",
+        "article": "1.13.8",
+        "historical_municipality": "Ποταμιάς",
+        "context": "13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.8, law-2539-1997-institutional-text, PDF p.21: 13.8. Δήμος Ποταμιάς αποτελούμενος από τις κοινότητες: 1. Ανιάδας, 2.\nΔερματίου, 3. Καρίτσης Καρπενησίου, 4. Κλαυσίου, 5. Μεγάλου Χωρίου, 6. Mικρoύ\nΧωρίου. 7. Μουζίλου, 8. Νοστίμου, 9. Συγκρέλλου, 10. Χελιδόνος, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Μεγάλο Χωριό της τέως\nκοινότητας Μεγάλου Xωpίoυ.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010410, PDF p.206, identifies the same community within Δημοτική ενότητα Ποταμιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30035",
+      "source_name_el": "Αλεστίων",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010502",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Αλεστίων",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Αλεστίων",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010502, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30036",
+      "source_name_el": "Ασπροπύργου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010503",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Ασπροπύργου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Ασπροπύργου",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010503, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30037",
+      "source_name_el": "Βελωτών",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010504",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Βελωτών",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Βελωτών",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010504, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30038",
+      "source_name_el": "Εσωχωρίων",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010505",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Εσωχωρίων",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Εσωχωρίων",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010505, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30039",
+      "source_name_el": "Καστανέας",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010506",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Καστανέας",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Καστανέας",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010506, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30040",
+      "source_name_el": "Καταβόθρας",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010507",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Καταβόθρας",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Καταβόθρας",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010507, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30041",
+      "source_name_el": "Προδρόμου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010508",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Προδρόμου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Προδρόμου",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010508, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30042",
+      "source_name_el": "Σαρκίνης",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010509",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Σαρκίνης",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Σαρκίνης",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010509, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30043",
+      "source_name_el": "Σταυροχωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010510",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Σταυροχωρίου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Σταυροχωρίου",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010510, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-30044",
+      "source_name_el": "Τόρνου",
+      "source_id": "law-2539-1997-institutional-text",
+      "source_page": 21,
+      "source_column": null,
+      "municipal_community_elstat_code": "30010511",
+      "municipal_unit_elstat_code": "300105",
+      "elstat_name_el": "Δημοτική Κοινότητα Τόρνου",
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 207,
+      "method": "statutory_historical_district_administrative_inference",
+      "historical_evidence": {
+        "page": 21,
+        "verbatim": "Τόρνου",
+        "article": "1.13.9",
+        "historical_municipality": "Προυσού",
+        "context": "13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n",
+        "source_id": "law-2539-1997-institutional-text"
+      },
+      "legal_basis": [
+        {
+          "source_id": "law-2539-1997",
+          "pages": [
+            1
+          ],
+          "detail": "Original FEK A244/1997; article 1 regional lists are also supplied in the readable institutional edition at row-specific pages."
+        },
+        {
+          "source_id": "law-2539-1997-institutional-text",
+          "pages": [
+            79,
+            80
+          ],
+          "detail": "Article 2(10): territories of abolished local authorities and attached settlements constitute municipal districts."
+        },
+        {
+          "source_id": "law-3463-2006",
+          "pages": [
+            1
+          ],
+          "detail": "Article 2(4): local districts, including earlier municipal mergers under Laws 1416/1984 and 1622/1986."
+        },
+        {
+          "source_id": "law-4070-2012",
+          "pages": [
+            61,
+            62
+          ],
+          "detail": "Article 83(2)(a),(3): historical local districts and regional maintenance/merger decisions."
+        },
+        {
+          "source_id": "ministerial-circular-24679-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Paragraph 2: territorial seats exist irrespective of registered EDX vehicles."
+        },
+        {
+          "source_id": "central-greece-decision-90-2012",
+          "pages": [
+            2
+          ],
+          "detail": "Existing seats maintained; cited detailed annex absent from acquired three-page PDF."
+        }
+      ],
+      "motivation": "Historical district 1.13.9, law-2539-1997-institutional-text, PDF p.21: 13.9. Δήμος Προυσού αποτελούμενος από τις κοινότητες: 1. Αλεστίων, 2.\nΑσπροπύργου, 3. Βελωτών, 4. Εσωχωρίων, 5. Καστανέας, 6. Καταβόθρας, 7.\nΠροδρόμου, 8. Προυσού, 9. Σαρκίνης, 10. Σταυροχωρίου, 11. Τόρνου, οι οποίες\nκαταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Προυσός της τέως κοινότητας\nΠρουσού.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 30010511, PDF p.207, identifies the same community within Δημοτική ενότητα Προυσού. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "competing_assignments": [],
+      "documentary_status": "pending_review"
+    }
+  ],
+  "unresolved": []
+}

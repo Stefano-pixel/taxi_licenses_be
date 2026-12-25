@@ -1,0 +1,66 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΡΟΔΟΣ",
+      "canonical_name_el": "ΡΟΔΟΣ",
+      "source_text_verbatim": "ΡΟΔΟΣ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΡΟΔΟΣ",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-5534-2025"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΜΕΓΙΣΤΗ",
+      "canonical_name_el": "ΜΕΓΙΣΤΗ",
+      "source_text_verbatim": "ΜΕΓΙΣΤΗ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΣΥΜΗ",
+      "canonical_name_el": "ΣΥΜΗ",
+      "source_text_verbatim": "ΣΥΜΗ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΤΗΛΟΣ",
+      "canonical_name_el": "ΤΗΛΟΣ",
+      "source_text_verbatim": "ΤΗΛΟΣ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 5,
+      "name_el": "ΧΑΛΚΗ",
+      "canonical_name_el": "ΧΑΛΚΗ",
+      "source_text_verbatim": "ΧΑΛΚΗ",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-5534-2025",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    }
+  ]
+}

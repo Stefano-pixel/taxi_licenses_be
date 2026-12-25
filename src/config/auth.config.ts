@@ -134,6 +134,7 @@ export default registerAs('auth', () => {
   if (
     !/^[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/.test(sessionCookieName) ||
     sessionCookieName === oidcCookieName ||
+    ['taxi_delete', '__Host-taxi_delete'].includes(sessionCookieName) ||
     (!secure && /^__(?:Host|Secure)-/.test(sessionCookieName))
   ) {
     throw new Error(
@@ -155,6 +156,10 @@ export default registerAs('auth', () => {
       path: '/',
     },
     keycloak: {
+      accountClientId:
+        process.env.KEYCLOAK_ACCOUNT_CLIENT_ID ??
+        'taxi-licenses-account-manager',
+      accountClientSecret: process.env.KEYCLOAK_ACCOUNT_CLIENT_SECRET,
       keycloakBaseUrl: provider.toString().replace(/\/$/, ''),
       internalKeycloakBaseUrl: internalProvider.toString().replace(/\/$/, ''),
       realm: required('KEYCLOAK_REALM'),

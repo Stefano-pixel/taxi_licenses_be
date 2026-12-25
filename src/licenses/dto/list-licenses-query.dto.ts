@@ -1,4 +1,5 @@
 import { Type } from 'class-transformer';
+import { locationPattern } from '../../taxi-bases/locations.controller';
 import {
   IsIn,
   IsInt,
@@ -12,6 +13,18 @@ import {
 } from 'class-validator';
 
 export class ListLicensesQueryDto {
+  @IsOptional()
+  @Matches(locationPattern)
+  location?: string;
+
+  @IsOptional()
+  @IsIn(['el', 'en', 'latin'])
+  lang?: 'el' | 'en' | 'latin';
+
+  @IsOptional()
+  @IsIn(['recent', 'price_asc', 'price_desc'])
+  sort?: 'recent' | 'price_asc' | 'price_desc';
+
   @Type(() => Number)
   @IsInt()
   @Min(1)
@@ -30,9 +43,9 @@ export class ListLicensesQueryDto {
 
   @IsOptional()
   @IsString()
-  @MaxLength(32)
+  @MaxLength(100)
   @Matches(/^[A-Za-z0-9_-]+$/)
-  city?: string;
+  taxiBase?: string;
 
   @IsOptional()
   @IsIn(['active', 'inactive'])

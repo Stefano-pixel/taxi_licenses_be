@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "regional_unit": "19",
+  "approved_by": "user_explicit_local_development_2026-12-23",
+  "approved_at": "2026-12-23T21:16:23.952Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/arta-taxi-base-municipal-communities-application-v2.json": "ef258df5bca34b685aa37d61660c416715fe167413a9caa0b2ace26c34e91cfc",
+    "data/taxi-bases/datasets/arta-taxi-base-settlements-application-v2.json": "09bc4c40a8c5c4c09ab56d96c9bcef4024b2047b3bf9aabab0f9688ed5730a71",
+    "data/taxi-bases/datasets/arta-taxi-bases-application-v2.json": "138bd5f85016f5585bbf76e33e8594813727318583906aa3b8764d7fbc6bdb62",
+    "data/taxi-bases/datasets/arta-taxi-bases-pipeline-raw-v2.json": "b1212364f0d27fb23482c4d55d3ff00abd3437e0670dc9ff1d5fc568a7179efa",
+    "data/taxi-bases/manifests/19.json": "07d85db8545dfb9aa25117cc8eec9bfe159f694792b646803d60ab037a190401",
+    "data/taxi-bases/reports/arta-2025-territorial-audit-v2.json": "6686b6c8b9f3e203915152275cb3aa4e858aab97404bcd366bb06a685dfabe78",
+    "data/taxi-bases/reports/arta-post-2025-normative-search.json": "3762c57fb09e43e7559d8f5c8f1198effd89bff1f419bbce14b611568ae231fe",
+    "data/taxi-bases/reports/arta-settlement-seat-evidence.json": "5e5c863c8de06140a87a85e2c8684262a7c713429b038b72a93614bc3334eb56",
+    "data/taxi-bases/sources/epirus/arta-taxi-invitation-2025.pdf": "223d71b74481892beed732a81fc1b24b2995d026e5d4317a7b2196570194cc2b",
+    "data/taxi-bases/sources/epirus/eetaa-fek-b-955-2014.pdf": "838d6d44117ba0638e874a59881b3525c6f85e2c51fc9c34ba29bbeb3cd3b807",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/epirus/epirus-amendment-fek-b-1232-2019.pdf": "a7745f8bff84f736e1663aa9ebc9e0def7724c3491c5de451dc16000ce6f94dd",
+    "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is documented for the emitted links; exact historical geometry is not certified.",
+      "Current legal validity after the 2025 invitation has not been exhaustively certified."
+    ],
+    "missing_documents": [
+      "Consolidated official territorial amendment register or later decision through 2026-12-23."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/arta-2025-territorial-audit-v2.json",
+      "data/taxi-bases/reports/arta-settlement-seat-evidence.json",
+      "data/taxi-bases/reports/arta-post-2025-normative-search.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

@@ -1,0 +1,594 @@
+[
+  {
+    "code": "rhodope",
+    "elstat_code": "01",
+    "region_elstat_code": "11",
+    "name_el": "Περιφερειακή ενότητα Ροδόπης",
+    "name_en": "Regional Unit of Rhodope",
+    "name_latin": "Regional Unit of Rodopi"
+  },
+  {
+    "code": "drama",
+    "elstat_code": "02",
+    "region_elstat_code": "11",
+    "name_el": "Περιφερειακή ενότητα Δράμας",
+    "name_en": "Regional Unit of Drama",
+    "name_latin": "Regional Unit of Drama"
+  },
+  {
+    "code": "evros",
+    "elstat_code": "03",
+    "region_elstat_code": "11",
+    "name_el": "Περιφερειακή ενότητα Έβρου",
+    "name_en": "Regional Unit of Evros",
+    "name_latin": "Regional Unit of Evros"
+  },
+  {
+    "code": "thasos",
+    "elstat_code": "04",
+    "region_elstat_code": "11",
+    "name_el": "Περιφερειακή ενότητα Θάσου",
+    "name_en": "Regional Unit of Thasos",
+    "name_latin": "Regional Unit of Thassos"
+  },
+  {
+    "code": "kavala",
+    "elstat_code": "05",
+    "region_elstat_code": "11",
+    "name_el": "Περιφερειακή ενότητα Καβάλας",
+    "name_en": "Regional Unit of Kavala",
+    "name_latin": "Regional Unit of Kavala"
+  },
+  {
+    "code": "xanthi",
+    "elstat_code": "06",
+    "region_elstat_code": "11",
+    "name_el": "Περιφερειακή ενότητα Ξάνθης",
+    "name_en": "Regional Unit of Xanthi",
+    "name_latin": "Regional Unit of Xanthi"
+  },
+  {
+    "code": "thessaloniki",
+    "elstat_code": "07",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Θεσσαλονίκης",
+    "name_en": "Regional Unit of Thessaloniki",
+    "name_latin": "Regional Unit of Thessaloniki"
+  },
+  {
+    "code": "imathia",
+    "elstat_code": "08",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Ημαθίας",
+    "name_en": "Regional Unit of Imathia",
+    "name_latin": "Regional Unit of Imathia"
+  },
+  {
+    "code": "kilkis",
+    "elstat_code": "09",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Κιλκίς",
+    "name_en": "Regional Unit of Kilkis",
+    "name_latin": "Regional Unit of Kilkis"
+  },
+  {
+    "code": "pella",
+    "elstat_code": "10",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Πέλλας",
+    "name_en": "Regional Unit of Pella",
+    "name_latin": "Regional Unit of Pella"
+  },
+  {
+    "code": "pieria",
+    "elstat_code": "11",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Πιερίας",
+    "name_en": "Regional Unit of Pieria",
+    "name_latin": "Regional Unit of Pieria"
+  },
+  {
+    "code": "serres",
+    "elstat_code": "12",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Σερρών",
+    "name_en": "Regional Unit of Serres",
+    "name_latin": "Regional Unit of Serres"
+  },
+  {
+    "code": "chalkidiki",
+    "elstat_code": "13",
+    "region_elstat_code": "12",
+    "name_el": "Περιφερειακή ενότητα Χαλκιδικής",
+    "name_en": "Regional Unit of Chalkidiki",
+    "name_latin": "Regional Unit of Chalkidiki"
+  },
+  {
+    "code": "kozani",
+    "elstat_code": "14",
+    "region_elstat_code": "21",
+    "name_el": "Περιφερειακή ενότητα Κοζάνης",
+    "name_en": "Regional Unit of Kozani",
+    "name_latin": "Regional Unit of Kozani"
+  },
+  {
+    "code": "grevena",
+    "elstat_code": "15",
+    "region_elstat_code": "21",
+    "name_el": "Περιφερειακή ενότητα Γρεβενών",
+    "name_en": "Regional Unit of Grevena",
+    "name_latin": "Regional Unit of Grevena"
+  },
+  {
+    "code": "kastoria",
+    "elstat_code": "16",
+    "region_elstat_code": "21",
+    "name_el": "Περιφερειακή ενότητα Καστοριάς",
+    "name_en": "Regional Unit of Kastoria",
+    "name_latin": "Regional Unit of Kastoria"
+  },
+  {
+    "code": "florina",
+    "elstat_code": "17",
+    "region_elstat_code": "21",
+    "name_el": "Περιφερειακή ενότητα Φλώρινας",
+    "name_en": "Regional Unit of Florina",
+    "name_latin": "Regional Unit of Florina"
+  },
+  {
+    "code": "ioannina",
+    "elstat_code": "18",
+    "region_elstat_code": "22",
+    "name_el": "Περιφερειακή ενότητα Ιωαννίνων",
+    "name_en": "Regional Unit of Ioannina",
+    "name_latin": "Regional Unit of Ioannina"
+  },
+  {
+    "code": "arta",
+    "elstat_code": "19",
+    "region_elstat_code": "22",
+    "name_el": "Περιφερειακή ενότητα Άρτας",
+    "name_en": "Regional Unit of Arta",
+    "name_latin": "Regional Unit of Arta"
+  },
+  {
+    "code": "thesprotia",
+    "elstat_code": "20",
+    "region_elstat_code": "22",
+    "name_el": "Περιφερειακή ενότητα Θεσπρωτίας",
+    "name_en": "Regional Unit of Thesprotia",
+    "name_latin": "Regional Unit of Thesprotia"
+  },
+  {
+    "code": "preveza",
+    "elstat_code": "21",
+    "region_elstat_code": "22",
+    "name_el": "Περιφερειακή ενότητα Πρέβεζας",
+    "name_en": "Regional Unit of Preveza",
+    "name_latin": "Regional Unit of Preveza"
+  },
+  {
+    "code": "larissa",
+    "elstat_code": "22",
+    "region_elstat_code": "31",
+    "name_el": "Περιφερειακή ενότητα Λάρισας",
+    "name_en": "Regional Unit of Larissa",
+    "name_latin": "Regional Unit of Larissa"
+  },
+  {
+    "code": "karditsa",
+    "elstat_code": "23",
+    "region_elstat_code": "31",
+    "name_el": "Περιφερειακή ενότητα Καρδίτσας",
+    "name_en": "Regional Unit of Karditsa",
+    "name_latin": "Regional Unit of Karditsa"
+  },
+  {
+    "code": "magnesia",
+    "elstat_code": "24",
+    "region_elstat_code": "31",
+    "name_el": "Περιφερειακή ενότητα Μαγνησίας",
+    "name_en": "Regional Unit of Magnesia",
+    "name_latin": "Regional Unit of Magnissia"
+  },
+  {
+    "code": "sporades",
+    "elstat_code": "25",
+    "region_elstat_code": "31",
+    "name_el": "Περιφερειακή ενότητα Σποράδων",
+    "name_en": "Regional Unit of Sporades",
+    "name_latin": "Regional Unit of Sporades"
+  },
+  {
+    "code": "trikala",
+    "elstat_code": "26",
+    "region_elstat_code": "31",
+    "name_el": "Περιφερειακή ενότητα Τρικάλων",
+    "name_en": "Regional Unit of Trikala",
+    "name_latin": "Regional Unit of Trikala"
+  },
+  {
+    "code": "phthiotis",
+    "elstat_code": "27",
+    "region_elstat_code": "32",
+    "name_el": "Περιφερειακή ενότητα Φθιώτιδας",
+    "name_en": "Regional Unit of Phthiotis",
+    "name_latin": "Regional Unit of Fthiotida"
+  },
+  {
+    "code": "boeotia",
+    "elstat_code": "28",
+    "region_elstat_code": "32",
+    "name_el": "Περιφερειακή ενότητα Βοιωτίας",
+    "name_en": "Regional Unit of Boeotia",
+    "name_latin": "Regional Unit of Viotia"
+  },
+  {
+    "code": "euboea",
+    "elstat_code": "29",
+    "region_elstat_code": "32",
+    "name_el": "Περιφερειακή ενότητα Ευβοίας",
+    "name_en": "Regional Unit of Euboea",
+    "name_latin": "Regional Unit of Evia"
+  },
+  {
+    "code": "evrytania",
+    "elstat_code": "30",
+    "region_elstat_code": "32",
+    "name_el": "Περιφερειακή ενότητα Ευρυτανίας",
+    "name_en": "Regional Unit of Evrytania",
+    "name_latin": "Regional Unit of Evrytania"
+  },
+  {
+    "code": "phocis",
+    "elstat_code": "31",
+    "region_elstat_code": "32",
+    "name_el": "Περιφερειακή ενότητα Φωκίδας",
+    "name_en": "Regional Unit of Phocis",
+    "name_latin": "Regional Unit of Fokida"
+  },
+  {
+    "code": "corfu",
+    "elstat_code": "32",
+    "region_elstat_code": "41",
+    "name_el": "Περιφερειακή ενότητα Κερκύρας",
+    "name_en": "Regional Unit of Corfu",
+    "name_latin": "Regional Unit of Kerkyra"
+  },
+  {
+    "code": "zakynthos",
+    "elstat_code": "33",
+    "region_elstat_code": "41",
+    "name_el": "Περιφερειακή ενότητα Ζακύνθου",
+    "name_en": "Regional Unit of Zakynthos",
+    "name_latin": "Regional Unit of Zakynthos"
+  },
+  {
+    "code": "ithaca",
+    "elstat_code": "34",
+    "region_elstat_code": "41",
+    "name_el": "Περιφερειακή ενότητα Ιθάκης",
+    "name_en": "Regional Unit of Ithaca",
+    "name_latin": "Regional Unit of Ithaki"
+  },
+  {
+    "code": "cephalonia",
+    "elstat_code": "35",
+    "region_elstat_code": "41",
+    "name_el": "Περιφερειακή ενότητα Κεφαλληνίας",
+    "name_en": "Regional Unit of Cephalonia",
+    "name_latin": "Regional Unit of Kefallinia"
+  },
+  {
+    "code": "lefkada",
+    "elstat_code": "36",
+    "region_elstat_code": "41",
+    "name_el": "Περιφερειακή ενότητα Λευκάδας",
+    "name_en": "Regional Unit of Lefkada",
+    "name_latin": "Regional Unit of Lefkada"
+  },
+  {
+    "code": "achaia",
+    "elstat_code": "37",
+    "region_elstat_code": "42",
+    "name_el": "Περιφερειακή ενότητα Αχαΐας",
+    "name_en": "Regional Unit of Achaia",
+    "name_latin": "Regional Unit of Achaia"
+  },
+  {
+    "code": "aetolia-acarnania",
+    "elstat_code": "38",
+    "region_elstat_code": "42",
+    "name_el": "Περιφερειακή ενότητα Αιτωλοακαρνανίας",
+    "name_en": "Regional Unit of Aetolia-Acarnania",
+    "name_latin": "Regional Unit of Etoloakarnania"
+  },
+  {
+    "code": "elis",
+    "elstat_code": "39",
+    "region_elstat_code": "42",
+    "name_el": "Περιφερειακή ενότητα Ηλείας",
+    "name_en": "Regional Unit of Elis",
+    "name_latin": "Regional Unit of Ilia"
+  },
+  {
+    "code": "arcadia",
+    "elstat_code": "40",
+    "region_elstat_code": "43",
+    "name_el": "Περιφερειακή ενότητα Αρκαδίας",
+    "name_en": "Regional Unit of Arcadia",
+    "name_latin": "Regional Unit of Arkadia"
+  },
+  {
+    "code": "argolis",
+    "elstat_code": "41",
+    "region_elstat_code": "43",
+    "name_el": "Περιφερειακή ενότητα Αργολίδας",
+    "name_en": "Regional Unit of Argolis",
+    "name_latin": "Regional Unit of Argolida"
+  },
+  {
+    "code": "corinthia",
+    "elstat_code": "42",
+    "region_elstat_code": "43",
+    "name_el": "Περιφερειακή ενότητα Κορινθίας",
+    "name_en": "Regional Unit of Corinthia",
+    "name_latin": "Regional Unit of Korinthia"
+  },
+  {
+    "code": "laconia",
+    "elstat_code": "43",
+    "region_elstat_code": "43",
+    "name_el": "Περιφερειακή ενότητα Λακωνίας",
+    "name_en": "Regional Unit of Laconia",
+    "name_latin": "Regional Unit of Lakonia"
+  },
+  {
+    "code": "messenia",
+    "elstat_code": "44",
+    "region_elstat_code": "43",
+    "name_el": "Περιφερειακή ενότητα Μεσσηνίας",
+    "name_en": "Regional Unit of Messenia",
+    "name_latin": "Regional Unit of Messinia"
+  },
+  {
+    "code": "central-athens",
+    "elstat_code": "45",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Κεντρικού Τομέα Αθηνών",
+    "name_en": "Regional Unit of Central Athens",
+    "name_latin": "Regional Unit of Kentrikos Tomeas Athinon"
+  },
+  {
+    "code": "north-athens",
+    "elstat_code": "46",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Βορείου Τομέα Αθηνών",
+    "name_en": "Regional Unit of North Athens",
+    "name_latin": "Regional Unit of Vorios Tomeas Athinon"
+  },
+  {
+    "code": "west-athens",
+    "elstat_code": "47",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Δυτικού Τομέα Αθηνών",
+    "name_en": "Regional Unit of West Athens",
+    "name_latin": "Regional Unit of Dytikos Tomeas Athinon"
+  },
+  {
+    "code": "south-athens",
+    "elstat_code": "48",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Νοτίου Τομέα Αθηνών",
+    "name_en": "Regional Unit of South Athens",
+    "name_latin": "Regional Unit of Notios Tomeas Athinon"
+  },
+  {
+    "code": "east-attica",
+    "elstat_code": "49",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Ανατολικής Αττικής",
+    "name_en": "Regional Unit of East Attica",
+    "name_latin": "Regional Unit of Anatoliki Attiki"
+  },
+  {
+    "code": "west-attica",
+    "elstat_code": "50",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Δυτικής Αττικής",
+    "name_en": "Regional Unit of West Attica",
+    "name_latin": "Regional Unit of Dytiki Attiki"
+  },
+  {
+    "code": "piraeus",
+    "elstat_code": "51",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Πειραιώς",
+    "name_en": "Regional Unit of Piraeus",
+    "name_latin": "Regional Unit of Pireas"
+  },
+  {
+    "code": "attica-islands",
+    "elstat_code": "52",
+    "region_elstat_code": "51",
+    "name_el": "Περιφερειακή ενότητα Νήσων",
+    "name_en": "Regional Unit of Islands",
+    "name_latin": "Regional Unit of Nissi"
+  },
+  {
+    "code": "lesbos",
+    "elstat_code": "53",
+    "region_elstat_code": "61",
+    "name_el": "Περιφερειακή ενότητα Λέσβου",
+    "name_en": "Regional Unit of Lesbos",
+    "name_latin": "Regional Unit of Lesvos"
+  },
+  {
+    "code": "ikaria",
+    "elstat_code": "54",
+    "region_elstat_code": "61",
+    "name_el": "Περιφερειακή ενότητα Ικαρίας",
+    "name_en": "Regional Unit of Ikaria",
+    "name_latin": "Regional Unit of Ikaria"
+  },
+  {
+    "code": "lemnos",
+    "elstat_code": "55",
+    "region_elstat_code": "61",
+    "name_el": "Περιφερειακή ενότητα Λήμνου",
+    "name_en": "Regional Unit of Lemnos",
+    "name_latin": "Regional Unit of Limnos"
+  },
+  {
+    "code": "samos",
+    "elstat_code": "56",
+    "region_elstat_code": "61",
+    "name_el": "Περιφερειακή ενότητα Σάμου",
+    "name_en": "Regional Unit of Samos",
+    "name_latin": "Regional Unit of Samos"
+  },
+  {
+    "code": "chios",
+    "elstat_code": "57",
+    "region_elstat_code": "61",
+    "name_el": "Περιφερειακή ενότητα Χίου",
+    "name_en": "Regional Unit of Chios",
+    "name_latin": "Regional Unit of Chios"
+  },
+  {
+    "code": "syros",
+    "elstat_code": "58",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Σύρου",
+    "name_en": "Regional Unit of Syros",
+    "name_latin": "Regional Unit of Syros"
+  },
+  {
+    "code": "andros",
+    "elstat_code": "59",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Άνδρου",
+    "name_en": "Regional Unit of Andros",
+    "name_latin": "Regional Unit of Andros"
+  },
+  {
+    "code": "thira",
+    "elstat_code": "60",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Θήρας",
+    "name_en": "Regional Unit of Thira",
+    "name_latin": "Regional Unit of Thira"
+  },
+  {
+    "code": "kalymnos",
+    "elstat_code": "61",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Καλύμνου",
+    "name_en": "Regional Unit of Kalymnos",
+    "name_latin": "Regional Unit of Kalymnos"
+  },
+  {
+    "code": "karpathos-heroic-island-of-kasos",
+    "elstat_code": "62",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Καρπάθου - Ηρωικής Νήσου Κάσου",
+    "name_en": "Regional Unit of Karpathos - Heroic Island of Kasos",
+    "name_latin": "Regional Unit of Karpathos - Iroiki Nissos Kassou"
+  },
+  {
+    "code": "kea-kythnos",
+    "elstat_code": "63",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Κέας - Κύθνου",
+    "name_en": "Regional Unit of Kea - Kythnos",
+    "name_latin": "Regional Unit of Kea - Kythnos"
+  },
+  {
+    "code": "kos",
+    "elstat_code": "64",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Κω",
+    "name_en": "Regional Unit of Kos",
+    "name_latin": "Regional Unit of Kos"
+  },
+  {
+    "code": "milos",
+    "elstat_code": "65",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Μήλου",
+    "name_en": "Regional Unit of Milos",
+    "name_latin": "Regional Unit of Milos"
+  },
+  {
+    "code": "mykonos",
+    "elstat_code": "66",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Μυκόνου",
+    "name_en": "Regional Unit of Mykonos",
+    "name_latin": "Regional Unit of Mykonos"
+  },
+  {
+    "code": "naxos",
+    "elstat_code": "67",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Νάξου",
+    "name_en": "Regional Unit of Naxos",
+    "name_latin": "Regional Unit of Naxos"
+  },
+  {
+    "code": "paros",
+    "elstat_code": "68",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Πάρου",
+    "name_en": "Regional Unit of Paros",
+    "name_latin": "Regional Unit of Paros"
+  },
+  {
+    "code": "rhodes",
+    "elstat_code": "69",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Ρόδου",
+    "name_en": "Regional Unit of Rhodes",
+    "name_latin": "Regional Unit of Rodos"
+  },
+  {
+    "code": "tinos",
+    "elstat_code": "70",
+    "region_elstat_code": "62",
+    "name_el": "Περιφερειακή ενότητα Τήνου",
+    "name_en": "Regional Unit of Tinos",
+    "name_latin": "Regional Unit of Tinos"
+  },
+  {
+    "code": "heraklion",
+    "elstat_code": "71",
+    "region_elstat_code": "71",
+    "name_el": "Περιφερειακή ενότητα Ηρακλείου",
+    "name_en": "Regional Unit of Heraklion",
+    "name_latin": "Regional Unit of Iraklio"
+  },
+  {
+    "code": "lasithi",
+    "elstat_code": "72",
+    "region_elstat_code": "71",
+    "name_el": "Περιφερειακή ενότητα Λασιθίου",
+    "name_en": "Regional Unit of Lasithi",
+    "name_latin": "Regional Unit of Lassithi"
+  },
+  {
+    "code": "rethymno",
+    "elstat_code": "73",
+    "region_elstat_code": "71",
+    "name_el": "Περιφερειακή ενότητα Ρεθύμνου",
+    "name_en": "Regional Unit of Rethymno",
+    "name_latin": "Regional Unit of Rethymno"
+  },
+  {
+    "code": "chania",
+    "elstat_code": "74",
+    "region_elstat_code": "71",
+    "name_el": "Περιφερειακή ενότητα Χανίων",
+    "name_en": "Regional Unit of Chania",
+    "name_latin": "Regional Unit of Chania"
+  }
+]

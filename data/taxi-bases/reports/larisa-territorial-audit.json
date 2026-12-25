@@ -1,0 +1,2450 @@
+{
+  "regional_unit": "22",
+  "source": "data/taxi-bases/sources/thessaly/larisa-seat-table-2019.pdf",
+  "source_table_pages": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "merger_source": "data/taxi-bases/sources/thessaly/larisa-invitation-2024.pdf",
+  "merger_note": "The 2024 invitation cites decision 330 merging the former second seat at Dimitra into the first seat. Full decision 330 remains to be examined.",
+  "counts": {
+    "historical_seats": 47,
+    "district_rows": 163,
+    "exact_nominal_candidates": 159,
+    "resolved_nonexact_names": 4,
+    "split_community_settlements": 4,
+    "elstat_communities_in_scope": 164,
+    "candidate_community_coverage": 164,
+    "duplicate_community_codes": 0,
+    "communities_without_candidate": 0
+  },
+  "district_candidates": [
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Αγιάς",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020101",
+          "name_el": "Δημοτική Κοινότητα Αγιάς",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Αετολόφου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020102",
+          "name_el": "Δημοτική Κοινότητα Αετολόφου",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Ανάβρας",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020103",
+          "name_el": "Δημοτική Κοινότητα Ανάβρας",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Γερακαρίου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020104",
+          "name_el": "Δημοτική Κοινότητα Γερακαρίου",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Ελάφου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020105",
+          "name_el": "Δημοτική Κοινότητα Ελάφου",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Μεγαλοβρύσου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020106",
+          "name_el": "Δημοτική Κοινότητα Μεγαλοβρύσου",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Μεταξοχωρίου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020107",
+          "name_el": "Δημοτική Κοινότητα Μεταξοχωρίου",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Νερομύλων",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020108",
+          "name_el": "Δημοτική Κοινότητα Νερομύλων",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Ποταμιάς",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020109",
+          "name_el": "Δημοτική Κοινότητα Ποταμιάς",
+          "municipal_unit_elstat_code": "220201"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Σωτηρίτσης",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020401",
+          "name_el": "Δημοτική Κοινότητα Σωτηρίτσης",
+          "municipal_unit_elstat_code": "220204"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Μελιβοίας",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020402",
+          "name_el": "Δημοτική Κοινότητα Μελιβοίας",
+          "municipal_unit_elstat_code": "220204"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Σκήτης",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020403",
+          "name_el": "Δημοτική Κοινότητα Σκήτης",
+          "municipal_unit_elstat_code": "220204"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 1,
+      "district_name_el_original": "Δ.Δ.Σκλήθρου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020404",
+          "name_el": "Δημοτική Κοινότητα Σκλήθρου",
+          "municipal_unit_elstat_code": "220204"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 2,
+      "district_name_el_original": "Δ.Δ.Δήμητρας",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020301",
+          "name_el": "Δημοτική Κοινότητα Δήμητρας",
+          "municipal_unit_elstat_code": "220203"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 2,
+      "district_name_el_original": "Δ.Δ.Αμυγδαλής",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020302",
+          "name_el": "Δημοτική Κοινότητα Αμυγδαλής",
+          "municipal_unit_elstat_code": "220203"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 2,
+      "district_name_el_original": "Δ.Δ.Ανατολής",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020303",
+          "name_el": "Δημοτική Κοινότητα Ανατολής",
+          "municipal_unit_elstat_code": "220203"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 2,
+      "district_name_el_original": "Δ.Δ.Καστρίου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020304",
+          "name_el": "Δημοτική Κοινότητα Καστρίου",
+          "municipal_unit_elstat_code": "220203"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 2,
+      "district_name_el_original": "Δ.Δ.Μαρμαρίνης",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020305",
+          "name_el": "Δημοτική Κοινότητα Μαρμαρίνης",
+          "municipal_unit_elstat_code": "220203"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 3,
+      "district_name_el_original": "Δ.Δ.Στομίου",
+      "source_page": 8,
+      "candidates": [
+        {
+          "elstat_code": "22020201",
+          "name_el": "Δημοτική Κοινότητα Στομίου",
+          "municipal_unit_elstat_code": "220202"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 4,
+      "district_name_el_original": "Δ.Δ.Καρίτσης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22020202",
+          "name_el": "Δημοτική Κοινότητα Καρίτσης",
+          "municipal_unit_elstat_code": "220202"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 5,
+      "district_name_el_original": "Δ.Δ.Ομολίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22020203",
+          "name_el": "Δημοτική Κοινότητα Ομολίου",
+          "municipal_unit_elstat_code": "220202"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 5,
+      "district_name_el_original": "Δ.Δ.Παλαιοπύργου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22020204",
+          "name_el": "Δημοτική Κοινότητα Παλαιοπύργου",
+          "municipal_unit_elstat_code": "220202"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 6,
+      "district_name_el_original": "Δ.Δ.Κιλελέρ (Κυψέλης)",
+      "source_page": 9,
+      "candidates": [],
+      "match_status": "unmatched",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 6,
+      "district_name_el_original": "Δ.Δ.Αγναντερής",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040302",
+          "name_el": "Δημοτική Κοινότητα Αγναντερής",
+          "municipal_unit_elstat_code": "220403"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 6,
+      "district_name_el_original": "Δ.Δ.Καλαμακίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040303",
+          "name_el": "Δημοτική Κοινότητα Καλαμακίου",
+          "municipal_unit_elstat_code": "220403"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 6,
+      "district_name_el_original": "Δ.Δ.Μελίσσης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040304",
+          "name_el": "Δημοτική Κοινότητα Μελίσσης",
+          "municipal_unit_elstat_code": "220403"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 6,
+      "district_name_el_original": "Δ.Δ.Νέου Περιβολίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040305",
+          "name_el": "Δημοτική Κοινότητα Νέου Περιβολίου",
+          "municipal_unit_elstat_code": "220403"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 7,
+      "district_name_el_original": "Δ.Δ.Αρμενίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040201",
+          "name_el": "Δημοτική Κοινότητα Αρμενίου",
+          "municipal_unit_elstat_code": "220402"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 7,
+      "district_name_el_original": "Δ.Δ.Μεγάλου Μοναστηρίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040202",
+          "name_el": "Δημοτική Κοινότητα Μεγάλου Μοναστηρίου",
+          "municipal_unit_elstat_code": "220402"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 7,
+      "district_name_el_original": "Δ.Δ.Νίκης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040203",
+          "name_el": "Δημοτική Κοινότητα Νίκης",
+          "municipal_unit_elstat_code": "220402"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 7,
+      "district_name_el_original": "Δ.Δ.Σωτηρίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040204",
+          "name_el": "Δημοτική Κοινότητα Σωτηρίου",
+          "municipal_unit_elstat_code": "220402"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Νέας Λεύκης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040106",
+          "name_el": "Δημοτική Κοινότητα Νέας Λεύκης",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Νέων Καρυών",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040107",
+          "name_el": "Δημοτική Κοινότητα Νέων Καρυών",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Χαράς",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040108",
+          "name_el": "Δημοτική Κοινότητα Χαράς",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Διλόφου Λαρίσης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040102",
+          "name_el": "Δημοτική Κοινότητα Διλόφου Λαρίσης",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Ζαππείου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040103",
+          "name_el": "Δημοτική Κοινότητα Ζαππείου",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Μοσχοχωρίου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040104",
+          "name_el": "Δημοτική Κοινότητα Μοσχοχωρίου",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 8,
+      "district_name_el_original": "Δ.Δ.Μύρων",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040105",
+          "name_el": "Δημοτική Κοινότητα Μύρων",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Πλατυκάμπου",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040501",
+          "name_el": "Δημοτική Κοινότητα Πλατυκάμπου",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Γαλήνης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040502",
+          "name_el": "Δημοτική Κοινότητα Γαλήνης",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Γλαύκης",
+      "source_page": 9,
+      "candidates": [
+        {
+          "elstat_code": "22040503",
+          "name_el": "Δημοτική Κοινότητα Γλαύκης",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Ελευθερίου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040504",
+          "name_el": "Δημοτική Κοινότητα Ελευθερίου",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Μελίας",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040505",
+          "name_el": "Δημοτική Κοινότητα Μελίας",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Μελισσοχωρίου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040506",
+          "name_el": "Δημοτική Κοινότητα Μελισσοχωρίου",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Ναμάτων",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040507",
+          "name_el": "Δημοτική Κοινότητα Ναμάτων",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 9,
+      "district_name_el_original": "Δ.Δ.Ομορφοχωρίου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040508",
+          "name_el": "Δημοτική Κοινότητα Ομορφοχωρίου",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 10,
+      "district_name_el_original": "Δ.Δ.Χάλκης",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040509",
+          "name_el": "Δημοτική Κοινότητα Χάλκης",
+          "municipal_unit_elstat_code": "220405"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Αγίων Αναργύρων",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040401",
+          "name_el": "Δημοτική Κοινότητα Αγίων Αναργύρων",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Αγίου Γεωργίου Λαρίσης",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040402",
+          "name_el": "Δημοτική Κοινότητα Αγίου Γεωργίου Λαρίσης",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Βουναίνων",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040403",
+          "name_el": "Δημοτική Κοινότητα Βουναίνων",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Δοξαρά",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040404",
+          "name_el": "Δημοτική Κοινότητα Δοξαρά",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Κραννώνος",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040405",
+          "name_el": "Δημοτική Κοινότητα Κραννώνος",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Κυπαρίσσου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040406",
+          "name_el": "Δημοτική Κοινότητα Κυπαρίσσου",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Μαυροβουνίου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040407",
+          "name_el": "Δημοτική Κοινότητα Μαυροβουνίου",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Μικρού Βουνού",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040408",
+          "name_el": "Δημοτική Κοινότητα Μικρού Βουνού",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 11,
+      "district_name_el_original": "Δ.Δ.Ψυχικού",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22040409",
+          "name_el": "Δημοτική Κοινότητα Ψυχικού",
+          "municipal_unit_elstat_code": "220404"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 12,
+      "district_name_el_original": "Κ.Δ.Αμπελακίων",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050201",
+          "name_el": "Δημοτική Κοινότητα Αμπελακίων",
+          "municipal_unit_elstat_code": "220502"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 12,
+      "district_name_el_original": "Κ.Δ.Τεμπών",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050202",
+          "name_el": "Δημοτική Κοινότητα Τεμπών",
+          "municipal_unit_elstat_code": "220502"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 13,
+      "district_name_el_original": "Δ.Δ.Μακρυχωρίου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050101",
+          "name_el": "Δημοτική Κοινότητα Μακρυχωρίου",
+          "municipal_unit_elstat_code": "220501"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 13,
+      "district_name_el_original": "Δ.Δ.Ελατείας",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050102",
+          "name_el": "Δημοτική Κοινότητα Ελατείας",
+          "municipal_unit_elstat_code": "220501"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 13,
+      "district_name_el_original": "Δ.Δ.Ευαγγελισμού Λαρίσης",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050103",
+          "name_el": "Δημοτική Κοινότητα Ευαγγελισμού Λαρίσης",
+          "municipal_unit_elstat_code": "220501"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 13,
+      "district_name_el_original": "Δ.Δ.Παραποτάμου",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050104",
+          "name_el": "Δημοτική Κοινότητα Παραποτάμου",
+          "municipal_unit_elstat_code": "220501"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 14,
+      "district_name_el_original": "Δ.Δ.Γόννων",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050301",
+          "name_el": "Δημοτική Κοινότητα Γόννων",
+          "municipal_unit_elstat_code": "220503"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 14,
+      "district_name_el_original": "Δ.Δ.Ιτέας",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050302",
+          "name_el": "Δημοτική Κοινότητα Ιτέας",
+          "municipal_unit_elstat_code": "220503"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 15,
+      "district_name_el_original": "Δ.Δ.Καλλιπεύκης",
+      "source_page": 10,
+      "candidates": [
+        {
+          "elstat_code": "22050303",
+          "name_el": "Δημοτική Κοινότητα Καλλιπεύκης",
+          "municipal_unit_elstat_code": "220503"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 16,
+      "district_name_el_original": "Δ.Δ.Πυργετού",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050401",
+          "name_el": "Δημοτική Κοινότητα Πυργετού",
+          "municipal_unit_elstat_code": "220504"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 16,
+      "district_name_el_original": "Δ.Δ.Κρανέας",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050403",
+          "name_el": "Δημοτική Κοινότητα Κρανέας",
+          "municipal_unit_elstat_code": "220504"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 17,
+      "district_name_el_original": "Δ.Δ.Αιγάνης",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050402",
+          "name_el": "Δημοτική Κοινότητα Αιγάνης",
+          "municipal_unit_elstat_code": "220504"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 18,
+      "district_name_el_original": "Δ.Δ.Ραψάνης",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050404",
+          "name_el": "Δημοτική Κοινότητα Ραψάνης",
+          "municipal_unit_elstat_code": "220504"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Συκουρίου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050501",
+          "name_el": "Δημοτική Κοινότητα Συκουρίου",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Καλοχωρίου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050502",
+          "name_el": "Δημοτική Κοινότητα Καλοχωρίου",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Κυψελοχωρίου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050503",
+          "name_el": "Δημοτική Κοινότητα Κυψελοχωρίου",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Νέσσωνος",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050504",
+          "name_el": "Δημοτική Κοινότητα Νέσσωνος",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Όσσης",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050505",
+          "name_el": "Δημοτική Κοινότητα Όσσης",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Πουρναρίου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050506",
+          "name_el": "Δημοτική Κοινότητα Πουρναρίου",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 19,
+      "district_name_el_original": "Δ.Δ.Σπηλιάς",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22050507",
+          "name_el": "Δημοτική Κοινότητα Σπηλιάς",
+          "municipal_unit_elstat_code": "220505"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 20,
+      "district_name_el_original": "Δ.Δ.Δρυμού",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030104",
+          "name_el": "Δημοτική Κοινότητα Δρυμού",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 21,
+      "district_name_el_original": "Δ.Δ.Βαλανίδας",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030102",
+          "name_el": "Δημοτική Κοινότητα Βαλανίδας",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 21,
+      "district_name_el_original": "Δ.Δ.Κεφαλοβρύσου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030106",
+          "name_el": "Δημοτική Κοινότητα Κεφαλοβρύσου",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 22,
+      "district_name_el_original": "Δ.Δ.Γαλανόβρυσης",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030103",
+          "name_el": "Δημοτική Κοινότητα Γαλανόβρυσης",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 22,
+      "district_name_el_original": "Δ.Δ.Στεφανοβούνου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030108",
+          "name_el": "Δημοτική Κοινότητα Στεφανοβούνου",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 23,
+      "district_name_el_original": "Δ.Δ.Ευαγγελισμού Ελασσόνος",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030105",
+          "name_el": "Δημοτική Κοινότητα Ευαγγελισμού Ελασσόνος",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 23,
+      "district_name_el_original": "Δ.Δ.Παλαιοκάστρου",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030107",
+          "name_el": "Δημοτική Κοινότητα Παλαιοκάστρου",
+          "municipal_unit_elstat_code": "220301"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 24,
+      "district_name_el_original": "Δ.Δ.Τσαριτσάνης",
+      "source_page": 11,
+      "candidates": [
+        {
+          "elstat_code": "22030901",
+          "name_el": "Δημοτική Κοινότητα Τσαριτσάνης",
+          "municipal_unit_elstat_code": "220309"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 25,
+      "district_name_el_original": "Δ.Δ.Βλαχογιαννίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030701",
+          "name_el": "Δημοτική Κοινότητα Βλαχογιαννίου",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 25,
+      "district_name_el_original": "Δ.Δ.Μεσοχωρίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030706",
+          "name_el": "Δημοτική Κοινότητα Μεσοχωρίου",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 25,
+      "district_name_el_original": "Δ.Δ.Μεγάλου Ελευθεροχωρίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030705",
+          "name_el": "Δημοτική Κοινότητα Μεγάλου Ελευθεροχωρίου",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 25,
+      "district_name_el_original": "Κ.Δ.Βερδικούσσης",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030301",
+          "name_el": "Δημοτική Κοινότητα Βερδικούσσης",
+          "municipal_unit_elstat_code": "220303"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 25,
+      "district_name_el_original": "Δ.Δ.Πραιτωρίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030707",
+          "name_el": "Δημοτική Κοινότητα Πραιτωρίου",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 26,
+      "district_name_el_original": "Δ.Δ.Αμουρίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030702",
+          "name_el": "Δημοτική Κοινότητα Αμουρίου",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 27,
+      "district_name_el_original": "Δ.Δ.Δομενίκου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030703",
+          "name_el": "Δημοτική Κοινότητα Δομενίκου",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 27,
+      "district_name_el_original": "Δ.Δ.Μαγούλας",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030704",
+          "name_el": "Δημοτική Κοινότητα Μαγούλας",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Σαρανταπόρου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030801",
+          "name_el": "Δημοτική Κοινότητα Σαρανταπόρου",
+          "municipal_unit_elstat_code": "220308"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Αζώρου (Βουβάλας)",
+      "source_page": 12,
+      "candidates": [],
+      "match_status": "unmatched",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Γερανίων",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030803",
+          "name_el": "Δημοτική Κοινότητα Γερανίων",
+          "municipal_unit_elstat_code": "220308"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Γιαννωτών",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030804",
+          "name_el": "Δημοτική Κοινότητα Γιαννωτών",
+          "municipal_unit_elstat_code": "220308"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Λυκουδίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030805",
+          "name_el": "Δημοτική Κοινότητα Λυκουδίου",
+          "municipal_unit_elstat_code": "220308"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Μηλέας",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030806",
+          "name_el": "Δημοτική Κοινότητα Μηλέας",
+          "municipal_unit_elstat_code": "220308"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 28,
+      "district_name_el_original": "Δ.Δ.Τσαπουρνιάς",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030807",
+          "name_el": "Δημοτική Κοινότητα Τσαπουρνιάς",
+          "municipal_unit_elstat_code": "220308"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 29,
+      "district_name_el_original": "Δ.Δ.Συκέας",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030708",
+          "name_el": "Δημοτική Κοινότητα Συκέας",
+          "municipal_unit_elstat_code": "220307"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Κοκκινοπηλού",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030603",
+          "name_el": "Δημοτική Κοινότητα Κοκκινοπηλού",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Πυθίου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030606",
+          "name_el": "Δημοτική Κοινότητα Πυθίου",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Φλαμπούρου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030607",
+          "name_el": "Δημοτική Κοινότητα Φλαμπούρου",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Καλλιθέας Ελασσόνος",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030601",
+          "name_el": "Δημοτική Κοινότητα Καλλιθέας Ελασσόνος",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Κοκκινογείου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030602",
+          "name_el": "Δημοτική Κοινότητα Κοκκινογείου",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Λόφου",
+      "source_page": 12,
+      "candidates": [
+        {
+          "elstat_code": "22030604",
+          "name_el": "Δημοτική Κοινότητα Λόφου",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 30,
+      "district_name_el_original": "Δ.Δ.Ολυμπιάδος",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030605",
+          "name_el": "Δημοτική Κοινότητα Ολυμπιάδος",
+          "municipal_unit_elstat_code": "220306"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 31,
+      "district_name_el_original": "Κ.Δ.Καρυάς",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030401",
+          "name_el": "Δημοτική Κοινότητα Καρυάς",
+          "municipal_unit_elstat_code": "220304"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 31,
+      "district_name_el_original": "Κ.Δ.Κρυόβρυσης",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030402",
+          "name_el": "Δημοτική Κοινότητα Κρυόβρυσης",
+          "municipal_unit_elstat_code": "220304"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 31,
+      "district_name_el_original": "Κ.Δ.Συκαμινέας",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030403",
+          "name_el": "Δημοτική Κοινότητα Συκαμινέας",
+          "municipal_unit_elstat_code": "220304"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 32,
+      "district_name_el_original": "Δ.Δ.Λιβαδίου",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030501",
+          "name_el": "Δημοτική Κοινότητα Λιβαδίου",
+          "municipal_unit_elstat_code": "220305"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 32,
+      "district_name_el_original": "Δ.Δ.Δολίχης",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030502",
+          "name_el": "Δημοτική Κοινότητα Δολίχης",
+          "municipal_unit_elstat_code": "220305"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 33,
+      "district_name_el_original": "Δ.Δ.Κρανέας Ελασσόνος",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030201",
+          "name_el": "Δημοτική Κοινότητα Κρανέας Ελασσόνος",
+          "municipal_unit_elstat_code": "220302"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 34,
+      "district_name_el_original": "Δ.Δ.Λουτρού Ελασσόνος",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030203",
+          "name_el": "Δημοτική Κοινότητα Λουτρού Ελασσόνος",
+          "municipal_unit_elstat_code": "220302"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 34,
+      "district_name_el_original": "Δ.Δ.Άκρης",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22030202",
+          "name_el": "Δημοτική Κοινότητα Άκρης",
+          "municipal_unit_elstat_code": "220302"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 35,
+      "district_name_el_original": "Δ.Δ.Φαρσάλων",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070101",
+          "name_el": "Δημοτική Κοινότητα Φαρσάλων",
+          "municipal_unit_elstat_code": "220701"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 35,
+      "district_name_el_original": "Δ.Δ.Αχιλλείου",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070102",
+          "name_el": "Δημοτική Κοινότητα Αχιλλείου",
+          "municipal_unit_elstat_code": "220701"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 35,
+      "district_name_el_original": "Δ.Δ.Βρυσιών",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070103",
+          "name_el": "Δημοτική Κοινότητα Βρυσιών",
+          "municipal_unit_elstat_code": "220701"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Βαμβακούς",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070401",
+          "name_el": "Δημοτική Κοινότητα Βαμβακούς",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Αμπελείας",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070402",
+          "name_el": "Δημοτική Κοινότητα Αμπελείας",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Δασολόφου",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070403",
+          "name_el": "Δημοτική Κοινότητα Δασολόφου",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Ερετρίας",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070404",
+          "name_el": "Δημοτική Κοινότητα Ερετρίας",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Ζωοδόχου Πηγής",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070405",
+          "name_el": "Δημοτική Κοινότητα Ζωοδόχου Πηγής",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Κάτω Βασιλικών",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070406",
+          "name_el": "Δημοτική Κοινότητα Κάτω Βασιλικών",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Νεράιδας",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070407",
+          "name_el": "Δημοτική Κοινότητα Νεράιδας",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Πολυδαμείου",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070408",
+          "name_el": "Δημοτική Κοινότητα Πολυδαμείου",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Ρευματιάς",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070409",
+          "name_el": "Δημοτική Κοινότητα Ρευματιάς",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Σιτοχώρου",
+      "source_page": 13,
+      "candidates": [
+        {
+          "elstat_code": "22070410",
+          "name_el": "Δημοτική Κοινότητα Σιτοχώρου",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Σκοτούσσης",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070411",
+          "name_el": "Δημοτική Κοινότητα Σκοτούσσης",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 36,
+      "district_name_el_original": "Δ.Δ.Χαλκιάδων",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070412",
+          "name_el": "Δημοτική Κοινότητα Χαλκιάδων",
+          "municipal_unit_elstat_code": "220704"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 37,
+      "district_name_el_original": "Δ.Δ.Ναρθακίου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070301",
+          "name_el": "Δημοτική Κοινότητα Ναρθακίου",
+          "municipal_unit_elstat_code": "220703"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 37,
+      "district_name_el_original": "Δ.Δ.Δένδρων Φαρσάλων",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070302",
+          "name_el": "Δημοτική Κοινότητα Δένδρων Φαρσάλων",
+          "municipal_unit_elstat_code": "220703"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 37,
+      "district_name_el_original": "Δ.Δ.Διλόφου Φαρσάλων",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070303",
+          "name_el": "Δημοτική Κοινότητα Διλόφου Φαρσάλων",
+          "municipal_unit_elstat_code": "220703"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 37,
+      "district_name_el_original": "Δ.Δ.Καλλιθέας Φαρσάλων",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070304",
+          "name_el": "Δημοτική Κοινότητα Καλλιθέας Φαρσάλων",
+          "municipal_unit_elstat_code": "220703"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 37,
+      "district_name_el_original": "Δ.Δ.Σκοπιάς",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070305",
+          "name_el": "Δημοτική Κοινότητα Σκοπιάς",
+          "municipal_unit_elstat_code": "220703"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Μεγάλου Ευυδρίου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070201",
+          "name_el": "Δημοτική Κοινότητα Μεγάλου Ευυδρίου",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Αγίου Γεωργίου Φαρσάλων",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070202",
+          "name_el": "Δημοτική Κοινότητα Αγίου Γεωργίου Φαρσάλων",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Βασιλή",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070203",
+          "name_el": "Δημοτική Κοινότητα Βασιλή",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Κατωχωρίου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070204",
+          "name_el": "Δημοτική Κοινότητα Κατωχωρίου",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Κρήνης",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070205",
+          "name_el": "Δημοτική Κοινότητα Κρήνης",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Πολυνερίου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070206",
+          "name_el": "Δημοτική Κοινότητα Πολυνερίου",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Σταυρού",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070207",
+          "name_el": "Δημοτική Κοινότητα Σταυρού",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 38,
+      "district_name_el_original": "Δ.Δ.Υπερείας",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22070208",
+          "name_el": "Δημοτική Κοινότητα Υπερείας",
+          "municipal_unit_elstat_code": "220702"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 39,
+      "district_name_el_original": "Δ.Δ.Τυρνάβου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22060101",
+          "name_el": "Δημοτική Κοινότητα Τυρνάβου",
+          "municipal_unit_elstat_code": "220601"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 40,
+      "district_name_el_original": "Δ.Δ.Αργυροπουλείου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22060102",
+          "name_el": "Δημοτική Κοινότητα Αργυροπουλείου",
+          "municipal_unit_elstat_code": "220601"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 41,
+      "district_name_el_original": "Δ.Δ.Δαμασίου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22060103",
+          "name_el": "Δημοτική Κοινότητα Δαμασίου",
+          "municipal_unit_elstat_code": "220601"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 42,
+      "district_name_el_original": "Δ.Δ.Δένδρων Τυρνάβου",
+      "source_page": 14,
+      "candidates": [
+        {
+          "elstat_code": "22060104",
+          "name_el": "Δημοτική Κοινότητα Δένδρων Τυρνάβου",
+          "municipal_unit_elstat_code": "220601"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 43,
+      "district_name_el_original": "Δ.Δ. Αμπελώνα",
+      "source_page": 15,
+      "candidates": [],
+      "match_status": "unmatched",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 43,
+      "district_name_el_original": "Δ.Δ.Βρυοτόπου",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22060202",
+          "name_el": "Δημοτική Κοινότητα Βρυοτόπου",
+          "municipal_unit_elstat_code": "220602"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 43,
+      "district_name_el_original": "Δ.Δ.Δελερίων",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22060203",
+          "name_el": "Δημοτική Κοινότητα Δελερίων",
+          "municipal_unit_elstat_code": "220602"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 44,
+      "district_name_el_original": "Δ.Δ.Ροδιάς",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22060204",
+          "name_el": "Δημοτική Κοινότητα Ροδιάς",
+          "municipal_unit_elstat_code": "220602"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 45,
+      "district_name_el_original": "Δ.Δ.Φαλάννης",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010202",
+          "name_el": "Δημοτική Κοινότητα Φαλάννης",
+          "municipal_unit_elstat_code": "220102"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 46,
+      "district_name_el_original": "Δ.Δ.Λαρίσης",
+      "source_page": 15,
+      "candidates": [],
+      "match_status": "unmatched",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 46,
+      "district_name_el_original": "Δ.Δ.Τερψιθέας",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010101",
+          "name_el": "Δημοτική Κοινότητα Τερψιθέας",
+          "municipal_unit_elstat_code": "220101"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 46,
+      "district_name_el_original": "Δ.Δ.Γιάννουλης",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010201",
+          "name_el": "Δημοτική Κοινότητα Γιάννουλης",
+          "municipal_unit_elstat_code": "220102"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 46,
+      "district_name_el_original": "Δ.Δ.Νικαίας",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22040101",
+          "name_el": "Δημοτική Κοινότητα Νικαίας",
+          "municipal_unit_elstat_code": "220401"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Κοιλάδος",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010301",
+          "name_el": "Δημοτική Κοινότητα Κοιλάδος",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Αμυγδαλέας",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010302",
+          "name_el": "Δημοτική Κοινότητα Αμυγδαλέας",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Ελευθερών",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010303",
+          "name_el": "Δημοτική Κοινότητα Ελευθερών",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Κουτσοχέρου",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010304",
+          "name_el": "Δημοτική Κοινότητα Κουτσοχέρου",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Λουτρού Λαρίσης",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010305",
+          "name_el": "Δημοτική Κοινότητα Λουτρού Λαρίσης",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Μάνδρας",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010306",
+          "name_el": "Δημοτική Κοινότητα Μάνδρας",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    },
+    {
+      "seat_original_sequence": 47,
+      "district_name_el_original": "Δ.Δ.Ραχούλας",
+      "source_page": 15,
+      "candidates": [
+        {
+          "elstat_code": "22010307",
+          "name_el": "Δημοτική Κοινότητα Ραχούλας",
+          "municipal_unit_elstat_code": "220103"
+        }
+      ],
+      "match_status": "exact_nominal_candidate",
+      "territorial_identity_verified": false
+    }
+  ],
+  "exception_candidates": [
+    {
+      "seat": 6,
+      "page": 9,
+      "source_name_el": "Δ.Δ.Κιλελέρ (Κυψέλης)",
+      "code": "22040301",
+      "source_settlements_el": [
+        "Κιλελέρ,το (τ.Κυψέλη,η)",
+        "Κοκκίναι,αι"
+      ],
+      "settlement_codes": [
+        "2204030101",
+        "2204030102"
+      ],
+      "note": "The source explicitly identifies Κιλελέρ as formerly Κυψέλη and lists both current ELSTAT settlements.",
+      "elstat_name_el": "Δημοτική Κοινότητα Κιλελέρ",
+      "elstat_settlements": [
+        {
+          "elstat_code": "2204030101",
+          "name_el": "Κιλελέρ,το"
+        },
+        {
+          "elstat_code": "2204030102",
+          "name_el": "Κοκκίναι,αι"
+        }
+      ],
+      "status": "administrative_correspondence_supported",
+      "evidence": "Official Larisa 2019 table, visually reviewed on the cited PDF page; ELSTAT community and settlement dataset.",
+      "territorial_identity_certified": false
+    },
+    {
+      "seat": 28,
+      "page": 12,
+      "source_name_el": "Δ.Δ.Αζώρου (Βουβάλας)",
+      "code": "22030802",
+      "source_settlements_el": [
+        "Άζωρος,ο (τ.Βουβάλα,η)"
+      ],
+      "settlement_codes": [
+        "2203080201"
+      ],
+      "note": "The source explicitly identifies Άζωρος as formerly Βουβάλα; its only ELSTAT settlement matches.",
+      "elstat_name_el": "Δημοτική Κοινότητα Αζώρου",
+      "elstat_settlements": [
+        {
+          "elstat_code": "2203080201",
+          "name_el": "Άζωρος,ο"
+        }
+      ],
+      "status": "administrative_correspondence_supported",
+      "evidence": "Official Larisa 2019 table, visually reviewed on the cited PDF page; ELSTAT community and settlement dataset.",
+      "territorial_identity_certified": false
+    },
+    {
+      "seat": 43,
+      "page": 15,
+      "source_name_el": "Δ.Δ. Αμπελώνα",
+      "code": "22060201",
+      "source_settlements_el": [
+        "Αμπελών,ο"
+      ],
+      "settlement_codes": [
+        "2206020101"
+      ],
+      "note": "The source settlement Αμπελών is the only settlement in ELSTAT community Αμπελώνος.",
+      "elstat_name_el": "Δημοτική Κοινότητα Αμπελώνος",
+      "elstat_settlements": [
+        {
+          "elstat_code": "2206020101",
+          "name_el": "Αμπελών,ο"
+        }
+      ],
+      "status": "administrative_correspondence_supported",
+      "evidence": "Official Larisa 2019 table, visually reviewed on the cited PDF page; ELSTAT community and settlement dataset.",
+      "territorial_identity_certified": false
+    },
+    {
+      "seat": 46,
+      "page": 15,
+      "source_name_el": "Δ.Δ.Λαρίσης",
+      "code": "22010100",
+      "source_settlements_el": [
+        "Λάρισα,η",
+        "Αμφιθέα,η",
+        "Κουλούριον,το"
+      ],
+      "settlement_codes": [
+        "2201010001",
+        "2201010002",
+        "2201010003"
+      ],
+      "note": "All three source settlements equal the full ELSTAT statistical pseudo-community Λαρισαίων.",
+      "elstat_name_el": "Ψευδοδημοτική Κοινότητα Λαρισαίων",
+      "elstat_settlements": [
+        {
+          "elstat_code": "2201010001",
+          "name_el": "Λάρισα,η"
+        },
+        {
+          "elstat_code": "2201010002",
+          "name_el": "Αμφιθέα,η"
+        },
+        {
+          "elstat_code": "2201010003",
+          "name_el": "Κουλούριον,το"
+        }
+      ],
+      "status": "administrative_correspondence_supported",
+      "evidence": "Official Larisa 2019 table, visually reviewed on the cited PDF page; ELSTAT community and settlement dataset.",
+      "territorial_identity_certified": false
+    }
+  ],
+  "split_community": {
+    "community_elstat_code": "22030101",
+    "community_name_el": "Δημοτική Κοινότητα Ελασσόνος",
+    "reason": "The official seat table assigns three listed settlements to historical seat 20 and Αετορράχη to historical seat 22; a single community-level association would overlap seats.",
+    "settlements": [
+      {
+        "seat": 20,
+        "page": 11,
+        "source_name_el": "Ελασσών,η",
+        "code": "2203010101",
+        "elstat_name_el": "Ελασσών,η",
+        "parent_community_elstat_code": "22030101",
+        "evidence": "Explicit settlement row visually confirmed on source PDF page 11."
+      },
+      {
+        "seat": 20,
+        "page": 11,
+        "source_name_el": "Αγιονέριον,το",
+        "code": "2203010102",
+        "elstat_name_el": "Αγιονέριον,το",
+        "parent_community_elstat_code": "22030101",
+        "evidence": "Explicit settlement row visually confirmed on source PDF page 11."
+      },
+      {
+        "seat": 20,
+        "page": 11,
+        "source_name_el": "Μικρόν Ελευθεροχώριον,το",
+        "code": "2203010104",
+        "elstat_name_el": "Μικρόν Ελευθεροχώριον,το",
+        "parent_community_elstat_code": "22030101",
+        "evidence": "Explicit settlement row visually confirmed on source PDF page 11."
+      },
+      {
+        "seat": 22,
+        "page": 11,
+        "source_name_el": "Αετορράχη,η",
+        "code": "2203010103",
+        "elstat_name_el": "Αετορράχη,η",
+        "parent_community_elstat_code": "22030101",
+        "evidence": "Explicit settlement row visually confirmed on source PDF page 11."
+      }
+    ]
+  },
+  "duplicate_community_codes": [],
+  "communities_without_candidate": [],
+  "status": "preliminary_reconciliation_not_approved_for_seed",
+  "limitations": [
+    "Exact nominal matching does not alone establish historical territorial identity.",
+    "Source settlement rows and district boundaries must be cross-checked before producing application datasets.",
+    "The complete 2024 decision 330 and later amendments must be checked for current seat composition."
+  ]
+}

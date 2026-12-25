@@ -1,0 +1,894 @@
+{
+  "regional_unit": "07",
+  "source_decision": "data/taxi-bases/sources/central-macedonia/thessaloniki-decision-87-2012.pdf",
+  "source_2025": "data/taxi-bases/sources/central-macedonia/thessaloniki-taxi-bases-2025.pdf",
+  "decision_pages": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "source_seat_counts": {
+    "unified": 1,
+    "volvi": 22,
+    "lagadas_separate": 27,
+    "lagadas_merged": 1,
+    "chalkidona": 14,
+    "total": 65
+  },
+  "source_rows": [
+    {
+      "sequence": 1,
+      "code": "taxi-base-0701",
+      "source_group": "unified",
+      "source_number": 1,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Ενότητα Θεσσαλονίκης της Περιφέρειας Κεντρικής Μακεδονίας, πλην των Δήμων Βόλβης - Λαγκαδά και",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "code": "taxi-base-0702",
+      "source_group": "Volvi",
+      "source_number": 1,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Ασπροβάλτας",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "code": "taxi-base-0703",
+      "source_group": "Volvi",
+      "source_number": 2,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Βρασνών",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "code": "taxi-base-0704",
+      "source_group": "Volvi",
+      "source_number": 3,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Νέας Απολλωνίας",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "code": "taxi-base-0705",
+      "source_group": "Volvi",
+      "source_number": 4,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Μελισσουργού",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "code": "taxi-base-0706",
+      "source_group": "Volvi",
+      "source_number": 5,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Νικομηδινού",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "code": "taxi-base-0707",
+      "source_group": "Volvi",
+      "source_number": 6,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Περιστερώνας",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "code": "taxi-base-0708",
+      "source_group": "Volvi",
+      "source_number": 7,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Στίβου",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "code": "taxi-base-0709",
+      "source_group": "Volvi",
+      "source_number": 8,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Αρέθουσας",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "code": "taxi-base-0710",
+      "source_group": "Volvi",
+      "source_number": 9,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Μαυρούδας",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "code": "taxi-base-0711",
+      "source_group": "Volvi",
+      "source_number": 10,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Σκεπαστού",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "code": "taxi-base-0712",
+      "source_group": "Volvi",
+      "source_number": 11,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Στεφανινών",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "code": "taxi-base-0713",
+      "source_group": "Volvi",
+      "source_number": 12,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Φιλαδελφίου",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "code": "taxi-base-0714",
+      "source_group": "Volvi",
+      "source_number": 13,
+      "source_page": 3,
+      "territories": [
+        {
+          "name_el": "Ευαγγελισμού",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "code": "taxi-base-0715",
+      "source_group": "Volvi",
+      "source_number": 14,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Νυμφοπέτρας",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "code": "taxi-base-0716",
+      "source_group": "Volvi",
+      "source_number": 15,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Προφήτου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "code": "taxi-base-0717",
+      "source_group": "Volvi",
+      "source_number": 16,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Σχολαρίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "code": "taxi-base-0718",
+      "source_group": "Volvi",
+      "source_number": 17,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Απολλωνίας",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "code": "taxi-base-0719",
+      "source_group": "Volvi",
+      "source_number": 18,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Μοδίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "code": "taxi-base-0720",
+      "source_group": "Volvi",
+      "source_number": 19,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Νέας Μαδύτου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "code": "taxi-base-0721",
+      "source_group": "Volvi",
+      "source_number": 20,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Σταυρού",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "code": "taxi-base-0722",
+      "source_group": "Volvi",
+      "source_number": 21,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Άνω Σταυρού",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "code": "taxi-base-0723",
+      "source_group": "Volvi",
+      "source_number": 22,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Βόλβης",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "code": "taxi-base-0724",
+      "source_group": "Lagadas",
+      "source_number": 1,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Ασσήρου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "code": "taxi-base-0725",
+      "source_group": "Lagadas",
+      "source_number": 2,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Κριθιάς (Κριθέας)",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "code": "taxi-base-0726",
+      "source_group": "Lagadas",
+      "source_number": 3,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Βερτίσκου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "code": "taxi-base-0727",
+      "source_group": "Lagadas",
+      "source_number": 4,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Εξαλόφου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "code": "taxi-base-0728",
+      "source_group": "Lagadas",
+      "source_number": 5,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Λοφίσκου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "code": "taxi-base-0729",
+      "source_group": "Lagadas",
+      "source_number": 6,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Όσσης",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "code": "taxi-base-0730",
+      "source_group": "Lagadas",
+      "source_number": 7,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Αγίου Βασιλείου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "code": "taxi-base-0731",
+      "source_group": "Lagadas",
+      "source_number": 8,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Αρδαμερίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "code": "taxi-base-0732",
+      "source_group": "Lagadas",
+      "source_number": 9,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Βασιλουδίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "code": "taxi-base-0733",
+      "source_group": "Lagadas",
+      "source_number": 10,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Γερακαρούς",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "code": "taxi-base-0734",
+      "source_group": "Lagadas",
+      "source_number": 11,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Λαγκαδικίων",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "code": "taxi-base-0735",
+      "source_group": "Lagadas",
+      "source_number": 12,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Λαγκαδά",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "code": "taxi-base-0736",
+      "source_group": "Lagadas",
+      "source_number": 13,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Λαγυνών",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "code": "taxi-base-0737",
+      "source_group": "Lagadas",
+      "source_number": 14,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Αναλήψεως",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "code": "taxi-base-0738",
+      "source_group": "Lagadas",
+      "source_number": 15,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Ηρακλείου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "code": "taxi-base-0739",
+      "source_group": "Lagadas",
+      "source_number": 16,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Καβαλλαρίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 40,
+      "code": "taxi-base-0740",
+      "source_group": "Lagadas",
+      "source_number": 17,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Κολχικού",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "code": "taxi-base-0741",
+      "source_group": "Lagadas",
+      "source_number": 18,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Περιβολακίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "code": "taxi-base-0742",
+      "source_group": "Lagadas",
+      "source_number": 19,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Χρυσαυγής",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "code": "taxi-base-0743",
+      "source_group": "Lagadas",
+      "source_number": 20,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Καρτερών",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "code": "taxi-base-0744",
+      "source_group": "Lagadas",
+      "source_number": 21,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Λαχανά",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "code": "taxi-base-0745",
+      "source_group": "Lagadas",
+      "source_number": 22,
+      "source_page": 4,
+      "territories": [
+        {
+          "name_el": "Λευκοχωρίου",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "code": "taxi-base-0746",
+      "source_group": "Lagadas",
+      "source_number": 23,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Νικοπόλεως",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "code": "taxi-base-0747",
+      "source_group": "Lagadas",
+      "source_number": 24,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Ξυλοπόλεως",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 48,
+      "code": "taxi-base-0748",
+      "source_group": "Lagadas",
+      "source_number": 25,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Σοχού",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 49,
+      "code": "taxi-base-0749",
+      "source_group": "Lagadas",
+      "source_number": 26,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Ασκού",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 50,
+      "code": "taxi-base-0750",
+      "source_group": "Lagadas",
+      "source_number": 27,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Κρυονερίου",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 51,
+      "code": "taxi-base-0751",
+      "source_group": "Kallindii",
+      "source_number": 1,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Ζαγκλιβερίου",
+          "page": 5
+        },
+        {
+          "name_el": "Αδάμ",
+          "page": 5
+        },
+        {
+          "name_el": "Νέων Καλλινδοίων",
+          "page": 5
+        },
+        {
+          "name_el": "Πετροκεράσων",
+          "page": 5
+        },
+        {
+          "name_el": "Σαρακήνας",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 52,
+      "code": "taxi-base-0752",
+      "source_group": "Chalkidona",
+      "source_number": 1,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Αγίου Αθανασίου",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 53,
+      "code": "taxi-base-0753",
+      "source_group": "Chalkidona",
+      "source_number": 2,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Βαθυλάκκου",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 54,
+      "code": "taxi-base-0754",
+      "source_group": "Chalkidona",
+      "source_number": 3,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Γεφύρας",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 55,
+      "code": "taxi-base-0755",
+      "source_group": "Chalkidona",
+      "source_number": 4,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Νέας Μεσημβρίας",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 56,
+      "code": "taxi-base-0756",
+      "source_group": "Chalkidona",
+      "source_number": 5,
+      "source_page": 5,
+      "territories": [
+        {
+          "name_el": "Αγχιάλου",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "sequence": 57,
+      "code": "taxi-base-0757",
+      "source_group": "Chalkidona",
+      "source_number": 6,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Ξηροχωρίου",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 58,
+      "code": "taxi-base-0758",
+      "source_group": "Chalkidona",
+      "source_number": 7,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Κουφαλίων",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 59,
+      "code": "taxi-base-0759",
+      "source_group": "Chalkidona",
+      "source_number": 8,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Προχώματος",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 60,
+      "code": "taxi-base-0760",
+      "source_group": "Chalkidona",
+      "source_number": 9,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Αδένδρου",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 61,
+      "code": "taxi-base-0761",
+      "source_group": "Chalkidona",
+      "source_number": 10,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Μικρού Μοναστηρίου",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 62,
+      "code": "taxi-base-0762",
+      "source_group": "Chalkidona",
+      "source_number": 11,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Χαλκηδόνος",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 63,
+      "code": "taxi-base-0763",
+      "source_group": "Chalkidona",
+      "source_number": 12,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Βαλτοχωρίου",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 64,
+      "code": "taxi-base-0764",
+      "source_group": "Chalkidona",
+      "source_number": 13,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Ελεούσης",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "sequence": 65,
+      "code": "taxi-base-0765",
+      "source_group": "Chalkidona",
+      "source_number": 14,
+      "source_page": 6,
+      "territories": [
+        {
+          "name_el": "Παρθενίου",
+          "page": 6
+        }
+      ]
+    }
+  ],
+  "nominal_correspondence": "proposed_pending_user_review",
+  "administrative_scope": "reconciled_to_ELSTAT_2026",
+  "historical_continuity": "partial_not_certified",
+  "current_validity": "not_verified",
+  "limitations": [
+    "2012 decision establishes territorial composition at that date; ELSTAT 2026 nominal/administrative mapping does not prove unchanged historical boundaries.",
+    "2025 invitation lists licensed seats but is not a full amendment chain or proof that all 65 seats remain legally current."
+  ],
+  "missing_documents": [
+    "Complete subsequent amendments to decision 87/2012 and current official consolidated seat list.",
+    "Boundary/succession documents confirming continuity of all former local districts to ELSTAT 2026 communities."
+  ]
+}

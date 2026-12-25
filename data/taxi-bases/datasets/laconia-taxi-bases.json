@@ -1,0 +1,938 @@
+[
+  {
+    "code": "taxi-base-43001",
+    "name_el": "ΣΠΑΡΤΗ-ΑΜΥΚΛΕΣ",
+    "name_en": "Sparti - Amykles",
+    "name_latin": "Sparti - Amykles"
+  },
+  {
+    "code": "taxi-base-43002",
+    "name_el": "Αφισίου",
+    "name_en": "Afissio",
+    "name_latin": "Afissio"
+  },
+  {
+    "code": "taxi-base-43003",
+    "name_el": "Καλυβίων Σοχάς",
+    "name_en": "Kalyvia Sochas",
+    "name_latin": "Kalyvia Sochas"
+  },
+  {
+    "code": "taxi-base-43004",
+    "name_el": "Κλαδά",
+    "name_en": "Kladas",
+    "name_latin": "Kladas"
+  },
+  {
+    "code": "taxi-base-43005",
+    "name_el": "Γκοριτσάς",
+    "name_en": "Goritsa",
+    "name_latin": "Goritsa"
+  },
+  {
+    "code": "taxi-base-43006",
+    "name_el": "Αγίων Αναργύρων",
+    "name_en": "Aghii Anargyri",
+    "name_latin": "Aghii Anargyri"
+  },
+  {
+    "code": "taxi-base-43007",
+    "name_el": "Αγριάνων",
+    "name_en": "Agriani",
+    "name_latin": "Agriani"
+  },
+  {
+    "code": "taxi-base-43008",
+    "name_el": "Καλλονής",
+    "name_en": "Kalloni",
+    "name_latin": "Kalloni"
+  },
+  {
+    "code": "taxi-base-43009",
+    "name_el": "Κεφαλά",
+    "name_en": "Kefalas",
+    "name_latin": "Kefalas"
+  },
+  {
+    "code": "taxi-base-43010",
+    "name_el": "Πλατάνας",
+    "name_en": "Platana",
+    "name_latin": "Platana"
+  },
+  {
+    "code": "taxi-base-43011",
+    "name_el": "Σκούρας",
+    "name_en": "Skoura",
+    "name_latin": "Skoura"
+  },
+  {
+    "code": "taxi-base-43012",
+    "name_el": "Χρυσάφων",
+    "name_en": "Chryssafa",
+    "name_latin": "Chryssafa"
+  },
+  {
+    "code": "taxi-base-43013",
+    "name_el": "Καρυών",
+    "name_en": "Karyes",
+    "name_latin": "Karyes"
+  },
+  {
+    "code": "taxi-base-43014",
+    "name_el": "Αγίας Ειρήνης",
+    "name_en": "Aghia Irini",
+    "name_latin": "Aghia Irini"
+  },
+  {
+    "code": "taxi-base-43015",
+    "name_el": "ΑΓΙΟΣ ΙΩΑΝΝΗΣ-ΜΑΓΟΥΛΑ-ΜΥΣΤΡΑ",
+    "name_en": "Aghios Ioannis Lakedaemonos - Magoula - Mystras",
+    "name_latin": "Aghios Ioannis Lakedaemonos - Magoula - Mystras"
+  },
+  {
+    "code": "taxi-base-43016",
+    "name_el": "Αναβρυτής",
+    "name_en": "Anavryti",
+    "name_latin": "Anavryti"
+  },
+  {
+    "code": "taxi-base-43017",
+    "name_el": "Λογγάστρας",
+    "name_en": "Logastra",
+    "name_latin": "Logastra"
+  },
+  {
+    "code": "taxi-base-43018",
+    "name_el": "Παρορείου",
+    "name_en": "Parorio",
+    "name_latin": "Parorio"
+  },
+  {
+    "code": "taxi-base-43019",
+    "name_el": "Σουστιάνων",
+    "name_en": "Soustiani",
+    "name_latin": "Soustiani"
+  },
+  {
+    "code": "taxi-base-43020",
+    "name_el": "Τρύπης",
+    "name_en": "Trypi",
+    "name_latin": "Trypi"
+  },
+  {
+    "code": "taxi-base-43021",
+    "name_el": "Σελλασίας",
+    "name_en": "Selassia",
+    "name_latin": "Selassia"
+  },
+  {
+    "code": "taxi-base-43022",
+    "name_el": "Βαμβακούς",
+    "name_en": "Vamvakou",
+    "name_latin": "Vamvakou"
+  },
+  {
+    "code": "taxi-base-43023",
+    "name_el": "Βαρβίτσης",
+    "name_en": "Varvitsa",
+    "name_latin": "Varvitsa"
+  },
+  {
+    "code": "taxi-base-43024",
+    "name_el": "Βασαρά",
+    "name_en": "Vassaras",
+    "name_latin": "Vassaras"
+  },
+  {
+    "code": "taxi-base-43025",
+    "name_el": "Βουτιάνων",
+    "name_en": "Voutiani",
+    "name_latin": "Voutiani"
+  },
+  {
+    "code": "taxi-base-43026",
+    "name_el": "Βρεσθένων",
+    "name_en": "Vresthena",
+    "name_latin": "Vresthena"
+  },
+  {
+    "code": "taxi-base-43027",
+    "name_el": "Θεολόγου",
+    "name_en": "Theologos",
+    "name_latin": "Theologos"
+  },
+  {
+    "code": "taxi-base-43028",
+    "name_el": "Κονιδίτσης",
+    "name_en": "Koniditsa",
+    "name_latin": "Koniditsa"
+  },
+  {
+    "code": "taxi-base-43029",
+    "name_el": "Καστορείου",
+    "name_en": "Kastorio",
+    "name_latin": "Kastorio"
+  },
+  {
+    "code": "taxi-base-43030",
+    "name_el": "Αγίου Κωνσταντίνου",
+    "name_en": "Aghios Konstantinos",
+    "name_latin": "Aghios Konstantinos"
+  },
+  {
+    "code": "taxi-base-43031",
+    "name_el": "Αγόριανης",
+    "name_en": "Agoriani",
+    "name_latin": "Agoriani"
+  },
+  {
+    "code": "taxi-base-43032",
+    "name_el": "Αλευρούς",
+    "name_en": "Alevrou",
+    "name_latin": "Alevrou"
+  },
+  {
+    "code": "taxi-base-43033",
+    "name_el": "Βορδονίας",
+    "name_en": "Vordonia",
+    "name_latin": "Vordonia"
+  },
+  {
+    "code": "taxi-base-43034",
+    "name_el": "Γεωργιτσίου",
+    "name_en": "Georgitsi",
+    "name_latin": "Georgitsi"
+  },
+  {
+    "code": "taxi-base-43035",
+    "name_el": "Λογκανίκου",
+    "name_en": "Loganikos",
+    "name_latin": "Loganikos"
+  },
+  {
+    "code": "taxi-base-43036",
+    "name_el": "Πελλάνας",
+    "name_en": "Pellana",
+    "name_latin": "Pellana"
+  },
+  {
+    "code": "taxi-base-43037",
+    "name_el": "Περιβολίων",
+    "name_en": "Perivolia",
+    "name_latin": "Perivolia"
+  },
+  {
+    "code": "taxi-base-43038",
+    "name_el": "Ξηροκαμπίου",
+    "name_en": "Xirokabi",
+    "name_latin": "Xirokabi"
+  },
+  {
+    "code": "taxi-base-43039",
+    "name_el": "Ανωγείων",
+    "name_en": "Anogia",
+    "name_latin": "Anogia"
+  },
+  {
+    "code": "taxi-base-43040",
+    "name_el": "Άρνης",
+    "name_en": "Arna",
+    "name_latin": "Arna"
+  },
+  {
+    "code": "taxi-base-43041",
+    "name_el": "Βασιλικής",
+    "name_en": "Vassiliki",
+    "name_latin": "Vassiliki"
+  },
+  {
+    "code": "taxi-base-43042",
+    "name_el": "Γοράνων",
+    "name_en": "Gorani",
+    "name_latin": "Gorani"
+  },
+  {
+    "code": "taxi-base-43043",
+    "name_el": "Καμινίων",
+    "name_en": "Kaminia",
+    "name_latin": "Kaminia"
+  },
+  {
+    "code": "taxi-base-43044",
+    "name_el": "Λευκοχώματος",
+    "name_en": "Lefkochoma",
+    "name_latin": "Lefkochoma"
+  },
+  {
+    "code": "taxi-base-43045",
+    "name_el": "Παλαιοπαναγίας",
+    "name_en": "Paleopanaghia",
+    "name_latin": "Paleopanaghia"
+  },
+  {
+    "code": "taxi-base-43046",
+    "name_el": "Πολοβίτσης",
+    "name_en": "Polovitsa",
+    "name_latin": "Polovitsa"
+  },
+  {
+    "code": "taxi-base-43047",
+    "name_el": "Ποταμιάς",
+    "name_en": "Potamia",
+    "name_latin": "Potamia"
+  },
+  {
+    "code": "taxi-base-43048",
+    "name_el": "Σπαρτιάς",
+    "name_en": "Spartia",
+    "name_latin": "Spartia"
+  },
+  {
+    "code": "taxi-base-43049",
+    "name_el": "Τραπεζαντής",
+    "name_en": "Trapezanti",
+    "name_latin": "Trapezanti"
+  },
+  {
+    "code": "taxi-base-43050",
+    "name_el": "Γυθείου",
+    "name_en": "Gythio",
+    "name_latin": "Gythio"
+  },
+  {
+    "code": "taxi-base-43051",
+    "name_el": "Αγίου Βασιλείου",
+    "name_en": "Aghios Vassilios",
+    "name_latin": "Aghios Vassilios"
+  },
+  {
+    "code": "taxi-base-43052",
+    "name_el": "Αιγιών",
+    "name_en": "Aegies",
+    "name_latin": "Aegies"
+  },
+  {
+    "code": "taxi-base-43053",
+    "name_el": "Δροσοπηγής",
+    "name_en": "Drossopigi",
+    "name_latin": "Drossopigi"
+  },
+  {
+    "code": "taxi-base-43054",
+    "name_el": "Καλυβίων",
+    "name_en": "Kalyvia",
+    "name_latin": "Kalyvia"
+  },
+  {
+    "code": "taxi-base-43055",
+    "name_el": "Καρβελά",
+    "name_en": "Karvelas",
+    "name_latin": "Karvelas"
+  },
+  {
+    "code": "taxi-base-43056",
+    "name_el": "Καρυουπόλεως",
+    "name_en": "Karyoupoli",
+    "name_latin": "Karyoupoli"
+  },
+  {
+    "code": "taxi-base-43057",
+    "name_el": "Κονακίων",
+    "name_en": "Konakia",
+    "name_latin": "Konakia"
+  },
+  {
+    "code": "taxi-base-43058",
+    "name_el": "Κρήνης",
+    "name_en": "Krini",
+    "name_latin": "Krini"
+  },
+  {
+    "code": "taxi-base-43059",
+    "name_el": "Λυγερέα",
+    "name_en": "Lygereas",
+    "name_latin": "Lygereas"
+  },
+  {
+    "code": "taxi-base-43060",
+    "name_el": "Μαραθέας",
+    "name_en": "Marathea",
+    "name_latin": "Marathea"
+  },
+  {
+    "code": "taxi-base-43061",
+    "name_el": "Μυρσίνης",
+    "name_en": "Myrsini",
+    "name_latin": "Myrsini"
+  },
+  {
+    "code": "taxi-base-43062",
+    "name_el": "Νεοχωρίου",
+    "name_en": "Neochori",
+    "name_latin": "Neochori"
+  },
+  {
+    "code": "taxi-base-43063",
+    "name_el": "Πλατάνου",
+    "name_en": "Platanos",
+    "name_latin": "Platanos"
+  },
+  {
+    "code": "taxi-base-43064",
+    "name_el": "Σιδηροκάστρου",
+    "name_en": "Sidirokastro",
+    "name_latin": "Sidirokastro"
+  },
+  {
+    "code": "taxi-base-43065",
+    "name_el": "Σκαμνακίου",
+    "name_en": "Skamnaki",
+    "name_latin": "Skamnaki"
+  },
+  {
+    "code": "taxi-base-43066",
+    "name_el": "Σκουταρίου",
+    "name_en": "Skoutari",
+    "name_latin": "Skoutari"
+  },
+  {
+    "code": "taxi-base-43067",
+    "name_el": "Χωσιαρίου",
+    "name_en": "Chossiario",
+    "name_latin": "Chossiario"
+  },
+  {
+    "code": "taxi-base-43068",
+    "name_el": "Κότρωνα",
+    "name_en": "Kotronas",
+    "name_latin": "Kotronas"
+  },
+  {
+    "code": "taxi-base-43069",
+    "name_el": "Δρυμού",
+    "name_en": "Drymos",
+    "name_latin": "Drymos"
+  },
+  {
+    "code": "taxi-base-43070",
+    "name_el": "Έξω Νυμφίου",
+    "name_en": "Exo Nymfio",
+    "name_latin": "Exo Nymfio"
+  },
+  {
+    "code": "taxi-base-43071",
+    "name_el": "Κοκκάλας",
+    "name_en": "Kokkala",
+    "name_latin": "Kokkala"
+  },
+  {
+    "code": "taxi-base-43072",
+    "name_el": "Λαγίας",
+    "name_en": "Lagia",
+    "name_latin": "Lagia"
+  },
+  {
+    "code": "taxi-base-43073",
+    "name_el": "Πυρρίχου",
+    "name_en": "Pyrrichos",
+    "name_latin": "Pyrrichos"
+  },
+  {
+    "code": "taxi-base-43074",
+    "name_el": "Αρεοπόλεως",
+    "name_en": "Areopoli",
+    "name_latin": "Areopoli"
+  },
+  {
+    "code": "taxi-base-43075",
+    "name_el": "Αλίκων",
+    "name_en": "Alika",
+    "name_latin": "Alika"
+  },
+  {
+    "code": "taxi-base-43076",
+    "name_el": "Άνω Μπουλαριών",
+    "name_en": "Ano Boularii",
+    "name_latin": "Ano Boularii"
+  },
+  {
+    "code": "taxi-base-43077",
+    "name_el": "Βάθειας",
+    "name_en": "Vathia",
+    "name_latin": "Vathia"
+  },
+  {
+    "code": "taxi-base-43078",
+    "name_el": "Βαχού",
+    "name_en": "Vachos",
+    "name_latin": "Vachos"
+  },
+  {
+    "code": "taxi-base-43079",
+    "name_el": "Γέρμας",
+    "name_en": "Germa",
+    "name_latin": "Germa"
+  },
+  {
+    "code": "taxi-base-43080",
+    "name_el": "Γερολιμένος",
+    "name_en": "Gerolimenas",
+    "name_latin": "Gerolimenas"
+  },
+  {
+    "code": "taxi-base-43081",
+    "name_el": "Δρυάλου",
+    "name_en": "Dryalos",
+    "name_latin": "Dryalos"
+  },
+  {
+    "code": "taxi-base-43082",
+    "name_el": "Καρέας",
+    "name_en": "Karea",
+    "name_latin": "Karea"
+  },
+  {
+    "code": "taxi-base-43083",
+    "name_el": "Κελεφάς",
+    "name_en": "Kelefa",
+    "name_latin": "Kelefa"
+  },
+  {
+    "code": "taxi-base-43084",
+    "name_el": "Κοίτας",
+    "name_en": "Kita",
+    "name_latin": "Kita"
+  },
+  {
+    "code": "taxi-base-43085",
+    "name_el": "Κούνου",
+    "name_en": "Kounos",
+    "name_latin": "Kounos"
+  },
+  {
+    "code": "taxi-base-43086",
+    "name_el": "Κρυονερίου",
+    "name_en": "Kryoneri",
+    "name_latin": "Kryoneri"
+  },
+  {
+    "code": "taxi-base-43087",
+    "name_el": "Μίνας",
+    "name_en": "Mina",
+    "name_latin": "Mina"
+  },
+  {
+    "code": "taxi-base-43088",
+    "name_el": "Νέου Οιτύλου",
+    "name_en": "Neo Itylo",
+    "name_latin": "Neo Itylo"
+  },
+  {
+    "code": "taxi-base-43089",
+    "name_el": "Οιτύλου",
+    "name_en": "Itylo",
+    "name_latin": "Itylo"
+  },
+  {
+    "code": "taxi-base-43090",
+    "name_el": "Πύργου Διρού",
+    "name_en": "Pyrgos Dirou",
+    "name_latin": "Pyrgos Dirou"
+  },
+  {
+    "code": "taxi-base-43091",
+    "name_el": "Τσικκαλιών",
+    "name_en": "Tsikkalia",
+    "name_latin": "Tsikkalia"
+  },
+  {
+    "code": "taxi-base-43092",
+    "name_el": "Αγίου Νικολάου",
+    "name_en": "Aghios Nikolaos",
+    "name_latin": "Aghios Nikolaos"
+  },
+  {
+    "code": "taxi-base-43093",
+    "name_el": "Αρχοντικού",
+    "name_en": "Archontiko",
+    "name_latin": "Archontiko"
+  },
+  {
+    "code": "taxi-base-43094",
+    "name_el": "Καστανιάς",
+    "name_en": "Kastania",
+    "name_latin": "Kastania"
+  },
+  {
+    "code": "taxi-base-43095",
+    "name_el": "Κόκκινων Λουριών",
+    "name_en": "Kokkina Louria",
+    "name_latin": "Kokkina Louria"
+  },
+  {
+    "code": "taxi-base-43096",
+    "name_el": "Μελίσσης",
+    "name_en": "Melissa",
+    "name_latin": "Melissa"
+  },
+  {
+    "code": "taxi-base-43097",
+    "name_el": "Μελιτίνης",
+    "name_en": "Melitini",
+    "name_latin": "Melitini"
+  },
+  {
+    "code": "taxi-base-43098",
+    "name_el": "Παλαιόβρυσης",
+    "name_en": "Paleovryssi",
+    "name_latin": "Paleovryssi"
+  },
+  {
+    "code": "taxi-base-43099",
+    "name_el": "Πετρίνας",
+    "name_en": "Petrina",
+    "name_latin": "Petrina"
+  },
+  {
+    "code": "taxi-base-43100",
+    "name_el": "Προσηλίου",
+    "name_en": "Prossilio",
+    "name_latin": "Prossilio"
+  },
+  {
+    "code": "taxi-base-43101",
+    "name_el": "Σελεγουδίου",
+    "name_en": "Selegoudi",
+    "name_latin": "Selegoudi"
+  },
+  {
+    "code": "taxi-base-43102",
+    "name_el": "Ψευδοδημοτική Κοινότητα Ελαφονήσου",
+    "name_en": "Elafonissos (psevdo)",
+    "name_latin": "Elafonissos (psevdo)"
+  },
+  {
+    "code": "taxi-base-43103",
+    "name_el": "Σκάλας",
+    "name_en": "Skala",
+    "name_latin": "Skala"
+  },
+  {
+    "code": "taxi-base-43104",
+    "name_el": "Βρονταμά",
+    "name_en": "Vrontamas",
+    "name_latin": "Vrontamas"
+  },
+  {
+    "code": "taxi-base-43105",
+    "name_el": "Γραμμούσης",
+    "name_en": "Gramoussa",
+    "name_latin": "Gramoussa"
+  },
+  {
+    "code": "taxi-base-43106",
+    "name_el": "Λεήμονα",
+    "name_en": "Leimonas",
+    "name_latin": "Leimonas"
+  },
+  {
+    "code": "taxi-base-43107",
+    "name_el": "Περιστερίου",
+    "name_en": "Peristeri",
+    "name_latin": "Peristeri"
+  },
+  {
+    "code": "taxi-base-43108",
+    "name_el": "Στεφανιάς",
+    "name_en": "Stefania",
+    "name_latin": "Stefania"
+  },
+  {
+    "code": "taxi-base-43109",
+    "name_el": "Γερακίου",
+    "name_en": "Geraki",
+    "name_latin": "Geraki"
+  },
+  {
+    "code": "taxi-base-43110",
+    "name_el": "Αλεποχωρίου",
+    "name_en": "Alepochori",
+    "name_latin": "Alepochori"
+  },
+  {
+    "code": "taxi-base-43111",
+    "name_el": "Ζαραφώνας",
+    "name_en": "Zarafona",
+    "name_latin": "Zarafona"
+  },
+  {
+    "code": "taxi-base-43112",
+    "name_el": "Καρίτσης",
+    "name_en": "Karitsa",
+    "name_latin": "Karitsa"
+  },
+  {
+    "code": "taxi-base-43113",
+    "name_el": "ΒΛΑΧΙΩΤΗ-ΕΛΟΥΣ-ΓΛΥΚΟΒΡΥΣΗΣ-ΜΥΡΤΙΑΣ-ΑΣΤΕΡΙΟΥ-ΓΟΥΒΩΝ",
+    "name_en": "Vlachiotis - Elos - Glykovryssi - Myrtea - Asteri - Gouves",
+    "name_latin": "Vlachiotis - Elos - Glykovryssi - Myrtea - Asteri - Gouves"
+  },
+  {
+    "code": "taxi-base-43114",
+    "name_el": "Αγίου Ιωάννη",
+    "name_en": "Aghios Ioannis",
+    "name_latin": "Aghios Ioannis"
+  },
+  {
+    "code": "taxi-base-43115",
+    "name_el": "Κροκεών",
+    "name_en": "Krokees",
+    "name_latin": "Krokees"
+  },
+  {
+    "code": "taxi-base-43116",
+    "name_el": "Βασιλακίου",
+    "name_en": "Vassilaki",
+    "name_latin": "Vassilaki"
+  },
+  {
+    "code": "taxi-base-43117",
+    "name_el": "Δαφνίου",
+    "name_en": "Dafnio",
+    "name_latin": "Dafnio"
+  },
+  {
+    "code": "taxi-base-43118",
+    "name_el": "Λάγιου",
+    "name_en": "Lagio",
+    "name_latin": "Lagio"
+  },
+  {
+    "code": "taxi-base-43119",
+    "name_el": "ΑΓΙΟΣ ΔΗΜΗΤΡΙΟΣ-ΑΠΙΔΕΑ-ΝΙΑΤΑ",
+    "name_en": "Aghios Dimitrios Zaraka - Apidia - Niata",
+    "name_latin": "Aghios Dimitrios Zaraka - Apidia - Niata"
+  },
+  {
+    "code": "taxi-base-43120",
+    "name_el": "Κρεμαστής",
+    "name_en": "Kremasti",
+    "name_latin": "Kremasti"
+  },
+  {
+    "code": "taxi-base-43121",
+    "name_el": "Μολάων",
+    "name_en": "Molai",
+    "name_latin": "Molai"
+  },
+  {
+    "code": "taxi-base-43122",
+    "name_el": "Ελαίας",
+    "name_en": "Elea",
+    "name_latin": "Elea"
+  },
+  {
+    "code": "taxi-base-43123",
+    "name_el": "Κουπιών",
+    "name_en": "Koupia",
+    "name_latin": "Koupia"
+  },
+  {
+    "code": "taxi-base-43124",
+    "name_el": "Μεταμορφώσεως",
+    "name_en": "Metamorfossi",
+    "name_latin": "Metamorfossi"
+  },
+  {
+    "code": "taxi-base-43125",
+    "name_el": "Πακίων",
+    "name_en": "Pakia",
+    "name_latin": "Pakia"
+  },
+  {
+    "code": "taxi-base-43126",
+    "name_el": "Συκέας",
+    "name_en": "Sykia",
+    "name_latin": "Sykia"
+  },
+  {
+    "code": "taxi-base-43127",
+    "name_el": "ΠΛΥΤΡΑ",
+    "name_en": "Plytra",
+    "name_latin": "Plytra"
+  },
+  {
+    "code": "taxi-base-43128",
+    "name_el": "ΑΣΩΠΟΥ-ΠΑΠΑΔΙΑΝΙΚΩΝ-ΦΟΙΝΙΚΙΟΥ-ΔΑΙΜΟΝΙΑΣ",
+    "name_en": "Assopos - Papadianika - Finikio - Demonia",
+    "name_latin": "Assopos - Papadianika - Finikio - Demonia"
+  },
+  {
+    "code": "taxi-base-43129",
+    "name_el": "Νεαπόλεως",
+    "name_en": "Neapoli",
+    "name_latin": "Neapoli"
+  },
+  {
+    "code": "taxi-base-43130",
+    "name_el": "Αγίου Γεωργίου",
+    "name_en": "Aghios Georgios",
+    "name_latin": "Aghios Georgios"
+  },
+  {
+    "code": "taxi-base-43131",
+    "name_el": "Αγίου Νικολάου Βοιών",
+    "name_en": "Aghios Nikolaos Voion",
+    "name_latin": "Aghios Nikolaos Voion"
+  },
+  {
+    "code": "taxi-base-43132",
+    "name_el": "Αγίων Αποστόλων",
+    "name_en": "Aghii Apostoli",
+    "name_latin": "Aghii Apostoli"
+  },
+  {
+    "code": "taxi-base-43133",
+    "name_el": "Άνω Καστανέας",
+    "name_en": "Ano Kastania",
+    "name_latin": "Ano Kastania"
+  },
+  {
+    "code": "taxi-base-43134",
+    "name_el": "Βελανιδίων",
+    "name_en": "Velanidia",
+    "name_latin": "Velanidia"
+  },
+  {
+    "code": "taxi-base-43135",
+    "name_el": "Ελίκας",
+    "name_en": "Elika",
+    "name_latin": "Elika"
+  },
+  {
+    "code": "taxi-base-43136",
+    "name_el": "Κάμπου",
+    "name_en": "Kabos",
+    "name_latin": "Kabos"
+  },
+  {
+    "code": "taxi-base-43137",
+    "name_el": "Καστανέας Επιδαύρου Λιμηράς",
+    "name_en": "Kastania Epidavrou Limiras",
+    "name_latin": "Kastania Epidavrou Limiras"
+  },
+  {
+    "code": "taxi-base-43138",
+    "name_el": "Λαχίου",
+    "name_en": "Lachio",
+    "name_latin": "Lachio"
+  },
+  {
+    "code": "taxi-base-43139",
+    "name_el": "Μεσοχωρίου",
+    "name_en": "Messochori",
+    "name_latin": "Messochori"
+  },
+  {
+    "code": "taxi-base-43140",
+    "name_el": "Παντανάσσης",
+    "name_en": "Pantanassa",
+    "name_latin": "Pantanassa"
+  },
+  {
+    "code": "taxi-base-43141",
+    "name_el": "Φαρακλού",
+    "name_en": "Faraklo",
+    "name_latin": "Faraklo"
+  },
+  {
+    "code": "taxi-base-43142",
+    "name_el": "Ρειχέας",
+    "name_en": "Richea",
+    "name_latin": "Richea"
+  },
+  {
+    "code": "taxi-base-43143",
+    "name_el": "Ιέρακος",
+    "name_en": "Ierax",
+    "name_latin": "Ierax"
+  },
+  {
+    "code": "taxi-base-43144",
+    "name_el": "Κυπαρισσίου",
+    "name_en": "Kyparissi",
+    "name_latin": "Kyparissi"
+  },
+  {
+    "code": "taxi-base-43145",
+    "name_el": "Λαμποκάμπου",
+    "name_en": "Labokabos",
+    "name_latin": "Labokabos"
+  },
+  {
+    "code": "taxi-base-43146",
+    "name_el": "Χάρακος",
+    "name_en": "Charakas",
+    "name_latin": "Charakas"
+  },
+  {
+    "code": "taxi-base-43147",
+    "name_el": "Μονεμβασίας",
+    "name_en": "Monemvassia",
+    "name_latin": "Monemvassia"
+  },
+  {
+    "code": "taxi-base-43148",
+    "name_el": "Αγγελώνας",
+    "name_en": "Aghelona",
+    "name_latin": "Aghelona"
+  },
+  {
+    "code": "taxi-base-43149",
+    "name_el": "Αγίου Δημητρίου Μονεμβασίας",
+    "name_en": "Aghios Dimitrios Monemvassias",
+    "name_latin": "Aghios Dimitrios Monemvassias"
+  },
+  {
+    "code": "taxi-base-43150",
+    "name_el": "Αγίου Ιωάννου Επιδαύρου Λιμήρας",
+    "name_en": "Aghios Ioannis Epidavrou Limiras",
+    "name_latin": "Aghios Ioannis Epidavrou Limiras"
+  },
+  {
+    "code": "taxi-base-43151",
+    "name_el": "Αγίου Νικολάου Μονεμβασίας",
+    "name_en": "Aghios Nikolaos Monemvassias",
+    "name_latin": "Aghios Nikolaos Monemvassias"
+  },
+  {
+    "code": "taxi-base-43152",
+    "name_el": "Βελιών",
+    "name_en": "Velies",
+    "name_latin": "Velies"
+  },
+  {
+    "code": "taxi-base-43153",
+    "name_el": "Κουλεντίων",
+    "name_en": "Koulenti",
+    "name_latin": "Koulenti"
+  },
+  {
+    "code": "taxi-base-43154",
+    "name_el": "Λιρών",
+    "name_en": "Lira",
+    "name_latin": "Lira"
+  },
+  {
+    "code": "taxi-base-43155",
+    "name_el": "Νομίων",
+    "name_en": "Nomia",
+    "name_latin": "Nomia"
+  },
+  {
+    "code": "taxi-base-43156",
+    "name_el": "Ταλάντων",
+    "name_en": "Talanta",
+    "name_latin": "Talanta"
+  }
+]

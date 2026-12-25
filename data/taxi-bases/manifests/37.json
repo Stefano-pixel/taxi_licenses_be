@@ -1,0 +1,971 @@
+{
+  "version": 1,
+  "regional_unit": "37",
+  "scope": [
+    "37"
+  ],
+  "sources": [
+    {
+      "id": "western-fek-b-2549-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202549.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2549-2012.pdf",
+      "sha256": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "bytes": 119078,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "western-fek-b-2755-2025",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250202755.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2755-2025.pdf",
+      "sha256": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "bytes": 563252,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "national-conversion-b-6582-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260206582.pdf",
+      "path": "data/taxi-bases/sources/western-greece/national-conversion-b-6582-2026.pdf",
+      "sha256": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "bytes": 604686,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "achaia-invitation-2015",
+      "url": "https://ddachaias.gr/wp-content/uploads/2015/03/PROSKLHSH-EKDHLVSHS-ENDIAFERONTOS-gia-EDX.pdf",
+      "path": "data/taxi-bases/sources/western-greece/achaia-invitation-2015.pdf",
+      "sha256": "f429281eb94061fde3223c6e05c799018ae3731b3936e5a91249d256c5ae4f63",
+      "bytes": 142809,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/achaia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/achaia-taxi-bases-v2.json",
+  "associations": "data/taxi-bases/datasets/achaia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/achaia-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-37001",
+      "name_el": "Πατρέων−Βραχνεϊκων−Μεσσάτιδος−Παραλίας και Ρίου",
+      "name_en": "Patra - Vrachneika - Messatida - Paralia - Rio",
+      "name_latin": "Patra - Vrachneika - Messatida - Paralia - Rio"
+    },
+    "2": {
+      "code": "taxi-base-37002",
+      "name_el": "Καλαβρύτων",
+      "name_en": "Kalavryta",
+      "name_latin": "Kalavryta"
+    },
+    "3": {
+      "code": "taxi-base-37003",
+      "name_el": "Παϊων",
+      "name_en": "Paies",
+      "name_latin": "Paies"
+    },
+    "4": {
+      "code": "taxi-base-37004",
+      "name_el": "Κλειτορίας",
+      "name_en": "Klitor",
+      "name_latin": "Klitor"
+    },
+    "5": {
+      "code": "taxi-base-37005",
+      "name_el": "Αροανίας",
+      "name_en": "Aroania",
+      "name_latin": "Aroania"
+    },
+    "6": {
+      "code": "taxi-base-37006",
+      "name_el": "ΑΙΓΙΟΥ-ΣΥΜΠΟΛΙΤΕΙΑΣ-ΔΙΑΚΟΠΤΟΥ-ΕΡΙΝΕΟΥ",
+      "name_en": "Aegio - Sympolitia - Diakopto - Erineos",
+      "name_latin": "Aegio - Sympolitia - Diakopto - Erineos"
+    },
+    "7": {
+      "code": "taxi-base-37007",
+      "name_el": "Ακράτας",
+      "name_en": "Akrata",
+      "name_latin": "Akrata"
+    },
+    "8": {
+      "code": "taxi-base-37008",
+      "name_el": "Δύμης",
+      "name_en": "Dymi",
+      "name_latin": "Dymi"
+    },
+    "9": {
+      "code": "taxi-base-37009",
+      "name_el": "Λαρίσου",
+      "name_en": "Larissos",
+      "name_latin": "Larissos"
+    },
+    "10": {
+      "code": "taxi-base-37010",
+      "name_el": "Λεοντίου",
+      "name_en": "Leontio",
+      "name_latin": "Leontio"
+    },
+    "11": {
+      "code": "taxi-base-37011",
+      "name_el": "Καλεντζίου",
+      "name_en": "Kalentzi",
+      "name_latin": "Kalentzi"
+    },
+    "12": {
+      "code": "taxi-base-37012",
+      "name_el": "Ερυμάνθειας",
+      "name_en": "Erymanthia",
+      "name_latin": "Erymanthia"
+    },
+    "13": {
+      "code": "taxi-base-37013",
+      "name_el": "Αλεποχωρίου",
+      "name_en": "Alepochori",
+      "name_latin": "Alepochori"
+    },
+    "14": {
+      "code": "taxi-base-37014",
+      "name_el": "Βελιμαχίου",
+      "name_en": "Velimachio",
+      "name_latin": "Velimachio"
+    },
+    "15": {
+      "code": "taxi-base-37015",
+      "name_el": "Σταυροδρομίου",
+      "name_en": "Stavrodromi",
+      "name_latin": "Stavrodromi"
+    },
+    "16": {
+      "code": "taxi-base-37016",
+      "name_el": "Σκιαδά",
+      "name_en": "Skiadas",
+      "name_latin": "Skiadas"
+    },
+    "17": {
+      "code": "taxi-base-37017",
+      "name_el": "Ισώματος",
+      "name_en": "Issoma",
+      "name_latin": "Issoma"
+    },
+    "18": {
+      "code": "taxi-base-37018",
+      "name_el": "Φαρρών",
+      "name_en": "Fares",
+      "name_latin": "Fares"
+    },
+    "19": {
+      "code": "taxi-base-37019",
+      "name_el": "Σταροχωρίου",
+      "name_en": "Starochori",
+      "name_latin": "Starochori"
+    },
+    "20": {
+      "code": "taxi-base-37020",
+      "name_el": "Χαλανδρίτσας",
+      "name_en": "Chalandritsa",
+      "name_latin": "Chalandritsa"
+    },
+    "21": {
+      "code": "taxi-base-37021",
+      "name_el": "Βασιλικού",
+      "name_en": "Vassiliko",
+      "name_latin": "Vassiliko"
+    },
+    "22": {
+      "code": "taxi-base-37022",
+      "name_el": "Ελληνικού",
+      "name_en": "Elliniko",
+      "name_latin": "Elliniko"
+    },
+    "23": {
+      "code": "taxi-base-37023",
+      "name_el": "Καλανίστρας",
+      "name_en": "Kalanistra",
+      "name_latin": "Kalanistra"
+    },
+    "24": {
+      "code": "taxi-base-37024",
+      "name_el": "Καλάνου",
+      "name_en": "Kalanos",
+      "name_latin": "Kalanos"
+    },
+    "25": {
+      "code": "taxi-base-37025",
+      "name_el": "Καλουσίου",
+      "name_en": "Kaloussio",
+      "name_latin": "Kaloussio"
+    },
+    "26": {
+      "code": "taxi-base-37026",
+      "name_el": "Καταρράκτου",
+      "name_en": "Katarraktis",
+      "name_latin": "Katarraktis"
+    },
+    "27": {
+      "code": "taxi-base-37027",
+      "name_el": "Κριθαρακίων",
+      "name_en": "Kritharakia",
+      "name_latin": "Kritharakia"
+    },
+    "28": {
+      "code": "taxi-base-37028",
+      "name_el": "Λακκωμάτων",
+      "name_en": "Lakkomata",
+      "name_latin": "Lakkomata"
+    },
+    "29": {
+      "code": "taxi-base-37029",
+      "name_el": "Μιραλίου",
+      "name_en": "Miralio",
+      "name_latin": "Miralio"
+    },
+    "30": {
+      "code": "taxi-base-37030",
+      "name_el": "Νέου Κομπηγαδίου",
+      "name_en": "Neo Kobigadi",
+      "name_latin": "Neo Kobigadi"
+    },
+    "31": {
+      "code": "taxi-base-37031",
+      "name_el": "Πλατανόβρυσης",
+      "name_en": "Platanovryssi",
+      "name_latin": "Platanovryssi"
+    },
+    "32": {
+      "code": "taxi-base-37032",
+      "name_el": "Χρυσοπηγής",
+      "name_en": "Chryssopigi",
+      "name_latin": "Chryssopigi"
+    },
+    "33": {
+      "code": "taxi-base-37033",
+      "name_el": "Αγίας Βαρβάρας",
+      "name_en": "Aghia Varvara",
+      "name_latin": "Aghia Varvara"
+    },
+    "34": {
+      "code": "taxi-base-37034",
+      "name_el": "Αγίας Μαρίνης",
+      "name_en": "Aghia Marina",
+      "name_latin": "Aghia Marina"
+    },
+    "35": {
+      "code": "taxi-base-37035",
+      "name_el": "Δροσιάς",
+      "name_en": "Drossia",
+      "name_latin": "Drossia"
+    },
+    "36": {
+      "code": "taxi-base-37036",
+      "name_el": "Κάλφα",
+      "name_en": "Kalfas",
+      "name_latin": "Kalfas"
+    },
+    "37": {
+      "code": "taxi-base-37037",
+      "name_el": "Μανεσίου",
+      "name_en": "Manessio Patron",
+      "name_latin": "Manessio Patron"
+    },
+    "38": {
+      "code": "taxi-base-37038",
+      "name_el": "Ρουπακιά",
+      "name_en": "Roupakia",
+      "name_latin": "Roupakia"
+    },
+    "39": {
+      "code": "taxi-base-37039",
+      "name_el": "Σκούρα",
+      "name_en": "Skouras",
+      "name_latin": "Skouras"
+    },
+    "40": {
+      "code": "taxi-base-37040",
+      "name_el": "Σπαρτιάς",
+      "name_en": "Spartia",
+      "name_latin": "Spartia"
+    },
+    "41": {
+      "code": "taxi-base-37041",
+      "name_el": "Χιόνας",
+      "name_en": "Chiona",
+      "name_latin": "Chiona"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "37010100",
+        "37010101",
+        "37010102",
+        "37010103",
+        "37010201",
+        "37010202",
+        "37010203",
+        "37010204",
+        "37010205",
+        "37010301",
+        "37010302",
+        "37010303",
+        "37010304",
+        "37010305",
+        "37010306",
+        "37010307",
+        "37010401",
+        "37010402",
+        "37010403",
+        "37010501",
+        "37010502",
+        "37010503",
+        "37010504",
+        "37010505",
+        "37010506",
+        "37010507",
+        "37010508",
+        "37010509",
+        "37010510",
+        "37010511",
+        "37010512"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37001. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "37050101",
+        "37050102",
+        "37050103",
+        "37050104",
+        "37050105",
+        "37050106",
+        "37050107",
+        "37050108",
+        "37050109",
+        "37050110",
+        "37050111",
+        "37050112",
+        "37050113",
+        "37050114",
+        "37050115",
+        "37050116",
+        "37050117",
+        "37050118",
+        "37050119",
+        "37050120",
+        "37050121",
+        "37050122",
+        "37050123",
+        "37050124",
+        "37050125",
+        "37050126",
+        "37050127",
+        "37050128",
+        "37050129",
+        "37050130",
+        "37050131"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37002. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "37050401",
+        "37050402",
+        "37050403",
+        "37050404",
+        "37050405",
+        "37050406",
+        "37050407"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37003. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk. The interpretation covers the named municipal unit, not just the eponymous settlement: the 2015 invitation p2 and 2026 FEK p3 describe one administrative seat in that unit. Whole-unit inclusion is an explicit supported inference.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "37050301",
+        "37050302",
+        "37050303",
+        "37050304",
+        "37050305",
+        "37050306",
+        "37050307",
+        "37050308",
+        "37050309",
+        "37050310",
+        "37050311",
+        "37050312",
+        "37050313",
+        "37050314",
+        "37050315",
+        "37050316"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37004. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "37050201",
+        "37050202",
+        "37050203",
+        "37050204",
+        "37050205",
+        "37050206",
+        "37050207",
+        "37050208",
+        "37050209",
+        "37050210",
+        "37050211",
+        "37050212"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37005. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk. The interpretation covers the named municipal unit, not just the eponymous settlement: the 2015 invitation p2 and 2026 FEK p3 describe one administrative seat in that unit. Whole-unit inclusion is an explicit supported inference.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "37020101",
+        "37020102",
+        "37020103",
+        "37020104",
+        "37020105",
+        "37020106",
+        "37020107",
+        "37020108",
+        "37020109",
+        "37020110",
+        "37020111",
+        "37020112",
+        "37020113",
+        "37020114",
+        "37020401",
+        "37020402",
+        "37020403",
+        "37020404",
+        "37020405",
+        "37020406",
+        "37020407",
+        "37020408",
+        "37020409",
+        "37020410",
+        "37020411",
+        "37020412",
+        "37020501",
+        "37020502",
+        "37020503",
+        "37020504",
+        "37020505",
+        "37020506",
+        "37020601",
+        "37020602",
+        "37020603",
+        "37020604",
+        "37020605",
+        "37020606",
+        "37020607",
+        "37020608",
+        "37020609",
+        "37020610",
+        "37020611",
+        "37020612",
+        "37020613",
+        "37020614",
+        "37020615",
+        "37020616"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37006. 2012 p4 defines Aigio-Diakopto-Sympoliteia and Erineos separately. The adopted regional decision in FEK B2755/2025 p3 expressly lists their combined seat; national FEK B6582/2026 p3 corroborates it. The original constitutive merger decision has not been recovered; the observed combined administrative seat is represented with an explicit legal-chain reservation.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "37020201",
+        "37020202",
+        "37020203",
+        "37020204",
+        "37020205",
+        "37020206",
+        "37020207",
+        "37020208",
+        "37020209",
+        "37020210",
+        "37020211",
+        "37020301",
+        "37020302",
+        "37020303",
+        "37020304",
+        "37020305",
+        "37020306",
+        "37020307",
+        "37020308",
+        "37020309",
+        "37020310",
+        "37020311",
+        "37020312",
+        "37020313",
+        "37020314"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37007. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "37030101",
+        "37030102",
+        "37030103",
+        "37030104",
+        "37030105",
+        "37030106",
+        "37030107",
+        "37030108"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37008. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "37030201",
+        "37030202",
+        "37030203",
+        "37030204",
+        "37030205",
+        "37030206",
+        "37030207",
+        "37030208",
+        "37030209",
+        "37030210",
+        "37030211",
+        "37030301",
+        "37030302",
+        "37030303",
+        "37030304",
+        "37030305",
+        "37030306",
+        "37030401",
+        "37030402",
+        "37030403",
+        "37030404",
+        "37030405",
+        "37030406",
+        "37030407",
+        "37030408",
+        "37030409",
+        "37030410",
+        "37030411",
+        "37030412",
+        "37030413",
+        "37030414",
+        "37030415",
+        "37030416"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37009. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040301",
+        "37040302",
+        "37040303"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37010. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040201"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37011. Decision 102/2012 p4 explicitly defines one seat for the named former municipality or union of municipal units. ELSTAT municipal-unit membership supplies the current administrative crosswalk.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040407"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37012. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040404"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37013. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040405"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37014. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040401"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37015. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040411"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37016. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040104"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37017. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040115"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37018. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040114"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37019. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040101"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37020. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040102"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37021. Decision 102/2012 p4 explicitly retains the named district as an autonomous seat. Current ELSTAT hierarchy confirms its administrative correspondence.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040103"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37022. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040105"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37023. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040106"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37024. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040107"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37025. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040108"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37026. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040109"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37027. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040110"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37028. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040111"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37029. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040112"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37030. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040113"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37031. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040116"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37032. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040402"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37033. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040403"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37034. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040406"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37035. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040408"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37036. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040409"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37037. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040410"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37038. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040412"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37039. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040413"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37040. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "37040414"
+      ],
+      "evidence": "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json: taxi-base-37041. Law 2539/1997 article 1 section 6 lists this former community. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), and circular A24679/2067 p2 preserve the territorial seat independently of registered taxis. It is not included in another acquired merger. Administrative inference, not a claim of zero licenses.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted source and administrative reconciliation; pending user review",
+    "notes": "Territorial columns and continuation pages visually reviewed; see visual-review report. No claim that all ancillary pages were reviewed.",
+    "source_hashes": {
+      "western-fek-b-2549-2012": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "western-fek-b-2755-2025": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "national-conversion-b-6582-2026": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "achaia-invitation-2015": "f429281eb94061fde3223c6e05c799018ae3731b3936e5a91249d256c5ae4f63"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Whole historical districts are linked through documented administrative correspondence and the current ELSTAT hierarchy, cross-checked against every seat. This is an administrative inference, not geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to find a later amendment does not prove that none exists.",
+      "License invitations and vehicle-conversion tables are follow-up evidence, not exhaustive territorial registers. Reconstructed statutory seats do not imply zero registered taxis.",
+      "Approvals remain pending_user_review. Test approvals may exist only in the isolated copy. No project database access.",
+      "The constitutive merger act for Erineos with Aigio-Diakopto-Sympoliteia has not been recovered. Their combined seat is expressly listed in the adopted regional FEK B2755/2025 p3 and national FEK B6582/2026 p3.",
+      "Twenty historical Farron/Tritaia seats are statutory administrative reconstructions, not entries inferred from a license invitation."
+    ],
+    "missing_documents": [
+      "Constitutive regional act and publication merging Erineos with Aigio-Diakopto-Sympoliteia, subsequently listed together in 2025 and 2026."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/achaia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/achaia-documentary-verification.json",
+      "data/taxi-bases/reports/achaia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/achaia-taxi-bases-v2.json": "53932641fb3a2726ac17514fc8b33be681d8d369c05e40a7256738b29c60a2ad",
+    "data/taxi-bases/datasets/achaia-taxi-base-municipal-communities.json": "52210fcbcc5aa70fede5605f43bf0651675e502722b3a3742605e59327dbd91f",
+    "data/taxi-bases/datasets/achaia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

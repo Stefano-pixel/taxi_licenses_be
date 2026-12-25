@@ -1,0 +1,39 @@
+{
+  "regional_unit": "15",
+  "sources": [
+    {
+      "id": "fek-b-2436-2012",
+      "path": "data/taxi-bases/sources/western-macedonia/fek-b-2436-2012.pdf",
+      "sha256": "a34a81d4929f51941bede97452c270bc3132f597f3ec853352ee481dcbc37743",
+      "url": "https://kastoria.pdm.gov.gr/wp-content/uploads/2017/01/fek2436-gia-TAXI-2017.pdf",
+      "date": "2012-09-06",
+      "ada": null,
+      "fek": "B 2436/2012",
+      "role": "Decision 198/2012 establishes two Grevena seats, PDF pages 4-5"
+    },
+    {
+      "id": "western-macedonia-maximum-licences-2025",
+      "path": "data/taxi-bases/sources/western-macedonia/western-macedonia-maximum-licences-2025.pdf",
+      "sha256": "46c7930451ae85602cc023b8692f4d963dd913a04f60f3e46309227060d01e08",
+      "url": "https://www.pdm.gov.gr/wp-content/uploads/2025/03/megistos-arithmos-adeion-kykloforias-edx-pdm-2025.pdf",
+      "date": "2025-03-10",
+      "ada": "ΨΑΣΥ7ΛΨ-ΗΨΗ",
+      "fek": "B 1300/2025",
+      "role": "Later regional decision confirms two municipality-wide Grevena seats"
+    }
+  ],
+  "founding_seats": 2,
+  "follow_up_seats": 2,
+  "nominal_territories": 2,
+  "proposed_communities": 70,
+  "historical_continuity": "partial_not_certified",
+  "current_validity": "not_exhaustively_verified",
+  "limitations": [
+    "2012 founding decision and 2025 regional decision support two municipality-wide seats; historical territorial succession of every community has not been independently certified.",
+    "Absence of amendments after the 2025 decision is not established."
+  ],
+  "missing_documents": [
+    "Complete amendment chain after 2025.",
+    "Independent proof of historical territorial continuity for every ELSTAT 2026 community."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "regional_unit": "59",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T23:47:22.058Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/andros-taxi-base-municipal-communities.json": "9b08ed6765c7760d8aae9a3ee6666deee8567963bf248b376de71ff3e98b0ce8",
+    "data/taxi-bases/datasets/andros-taxi-base-settlements.json": "5166e51dc2f949115e83404c69744e34b8488927a17b45de56b49eff5eed1e74",
+    "data/taxi-bases/datasets/andros-taxi-bases-raw.json": "d1a7519cded3cfb9e659d24837e881231c82c9d622fd713ddef083a1dfe0c887",
+    "data/taxi-bases/datasets/andros-taxi-bases.json": "cf5e2910000e845068076e6de2669f7c56153b5df08e45f21464062228f71018",
+    "data/taxi-bases/manifests/59.json": "bd7d63a81a47540a6f516a1d1d9a51a75aff0ee27a948e4d25095b1af252491e",
+    "data/taxi-bases/reports/andros-documentary-verification.json": "a249ca58d4bec511ffb62d1d7d137de36f50ca3fa066eb811586e7d840ad5c73",
+    "data/taxi-bases/reports/andros-nominal-resolution-evidence.json": "536528790715a7e02be83b5fda881eeaac42f9dbe1ec7469d90347ec9aa1cb8a",
+    "data/taxi-bases/reports/andros-territorial-register.json": "eaadb5aa23ecffed48d8f1af6d4a0502487de81a0354db28588764ce7ac3549a",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/south-aegean/dodecanese-invitation-2017.pdf": "f2339aad6759e90a133ec869ae276dc314d38f5f30644016ce8f2834d5f0e1b0",
+    "data/taxi-bases/sources/south-aegean/south-aegean-fek-b-2554-2012.pdf": "f89aef89751a5cd02f016c7ab07126e61654e421273896e15fba941311b7642a",
+    "data/taxi-bases/sources/south-aegean/south-aegean-fek-b-5534-2025.pdf": "79c24b95f3e72a65bb5c155b1bb6167159fed2ee8f734de39ed6ad5cc10ce888",
+    "data/taxi-bases/sources/south-aegean/south-aegean-replacement-invitation-2025.pdf": "40cb45ae46428526b558cfec6e05cd59864de37ac612d1615305120ec1dc973a",
+    "data/taxi-bases/sources/south-aegean/south-aegean-replacement-invitation-2026.pdf": "06733ad85f093585e84c409e5991b63a5cdda4c2db5eacf961387594293ddaf0"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Decision36/2012 FEKB2554 pp3-4 assigns physical islands, not automatically entire present municipalities. Decision77143/2025 FEKB5534 pp3-4 corroborates39 named seats. Licence counts are not inferred from absence or from territorial reconstruction.",
+      "Main-island ELSTAT administrative membership is a supported inference, cross-checked against every named seat. It is not a geometric certification or a statement of road access, actual service, airport stands or maritime taxi rights.",
+      "Separately identified offshore island records have no sufficiently explicit assignment in the acquired acts. They remain unresolved, not declared legally seatless. Parent communities containing them are represented only by supported settlement links; no hypothetical second seat is invented.",
+      "The2025 capacity table uses municipal population for Thira while separately counting Thirassia and contains older population figures for several Small Cyclades. These totals cannot establish taxi territorial boundaries.",
+      "No adopted territorial amendment to36/2012 was located in the bounded official-source search through2026-12-24. The2017 invitation and2025/2026 vehicle-replacement acts continue to cite it. Complete current regulatory validity and amendment-chain completeness remain pending review.",
+      "August2026 vehicle-capacity rules are not represented as the latest vehicle law. Later national FEKB6226/2026 and correction6582/2026, already archived in the North Aegean sources, concern vehicle replacement, not this territorial reconstruction.",
+      "Original approvals remain pending_user_review. Executable trial approvals are permitted only in the disposable repository and temporary PostgreSQL."
+    ],
+    "missing_documents": [
+      "Complete official amendment-chain confirmation through2026-12-24.",
+      "Explicit territorial scope for the separately identified offshore islands listed individually in unresolved."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/andros-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/andros-documentary-verification.json",
+      "data/taxi-bases/reports/andros-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

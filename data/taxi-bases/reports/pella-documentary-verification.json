@@ -1,0 +1,22 @@
+{
+  "regional_unit": "10",
+  "founding_source": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+  "founding_seats": {
+    "individual": 46,
+    "merged": 3,
+    "total": 49
+  },
+  "nominal_territories": 89,
+  "administrative_match": "proposed_pending_user_review",
+  "historical_continuity": "partial_not_certified",
+  "current_validity": "not_verified",
+  "limitations": [
+    "Founding FEK table is scanned and not available to the PDF text extractor; visual review supports transcription but strict source text audit remains pending.",
+    "Name matches do not establish historical territorial continuity.",
+    "Later amendment chain and current validity have not been verified."
+  ],
+  "missing_documents": [
+    "Consolidated current Pella seat decision and all amendments since 2012.",
+    "Boundary succession evidence for communities."
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "owner_manifest": "52",
+  "scope": [
+    "52"
+  ],
+  "seats": [
+    {
+      "code": "taxi-base-52001",
+      "name_el": "Κύθηρα",
+      "name_en": "Kythira",
+      "name_latin": "Kythira",
+      "sequence": 1,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52040101",
+        "52040102",
+        "52040103",
+        "52040104",
+        "52040105",
+        "52040106",
+        "52040107",
+        "52040108",
+        "52040109",
+        "52040110",
+        "52040111",
+        "52040112",
+        "52040113",
+        "52040201"
+      ],
+      "settlement_codes": [],
+      "population": 3644,
+      "source_population_2025": 3644,
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    },
+    {
+      "code": "taxi-base-52002",
+      "name_el": "Αίγινα",
+      "name_en": "Aegina",
+      "name_latin": "Aegina",
+      "sequence": 2,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αίγινα",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52030001",
+        "52030002",
+        "52030003",
+        "52030004",
+        "52030005"
+      ],
+      "settlement_codes": [],
+      "population": 12911,
+      "source_population_2025": 12911,
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    },
+    {
+      "code": "taxi-base-52003",
+      "name_el": "Γαλατάς",
+      "name_en": "Galatas",
+      "name_latin": "Galatas",
+      "sequence": 3,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52070101",
+        "52070102",
+        "52070103",
+        "52070104",
+        "52070105",
+        "52070106",
+        "52070201",
+        "52070202",
+        "52070203",
+        "52070204"
+      ],
+      "settlement_codes": [],
+      "population": 6020,
+      "source_population_2025": 6020,
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    },
+    {
+      "code": "taxi-base-52004",
+      "name_el": "Σαλαμίνα",
+      "name_en": "Salamina",
+      "name_latin": "Salamina",
+      "sequence": 4,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σαλαμίνα",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52010101",
+        "52010102",
+        "52010201",
+        "52010202"
+      ],
+      "settlement_codes": [],
+      "population": 37220,
+      "source_population_2025": 37220,
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    },
+    {
+      "code": "taxi-base-52005",
+      "name_el": "Αγκίστρι",
+      "name_en": "Agistri",
+      "name_latin": "Agistri",
+      "sequence": 5,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αγκίστρι",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52020000"
+      ],
+      "settlement_codes": [],
+      "population": 1131,
+      "source_population_2025": 1131,
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    },
+    {
+      "code": "taxi-base-52006",
+      "name_el": "Πόρος",
+      "name_en": "Poros",
+      "name_latin": "Poros",
+      "sequence": 6,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Πόρος",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52050000"
+      ],
+      "settlement_codes": [],
+      "population": 3261,
+      "source_population_2025": 3261,
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    },
+    {
+      "code": "taxi-base-52007",
+      "name_el": "Σπέτσες",
+      "name_en": "Spetses",
+      "name_latin": "Spetses",
+      "sequence": 7,
+      "owner_manifest": "52",
+      "scope": [
+        "52"
+      ],
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σπέτσες",
+      "classification": "supported_administrative_inference",
+      "community_codes": [
+        "52060000"
+      ],
+      "settlement_codes": [],
+      "population": 3748,
+      "source_population_2025": 3748,
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "licence_count": null
+    }
+  ],
+  "unresolved": [
+    {
+      "elstat_code": "5208000001",
+      "name_el": "Ύδρα,η",
+      "community_elstat_code": "52080000",
+      "population": 1988,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "high"
+    },
+    {
+      "elstat_code": "5208000002",
+      "name_el": "Άγιος Γεώργιος,ο (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000003",
+      "name_el": "Άγιος Ιωάννης,ο (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000004",
+      "name_el": "Άγιος Κωνσταντίνος,ο",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000005",
+      "name_el": "Άγιος Νικόλαος,ο (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000006",
+      "name_el": "Βένιζα,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000007",
+      "name_el": "Βλυχός,ο",
+      "community_elstat_code": "52080000",
+      "population": 32,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000008",
+      "name_el": "Δοκός,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 15,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000009",
+      "name_el": "Επισκοπή,η",
+      "community_elstat_code": "52080000",
+      "population": 2,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000010",
+      "name_el": "Ζώγερι,το",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000011",
+      "name_el": "Ζωγκαίϊκα,τα",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000012",
+      "name_el": "Κιβωτός,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000013",
+      "name_el": "Κλιμάκι,το",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000014",
+      "name_el": "Λιμιόνιζα,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000015",
+      "name_el": "Μανδράκι,το",
+      "community_elstat_code": "52080000",
+      "population": 8,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000016",
+      "name_el": "Μονή Αγίας Ευπραξίας,η",
+      "community_elstat_code": "52080000",
+      "population": 1,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000017",
+      "name_el": "Μονή Αγίας Τριάδος,η",
+      "community_elstat_code": "52080000",
+      "population": 2,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000018",
+      "name_el": "Μονή Αγίου Νικολάου,η",
+      "community_elstat_code": "52080000",
+      "population": 3,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000019",
+      "name_el": "Μονή Γεννήσεως Θεοτόκου Ζούρβας,η",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000020",
+      "name_el": "Μονή Προφήτου Ηλιού,η",
+      "community_elstat_code": "52080000",
+      "population": 3,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000021",
+      "name_el": "Μώλος,ο",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000022",
+      "name_el": "Παλαμιδάς,ο",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000023",
+      "name_el": "Πέτασι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000024",
+      "name_el": "Πλατονήσι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000025",
+      "name_el": "Σταυρονήσι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 375,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000026",
+      "name_el": "Τρίκερι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 375,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    }
+  ],
+  "one_record_per_seat": true
+}

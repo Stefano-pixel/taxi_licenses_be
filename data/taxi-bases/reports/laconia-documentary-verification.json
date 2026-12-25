@@ -1,0 +1,140 @@
+{
+  "regional_unit": "43",
+  "as_of": "2026-12-24",
+  "documentary_status": "pending_review",
+  "approval_status": "pending_user_review",
+  "sources": [
+    {
+      "id": "peloponnese-decision-340-2013",
+      "url": "https://diavgeia.gov.gr/doc/ΒΛ9Ω7Λ1-ΡΒΧ",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf",
+      "sha256": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "bytes": 321785,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-conversion-2026",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2026/11/PROSKLISI-EKDILOSIS-ENDIAFERONTOS-ANTIKATASTASI-EDCH-TAXI-SE-POLYTHESIA-Ps6OS7L1-M3A.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf",
+      "sha256": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "bytes": 686407,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-253-2005",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2005/20050100253.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-253-2005.pdf",
+      "sha256": "51543cd8f6e88a96c22f23c27af171277625badc6381069792d30b0637dd7164",
+      "bytes": 133341,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-136-1994",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1994/19940100136.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-136-1994.pdf",
+      "sha256": "766a625f90aa2666f907b9b8708e9e15957c170cce012798d7f9620501cf4c41",
+      "bytes": 657385,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-127-1994",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1994/19940100127.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-127-1994.pdf",
+      "sha256": "bd059e764e7d4e7f122bac8559d1aafcdc020b5f483f89a1d1a224685e0439dd",
+      "bytes": 484754,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-134-1996",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1996/19960100134.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-134-1996.pdf",
+      "sha256": "3f5cc832681fffcb58b152bbe2549db6c1def53627132971b289804e8231399f",
+      "bytes": 608702,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-102-1994",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1994/19940100102.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-102-1994.pdf",
+      "sha256": "ed33eb614d8a364b201d27d04f39ff3621fa53edf89b36986ed282b55692833b",
+      "bytes": 568951,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-118-2017",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2017/20170100118.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-118-2017.pdf",
+      "sha256": "6735994677b562293467b2d747a61c6e91416d95561c401c81c9d1491d5d2036",
+      "bytes": 116639,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    }
+  ],
+  "limitations": [
+    "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+    "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+    "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+    "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+    "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+    "The combined Agios Ioannis-Magoula-Mystras and Sparta-Amykles seats are explicit in the 2026 official table, but their original constitutive merger publications have not been recovered.",
+    "Plytra is a separate seat inside Papadianika; the Asopos combined seat includes the other Papadianika settlements, not the whole community. Geraki and Gerakas are distinct communities and are not conflated."
+  ],
+  "missing_documents": [
+    "Constitutive merger decisions for Agios Ioannis-Magoula-Mystras and Sparta-Amykles."
+  ],
+  "project_database_access": false
+}

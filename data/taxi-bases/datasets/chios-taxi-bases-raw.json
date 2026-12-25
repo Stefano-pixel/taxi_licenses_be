@@ -1,0 +1,94 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Βόρεια Χίος",
+      "canonical_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "name_page": 7,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βόρεια Χίος",
+          "page": 7,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Κεντρική Χίος",
+      "canonical_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "name_page": 7,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κεντρική Χίος",
+          "page": 7,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "canonical_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "name_page": 7,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+          "page": 7,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΔΗΜΟΣ ΨΑΡΩΝ",
+      "canonical_name_el": "ΔΗΜΟΣ ΨΑΡΩΝ",
+      "source_text_verbatim": "ΨΑΡΩΝ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΨΑΡΩΝ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "ΔΗΜΟΣ ΟΙΝΟΥΣΣΩΝ",
+      "canonical_name_el": "ΔΗΜΟΣ ΟΙΝΟΥΣΣΩΝ",
+      "source_text_verbatim": "ΟΙΝΟΥΣΣΩΝ",
+      "name_page": 8,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading transcribed visually; exact extracted territorial anchor retained separately. Line wrapping and mixed Latin/Greek glyphs in the extractor are not used to rename the seat.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΟΙΝΟΥΣΣΩΝ",
+          "page": 8,
+          "source_id": "north-aegean-fek-b-2753-2012"
+        }
+      ]
+    }
+  ]
+}

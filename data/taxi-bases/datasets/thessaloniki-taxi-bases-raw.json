@@ -1,0 +1,1010 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Ενιαία έδρα Θεσσαλονίκης",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ενότητα Θεσσαλονίκης της Περιφέρειας Κεντρικής Μακεδονίας, πλην των Δήμων Βόλβης - Λαγκαδά και",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012"
+        }
+      ],
+      "source_text_verbatim": "Ως ενιαία έδρα - διοικητική μονάδα των Επιβατηγών Δημοσίας Χρήσεως Αυτοκινήτων ορίζεται η Περιφερειακή",
+      "canonical_name_el": "Ενιαία έδρα Θεσσαλονίκης",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical short label for the explicitly defined unified seat; verbatim text verifies the source statement."
+    },
+    {
+      "sequence": 2,
+      "name_el": "Ασπροβάλτας",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ασπροβάλτας",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Βρασνών",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βρασνών",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Νέας Απολλωνίας",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νέας Απολλωνίας",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Μελισσουργού",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μελισσουργού",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "Νικομηδινού",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νικομηδινού",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "Περιστερώνας",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Περιστερώνας",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "Στίβου",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Στίβου",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "Αρέθουσας",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αρέθουσας",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "Μαυρούδας",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μαυρούδας",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "Σκεπαστού",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σκεπαστού",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "Στεφανινών",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Στεφανινών",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "Φιλαδελφίου",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Φιλαδελφίου",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "Ευαγγελισμού",
+      "name_page": 3,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ευαγγελισμού",
+          "page": 3,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "Νυμφοπέτρας",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νυμφοπέτρας",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "Προφήτου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Προφήτου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "Σχολαρίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σχολαρίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "Απολλωνίας",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Απολλωνίας",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "Μοδίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μοδίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "Νέας Μαδύτου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νέας Μαδύτου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "Σταυρού",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σταυρού",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "Άνω Σταυρού",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Άνω Σταυρού",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "Βόλβης",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βόλβης",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0703"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "Ασσήρου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ασσήρου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "Κριθιάς (Κριθέας)",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κριθιάς (Κριθέας)",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "Βερτίσκου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βερτίσκου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "Εξαλόφου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Εξαλόφου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "Λοφίσκου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λοφίσκου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "Όσσης",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Όσσης",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "Αγίου Βασιλείου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγίου Βασιλείου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "Αρδαμερίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αρδαμερίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "name_el": "Βασιλουδίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βασιλουδίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "name_el": "Γερακαρούς",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γερακαρούς",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "name_el": "Λαγκαδικίων",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λαγκαδικίων",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "name_el": "Λαγκαδά",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λαγκαδά",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "name_el": "Λαγυνών",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λαγυνών",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "name_el": "Αναλήψεως",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αναλήψεως",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "name_el": "Ηρακλείου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ηρακλείου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "name_el": "Καβαλλαρίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καβαλλαρίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 40,
+      "name_el": "Κολχικού",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κολχικού",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "name_el": "Περιβολακίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Περιβολακίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "name_el": "Χρυσαυγής",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Χρυσαυγής",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "name_el": "Καρτερών",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καρτερών",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "name_el": "Λαχανά",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λαχανά",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "name_el": "Λευκοχωρίου",
+      "name_page": 4,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λευκοχωρίου",
+          "page": 4,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "name_el": "Νικοπόλεως",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νικοπόλεως",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "name_el": "Ξυλοπόλεως",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ξυλοπόλεως",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 48,
+      "name_el": "Σοχού",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σοχού",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 49,
+      "name_el": "Ασκού",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ασκού",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 50,
+      "name_el": "Κρυονερίου",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κρυονερίου",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 51,
+      "name_el": "ΕΔΡΑ ΚΑΛΛΙΝΔΟΙΩΝ",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ζαγκλιβερίου",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Αδάμ",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Νέων Καλλινδοίων",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Πετροκεράσων",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Σαρακήνας",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0709"
+        }
+      ]
+    },
+    {
+      "sequence": 52,
+      "name_el": "Αγίου Αθανασίου",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγίου Αθανασίου",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 53,
+      "name_el": "Βαθυλάκκου",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βαθυλάκκου",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 54,
+      "name_el": "Γεφύρας",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γεφύρας",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 55,
+      "name_el": "Νέας Μεσημβρίας",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νέας Μεσημβρίας",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 56,
+      "name_el": "Αγχιάλου",
+      "name_page": 5,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγχιάλου",
+          "page": 5,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 57,
+      "name_el": "Ξηροχωρίου",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ξηροχωρίου",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 58,
+      "name_el": "Κουφαλίων",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κουφαλίων",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 59,
+      "name_el": "Προχώματος",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Προχώματος",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 60,
+      "name_el": "Αδένδρου",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αδένδρου",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 61,
+      "name_el": "Μικρού Μοναστηρίου",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μικρού Μοναστηρίου",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 62,
+      "name_el": "Χαλκηδόνος",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Χαλκηδόνος",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 63,
+      "name_el": "Βαλτοχωρίου",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βαλτοχωρίου",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 64,
+      "name_el": "Ελεούσης",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ελεούσης",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    },
+    {
+      "sequence": 65,
+      "name_el": "Παρθενίου",
+      "name_page": 6,
+      "source_id": "thessaloniki-decision-87-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Παρθενίου",
+          "page": 6,
+          "source_id": "thessaloniki-decision-87-2012",
+          "municipality_elstat_code": "0713"
+        }
+      ]
+    }
+  ]
+}

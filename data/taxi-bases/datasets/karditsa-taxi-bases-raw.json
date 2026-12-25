@@ -1,0 +1,1372 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Καρδίτσας",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230101"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Καρδιτσομαγούλας",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230101"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Παλαιοκκλησίου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230101"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Αγιοπηγής",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230101"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Ρούσσου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230101"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Μελίσσης",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. Πτελοπούλας",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. Σταυρού",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. Αγίου Θεοδώρου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Αρτεσιανού",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230101"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Μακρυχωρίου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Μυρίνης",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Προδρόμου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230104"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Καλλιθήρου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αμαράντου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Αμπελικού",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Καροπλεσίου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Καστανέας",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ Καταφυγίου",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. Νεράιδας",
+          "page": 2,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. Ραχούλας",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230102"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Καλλιφωνίου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230103"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Απιδέας",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230103"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Δαφνοσπηλιάς",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230103"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Ζαϊμίου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230103"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Μολόχας",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230103"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Παλιουρίου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230103"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Αγίου Γεωργίου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Ξινονερίου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Κρύας Βρύσης",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Μητρόπολης",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Γεωργικού",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Πορτίτσης",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Φράγκου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230105"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Κρυονερίου",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Πεζούλας",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Καρβασαρά",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Καρίτσης Δολόπων",
+          "page": 3,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Μπελοκομίτης",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Νεοχωρίου",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. Φυλακτής",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230302"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. Μορφοβουνίου",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230301"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. Κερασέας",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230301"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ. Λαμπερού",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230301"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ. Μεσενικόλα",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230301"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Δ.Δ. Μοσχάτου",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230301"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 4,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Καναλίων",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Λοξάδας",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 4,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Φαναρίου",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Καππά",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Χάρματος",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 4,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Ελληνοπύργου",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αγίου Ακακίου",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Πύργου Ιθώμης",
+          "page": 4,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230402"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 5,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Αγναντερού",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230403"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 5,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Παλαιοχωρίου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230403"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 5,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Μαγούλας",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230403"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Κρανέας",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230403"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Ριζοβουνίου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230403"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 5,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Μουζακίου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 5,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Μαυρομματίου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Γελάνθης",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Λαζαρίνας",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Μαγουλίτσης",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 5,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Πορτής",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Πευκοφύτου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Ελληνοκάστρου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Αμυγδαλής",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Κρυοπηγής",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Ανθοχωρίου",
+          "page": 5,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 6,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Δρακότρυπας",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Βατσουνιάς",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Οξυάς",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230401"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 6,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Ανθηρού",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αργιθέας",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Ελληνικών",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Θερινού",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Καλής Κώμης",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Καρυάς",
+          "page": 6,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. Μεσοβουνίου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. Πετρωτού",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230201"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 7,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Αργυρίου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230203"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Βραγκιανών",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230203"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Καταφυλλίου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230203"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Μαράθου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230203"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "21η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "21η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "21η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 7,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κ.Δ. Πετρίλου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κ.Δ. Βλασίου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Κ.Δ. Δροσάτου",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κ.Δ. Κουμπουριανών",
+          "page": 7,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Κ.Δ. Λεοντίτου",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Κ.Δ. Πετροχωρίου",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Κ.Δ. Στεφανιάδος",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Κ.Δ. Φουντωτού",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230202"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 8,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Προαστίου",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230502"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αγίας Τριάδος",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230502"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Καλογριανών",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230502"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Μαραθέας",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230502"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Πεδινού",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230502"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 8,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Παλαμά",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Γοργοβιτών",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Καλυβακίων",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Κοσκινά",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Μάρκου",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Μεταμόρφωσης",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 8,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Βλοχού",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αγίου Δημητρίου",
+          "page": 8,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230501"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Ιτέας",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αστρίτσας",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Λεύκης",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Ορφανών",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Πετρίνου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Συκιών",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. Φύλλου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230503"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Ματαράγκας",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230602"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Ερμητσίου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230602"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Κυψέλης",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230602"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Πύργου Κιερίου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230602"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Σοφάδων",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αγίας Παρασκευής",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Αγίου Βησσαρίου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Αμπέλου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Ανωγείου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Γεφυρίων",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ. Δασοχωρίου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ. Καππαδοκικού",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ. Καρποχωρίου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ. Μασχολουρίου",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ. Μαυραχάδων",
+          "page": 9,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Δ.Δ. Μελισσοχωρίου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 13,
+          "name_el": "Δ.Δ. Πασχαλίτσης",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        },
+        {
+          "sequence": 14,
+          "name_el": "Δ.Δ. Φιλίας",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230601"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Λεονταρίου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230605"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Ανάβρας",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230605"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Ασημοχωρίου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230605"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Αχλαδέας",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230605"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Γραμματικού",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230605"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Κτιμένης",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230605"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Κέδρου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230603"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ. Αηδονοχωρίου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230603"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ. Βαθυλάκκου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230603"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ. Θραψιμίου",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230603"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ. Λουτροπηγής",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230603"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Λουτρού",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230603"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "canonical_name_el": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_text_verbatim": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "source_id": "karditsa-seat-decision-2013",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ. Ρεντίνας",
+          "page": 10,
+          "source_id": "karditsa-seat-decision-2013",
+          "municipal_unit_elstat_code": "230604"
+        }
+      ]
+    }
+  ]
+}

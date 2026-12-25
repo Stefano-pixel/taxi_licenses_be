@@ -1,0 +1,62 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Νησί Σέριφος",
+      "canonical_name_el": "Νησί Σέριφος",
+      "source_text_verbatim": "Β6. Νησί Σέριφος:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 2,
+      "name_el": "Νησί Σίφνος",
+      "canonical_name_el": "Νησί Σίφνος",
+      "source_text_verbatim": "Β7. Νησί Σίφνος:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Β7. Νησί Σίφνος:",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-2554-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Νησί Κίμωλος",
+      "canonical_name_el": "Νησί Κίμωλος",
+      "source_text_verbatim": "Β8. Νησί Κίμωλος:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 4,
+      "name_el": "Νησί Μήλος",
+      "canonical_name_el": "Νησί Μήλος",
+      "source_text_verbatim": "Β9. Νησί Μήλος:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Β9. Νησί Μήλος:",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-2554-2012"
+        }
+      ]
+    }
+  ]
+}

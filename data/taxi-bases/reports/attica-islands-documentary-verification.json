@@ -1,0 +1,167 @@
+{
+  "owner_manifest": "52",
+  "scope": [
+    "52"
+  ],
+  "as_of": "2026-12-24",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "attica-fek-b-1890-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120201890.pdf",
+      "path": "data/taxi-bases/sources/attica/attica-fek-b-1890-2012.pdf",
+      "sha256": "7f92ca1d45d781d2dce2fd25f413f450d07caf549f5a48d2515b43601a5fa774",
+      "bytes": 125039,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "attica-fek-b-4524-2025-mirror",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250204524.pdf",
+      "path": "data/taxi-bases/sources/attica/attica-fek-b-4524-2025-mirror.pdf",
+      "sha256": "e8560ab197227cb9fefc3572d295a9a363cd9d18df77d8dc5e4b00e47f4fc030",
+      "bytes": 698917,
+      "role": "Later official licence table and population cross-check; not a new territorial merger"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "attica-amendment-337-2012",
+      "url": "https://diavgeia.gov.gr/doc/Β4ΜΡ7Λ7-1ΨΡ",
+      "path": "data/taxi-bases/sources/attica/attica-amendment-337-2012.pdf",
+      "sha256": "d46640c4ad60447c156d1f995fd97b62dc0e9843b890898ce2ecec2b30fa7e22",
+      "bytes": 124030,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-4663-2020",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2020/20200100030.pdf",
+      "path": "data/taxi-bases/sources/attica/law-4663-2020.pdf",
+      "sha256": "7309a42a2b383b197790698458eee122d26dc8c7f72d2685c1509e3cffd6f911",
+      "bytes": 49207957,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "attica-invitation-2017-diavgeia",
+      "url": "https://diavgeia.gov.gr/doc/ΨΗΦΡ7Λ7-Π64",
+      "path": "data/taxi-bases/sources/attica/attica-invitation-2017-diavgeia.pdf",
+      "sha256": "087b2739c6d4e670b3a01c7ad06783c2d7030a9af38c3844a8494c14fd5fcca1",
+      "bytes": 158991,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "attica-troizinia-rename-2014",
+      "url": "https://www.eetaa.gr/eetaa/metaboles/fek/2014/fek_23a_2014.pdf",
+      "path": "data/taxi-bases/sources/attica/attica-troizinia-rename-2014.pdf",
+      "sha256": "e98d022472636b25bf543dbf89304de1ffd86d1eb3e85b6d60d091e688029799",
+      "bytes": 105504,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "attica-eetaa-kallikratis",
+      "url": "https://tecnet.eetaa.gr/modules/document/file.php/TECNET105/ΓΕΝΙΚΑ%20ΑΡΧΕΙΑ/Καλλικράτης%203852_2010.pdf",
+      "path": "data/taxi-bases/sources/attica/attica-eetaa-kallikratis.pdf",
+      "sha256": "01b68d49ac58b0c96f55b7fa91e4df5f2ce37dab6e72b5d01535a06cc38e1f3e",
+      "bytes": 1326062,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    }
+  ],
+  "limitations": [
+    "The application dataset is supported by territorial acts and administrative continuity. It is not a certification of the complete current regulatory chain through 2026-12-24.",
+    "Decision159/2012 establishes one Attica seat excluding RU52 and seven island-municipality seats. Amendment337/2012 deletes the tariff clause and replaces the Troizina reference with the whole Troizinia municipality, six merged seats and the name Galatas. Tariff zones are not territorial seat boundaries.",
+    "The 2017 invitation explicitly identifies each of the seven municipalities as one seat. The 2025 population table corroborates municipal coverage. Expansion to current communities is a supported administrative inference, not name similarity or absence of competition alone.",
+    "Hydra is excluded pending a positive territorial assignment or clarification of its statutory seat status. Absence from the 2012, 2017 and 2025 lists does not prove zero licences or legal absence of a seat.",
+    "No licences are generated and no absent licence count is imputed as zero. Original approvals remain pending_user_review; test approval is confined to the isolated copy.",
+    "The Gazette publication of amendment337/2012 was not independently recovered; the adopted signed decision is archived from Diavgeia. The 2025 table uses Troizinia whereas the adopted amendment names Galatas; both refer to the same municipality, not separate seats."
+  ],
+  "missing_documents": [
+    "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+    "Gazette publication reference of decision337/2012 and confirmation of any later territorial amendments not located in the bounded search."
+  ],
+  "territorial_evidence_sufficient_for_application": true,
+  "completeness": "partial_Hydra_excluded",
+  "project_database_access": false
+}

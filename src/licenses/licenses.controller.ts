@@ -24,6 +24,7 @@ import { CreateLicenseDto } from './dto/create-license.dto';
 import { UpdateLicenseDto } from './dto/update-license.dto';
 import { ListLicensesQueryDto } from './dto/list-licenses-query.dto';
 import { PhotoQueryDto } from './dto/photo-query.dto';
+import { LanguageQuery } from '../taxi-bases/locations.controller';
 
 type UserRequest = FastifyRequest & { user: { id: string } };
 
@@ -56,8 +57,11 @@ export class LicensesController {
   }
 
   @Get(':id')
-  findOne(@Param('id', ParseUUIDPipe) id: string) {
-    return this.licensesService.findOne(id);
+  findOne(
+    @Param('id', ParseUUIDPipe) id: string,
+    @Query() query: LanguageQuery,
+  ) {
+    return this.licensesService.findOne(id, query.lang);
   }
 
   @Patch(':id')

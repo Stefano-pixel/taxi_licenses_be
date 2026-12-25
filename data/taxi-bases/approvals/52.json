@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "regional_unit": "52",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T17:58:28.617Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/attica-islands-taxi-base-municipal-communities.json": "a35d04d0cc9e1a8580b96c8ac7bd667c532cc4cd607c50ec419efa2871810846",
+    "data/taxi-bases/datasets/attica-islands-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/taxi-bases/datasets/attica-islands-taxi-bases-raw.json": "0c83e97d09d233612bfe5b3907b6b10b61838e9b0f4a8c55a401a5aff8a3de0c",
+    "data/taxi-bases/datasets/attica-islands-taxi-bases.json": "861277d5b235f8535b713f163e8cce2b11f2e35706927139b639fca81fbb6f5e",
+    "data/taxi-bases/manifests/52.json": "7863dc9b562bbab81eece3323adcb981e314f3575bc54cd2acf4726ca0f1ece9",
+    "data/taxi-bases/reports/attica-islands-documentary-verification.json": "a7c0fa9b7d8f37a64196055366f5134b570b1349d1b7e0e941d2bab5deaab04a",
+    "data/taxi-bases/reports/attica-islands-nominal-resolution-evidence.json": "9d1904b3e76f7c88e916eb169ce3f7dc393441f3344a3b8f4933149ec8fd0f18",
+    "data/taxi-bases/reports/attica-islands-territorial-register.json": "be0b580fdf9dbf81ecca193ef7ea27c4f8bfc0d250543e299f68a8a3a1d0de0f",
+    "data/taxi-bases/sources/attica/attica-amendment-337-2012.pdf": "d46640c4ad60447c156d1f995fd97b62dc0e9843b890898ce2ecec2b30fa7e22",
+    "data/taxi-bases/sources/attica/attica-eetaa-kallikratis.pdf": "01b68d49ac58b0c96f55b7fa91e4df5f2ce37dab6e72b5d01535a06cc38e1f3e",
+    "data/taxi-bases/sources/attica/attica-fek-b-1890-2012.pdf": "7f92ca1d45d781d2dce2fd25f413f450d07caf549f5a48d2515b43601a5fa774",
+    "data/taxi-bases/sources/attica/attica-fek-b-4524-2025-mirror.pdf": "e8560ab197227cb9fefc3572d295a9a363cd9d18df77d8dc5e4b00e47f4fc030",
+    "data/taxi-bases/sources/attica/attica-invitation-2017-diavgeia.pdf": "087b2739c6d4e670b3a01c7ad06783c2d7030a9af38c3844a8494c14fd5fcca1",
+    "data/taxi-bases/sources/attica/attica-troizinia-rename-2014.pdf": "e98d022472636b25bf543dbf89304de1ffd86d1eb3e85b6d60d091e688029799",
+    "data/taxi-bases/sources/attica/law-4663-2020.pdf": "7309a42a2b383b197790698458eee122d26dc8c7f72d2685c1509e3cffd6f911",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "The application dataset is supported by territorial acts and administrative continuity. It is not a certification of the complete current regulatory chain through 2026-12-24.",
+      "Decision159/2012 establishes one Attica seat excluding RU52 and seven island-municipality seats. Amendment337/2012 deletes the tariff clause and replaces the Troizina reference with the whole Troizinia municipality, six merged seats and the name Galatas. Tariff zones are not territorial seat boundaries.",
+      "The 2017 invitation explicitly identifies each of the seven municipalities as one seat. The 2025 population table corroborates municipal coverage. Expansion to current communities is a supported administrative inference, not name similarity or absence of competition alone.",
+      "Hydra is excluded pending a positive territorial assignment or clarification of its statutory seat status. Absence from the 2012, 2017 and 2025 lists does not prove zero licences or legal absence of a seat.",
+      "No licences are generated and no absent licence count is imputed as zero. Original approvals remain pending_user_review; test approval is confined to the isolated copy.",
+      "The Gazette publication of amendment337/2012 was not independently recovered; the adopted signed decision is archived from Diavgeia. The 2025 table uses Troizinia whereas the adopted amendment names Galatas; both refer to the same municipality, not separate seats."
+    ],
+    "missing_documents": [
+      "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "Gazette publication reference of decision337/2012 and confirmation of any later territorial amendments not located in the bounded search."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/attica-islands-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/attica-islands-documentary-verification.json",
+      "data/taxi-bases/reports/attica-islands-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

@@ -1,0 +1,827 @@
+{
+  "regional_unit": "21",
+  "name": "preveza",
+  "scope": "per-seat documentary audit; review-only territorial associations",
+  "sources": {
+    "decision_2012": {
+      "path": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "sha256": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4"
+    },
+    "institutional_followup": {
+      "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+      "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+      "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+      "date": "2017-01-31"
+    },
+    "elstat_fek_2024": {
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf"
+    },
+    "elstat_local_datasets": [
+      "data/elstat/municipal_communities.json",
+      "data/elstat/settlements.json"
+    ],
+    "later_amendments": [
+      {
+        "decision": "9/29/12-08-2025",
+        "effect": "Nikopoli and Michalitsi consolidated into Michalitsi",
+        "seat_delta": -1,
+        "source": {
+          "path": "data/taxi-bases/sources/epirus/preveza-seat-merger-2025.pdf",
+          "pages": [
+            2
+          ],
+          "sha256": "ae3a8baad706366d0ae094feb36ab7da014b790c65c93048b69ec9af756819b2"
+        },
+        "status": "documented"
+      }
+    ],
+    "administrative_history": "https://eetaa.gr/eetaa/metaboles/nommet_details.php?id=30"
+  },
+  "additional_sources": [
+    {
+      "url": "https://php.gov.gr/wp-content/uploads/2015/01/30.1.15_apoktisi_neas_adias_edx.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "role": "2015 official seat invitation; later roster corroboration, not proof of 2026 validity"
+    },
+    {
+      "url": "https://php.gov.gr/wp-content/uploads/2025/08/9%CE%B6%CE%B3%CF%887%CE%BB9-%CE%B962.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "role": "2025 invitation cites decision 8/36/2012 and 2025 license-count act; names only three seats offered conversions, not the complete territorial roster"
+    }
+  ],
+  "seats": [
+    {
+      "seat_name_el": "ΤΗΝ ΠΡΕΒΕΖΑ",
+      "historical_member_sequences": [
+        1
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 4,
+      "reconciled_community_codes": [
+        "21010101",
+        "21010103"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΒΡΑΧΟ",
+      "historical_member_sequences": [
+        2
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "21010202",
+        "21010209",
+        "21010210"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΛΟΥΡΟ",
+      "historical_member_sequences": [
+        3
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 5,
+      "reconciled_community_codes": [
+        "21010301",
+        "21010302",
+        "21010304",
+        "21010305",
+        "21010308"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗ ΝΕΑ ΣΙΝΩΠΗ",
+      "historical_member_sequences": [
+        4
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "21010204",
+        "21010205",
+        "21010208"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Καναλίου",
+      "historical_member_sequences": [
+        5
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010201"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Νέας Σαμψούντας",
+      "historical_member_sequences": [
+        6
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010207"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Ωρωπού",
+      "historical_member_sequences": [
+        7
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010310"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Βρυσούλας",
+      "historical_member_sequences": [
+        8
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010303"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Φλαμπούρων",
+      "historical_member_sequences": [
+        11
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010105"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Ρευματιάς",
+      "historical_member_sequences": [
+        12
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010306"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Τρικάστρου",
+      "historical_member_sequences": [
+        13
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010309"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Σκιαδά",
+      "historical_member_sequences": [
+        14
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 16
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21010307"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΜΕΣΟΠΟΤΑΜΟ",
+      "historical_member_sequences": [
+        15
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 17
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "21030103",
+        "21030106",
+        "21030117"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "historical_member_sequences": [
+        16
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 17
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 11,
+      "reconciled_community_codes": [
+        "21010203",
+        "21010206",
+        "21030101",
+        "21030102",
+        "21030104",
+        "21030107",
+        "21030109",
+        "21030112",
+        "21030114",
+        "21030116",
+        "21030120"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "historical_member_sequences": [
+        17
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 17
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 8,
+      "reconciled_community_codes": [
+        "21030105",
+        "21030108",
+        "21030111",
+        "21030113",
+        "21030115",
+        "21030118",
+        "21030119",
+        "21030121"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "historical_member_sequences": [
+        18
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 17
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 4,
+      "reconciled_community_codes": [
+        "21030201",
+        "21030202",
+        "21030203",
+        "21030204"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Θεμέλιου",
+      "historical_member_sequences": [
+        19
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 17
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21030110"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "historical_member_sequences": [
+        20
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 4,
+      "reconciled_community_codes": [
+        "21020103",
+        "21020201",
+        "21020202",
+        "21020203"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΠΑΝΑΓΙΑ",
+      "historical_member_sequences": [
+        21
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "21020105",
+        "21020106",
+        "21020108"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗ ΦΙΛΙΠΠΙΑΔΑ",
+      "historical_member_sequences": [
+        22
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "21020101",
+        "21020110"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟΝ ΆΓΙΟ ΓΕΩΡΓΙΟ",
+      "historical_member_sequences": [
+        23
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "21020102",
+        "21020104"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΡΙΖΟΒΟΥΝΙ",
+      "historical_member_sequences": [
+        24
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "21020303",
+        "21020308"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟΝ ΆΣΣΟ",
+      "historical_member_sequences": [
+        25
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "21020302",
+        "21020305"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Πέτρας",
+      "historical_member_sequences": [
+        26
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020109"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Κερασούντας",
+      "historical_member_sequences": [
+        27
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020107"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Κρανέας",
+      "historical_member_sequences": [
+        28
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020401"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Θεσπρωτικού",
+      "historical_member_sequences": [
+        29
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020301"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Μελιανών",
+      "historical_member_sequences": [
+        30
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020304"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Πολυσταφύλλου",
+      "historical_member_sequences": [
+        31
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020307"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Παππαδάτων",
+      "historical_member_sequences": [
+        32
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 18
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "21020306"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΜΙΧΑΛΙΤΣΙ",
+      "historical_member_sequences": [
+        9,
+        10
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": [
+          16
+        ]
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/preveza-invitation-2013.html",
+        "sha256": "c2e16ab659663290b790b57b22b286ca4727e3cb2bb3f484807691523582c59b",
+        "url": "https://preveza.gr/prosklisi-ekdilosis-endiaferontos-apoktisi-neas-adeias-edch-aytokinitoy/",
+        "date": "2017-01-31"
+      },
+      "documented_amendment": "9/29/12-08-2025",
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "21010102",
+        "21010104"
+      ],
+      "post_2012_status": "changed_by_documented_amendment",
+      "current_regulatory_validity": "pending_review"
+    }
+  ],
+  "seats_with_documented_changes": 1,
+  "seats_without_later_change_identified": 30,
+  "seats_with_current_validity_certified": 0,
+  "documentary_status": "pending_review",
+  "limitation": "The available decisions and invitations do not prove an exhaustive amendment chain through the present date. Absence of a discovered amendment is not proof that none exists.",
+  "approval_status": "pending_user_review",
+  "database_access": false,
+  "seed_executed": false
+}

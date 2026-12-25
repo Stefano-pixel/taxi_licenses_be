@@ -1,0 +1,1747 @@
+{
+  "regional_unit": "57",
+  "associations": [
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010301",
+      "name_el": "Δημοτική Κοινότητα Βολισσού",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 8,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010302",
+      "name_el": "Δημοτική Κοινότητα Αγίου Γάλακτος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010303",
+      "name_el": "Δημοτική Κοινότητα Διευχών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010304",
+      "name_el": "Δημοτική Κοινότητα Κεράμου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010305",
+      "name_el": "Δημοτική Κοινότητα Κουρουνίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010306",
+      "name_el": "Δημοτική Κοινότητα Λεπτοπόδων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010307",
+      "name_el": "Δημοτική Κοινότητα Μελανιού",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010308",
+      "name_el": "Δημοτική Κοινότητα Νέας Ποταμιάς",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010309",
+      "name_el": "Δημοτική Κοινότητα Νενητουρίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010310",
+      "name_el": "Δημοτική Κοινότητα Παρπαριάς",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010311",
+      "name_el": "Δημοτική Κοινότητα Πιραμάς",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010312",
+      "name_el": "Δημοτική Κοινότητα Πισπιλούντος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010313",
+      "name_el": "Δημοτική Κοινότητα Τρυπών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010314",
+      "name_el": "Δημοτική Κοινότητα Φυτών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010315",
+      "name_el": "Δημοτική Κοινότητα Χαλάνδρων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570103",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010601",
+      "name_el": "Δημοτική Κοινότητα Καρδαμύλων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570106",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 12,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010602",
+      "name_el": "Δημοτική Κοινότητα Αμάδων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570106",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010603",
+      "name_el": "Δημοτική Κοινότητα Βικίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570106",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010604",
+      "name_el": "Δημοτική Κοινότητα Καμπιών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570106",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010605",
+      "name_el": "Δημοτική Κοινότητα Πιτυούντος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570106",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57001",
+      "elstat_code": "57010606",
+      "name_el": "Δημοτική Κοινότητα Σπαρτούντος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570106",
+      "source_name_el": "Βόρεια Χίος",
+      "source_text_verbatim": "Βόρεια Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010101",
+      "name_el": "Δημοτική Κοινότητα Χίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570101",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010201",
+      "name_el": "Δημοτική Κοινότητα Θυμιανών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570102",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010202",
+      "name_el": "Δημοτική Κοινότητα Νεοχωρίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570102",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 390,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010501",
+      "name_el": "Δημοτική Κοινότητα Χαλκείου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010502",
+      "name_el": "Δημοτική Κοινότητα Αγίου Γεωργίου Συκούση",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010503",
+      "name_el": "Δημοτική Κοινότητα Βαβιλών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010504",
+      "name_el": "Δημοτική Κοινότητα Βασιλεωνοίκου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010505",
+      "name_el": "Δημοτική Κοινότητα Βερβεράτου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010506",
+      "name_el": "Δημοτική Κοινότητα Δαφνώνος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010507",
+      "name_el": "Δημοτική Κοινότητα Ζυφιά",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570105",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010801",
+      "name_el": "Δημοτική Κοινότητα Βροντάδου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010802",
+      "name_el": "Δημοτική Κοινότητα Ανάβατου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010803",
+      "name_el": "Δημοτική Κοινότητα Αυγώνυμων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010804",
+      "name_el": "Δημοτική Κοινότητα Καρυών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010805",
+      "name_el": "Δημοτική Κοινότητα Λαγκάδας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010806",
+      "name_el": "Δημοτική Κοινότητα Σιδηρούντος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57002",
+      "elstat_code": "57010807",
+      "name_el": "Δημοτική Κοινότητα Συκιάδας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570108",
+      "source_name_el": "Κεντρική Χίος",
+      "source_text_verbatim": "Κεντρική Χίος",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010401",
+      "name_el": "Δημοτική Κοινότητα Καλλιμασιάς",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010402",
+      "name_el": "Δημοτική Κοινότητα Βουνού",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 391,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010403",
+      "name_el": "Δημοτική Κοινότητα Έξω Διδύμας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010404",
+      "name_el": "Δημοτική Κοινότητα Θολοποταμίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010405",
+      "name_el": "Δημοτική Κοινότητα Καταρράκτου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010406",
+      "name_el": "Δημοτική Κοινότητα Κοινής",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010407",
+      "name_el": "Δημοτική Κοινότητα Μέσα Διδύμας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010408",
+      "name_el": "Δημοτική Κοινότητα Μυρμηγκίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010409",
+      "name_el": "Δημοτική Κοινότητα Νενήτων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010410",
+      "name_el": "Δημοτική Κοινότητα Παγίδος",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010411",
+      "name_el": "Δημοτική Κοινότητα Φλατσίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570104",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 392,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010701",
+      "name_el": "Δημοτική Κοινότητα Πυργίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010702",
+      "name_el": "Δημοτική Κοινότητα Αρμολίων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010703",
+      "name_el": "Δημοτική Κοινότητα Βέσσης",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010704",
+      "name_el": "Δημοτική Κοινότητα Ελάτας",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010705",
+      "name_el": "Δημοτική Κοινότητα Καλαμωτής",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010706",
+      "name_el": "Δημοτική Κοινότητα Λιθίου",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 393,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010707",
+      "name_el": "Δημοτική Κοινότητα Μεστών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010708",
+      "name_el": "Δημοτική Κοινότητα Ολύμπων",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57003",
+      "elstat_code": "57010709",
+      "name_el": "Δημοτική Κοινότητα Πατρικών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5701",
+      "municipal_unit_elstat_code": "570107",
+      "source_name_el": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_text_verbatim": "ΝΟΤΙΑ ΧΙΟΣ",
+      "source_page": 7,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipal_unit_group",
+      "rationale": "Decision114/2012 pp6-7 explicitly enumerates the former municipalities merged into this seat. Current ELSTAT municipal units preserve the enumerated administrative components. All eight Chios units partition into exactly three non-overlapping seats.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57004",
+      "elstat_code": "57020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ψαρών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5702",
+      "municipal_unit_elstat_code": "570200",
+      "source_name_el": "ΔΗΜΟΣ ΨΑΡΩΝ",
+      "source_text_verbatim": "ΨΑΡΩΝ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 394,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipality",
+      "rationale": "Decision114/2012 p8 expressly establishes an independent municipal seat. It is not part of any of the three Chios-island groups. Subordinate islets follow positive municipal scope and ELSTAT parentage.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 9,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-57005",
+      "elstat_code": "57030000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Οινουσσών",
+      "level": "municipal_community",
+      "municipality_elstat_code": "5703",
+      "municipal_unit_elstat_code": "570300",
+      "source_name_el": "ΔΗΜΟΣ ΟΙΝΟΥΣΣΩΝ",
+      "source_text_verbatim": "ΟΙΝΟΥΣΣΩΝ",
+      "source_page": 8,
+      "source_position": null,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 395,
+      "resolution_type": "supported_administrative_scope_inference",
+      "territorial_basis": "municipality",
+      "rationale": "Decision114/2012 p8 expressly establishes an independent municipal seat. It is not part of any of the three Chios-island groups. Subordinate islets follow positive municipal scope and ELSTAT parentage.",
+      "normalization_notes": null,
+      "whole_community": true,
+      "settlement_count": 17,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    }
+  ],
+  "unresolved": [],
+  "approval_status": "pending_user_review"
+}

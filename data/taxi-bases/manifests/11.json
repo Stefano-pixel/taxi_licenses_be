@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "regional_unit": "11",
+  "scope": [
+    "11"
+  ],
+  "sources": [
+    {
+      "id": "fek-b-2506-2012",
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+      "sha256": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb",
+      "url": "https://api.et.gr/apiFEK/2/2012/2506/pdf",
+      "date": "2012-09-13",
+      "ada": null,
+      "fek": "B 2506/2012",
+      "role": "Founding composition of Pieria taxi bases, 29 individual and 5 merged, PDF pages 11-13"
+    },
+    {
+      "id": "fek-b-4582-2021",
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-4582-2021.pdf",
+      "sha256": "d606bf92e5268e3467c7d947aa5537e7b656b9cd06fc7ab62cecf02f09f61882",
+      "url": "https://api.et.gr/apiFEK/2/2021/4582/pdf",
+      "date": "2021-10-05",
+      "ada": null,
+      "fek": "B 4582/2021",
+      "role": "Decision 52/2021 merges seven individual seats into Katerini, PDF page 8"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/pieria-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/pieria-taxi-bases-v2.json",
+  "associations": "data/taxi-bases/datasets/pieria-taxi-base-municipal-communities-v2.json",
+  "layout_review": {
+    "reviewed_by": "Assisted visual review of FEK B 2506/2012 pages 11-13 and FEK B 4582/2021 page 8; pending user review",
+    "notes": "The 2012 individual table spans pages 11-12 and merged tables pages 12-13. Decision 52/2021 moves original individual seats 6, 18-22 and 25 into Katerini. District source pages preserve the 2012 wording. Former municipality wording for Litochoro is retained verbatim.",
+    "source_hashes": {
+      "fek-b-2506-2012": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb",
+      "fek-b-4582-2021": "d606bf92e5268e3467c7d947aa5537e7b656b9cd06fc7ab62cecf02f09f61882"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "The 2012 FEK table is scanned and unavailable to the PDF text extractor; visual review supports transcription but strict source text audit remains pending.",
+      "Decision 52/2021 (FEK B 4582/2021 page 8) merges seven formerly individual seats into Katerini.",
+      "Name matches do not establish historical territorial continuity.",
+      "No complete later amendment chain has been verified."
+    ],
+    "missing_documents": [
+      "Consolidated current Pieria seat decision and any amendments after 2021.",
+      "Boundary succession evidence for communities."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/pieria-visual-review.json",
+      "data/taxi-bases/reports/pieria-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/pieria-documentary-verification.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-1101",
+      "name_el": "Δίου",
+      "name_en": "Taxi Base of Dion",
+      "name_latin": "Edra Dion"
+    },
+    "2": {
+      "code": "taxi-base-1102",
+      "name_el": "Αγίου Σπυρίδωνος",
+      "name_en": "Taxi Base of Aghios Spyridonas",
+      "name_latin": "Edra Aghios Spyridonas"
+    },
+    "3": {
+      "code": "taxi-base-1103",
+      "name_el": "Βροντούς",
+      "name_en": "Taxi Base of Vrontou",
+      "name_latin": "Edra Vrontou"
+    },
+    "4": {
+      "code": "taxi-base-1104",
+      "name_el": "Καρίτσης",
+      "name_en": "Taxi Base of Karitsa",
+      "name_latin": "Edra Karitsa"
+    },
+    "5": {
+      "code": "taxi-base-1105",
+      "name_el": "Κονταριωτίσσης",
+      "name_en": "Taxi Base of Kontariotissa",
+      "name_latin": "Edra Kontariotissa"
+    },
+    "6": {
+      "code": "taxi-base-1106",
+      "name_el": "Δήμος Λιτοχώρου",
+      "name_en": "Taxi Base of Litochoro",
+      "name_latin": "Edra Litochoro"
+    },
+    "7": {
+      "code": "taxi-base-1107",
+      "name_el": "Κολινδρού",
+      "name_en": "Taxi Base of Kolindros",
+      "name_latin": "Edra Kolindros"
+    },
+    "8": {
+      "code": "taxi-base-1108",
+      "name_el": "Καστανέας",
+      "name_en": "Taxi Base of Kastania",
+      "name_latin": "Edra Kastania"
+    },
+    "9": {
+      "code": "taxi-base-1109",
+      "name_el": "Λιβαδίου",
+      "name_en": "Taxi Base of Livadi",
+      "name_latin": "Edra Livadi"
+    },
+    "10": {
+      "code": "taxi-base-1110",
+      "name_el": "Ρυακίων",
+      "name_en": "Taxi Base of Ryakia",
+      "name_latin": "Edra Ryakia"
+    },
+    "11": {
+      "code": "taxi-base-1111",
+      "name_el": "Αιγινίου",
+      "name_en": "Taxi Base of Aeginio",
+      "name_latin": "Edra Aeginio"
+    },
+    "12": {
+      "code": "taxi-base-1112",
+      "name_el": "Καταχά",
+      "name_en": "Taxi Base of Katachas",
+      "name_latin": "Edra Katachas"
+    },
+    "13": {
+      "code": "taxi-base-1113",
+      "name_el": "Μακρυγιάλου",
+      "name_en": "Taxi Base of Makrygialos",
+      "name_latin": "Edra Makrygialos"
+    },
+    "14": {
+      "code": "taxi-base-1114",
+      "name_el": "Μεθώνης",
+      "name_en": "Taxi Base of Methoni",
+      "name_latin": "Edra Methoni"
+    },
+    "15": {
+      "code": "taxi-base-1115",
+      "name_el": "Νέας Αγαθουπόλεως",
+      "name_en": "Taxi Base of Nea Agathoupoli",
+      "name_latin": "Edra Nea Agathoupoli"
+    },
+    "16": {
+      "code": "taxi-base-1116",
+      "name_el": "Παλαιού Ελευθεροχωρίου",
+      "name_en": "Taxi Base of Paleo Eleftherochori",
+      "name_latin": "Edra Paleo Eleftherochori"
+    },
+    "17": {
+      "code": "taxi-base-1117",
+      "name_el": "Κορινού",
+      "name_en": "Taxi Base of Korinos",
+      "name_latin": "Edra Korinos"
+    },
+    "18": {
+      "code": "taxi-base-1118",
+      "name_el": "Κούκκου",
+      "name_en": "Taxi Base of Koukkos",
+      "name_latin": "Edra Koukkos"
+    },
+    "19": {
+      "code": "taxi-base-1119",
+      "name_el": "Σεβαστής",
+      "name_en": "Taxi Base of Sevasti",
+      "name_latin": "Edra Sevasti"
+    },
+    "20": {
+      "code": "taxi-base-1120",
+      "name_el": "Βρίας",
+      "name_en": "Taxi Base of Vria",
+      "name_latin": "Edra Vria"
+    },
+    "21": {
+      "code": "taxi-base-1121",
+      "name_el": "Ελατοχωρίου",
+      "name_en": "Taxi Base of Elatochori",
+      "name_latin": "Edra Elatochori"
+    },
+    "22": {
+      "code": "taxi-base-1122",
+      "name_el": "Ρητίνης",
+      "name_en": "Taxi Base of Ritini",
+      "name_latin": "Edra Ritini"
+    },
+    "23": {
+      "code": "taxi-base-1123",
+      "name_el": "ΕΔΡΑ ΠΥΔΝΑΣ",
+      "name_en": "Merged Taxi Base Pydna",
+      "name_latin": "Edra Pydna"
+    },
+    "24": {
+      "code": "taxi-base-1124",
+      "name_el": "ΕΔΡΑ ΠΕΤΡΑΣ",
+      "name_en": "Merged Taxi Base Petra",
+      "name_latin": "Edra Petra"
+    },
+    "25": {
+      "code": "taxi-base-1125",
+      "name_el": "ΕΔΡΑ ΕΛΑΦΙΝΑΣ",
+      "name_en": "Merged Taxi Base Elafina",
+      "name_latin": "Edra Elafina"
+    },
+    "26": {
+      "code": "taxi-base-1126",
+      "name_el": "ΕΔΡΑ ΑΝΑΤΟΛΙΚΟΥ ΟΛΥΜΠΟΥ",
+      "name_en": "Merged Taxi Base Anatolikos Olympos",
+      "name_latin": "Edra Anatolikos Olympos"
+    },
+    "27": {
+      "code": "taxi-base-1127",
+      "name_el": "ΕΔΡΑ ΚΑΤΕΡΙΝΗΣ",
+      "name_en": "Merged Taxi Base Katerini",
+      "name_latin": "Edra Katerini"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "11020101"
+      ],
+      "evidence": "FEK B 2506/2012 PDF page 11, Pieria individual seat 7, prints Δήμος Λιτοχώρου; ELSTAT 2026 11020101 names Δημοτική Κοινότητα Λιτοχώρου. The source uses former municipality wording for the Litochoro seat; territorial identity beyond the nominal administrative context remains unverified.",
+      "reviewed_by": "Assisted visual transcription; pending user review"
+    }
+  ],
+  "accepted_anomalies": [],
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/pieria-taxi-bases-v2.json": "edb57489d5b5ad4c16b917a4ce590172d3130a57e16e12faf80a474a11225000",
+    "data/taxi-bases/datasets/pieria-taxi-base-municipal-communities-v2.json": "45cb2a739aeec85c34545ab3f4ef4b685c4ff0d5d829a591fc3c3e7a79eb2bcf"
+  },
+  "approval": {
+    "approval_status": "pending_user_review"
+  }
+}

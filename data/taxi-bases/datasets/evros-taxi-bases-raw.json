@@ -1,0 +1,1004 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "1 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΛΕΞ/ΠΟΛΗΣ",
+      "name_page": 3,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 1,
+      "district_statement_original": "Αποτελείται από το τοπικό διαμέρισμα ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ,",
+      "body_original": "Αποτελείται από το τοπικό διαμέρισμα ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ, στο οποίο υπάγονται 1. ΑΛΕΞΑΝΔΡΟΥΠΟΛΗ . ΑΓΝΑΝΤΙΑ . ΑΜΦΙΤΡΙΤΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 2,
+      "name_el": "2 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΑΚΡΗΣ",
+      "name_page": 3,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 2,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΜΑΚΡΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΜΑΚΡΗΣ, στο οποίο υπάγονται : 1. ΜΑΚΡΗ . ΔΙΚΕΛΛΑ . ΕΝΑΤΟ . ΚΟΙΜΗΣΗ ΘΕΟΤΟΚΟΥ . ΜΕΣΗΜΒΡΙΑ . ΠΑΝΟΡΑΜΑ . ΠΑΡΑΛΙΑ ΔΙΚΕΛΛΩΝ . ΠΛΑΚΑ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΚΡΗΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 3,
+      "name_el": "3 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΙΣΥΜΗΣ - ΑΒΑΝΤΑ",
+      "name_page": 3,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 3,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΑΙΣΥΜΗΣ και το διαμέρισμα ΑΒΑΝΤΑ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΑΙΣΥΜΗΣ και το διαμέρισμα ΑΒΑΝΤΑ, στα οποία υπάγονται : 1. ΑΙΣΥΜΗ . ΛΕΠΤΟΚΑΡΥΑ 2. ΑΒΑΝΤΑΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΙΣΥΜΗΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΑΒΑΝΤΑ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 4,
+      "name_el": "4 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΥΚΟΡΡΑΧΗΣ - ΚΙΡΚΗΣ",
+      "name_page": 3,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 4,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΚΙΡΚΗΣ και το διαμέρισμα ΣΥΚΟΡΡΑΧΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΚΙΡΚΗΣ και το διαμέρισμα ΣΥΚΟΡΡΑΧΗΣ, στα οποία υπάγονται : 1. ΚΙΡΚΗ 2. ΣΥΚΟΡΡΑΧΗ . ΑΤΑΡΝΗ . ΑΥΡΑ . ΚΟΜΑΡΟΣ . ΜΕΣΤΗ . ΠΕΡΑΜΑ . ΣΤΑΘΜΟΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΙΡΚΗΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΣΥΚΟΡΡΑΧΗΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 5,
+      "name_el": "5 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΤΡΑΪΑΝΟΥΠΟΛΗΣ (ΑΝΘΕΙΑΣ – ΔΩΡΙΚΟΥ – ΛΟΥΤΡΟΥ - ΝΙΨΑΣ)",
+      "name_page": 3,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 5,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΑΝΘΕΙΑΣ , το διαμέρισμα. ΔΩΡΙΚΟΥ, το διαμέρισμα ΛΟΥΤΡΟΥ και το διαμέρισμα ΝΙΨΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΑΝΘΕΙΑΣ , το διαμέρισμα. ΔΩΡΙΚΟΥ, το διαμέρισμα ΛΟΥΤΡΟΥ και το διαμέρισμα ΝΙΨΗΣ, στα οποία υπάγονται : 1. ΑΡΙΣΤΗΝΟ . ΑΝΘΕΙΑ 2. ΔΩΡΙΚΟ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΘΕΙΑΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΔΩΡΙΚΟΥ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΛΟΥΤΡΟΥ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΝΙΨΗΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "settlement_continuation": {
+        "page": 4,
+        "text": ". ΑΕΤΟΧΩΡΙ 3. ΛΟΥΤΡΟΣ . ΛΟΥΤΡΑ ΤΡΑΪΑΝΟΥΠΟΛΕΩΣ . ΠΕΥΚΑ 4. ΝΙΨΑ"
+      },
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 6,
+      "name_el": "6 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΦΕΡΩΝ (ΦΕΡΩΝ – ΑΡΔΑΝΙΟΥ - ΔΟΡΙΣΚΟΥ – ΚΑΒΗΣΟΥ - ΠΥΛΑΙΑΣ)",
+      "name_page": 3,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 6,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΦΕΡΩΝ, το διαμέρι-σμα ΑΡΔΑΝΙΟΥ, το διαμέρισμα ΔΟΡΙΣΚΟΥ,το διαμέρισμα ΚΑΒΗΣΣΟΥ και το διαμέρισμα ΠΥΛΑΙΑΣ ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΦΕΡΩΝ, το διαμέρι-σμα ΑΡΔΑΝΙΟΥ, το διαμέρισμα ΔΟΡΙΣΚΟΥ,το διαμέρισμα ΚΑΒΗΣΣΟΥ και το διαμέρισμα ΠΥΛΑΙΑΣ , στα οποία υπάγονται 1. ΦΕΡΕΣ . ΠΟΡΟΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΦΕΡΩΝ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΑΡΔΑΝΙΟΥ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΔΟΡΙΣΚΟΥ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΚΑΒΗΣΣΟΥ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 5,
+          "name_el": "ΠΥΛΑΙΑΣ",
+          "page": 3,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "settlement_continuation": {
+        "page": 4,
+        "text": "2. ΑΡΔΑΝΙΟ 3. ΔΟΡΙΣΚΟΣ . ΜΟΝΑΣΤΗΡΑΚΙ 4. ΚΑΒΗΣΣΟΣ 5. ΠΥΛΑΙΑ . ΜΕΛΙΑ . ΚΟΙΛΑ"
+      },
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 7,
+      "name_el": "7 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΕΠΛΟΥ - ΤΡΙΦΥΛΛΙΟΥ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 7,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΕΠΛΟΥ και το διαμέρισμα ΤΡΙΦΥΛΛΙΟΥ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΕΠΛΟΥ και το διαμέρισμα ΤΡΙΦΥΛΛΙΟΥ, στα οποία υπάγονται 1. ΠΕΠΛΟΣ . ΒΡΥΣΟΥΛΑ . ΓΕΜΙΣΤΗ . ΚΗΠΟΙ 2. ΤΡΙΦΥΛΛΙ O . ΙΤΕΑ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΠΛΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΤΡΙΦΥΛΛΙΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 8,
+      "name_el": "8 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΤΥΧΕΡΟΥ- ΦΥΛΑΚΤΟΥ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 8,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΤΥΧΕΡΟΥ και το διαμέρισμα ΦΥΛΑΚΤΟΥ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΤΥΧΕΡΟΥ και το διαμέρισμα ΦΥΛΑΚΤΟΥ, στα οποία υπάγονται : 1. ΤΥΧΕΡΟ 2. ΦΥΛΑΚΤΟ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΥΧΕΡΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΦΥΛΑΚΤΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 9,
+      "name_el": "9 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΕΥΚΙΜΗΣ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 9,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα : ΛΕΥΚΙΜΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα : ΛΕΥΚΙΜΗΣ, στο οποίο υπάγεται η ΛΕΥΚΙΜΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΕΥΚΙΜΗΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 10,
+      "name_el": "10 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΡΟΒΑΤΩΝΑ - ΛΥΡΑΣ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 10,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΡΟΒΑΤΩΝΑ και το διαμέρισμα ΛΥΡΑΣ ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΡΟΒΑΤΩΝΑ και το διαμέρισμα ΛΥΡΑΣ , στα οποία υπάγονται : 1. ΠΡΟΒΑΤΩΝΑ . ΘΥΜΑΡΙΑ . ΤΑΥΡΗ 2. ΛΥΡΑ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΡΟΒΑΤΩΝΑ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΛΥΡΑΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 11,
+      "name_el": "11 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΟΥΦΛΙΟΥ - ΚΟΡΝΟΦΩΛΙΑΣ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 11,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΣΟΥΦΛΙΟΥ και το διαμέρισμα ΚΟΡΝΟΦΩΛΙΑΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΣΟΥΦΛΙΟΥ και το διαμέρισμα ΚΟΡΝΟΦΩΛΙΑΣ, στα οποία υπάγονται : 1. ΣΟΥΦΛΙ . ΓΙΑΝΝΟΥΛΗ . ΣΙΔΗΡΩ 2. ΚΟΡΝΟΦΩΛΕΑ . ΜΟΝΗ ΚΟΥΡΝΟΦΩΛΕΑΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΟΥΦΛΙΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΚΟΡΝΟΦΩΛΙΑΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 12,
+      "name_el": "12 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΑΓΥΝΩΝ - ΛΥΚΟΦΗΣ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 12,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΛΑΓΥΝΩΝ και το διαμέρισμα ΛΥΚΟΦΩΤΟΣ ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΛΑΓΥΝΩΝ και το διαμέρισμα ΛΥΚΟΦΩΤΟΣ , στα οποία υπάγονται : 1. ΛΑΓΥΝΑ 2. ΛΥΚΟΦΩΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΑΓΥΝΩΝ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΛΥΚΟΦΩΤΟΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 13,
+      "name_el": "13 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΑΔΙΑΣ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 13,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΔΑΔΙΑΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΔΑΔΙΑΣ, στο οποίο υπάγεται : 1. ΔΑΔΙΑ . ΚΟΤΡΩΝΙΑ . ΜΟΝΗ ΔΑΔΙΑΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΑΔΙΑΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 14,
+      "name_el": "14 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΣΑΜΟΘΡΑΚΗΣ",
+      "name_page": 4,
+      "transport_area": "Alexandroupoli",
+      "local_sequence": 14,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΣΑΜΟΘΡΑΚΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΣΑΜΟΘΡΑΚΗΣ, στο οποίο υπάγεται η Σαμοθράκη και όλοι οι οικισμοί της νήσου Σαμοθράκης.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΑΜΟΘΡΑΚΗΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 15,
+      "name_el": "15 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΙΚΑΙΩΝ",
+      "name_page": 4,
+      "transport_area": "Orestiada",
+      "local_sequence": 1,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΔΙΚΑΙΩΝ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΔΙΚΑΙΩΝ στο οποίο υπάγονται 1. ΔΙΚΑΙΑ . ΠΑΛΛΗ . ΚΡΙΟΣ . ΔΙΛΟΦΟΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΙΚΑΙΩΝ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 16,
+      "name_el": "16 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΛΑΤΗΣ- ΕΛΑΙΑΣ-ΣΠΗΛΑΙΟΥ",
+      "name_page": 4,
+      "transport_area": "Orestiada",
+      "local_sequence": 2,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΛΑΤΗΣ το διαμέρισμα ΕΛΑΙΑΣ και το διαμέρισμα ΣΠΗΛΑΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΛΑΤΗΣ το διαμέρισμα ΕΛΑΙΑΣ και το διαμέρισμα ΣΠΗΛΑΙΟΥ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΛΑΤΗΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΕΛΑΙΑΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΣΠΗΛΑΙΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 17,
+      "name_el": "17 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΑΡΖΟΥ-ΜΑΡΑΣΙΩΝ",
+      "name_page": 4,
+      "transport_area": "Orestiada",
+      "local_sequence": 3,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΑΡΖΟΥΣ και το διαμέρισμα ΜΑΡΑΣΙΩΝ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΑΡΖΟΥΣ και το διαμέρισμα ΜΑΡΑΣΙΩΝ, στα οποία υπάγονται : 1. ΑΡΖΟΣ . ΚΑΝΑΔΑΣ 2. ΜΑΡΑΣΙΑ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΡΖΟΥΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΜΑΡΑΣΙΩΝ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 18,
+      "name_el": "18 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ ΟΡΜΕΝΙΟΥ-ΠΤΕΛΕΑΣ",
+      "name_page": 4,
+      "transport_area": "Orestiada",
+      "local_sequence": 4,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΟΡΜΕΝΙΟΥ και το διαμέρισμα ΠΤΕΛΕΑΣ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΟΡΜΕΝΙΟΥ και το διαμέρισμα ΠΤΕΛΕΑΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΟΡΜΕΝΙΟΥ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΠΤΕΛΕΑΣ",
+          "page": 4,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 19,
+      "name_el": "19 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΕΝΤΑΛΟΦΟΥ - ΠΕΤΡΩΤΩΝ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 5,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΕΝΤΑΛΟ-ΦΟΥ και το διαμέρισμα ΠΕΤΡΩΤΩΝ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΕΝΤΑΛΟ-ΦΟΥ και το διαμέρισμα ΠΕΤΡΩΤΩΝ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΝΤΑΛΟ-ΦΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΠΕΤΡΩΤΩΝ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 20,
+      "name_el": "20 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΟΜΑΡΩΝ-ΘΕΡΑΠΕΙΟΥ-ΜΗΛΕΑΣ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 6,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΚΟΜΑΡΩΝ το διαμέρισμα ΘΕΡΑΠΕΙΟΥ και το διαμέρισμα ΜΗΛΕΑΣ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΚΟΜΑΡΩΝ το διαμέρισμα ΘΕΡΑΠΕΙΟΥ και το διαμέρισμα ΜΗΛΕΑΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΟΜΑΡΩΝ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΘΕΡΑΠΕΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΜΗΛΕΑΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 21,
+      "name_el": "21 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΥΠΡΙΝΟΥ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 7,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΚΥΠΡΙΝΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΚΥΠΡΙΝΟΥ στο οποί o υπάγεται ΚΥΠΡΙΝΟΣ και ΓΑΛΗΝΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΥΠΡΙΝΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 22,
+      "name_el": "22 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΦΥΛΑΚΙΟΥ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 8,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΦΥΛΑΚΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΦΥΛΑΚΙΟΥ στο οποί o υπάγ o νται: 1. ΦΥΛΑΚΙΟ . ΑΜΜΟΒΟΥΝΟ . ΚΕΡΑΜΟΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΦΥΛΑΚΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 23,
+      "name_el": "23 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΖΩΝΗΣ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 9,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΖΩΝΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΖΩΝΗΣ, στο οποίο υπάγονται : 1. ΖΩΝΗ . ΧΕΛΙΔΟΝΑ . ΜΙΚΡΗ ΔΟΞΙΠΑΡΑ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΖΩΝΗΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 24,
+      "name_el": "24 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 10,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ, στο οποίο υπάγονται : 1. ΟΡΕΣΤΙΑΔΑ . ΣΑΚΚΟΣ . ΠΥΡΓΟΣ . ΛΕΠΤΗ . ΠΑΛΑΙΑ ΣΑΓΗΝΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΑΣ ΟΡΕΣΤΙΑΔΑΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 25,
+      "name_el": "25 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΟΧΩΡΙΟΥ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 11,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΝΕΟΧΩΡΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΝΕΟΧΩΡΙΟΥ στο οποίο υπάγονται : 1. ΝΕΟΧΩΡΙ . ΠΑΤΑΓΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΟΧΩΡΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 26,
+      "name_el": "26 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΘΟΥΡΙΟΥ-ΝΕΟΥ ΧΕΙΜΩΝΙΟΥ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 12,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΘΟΥΡΙΟΥ και το διαμέρισμα ΝΕΟΥ ΧΕΙΜΩΝΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΘΟΥΡΙΟΥ και το διαμέρισμα ΝΕΟΥ ΧΕΙΜΩΝΙΟΥ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΘΟΥΡΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΝΕΟΥ ΧΕΙΜΩΝΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 27,
+      "name_el": "27 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΒΑΛΤΟΥ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 13,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΒΑΛΤΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΒΑΛΤΟΥ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΑΛΤΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 28,
+      "name_el": "28 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΕΓΑΛΗΣ ΔΟΞΙΠΑΡΑΣ – ΧΑΝΔΡΑ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 14,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΜΕΓΑΛΗΣ ΔΟΞΙΠΑΡΑΣ και το διαμέρισμα ΧΑΝΔΡΑ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΜΕΓΑΛΗΣ ΔΟΞΙΠΑΡΑΣ και το διαμέρισμα ΧΑΝΔΡΑ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΓΑΛΗΣ ΔΟΞΙΠΑΡΑΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΧΑΝΔΡΑ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 29,
+      "name_el": "29 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΝΕΑΣ ΒΥΣΣΑΣ - ΚΑΣΤΑΝΙΩΝ ΡΙΖΙΩΝ - ΚΑΒΥΛΗΣ – ΣΤΕΡΝΑΣ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 15,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΝΕΑΣ ΒΥΣΣΑΣ, το διαμέρισμα ΚΑΣΤΑΝΙΩΝ, το διαμέρισμα ΡΙΖΙΩΝ, το διαμέρισμα ΚΑΒΥΛΗΣ και το διαμέρισμα ΣΤΕΡΝΑΣ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΝΕΑΣ ΒΥΣΣΑΣ, το διαμέρισμα ΚΑΣΤΑΝΙΩΝ, το διαμέρισμα ΡΙΖΙΩΝ, το διαμέρισμα ΚΑΒΥΛΗΣ και το διαμέρισμα ΣΤΕΡΝΑΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΑΣ ΒΥΣΣΑΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΚΑΣΤΑΝΙΩΝ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΡΙΖΙΩΝ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΚΑΒΥΛΗΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 5,
+          "name_el": "ΣΤΕΡΝΑΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 30,
+      "name_el": "30 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΔΙΔΥΜΟΤΕΙΧΟΥ - ΙΣΑΑΚΙΟΥ - ΕΛΛΗΝΟΧΩΡΙΟΥ- ΚΟΥΦΟΒΟΥΝΟΥ ΑΣΒΕΣΤΑΔΩΝ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 16,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΔΙΔΥΜ/ΧΟΥ, το διαμέρισμα ΙΣΑΑΚΙΟΥ, το διαμέρισμα ΕΛΛΗΝΟΧΩΡΙΟΥ, το διαμέρισμα ΚΟΥΦΟΒΟΥΝΟΥ και το διαμέρισμα ΑΣΒΕΣΤΑΔΩΝ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΔΙΔΥΜ/ΧΟΥ, το διαμέρισμα ΙΣΑΑΚΙΟΥ, το διαμέρισμα ΕΛΛΗΝΟΧΩΡΙΟΥ, το διαμέρισμα ΚΟΥΦΟΒΟΥΝΟΥ και το διαμέρισμα ΑΣΒΕΣΤΑΔΩΝ στα οποία υπάγονται: 1. ΔΙΔΥΜΟΤΕΙΧΟ . ΖΩΟΔΟΧΟΣ ΠΗΓΗ . ΝΕΟΙ ΨΑΘΑΔΕΣ 2. ΙΣΑΑΚΙΟ 3. ΕΛΛΗΝΟΧΩΡΙ . ΘΥΡΕΑ . ΛΑΓΟ Σ 4. ΚΟΥΦΟΒΟΥΝΟ 5. ΑΣΒΕΣΤΑΔΕΣ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΙΔΥΜ/ΧΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΙΣΑΑΚΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΕΛΛΗΝΟΧΩΡΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΚΟΥΦΟΒΟΥΝΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 5,
+          "name_el": "ΑΣΒΕΣΤΑΔΩΝ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 31,
+      "name_el": "31 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΠΥΘΙΟΥ-ΣΟΦΙΚΟΥ-ΠΕΤΡΑΔΩΝ - ΑΣΗΜΕΝΙΟΥ-ΠΡΑΓΓΙΟΥ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 17,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΥΘΙΟΥ, το διαμέρισμα ΣΟΦΙΚΟΥ το διαμέρισμα ΠΕΤΡΑΔΩΝ, το διαμέρισμα ΑΣΗΜΕΝΙΟΥ και το διαμέρισμα ΠΡΑΓΓΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΥΘΙΟΥ, το διαμέρισμα ΣΟΦΙΚΟΥ το διαμέρισμα ΠΕΤΡΑΔΩΝ, το διαμέρισμα ΑΣΗΜΕΝΙΟΥ και το διαμέρισμα ΠΡΑΓΓΙΟΥ στα οποία υπάγονται : 1. ΠΥΘΙΟ . ΡΗΓΙΟ . ΣΤΑΘΜΟΣ 2. ΣΟΦΙΚΟ 3. ΠΕΤΡΑΔΕΣ 4. ΑΣΗΜΕΝΙΟ 5. ΠΡΑΓΓΙΟ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΥΘΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΣΟΦΙΚΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΠΕΤΡΑΔΩΝ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΑΣΗΜΕΝΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 5,
+          "name_el": "ΠΡΑΓΓΙΟΥ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 32,
+      "name_el": "32 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΚΑΡΩΤΗΣ - ΜΑΝΗΣ",
+      "name_page": 5,
+      "transport_area": "Orestiada",
+      "local_sequence": 18,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΚΑΡΩΤΗΣ και το διαμέρισμα ΜΑΝΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΚΑΡΩΤΗΣ και το διαμέρισμα ΜΑΝΗΣ, στα οποία υπάγονται 1. ΚΑΡΩΤΗ 2. ΜΑΝΗ . ΣΙΤΑΡΙΑ . ΕΥΓΕΝΙΚΟ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΡΩΤΗΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΜΑΝΗΣ",
+          "page": 5,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 33,
+      "name_el": "33 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΠΟΙΜΕΝΙΚΟΥ- ΑΜΠΕΛΑΚΙΩΝ - ΣΙΤΟΧΩΡΙΟΥ",
+      "name_page": 6,
+      "transport_area": "Orestiada",
+      "local_sequence": 19,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΟΙΜΕΝΙΚΟΥ το διαμέρισμα ΑΜΠΕΛΑΚΙΩΝ και το Διαμέρισμα ΣΙΤΟΧΩΡΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΟΙΜΕΝΙΚΟΥ το διαμέρισμα ΑΜΠΕΛΑΚΙΩΝ και το Διαμέρισμα ΣΙΤΟΧΩΡΙΟΥ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΙΜΕΝΙΚΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΑΜΠΕΛΑΚΙΩΝ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΣΙΤΟΧΩΡΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 34,
+      "name_el": "34 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΕΛΑΦΟΧΩΡΙΟΥ-ΔΟΞΑΣ-ΛΑΔΗΣ",
+      "name_page": 6,
+      "transport_area": "Orestiada",
+      "local_sequence": 20,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΕΛΑΦΟΧΩΡΙΟΥ, το διαμέρισμα ΔΟΞΗΣ και το διαμέρισμα ΛΑΔΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΕΛΑΦΟΧΩΡΙΟΥ, το διαμέρισμα ΔΟΞΗΣ και το διαμέρισμα ΛΑΔΗΣ, στα οποία υπάγονται: 1. ΕΛΑΦΟΧΩΡΙ . ΒΡΥΣΗ . ΧΙΟΝΑΔΕΣ 2. ΔΟΞΑ 3. ΛΑΔΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΛΑΦΟΧΩΡΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΔΟΞΗΣ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΛΑΔΗΣ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 35,
+      "name_el": "35 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΕΤΑΞΑΔΩΝ - ΑΛΕΠΟΧΩΡΙΟΥ - ΠΑΛΙΟΥΡΙΟΥ - ΒΡΥΣΙΚΩΝ - ΑΣΠΡΟΝΕΡΙΟΥ- ΚΥΑΝΗΣ",
+      "name_page": 6,
+      "transport_area": "Orestiada",
+      "local_sequence": 21,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΜΕΤΑΞΑΔΩΝ το διαμέρισμα ΑΛΕΠΟΧΩΡΙΟΥ το διαμέρισμα ΠΑΛΙΟΥΡΙΟΥ το διαμέρισμα ΒΡΥΣΙΚΩΝ το διαμέρισμα ΑΣΠΡΟΝΕΡΙΟΥ και το διαμέρισμα ΚΥΑΝΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΜΕΤΑΞΑΔΩΝ το διαμέρισμα ΑΛΕΠΟΧΩΡΙΟΥ το διαμέρισμα ΠΑΛΙΟΥΡΙΟΥ το διαμέρισμα ΒΡΥΣΙΚΩΝ το διαμέρισμα ΑΣΠΡΟΝΕΡΙΟΥ και το διαμέρισμα ΚΥΑΝΗΣ, στα οποία υπάγονται: 1. ΜΕΤΑΞΑΔΕΣ . ΑΒΔΕΛΑ 2. ΑΛΕΠΟΧΩΡΙ . ΠΟΛΙΑ 3. ΠΑΛΙΟΥΡΙΟ 4. ΒΡΥΣΙΚΑ . ΣΑΥΡΑ 5. ΑΣΠΡΟΝΕΡΙ . ΓΙΑΤΡΑΔΕΣ 6. ΚΥΑΝΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΤΑΞΑΔΩΝ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΑΛΕΠΟΧΩΡΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΠΑΛΙΟΥΡΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΒΡΥΣΙΚΩΝ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 5,
+          "name_el": "ΑΣΠΡΟΝΕΡΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 6,
+          "name_el": "ΚΥΑΝΗΣ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 36,
+      "name_el": "36 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΛΑΒΑΡΩΝ - AMO Ρ IOY",
+      "name_page": 6,
+      "transport_area": "Orestiada",
+      "local_sequence": 22,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΛΑΒΑΡΩΝ και το διαμέρισμα ΑΜΟΡΙΟΥ",
+      "body_original": "Αποτελείται από το διαμέρισμα ΛΑΒΑΡΩΝ και το διαμέρισμα ΑΜΟΡΙΟΥ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΑΒΑΡΩΝ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΑΜΟΡΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 37,
+      "name_el": "37 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ . ΠΡΩΤΟΚΚΛΗΣΙΟΥ - ΜΑΝΔΡΑΣ - ΜΑΥΡΟΚΚΛΗΣΙΟΥ - ΚΥΡΙΑΚΗΣ",
+      "name_page": 6,
+      "transport_area": "Orestiada",
+      "local_sequence": 23,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΠΡΩΤΟΚΚΛΗΣΙΟΥ το διαμέρισμα ΜΑΝΔΡΑΣ, το διαμέρισμα ΜΑΥΡΟΚΚΛΗΣΙΟΥ και το διαμέρισμα ΚΥΡΙΑΚΗΣ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΠΡΩΤΟΚΚΛΗΣΙΟΥ το διαμέρισμα ΜΑΝΔΡΑΣ, το διαμέρισμα ΜΑΥΡΟΚΚΛΗΣΙΟΥ και το διαμέρισμα ΚΥΡΙΑΚΗΣ, στα οποία υπάγονται: 1. ΠΡΩΤΟΚΚΛΗΣΙΟ . ΑΓΡΙΑΝΗ 2. ΜΑΝΔΡΑ 3. ΜΑΥΡΟΚΚΛΗΣΙΟ . ΚΟΡΥΜΒΟΣ 4. ΚΥΡΙΑΚΗ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΡΩΤΟΚΚΛΗΣΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 2,
+          "name_el": "ΜΑΝΔΡΑΣ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 3,
+          "name_el": "ΜΑΥΡΟΚΚΛΗΣΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        },
+        {
+          "sequence": 4,
+          "name_el": "ΚΥΡΙΑΚΗΣ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    },
+    {
+      "sequence": 38,
+      "name_el": "38 Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. ΜΙΚΡΟΥ ΔΕΡΕΙΟΥ",
+      "name_page": 6,
+      "transport_area": "Orestiada",
+      "local_sequence": 24,
+      "district_statement_original": "Αποτελείται από το διαμέρισμα ΜΙΚΡΟΥ ΔΕΡΕΙΟΥ,",
+      "body_original": "Αποτελείται από το διαμέρισμα ΜΙΚΡΟΥ ΔΕΡΕΙΟΥ, στο οποίο υπάγονται 1. ΜΙΚΡΟΥ ΔΕΡΕΙΟ . ΓΕΡΙΚΟ . ΓΟΝΙΚΟ . ΜΕΓΑ ΔΕΡΕΙΟ . ΠΕΤΡΟΛΟΦΟΣ . ΡΟΥΣΣΑ . ΣΙΔΗΡΟΧΩΡΙΟ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΙΚΡΟΥ ΔΕΡΕΙΟΥ",
+          "page": 6,
+          "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+        }
+      ],
+      "source_id": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba"
+    }
+  ],
+  "source": {
+    "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-taxi-bases-2025.pdf",
+    "date": "2025-05-27",
+    "protocol_number": "175840/10493",
+    "ada": null,
+    "page_count": 13,
+    "ada_note": "Incomplete rendering/text of ADA in supplied PDF; not reconstructed or confused with cited decisions.",
+    "title_el": "Πρόσκληση εκδήλωσης ενδιαφέροντος για απόκτηση νέας άδειας Ε.Δ.Χ. αυτοκινήτου ή μετατροπή υφιστάμενης σε άλλο τύπο, σύμφωνα με τον Ν.4070/12."
+  },
+  "notes": [
+    "Pages 1,3–6 visually inspected. Two-column table, bases 5/6 continue on page 4.",
+    "Only names explicitly introduced as διαμέρισμα are districts; subordinate numbered/bulleted settlement lists are retained as source text, never promoted automatically to communities.",
+    "Superscript ordinals rendered as plain Η; line breaks joined with spaces; original spelling and mixed Latin/Greek glyphs preserved."
+  ]
+}

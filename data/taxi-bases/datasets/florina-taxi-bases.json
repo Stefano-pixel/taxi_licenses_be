@@ -1,0 +1,536 @@
+[
+  {
+    "code": "taxi-base-17001",
+    "name_el": "Δ.Κ. Φλώρινας",
+    "name_en": "Municipal Community of Florina",
+    "name_latin": "Dimotiki Koinotita Florina"
+  },
+  {
+    "code": "taxi-base-17002",
+    "name_el": "Δ.Κ. Αλώνων",
+    "name_en": "Municipal Community of Alona",
+    "name_latin": "Dimotiki Koinotita Alona"
+  },
+  {
+    "code": "taxi-base-17003",
+    "name_el": "Δ.Κ. Αρμενοχωρίου",
+    "name_en": "Municipal Community of Armenochori",
+    "name_latin": "Dimotiki Koinotita Armenochori"
+  },
+  {
+    "code": "taxi-base-17004",
+    "name_el": "Δ.Κ. Μεσονησίου",
+    "name_en": "Municipal Community of Messonissi",
+    "name_latin": "Dimotiki Koinotita Messonissi"
+  },
+  {
+    "code": "taxi-base-17005",
+    "name_el": "Δ.Κ. Πρώτης",
+    "name_en": "Municipal Community of Proti",
+    "name_latin": "Dimotiki Koinotita Proti"
+  },
+  {
+    "code": "taxi-base-17006",
+    "name_el": "Δ.Κ. Σίμος Ιωαννίδης",
+    "name_en": "Municipal Community of Simos Ioannidis",
+    "name_latin": "Dimotiki Koinotita Simos Ioannidis"
+  },
+  {
+    "code": "taxi-base-17007",
+    "name_el": "Δ.Κ. Σκοπιάς",
+    "name_en": "Municipal Community of Skopia",
+    "name_latin": "Dimotiki Koinotita Skopia"
+  },
+  {
+    "code": "taxi-base-17008",
+    "name_el": "Δ.Κ. Κάτω Κλεινών",
+    "name_en": "Municipal Community of Kato Klines",
+    "name_latin": "Dimotiki Koinotita Kato Klines"
+  },
+  {
+    "code": "taxi-base-17009",
+    "name_el": "Δ.Κ. Αγίας Παρασκευής",
+    "name_en": "Municipal Community of Aghia Paraskevi",
+    "name_latin": "Dimotiki Koinotita Aghia Paraskevi"
+  },
+  {
+    "code": "taxi-base-17010",
+    "name_el": "Δ.Κ. Ακρίτα",
+    "name_en": "Municipal Community of Akritas",
+    "name_latin": "Dimotiki Koinotita Akritas"
+  },
+  {
+    "code": "taxi-base-17011",
+    "name_el": "Δ.Κ. Άνω Καλλινίκης",
+    "name_en": "Municipal Community of Ano Kalliniki",
+    "name_latin": "Dimotiki Koinotita Ano Kalliniki"
+  },
+  {
+    "code": "taxi-base-17012",
+    "name_el": "Δ.Κ. Άνω Κλεινών",
+    "name_en": "Municipal Community of Ano Klines",
+    "name_latin": "Dimotiki Koinotita Ano Klines"
+  },
+  {
+    "code": "taxi-base-17013",
+    "name_el": "Δ.Κ. Εθνικού",
+    "name_en": "Municipal Community of Ethniko",
+    "name_latin": "Dimotiki Koinotita Ethniko"
+  },
+  {
+    "code": "taxi-base-17014",
+    "name_el": "Δ.Κ. Κάτω Καλλινίκης",
+    "name_en": "Municipal Community of Kato Kalliniki",
+    "name_latin": "Dimotiki Koinotita Kato Kalliniki"
+  },
+  {
+    "code": "taxi-base-17015",
+    "name_el": "Δ.Κ. Κλαδορράχης",
+    "name_en": "Municipal Community of Kladorrachi",
+    "name_latin": "Dimotiki Koinotita Kladorrachi"
+  },
+  {
+    "code": "taxi-base-17016",
+    "name_el": "Δ.Κ. Κρατερού",
+    "name_en": "Municipal Community of Kratero",
+    "name_latin": "Dimotiki Koinotita Kratero"
+  },
+  {
+    "code": "taxi-base-17017",
+    "name_el": "Δ.Κ. Μαρίνης",
+    "name_en": "Municipal Community of Marina",
+    "name_latin": "Dimotiki Koinotita Marina"
+  },
+  {
+    "code": "taxi-base-17018",
+    "name_el": "Δ.Κ. Μεσόκαμπου",
+    "name_en": "Municipal Community of Messokabos",
+    "name_latin": "Dimotiki Koinotita Messokabos"
+  },
+  {
+    "code": "taxi-base-17019",
+    "name_el": "Δ.Κ. Μεσοχωρίου",
+    "name_en": "Municipal Community of Messochori",
+    "name_latin": "Dimotiki Koinotita Messochori"
+  },
+  {
+    "code": "taxi-base-17020",
+    "name_el": "Δ.Κ. Νέου Καύκασου",
+    "name_en": "Municipal Community of Neos Kafkasos",
+    "name_latin": "Dimotiki Koinotita Neos Kafkasos"
+  },
+  {
+    "code": "taxi-base-17021",
+    "name_el": "Δ.Κ. Νίκης",
+    "name_en": "Municipal Community of Niki",
+    "name_latin": "Dimotiki Koinotita Niki"
+  },
+  {
+    "code": "taxi-base-17022",
+    "name_el": "Δ.Κ. Παρορείου",
+    "name_en": "Municipal Community of Parorio",
+    "name_latin": "Dimotiki Koinotita Parorio"
+  },
+  {
+    "code": "taxi-base-17023",
+    "name_el": "Δ.Κ. Πολυπλάτανου",
+    "name_en": "Municipal Community of Polyplatano",
+    "name_latin": "Dimotiki Koinotita Polyplatano"
+  },
+  {
+    "code": "taxi-base-17024",
+    "name_el": "Δ.Κ. Νεοχωρακίου",
+    "name_en": "Municipal Community of Neochoraki",
+    "name_latin": "Dimotiki Koinotita Neochoraki"
+  },
+  {
+    "code": "taxi-base-17025",
+    "name_el": "Δ.Κ. Αχλάδας",
+    "name_en": "Municipal Community of Achlada",
+    "name_latin": "Dimotiki Koinotita Achlada"
+  },
+  {
+    "code": "taxi-base-17026",
+    "name_el": "Δ.Κ. Βεύης",
+    "name_en": "Municipal Community of Vevi",
+    "name_latin": "Dimotiki Koinotita Vevi"
+  },
+  {
+    "code": "taxi-base-17027",
+    "name_el": "Δ.Κ.Ιτέας",
+    "name_en": "Municipal Community of Itea",
+    "name_latin": "Dimotiki Koinotita Itea"
+  },
+  {
+    "code": "taxi-base-17028",
+    "name_el": "Δ.Κ. Λόφων",
+    "name_en": "Municipal Community of Lofi",
+    "name_latin": "Dimotiki Koinotita Lofi"
+  },
+  {
+    "code": "taxi-base-17029",
+    "name_el": "Δ.Κ.Μελίτης",
+    "name_en": "Municipal Community of Meliti",
+    "name_latin": "Dimotiki Koinotita Meliti"
+  },
+  {
+    "code": "taxi-base-17030",
+    "name_el": "Δ.Κ. Παλαίστρας",
+    "name_en": "Municipal Community of Palestra",
+    "name_latin": "Dimotiki Koinotita Palestra"
+  },
+  {
+    "code": "taxi-base-17031",
+    "name_el": "Δ.Κ. Παπαγιάννη",
+    "name_en": "Municipal Community of Pappayannis",
+    "name_latin": "Dimotiki Koinotita Pappayannis"
+  },
+  {
+    "code": "taxi-base-17032",
+    "name_el": "Δ.Κ. Σιταριάς",
+    "name_en": "Municipal Community of Sitaria",
+    "name_latin": "Dimotiki Koinotita Sitaria"
+  },
+  {
+    "code": "taxi-base-17033",
+    "name_el": "Δ.Κ. Σκοπού",
+    "name_en": "Municipal Community of Skopos",
+    "name_latin": "Dimotiki Koinotita Skopos"
+  },
+  {
+    "code": "taxi-base-17034",
+    "name_el": "Δ.Κ. Τριπόταμου",
+    "name_en": "Municipal Community of Tripotamos",
+    "name_latin": "Dimotiki Koinotita Tripotamos"
+  },
+  {
+    "code": "taxi-base-17035",
+    "name_el": "Δ.Κ. Περάσματος",
+    "name_en": "Municipal Community of Perasma",
+    "name_latin": "Dimotiki Koinotita Perasma"
+  },
+  {
+    "code": "taxi-base-17036",
+    "name_el": "Δ.Κ. Αγίου Βαρθολομαίου",
+    "name_en": "Municipal Community of Aghios Vartholomeos",
+    "name_latin": "Dimotiki Koinotita Aghios Vartholomeos"
+  },
+  {
+    "code": "taxi-base-17037",
+    "name_el": "Δ.Κ. Αμμοχωρίου",
+    "name_en": "Municipal Community of Ammochori",
+    "name_latin": "Dimotiki Koinotita Ammochori"
+  },
+  {
+    "code": "taxi-base-17038",
+    "name_el": "Δ.Κ. Άνω Υδρούσσης",
+    "name_en": "Municipal Community of Ano Ydroussa",
+    "name_latin": "Dimotiki Koinotita Ano Ydroussa"
+  },
+  {
+    "code": "taxi-base-17039",
+    "name_el": "Δ.Κ. Ατραπού",
+    "name_en": "Municipal Community of Atrapos",
+    "name_latin": "Dimotiki Koinotita Atrapos"
+  },
+  {
+    "code": "taxi-base-17040",
+    "name_el": "Δ.Κ. Δροσοπηγής",
+    "name_en": "Municipal Community of Drossopigi",
+    "name_latin": "Dimotiki Koinotita Drossopigi"
+  },
+  {
+    "code": "taxi-base-17041",
+    "name_el": "Δ.Κ. Κολχικής",
+    "name_en": "Municipal Community of Kolchiki",
+    "name_latin": "Dimotiki Koinotita Kolchiki"
+  },
+  {
+    "code": "taxi-base-17042",
+    "name_el": "Δ.Κ. Λεπτοκαρυών",
+    "name_en": "Municipal Community of Leptokaryes",
+    "name_latin": "Dimotiki Koinotita Leptokaryes"
+  },
+  {
+    "code": "taxi-base-17043",
+    "name_el": "Δ.Κ. Πολυπόταμου",
+    "name_en": "Municipal Community of Polypotamo",
+    "name_latin": "Dimotiki Koinotita Polypotamo"
+  },
+  {
+    "code": "taxi-base-17044",
+    "name_el": "Δ.Κ. Τριανταφυλλέας",
+    "name_en": "Municipal Community of Triantafyllia",
+    "name_latin": "Dimotiki Koinotita Triantafyllia"
+  },
+  {
+    "code": "taxi-base-17045",
+    "name_el": "Δ.Κ. Τροπαιούχου",
+    "name_en": "Municipal Community of Tropeouchos",
+    "name_latin": "Dimotiki Koinotita Tropeouchos"
+  },
+  {
+    "code": "taxi-base-17046",
+    "name_el": "Δ.Κ. Υδρούσσης",
+    "name_en": "Municipal Community of Ydroussa",
+    "name_latin": "Dimotiki Koinotita Ydroussa"
+  },
+  {
+    "code": "taxi-base-17047",
+    "name_el": "Δ.Κ. Φλάμπουρου",
+    "name_en": "Municipal Community of Flabouro",
+    "name_latin": "Dimotiki Koinotita Flabouro"
+  },
+  {
+    "code": "taxi-base-17048",
+    "name_el": "Δ.Κ. Αμυνταίου",
+    "name_en": "Municipal Community of Amynteo",
+    "name_latin": "Dimotiki Koinotita Amynteo"
+  },
+  {
+    "code": "taxi-base-17049",
+    "name_el": "Δ.Κ. Αγίου Παντελεήμονα",
+    "name_en": "Municipal Community of Aghios Panteleimonas",
+    "name_latin": "Dimotiki Koinotita Aghios Panteleimonas"
+  },
+  {
+    "code": "taxi-base-17050",
+    "name_el": "Δ.Κ. Κέλλης",
+    "name_en": "Municipal Community of Kella",
+    "name_latin": "Dimotiki Koinotita Kella"
+  },
+  {
+    "code": "taxi-base-17051",
+    "name_el": "Δ.Κ. Κλειδίου",
+    "name_en": "Municipal Community of Klidi",
+    "name_latin": "Dimotiki Koinotita Klidi"
+  },
+  {
+    "code": "taxi-base-17052",
+    "name_el": "Δ.Κ. Ξινού Νερού",
+    "name_en": "Municipal Community of Xino Nero",
+    "name_latin": "Dimotiki Koinotita Xino Nero"
+  },
+  {
+    "code": "taxi-base-17053",
+    "name_el": "Δ.Κ. Πετρών",
+    "name_en": "Municipal Community of Petres",
+    "name_latin": "Dimotiki Koinotita Petres"
+  },
+  {
+    "code": "taxi-base-17054",
+    "name_el": "Δ.Κ. Ροδώνος",
+    "name_en": "Municipal Community of Rodonas",
+    "name_latin": "Dimotiki Koinotita Rodonas"
+  },
+  {
+    "code": "taxi-base-17055",
+    "name_el": "Δ.Κ. Φανού",
+    "name_en": "Municipal Community of Fanos",
+    "name_latin": "Dimotiki Koinotita Fanos"
+  },
+  {
+    "code": "taxi-base-17056",
+    "name_el": "Δ.Κ. Αετού",
+    "name_en": "Municipal Community of Aetos",
+    "name_latin": "Dimotiki Koinotita Aetos"
+  },
+  {
+    "code": "taxi-base-17057",
+    "name_el": "Δ.Κ. Αγραπιδιών",
+    "name_en": "Municipal Community of Agrapidies",
+    "name_latin": "Dimotiki Koinotita Agrapidies"
+  },
+  {
+    "code": "taxi-base-17058",
+    "name_el": "Δ.Κ. Αναργύρων",
+    "name_en": "Municipal Community of Anargyri",
+    "name_latin": "Dimotiki Koinotita Anargyri"
+  },
+  {
+    "code": "taxi-base-17059",
+    "name_el": "Δ.Κ. Ασπρογείων",
+    "name_en": "Municipal Community of Asprogia",
+    "name_latin": "Dimotiki Koinotita Asprogia"
+  },
+  {
+    "code": "taxi-base-17060",
+    "name_el": "Δ.Κ. Βαλτονέρων",
+    "name_en": "Municipal Community of Valtonera",
+    "name_latin": "Dimotiki Koinotita Valtonera"
+  },
+  {
+    "code": "taxi-base-17061",
+    "name_el": "Δ.Κ. Λιμνοχωρίου",
+    "name_en": "Municipal Community of Limnochori",
+    "name_latin": "Dimotiki Koinotita Limnochori"
+  },
+  {
+    "code": "taxi-base-17062",
+    "name_el": "Δ.Κ. Πεδινού",
+    "name_en": "Municipal Community of Pedino",
+    "name_latin": "Dimotiki Koinotita Pedino"
+  },
+  {
+    "code": "taxi-base-17063",
+    "name_el": "Δ.Κ. Σκλήθρου",
+    "name_en": "Municipal Community of Sklithro",
+    "name_latin": "Dimotiki Koinotita Sklithro"
+  },
+  {
+    "code": "taxi-base-17064",
+    "name_el": "Δ.Κ. Βαρυκού",
+    "name_en": "Municipal Community of Variko",
+    "name_latin": "Dimotiki Koinotita Variko"
+  },
+  {
+    "code": "taxi-base-17065",
+    "name_el": "Δ.Κ. Λεχόβου",
+    "name_en": "Municipal Community of Lechovo",
+    "name_latin": "Dimotiki Koinotita Lechovo"
+  },
+  {
+    "code": "taxi-base-17066",
+    "name_el": "Δ.Κ. Νυμφαίου",
+    "name_en": "Municipal Community of Nymfeo",
+    "name_latin": "Dimotiki Koinotita Nymfeo"
+  },
+  {
+    "code": "taxi-base-17067",
+    "name_el": "Δ.Κ. Φιλώτα",
+    "name_en": "Municipal Community of Filotas",
+    "name_latin": "Dimotiki Koinotita Filotas"
+  },
+  {
+    "code": "taxi-base-17068",
+    "name_el": "ΔΚ. Αντιγονείας",
+    "name_en": "Municipal Community of Antigonia",
+    "name_latin": "Dimotiki Koinotita Antigonia"
+  },
+  {
+    "code": "taxi-base-17069",
+    "name_el": "Δ.Κ. Βεγόρων",
+    "name_en": "Municipal Community of Vegora",
+    "name_latin": "Dimotiki Koinotita Vegora"
+  },
+  {
+    "code": "taxi-base-17070",
+    "name_el": "Δ.Κ. Λεβαίας",
+    "name_en": "Municipal Community of Levea",
+    "name_latin": "Dimotiki Koinotita Levea"
+  },
+  {
+    "code": "taxi-base-17071",
+    "name_el": "Δ.Κ. Μανιακίου",
+    "name_en": "Municipal Community of Maniaki",
+    "name_latin": "Dimotiki Koinotita Maniaki"
+  },
+  {
+    "code": "taxi-base-17072",
+    "name_el": "Δ.Κ. Πελαργού",
+    "name_en": "Municipal Community of Pelargos",
+    "name_latin": "Dimotiki Koinotita Pelargos"
+  },
+  {
+    "code": "taxi-base-17073",
+    "name_el": "Δ.Κ. Φαραγγίου",
+    "name_en": "Municipal Community of Faragi",
+    "name_latin": "Dimotiki Koinotita Faragi"
+  },
+  {
+    "code": "taxi-base-17074",
+    "name_el": "Δ.Κ. Λαιμού",
+    "name_en": "Municipal Community of Lemos",
+    "name_latin": "Dimotiki Koinotita Lemos"
+  },
+  {
+    "code": "taxi-base-17075",
+    "name_el": "Δ.Κ. Αγίου Αχιλλείου",
+    "name_en": "Municipal Community of Aghios Achillios",
+    "name_latin": "Dimotiki Koinotita Aghios Achillios"
+  },
+  {
+    "code": "taxi-base-17076",
+    "name_el": "Δ.Κ. Αγίου Γερμανού",
+    "name_en": "Municipal Community of Aghios Germanos",
+    "name_latin": "Dimotiki Koinotita Aghios Germanos"
+  },
+  {
+    "code": "taxi-base-17077",
+    "name_el": "Δ.Κ. Ανταρτικού",
+    "name_en": "Municipal Community of Antartiko",
+    "name_latin": "Dimotiki Koinotita Antartiko"
+  },
+  {
+    "code": "taxi-base-17078",
+    "name_el": "Δ.Κ. Βροντερού",
+    "name_en": "Municipal Community of Vrontero",
+    "name_latin": "Dimotiki Koinotita Vrontero"
+  },
+  {
+    "code": "taxi-base-17079",
+    "name_el": "Δ.Κ. Καλλιθέας",
+    "name_en": "Municipal Community of Kallithea",
+    "name_latin": "Dimotiki Koinotita Kallithea"
+  },
+  {
+    "code": "taxi-base-17080",
+    "name_el": "Δ.Κ. Καρυών",
+    "name_en": "Municipal Community of Karyes",
+    "name_latin": "Dimotiki Koinotita Karyes"
+  },
+  {
+    "code": "taxi-base-17081",
+    "name_el": "Δ.Κ. Λευκώνος",
+    "name_en": "Municipal Community of Lefkonas",
+    "name_latin": "Dimotiki Koinotita Lefkonas"
+  },
+  {
+    "code": "taxi-base-17082",
+    "name_el": "Δ.Κ. Μικρολίμνης",
+    "name_en": "Municipal Community of Mikrolimni",
+    "name_latin": "Dimotiki Koinotita Mikrolimni"
+  },
+  {
+    "code": "taxi-base-17083",
+    "name_el": "Δ.Κ. Πισοδερίου",
+    "name_en": "Municipal Community of Pissoderi",
+    "name_latin": "Dimotiki Koinotita Pissoderi"
+  },
+  {
+    "code": "taxi-base-17084",
+    "name_el": "Δ.Κ. Πλατέος",
+    "name_en": "Municipal Community of Platy",
+    "name_latin": "Dimotiki Koinotita Platy"
+  },
+  {
+    "code": "taxi-base-17085",
+    "name_el": "Δ.Κ. Πρασίνου",
+    "name_en": "Municipal Community of Prassino",
+    "name_latin": "Dimotiki Koinotita Prassino"
+  },
+  {
+    "code": "taxi-base-17086",
+    "name_el": "Δ.Κ. Ψαράδων",
+    "name_en": "Municipal Community of Psarades",
+    "name_latin": "Dimotiki Koinotita Psarades"
+  },
+  {
+    "code": "taxi-base-17087",
+    "name_el": "Δ.Κ. Κρυσταλλοπηγής",
+    "name_en": "Municipal Community of Krystallopigi",
+    "name_latin": "Dimotiki Koinotita Krystallopigi"
+  },
+  {
+    "code": "taxi-base-17088",
+    "name_el": "Δ.Κ. Βατοχωρίου",
+    "name_en": "Municipal Community of Vatochori",
+    "name_latin": "Dimotiki Koinotita Vatochori"
+  },
+  {
+    "code": "taxi-base-17089",
+    "name_el": "Δ.Κ. Κώτα",
+    "name_en": "Municipal Community of Kotas",
+    "name_latin": "Dimotiki Koinotita Kotas"
+  }
+]

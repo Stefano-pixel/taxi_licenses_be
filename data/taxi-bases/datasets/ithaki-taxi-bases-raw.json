@@ -1,0 +1,21 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Ιθάκης",
+      "canonical_name_el": "Ιθάκης",
+      "source_text_verbatim": "Ιθάκης",
+      "name_page": 8,
+      "source_id": "ionian-fek-b-3564-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ιθάκης",
+          "page": 8,
+          "source_id": "ionian-fek-b-3564-2012"
+        }
+      ]
+    }
+  ]
+}

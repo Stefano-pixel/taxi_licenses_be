@@ -1,0 +1,55 @@
+{
+  "regional_unit": "17",
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "source_name_el": "Δ.Κ. Φλώρινας",
+      "source_page": 7,
+      "source_unit": "Δ.Ε. ΦΛΩΡΙΝΑΣ",
+      "community_elstat_code": "17010101",
+      "community_name_el": "Δημοτική Κοινότητα Φλωρίνης",
+      "method": "documented_variant",
+      "reason": "Inflection Φλώρινας/Φλωρίνης; same municipal unit 170101, PDF page 7."
+    },
+    {
+      "taxi_base_sequence": 31,
+      "source_name_el": "Δ.Κ. Παπαγιάννη",
+      "source_page": 7,
+      "source_unit": "Δ.Ε. ΜΕΛΙΤΗΣ",
+      "community_elstat_code": "17010308",
+      "community_name_el": "Δημοτική Κοινότητα Παππαγιάννη",
+      "method": "documented_variant",
+      "reason": "One-pi versus two-pi spelling Παπαγιάννη/Παππαγιάννη, municipal unit 170103, page 7."
+    },
+    {
+      "taxi_base_sequence": 49,
+      "source_name_el": "Δ.Κ. Αγίου Παντελεήμονα",
+      "source_page": 8,
+      "source_unit": "Δ.Ε. ΑΜΥΤΝΑΙΟΥ",
+      "community_elstat_code": "17020102",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Παντελεήμονος",
+      "method": "documented_variant",
+      "reason": "Inflection Παντελεήμονα/Παντελεήμονος; same municipal unit 170201, page 8. Source name spans two printed lines."
+    },
+    {
+      "taxi_base_sequence": 57,
+      "source_name_el": "Δ.Κ. Αγραπιδιών",
+      "source_page": 8,
+      "source_unit": "Δ.Ε. ΑΕΤΟΥ",
+      "community_elstat_code": "17020202",
+      "community_name_el": "Δημοτική Κοινότητα Αγραπιδεών",
+      "method": "documented_variant",
+      "reason": "Inflection Αγραπιδιών/Αγραπιδεών; same municipal unit 170202, page 8."
+    },
+    {
+      "taxi_base_sequence": 64,
+      "source_name_el": "Δ.Κ. Βαρυκού",
+      "source_page": 8,
+      "source_unit": "Δ.Ε. ΒΑΡΥΚΟΥ",
+      "community_elstat_code": "17020301",
+      "community_name_el": "Δημοτική Κοινότητα Βαρικού",
+      "method": "documented_variant",
+      "reason": "Orthographic difference Βαρυκού/Βαρικού; same municipal unit 170203, page 8."
+    }
+  ]
+}

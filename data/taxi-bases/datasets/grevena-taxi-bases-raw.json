@@ -1,0 +1,34 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Δήμος Γρεβενών",
+      "name_page": 4,
+      "source_id": "fek-b-2436-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Γρεβενών",
+          "page": 4,
+          "source_id": "fek-b-2436-2012",
+          "municipality_elstat_code": "1501"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Δήμος Δεσκάτης",
+      "name_page": 5,
+      "source_id": "fek-b-2436-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δήμος Δεσκάτης",
+          "page": 5,
+          "source_id": "fek-b-2436-2012",
+          "municipality_elstat_code": "1502"
+        }
+      ]
+    }
+  ]
+}

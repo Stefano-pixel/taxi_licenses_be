@@ -1,0 +1,2482 @@
+{
+  "version": 1,
+  "regional_unit": "39",
+  "scope": [
+    "39"
+  ],
+  "sources": [
+    {
+      "id": "western-fek-b-2549-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202549.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2549-2012.pdf",
+      "sha256": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "bytes": 119078,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "western-fek-b-2755-2025",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250202755.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2755-2025.pdf",
+      "sha256": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "bytes": 563252,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "national-conversion-b-6582-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260206582.pdf",
+      "path": "data/taxi-bases/sources/western-greece/national-conversion-b-6582-2026.pdf",
+      "sha256": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "bytes": 604686,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ilia-invitation-2025",
+      "url": "https://dimos-pineiou.gr/wp-content/uploads/2025/08/98%CE%A427%CE%9B6-%CE%97%CE%A3%CE%95.pdf",
+      "path": "data/taxi-bases/sources/western-greece/ilia-invitation-2025.pdf",
+      "sha256": "a393da6ff7e3243eb31fbec17b5d604827c54117f67ccda0a7ccabe0eb7d5bbe",
+      "bytes": 642035,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/ilia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/ilia-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/ilia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/ilia-taxi-base-settlements.json",
+  "settlement_resolutions": [],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-39001",
+      "name_el": "ΠΥΡΓΟ",
+      "name_en": "Pyrgos",
+      "name_latin": "Pyrgos"
+    },
+    "2": {
+      "code": "taxi-base-39002",
+      "name_el": "ΠΕΛΟΠΙΟ",
+      "name_en": "Pelopio",
+      "name_latin": "Pelopio"
+    },
+    "3": {
+      "code": "taxi-base-39003",
+      "name_el": "ΧΕΛΙΔΟΝΙ",
+      "name_en": "Chelidoni",
+      "name_latin": "Chelidoni"
+    },
+    "4": {
+      "code": "taxi-base-39004",
+      "name_el": "ΛΑΛΑ",
+      "name_en": "Lalas",
+      "name_latin": "Lalas"
+    },
+    "5": {
+      "code": "taxi-base-39005",
+      "name_el": "ΠΑΝΟΠΟΥΛΟ",
+      "name_en": "Panopoulos",
+      "name_latin": "Panopoulos"
+    },
+    "6": {
+      "code": "taxi-base-39006",
+      "name_el": "ΔΙΒΡΗ",
+      "name_en": "Labia",
+      "name_latin": "Labia"
+    },
+    "7": {
+      "code": "taxi-base-39007",
+      "name_el": "ΚΡΕΣΤΕΝΑ",
+      "name_en": "Krestena",
+      "name_latin": "Krestena"
+    },
+    "8": {
+      "code": "taxi-base-39008",
+      "name_el": "ΖΑΧΑΡΩ",
+      "name_en": "Zacharo",
+      "name_latin": "Zacharo"
+    },
+    "9": {
+      "code": "taxi-base-39009",
+      "name_el": "ΚΥΛΛΗΝΗ",
+      "name_en": "Kyllini",
+      "name_latin": "Kyllini"
+    },
+    "10": {
+      "code": "taxi-base-39010",
+      "name_el": "ΛΥΓΙΑ",
+      "name_en": "Lygia",
+      "name_latin": "Lygia"
+    },
+    "11": {
+      "code": "taxi-base-39011",
+      "name_el": "ΝΕΟΧΩΡΙ ΚΥΛΛΗΝΗΣ",
+      "name_en": "Neochori Myrtountion",
+      "name_latin": "Neochori Myrtountion"
+    },
+    "12": {
+      "code": "taxi-base-39012",
+      "name_el": "ΑΝΔΡΑΒΙΔΑ",
+      "name_en": "Andravida",
+      "name_latin": "Andravida"
+    },
+    "13": {
+      "code": "taxi-base-39013",
+      "name_el": "ΓΑΣΤΟΥΝΗ",
+      "name_en": "Gastouni",
+      "name_latin": "Gastouni"
+    },
+    "14": {
+      "code": "taxi-base-39014",
+      "name_el": "ΜΕΛΙΣΣΑ",
+      "name_en": "Melissa",
+      "name_latin": "Melissa"
+    },
+    "15": {
+      "code": "taxi-base-39015",
+      "name_el": "ΚΑΒΑΣΙΛΑ",
+      "name_en": "Kavassilas",
+      "name_latin": "Kavassilas"
+    },
+    "16": {
+      "code": "taxi-base-39016",
+      "name_el": "ΚΟΡΟΙΒΟ",
+      "name_en": "Korivos",
+      "name_latin": "Korivos"
+    },
+    "17": {
+      "code": "taxi-base-39017",
+      "name_el": "ΤΡΑΓΑΝΟ",
+      "name_en": "Tragano",
+      "name_latin": "Tragano"
+    },
+    "18": {
+      "code": "taxi-base-39018",
+      "name_el": "ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ",
+      "name_en": "Archea Olympia",
+      "name_latin": "Archea Olympia"
+    },
+    "19": {
+      "code": "taxi-base-39019",
+      "name_el": "Παλαιοβαρβασαίνης",
+      "name_en": "Paleovarvassena",
+      "name_latin": "Paleovarvassena"
+    },
+    "20": {
+      "code": "taxi-base-39020",
+      "name_el": "Σαλμώνης",
+      "name_en": "Salmoni",
+      "name_latin": "Salmoni"
+    },
+    "21": {
+      "code": "taxi-base-39021",
+      "name_el": "Αμπελώνος",
+      "name_en": "Abelonas",
+      "name_latin": "Abelonas"
+    },
+    "22": {
+      "code": "taxi-base-39022",
+      "name_el": "Ελαιώνος",
+      "name_en": "Eleonas",
+      "name_latin": "Eleonas"
+    },
+    "23": {
+      "code": "taxi-base-39023",
+      "name_el": "Αλιφείρας",
+      "name_en": "Alifira",
+      "name_latin": "Alifira"
+    },
+    "24": {
+      "code": "taxi-base-39024",
+      "name_el": "Αμυγδαλεών",
+      "name_en": "Amygdalies",
+      "name_latin": "Amygdalies"
+    },
+    "25": {
+      "code": "taxi-base-39025",
+      "name_el": "Βρεστού",
+      "name_en": "Vresto",
+      "name_latin": "Vresto"
+    },
+    "26": {
+      "code": "taxi-base-39026",
+      "name_el": "Καλλιθέας",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea"
+    },
+    "27": {
+      "code": "taxi-base-39027",
+      "name_el": "Λιβαδακίου",
+      "name_en": "Livadaki",
+      "name_latin": "Livadaki"
+    },
+    "28": {
+      "code": "taxi-base-39028",
+      "name_el": "Μυρωνίων",
+      "name_en": "Myronia",
+      "name_latin": "Myronia"
+    },
+    "29": {
+      "code": "taxi-base-39029",
+      "name_el": "Αγίου Δημητρίου",
+      "name_en": "Aghios Dimitrios",
+      "name_latin": "Aghios Dimitrios"
+    },
+    "30": {
+      "code": "taxi-base-39030",
+      "name_el": "Αγίου Ηλία Πηνηίων",
+      "name_en": "Aghios Ilias Piniion",
+      "name_latin": "Aghios Ilias Piniion"
+    },
+    "31": {
+      "code": "taxi-base-39031",
+      "name_el": "Αμαλιάδας",
+      "name_en": "Amaliada",
+      "name_latin": "Amaliada"
+    },
+    "32": {
+      "code": "taxi-base-39032",
+      "name_el": "Αμπελοκάμπου",
+      "name_en": "Abelokabos",
+      "name_latin": "Abelokabos"
+    },
+    "33": {
+      "code": "taxi-base-39033",
+      "name_el": "Αρχαίας Ήλιδας (τ.Δ.Δ. Ήλιδος)",
+      "name_en": "Archea Ilida",
+      "name_latin": "Archea Ilida"
+    },
+    "34": {
+      "code": "taxi-base-39034",
+      "name_el": "Αυγείου",
+      "name_en": "Avgio",
+      "name_latin": "Avgio"
+    },
+    "35": {
+      "code": "taxi-base-39035",
+      "name_el": "Γερακίου",
+      "name_en": "Gerakio",
+      "name_latin": "Gerakio"
+    },
+    "36": {
+      "code": "taxi-base-39036",
+      "name_el": "Δάφνης",
+      "name_en": "Dafni",
+      "name_latin": "Dafni"
+    },
+    "37": {
+      "code": "taxi-base-39037",
+      "name_el": "Δαφνιωτίσσης",
+      "name_en": "Dafniotissa",
+      "name_latin": "Dafniotissa"
+    },
+    "38": {
+      "code": "taxi-base-39038",
+      "name_el": "Δουναίικων",
+      "name_en": "Douneika",
+      "name_latin": "Douneika"
+    },
+    "39": {
+      "code": "taxi-base-39039",
+      "name_el": "Καλυβίων Ήλιδος",
+      "name_en": "Kalyvia Ilidas",
+      "name_latin": "Kalyvia Ilidas"
+    },
+    "40": {
+      "code": "taxi-base-39040",
+      "name_el": "Καρδαμά",
+      "name_en": "Kardamas",
+      "name_latin": "Kardamas"
+    },
+    "41": {
+      "code": "taxi-base-39041",
+      "name_el": "Κέντρου",
+      "name_en": "Kentro",
+      "name_latin": "Kentro"
+    },
+    "42": {
+      "code": "taxi-base-39042",
+      "name_el": "Κεραμιδιάς",
+      "name_en": "Keramidia",
+      "name_latin": "Keramidia"
+    },
+    "43": {
+      "code": "taxi-base-39043",
+      "name_el": "Κρυονέρου",
+      "name_en": "Kryonero",
+      "name_latin": "Kryonero"
+    },
+    "44": {
+      "code": "taxi-base-39044",
+      "name_el": "Περιστερίου",
+      "name_en": "Peristeri",
+      "name_latin": "Peristeri"
+    },
+    "45": {
+      "code": "taxi-base-39045",
+      "name_el": "Ροβιάτας",
+      "name_en": "Roviata",
+      "name_latin": "Roviata"
+    },
+    "46": {
+      "code": "taxi-base-39046",
+      "name_el": "Σαβαλίων",
+      "name_en": "Savalia",
+      "name_latin": "Savalia"
+    },
+    "47": {
+      "code": "taxi-base-39047",
+      "name_el": "Σωστίου",
+      "name_en": "Sostio",
+      "name_latin": "Sostio"
+    },
+    "48": {
+      "code": "taxi-base-39048",
+      "name_el": "Χαβαρίου",
+      "name_en": "Chavari",
+      "name_latin": "Chavari"
+    },
+    "49": {
+      "code": "taxi-base-39049",
+      "name_el": "Στρουσίου",
+      "name_en": "Stroussio",
+      "name_latin": "Stroussio"
+    },
+    "50": {
+      "code": "taxi-base-39050",
+      "name_el": "Ανδριτσαίνης",
+      "name_en": "Andritsena",
+      "name_latin": "Andritsena"
+    },
+    "51": {
+      "code": "taxi-base-39051",
+      "name_el": "Δαφνούλας",
+      "name_en": "Dafnoula",
+      "name_latin": "Dafnoula"
+    },
+    "52": {
+      "code": "taxi-base-39052",
+      "name_el": "Δραγωγίου",
+      "name_en": "Dragogio",
+      "name_latin": "Dragogio"
+    },
+    "53": {
+      "code": "taxi-base-39053",
+      "name_el": "Θεισόας",
+      "name_en": "Thissoa",
+      "name_latin": "Thissoa"
+    },
+    "54": {
+      "code": "taxi-base-39054",
+      "name_el": "Κουφοπούλου",
+      "name_en": "Koufopoulo",
+      "name_latin": "Koufopoulo"
+    },
+    "55": {
+      "code": "taxi-base-39055",
+      "name_el": "Λινιοταίνης",
+      "name_en": "Linistena",
+      "name_latin": "Linistena"
+    },
+    "56": {
+      "code": "taxi-base-39056",
+      "name_el": "Ματεσίου",
+      "name_en": "Matessio",
+      "name_latin": "Matessio"
+    },
+    "57": {
+      "code": "taxi-base-39057",
+      "name_el": "Ροβίων",
+      "name_en": "Rovia",
+      "name_latin": "Rovia"
+    },
+    "58": {
+      "code": "taxi-base-39058",
+      "name_el": "Σέκουλα",
+      "name_en": "Sekoulas",
+      "name_latin": "Sekoulas"
+    },
+    "59": {
+      "code": "taxi-base-39059",
+      "name_el": "Φαναρίου",
+      "name_en": "Fanari",
+      "name_latin": "Fanari"
+    },
+    "60": {
+      "code": "taxi-base-39060",
+      "name_el": "Αρχαίας Πίσας (τ. Δ.Δ. Μιράκας)",
+      "name_en": "Archea Pissa",
+      "name_latin": "Archea Pissa"
+    },
+    "61": {
+      "code": "taxi-base-39061",
+      "name_el": "Άσπρων Σπιτιών",
+      "name_en": "Aspra Spitia",
+      "name_latin": "Aspra Spitia"
+    },
+    "62": {
+      "code": "taxi-base-39062",
+      "name_el": "Βασιλακίου",
+      "name_en": "Vassilaki",
+      "name_latin": "Vassilaki"
+    },
+    "63": {
+      "code": "taxi-base-39063",
+      "name_el": "Καμένης",
+      "name_en": "Kamena",
+      "name_latin": "Kamena"
+    },
+    "64": {
+      "code": "taxi-base-39064",
+      "name_el": "Καυκωνίας",
+      "name_en": "Kafkonia",
+      "name_latin": "Kafkonia"
+    },
+    "65": {
+      "code": "taxi-base-39065",
+      "name_el": "Λιναριάς",
+      "name_en": "Linaria",
+      "name_latin": "Linaria"
+    },
+    "66": {
+      "code": "taxi-base-39066",
+      "name_el": "Λούβρου",
+      "name_en": "Louvro",
+      "name_latin": "Louvro"
+    },
+    "67": {
+      "code": "taxi-base-39067",
+      "name_el": "Μουριάς",
+      "name_en": "Mouria",
+      "name_latin": "Mouria"
+    },
+    "68": {
+      "code": "taxi-base-39068",
+      "name_el": "Ξηροκάμπου",
+      "name_en": "Xirokabos",
+      "name_latin": "Xirokabos"
+    },
+    "69": {
+      "code": "taxi-base-39069",
+      "name_el": "Στρεφίου",
+      "name_en": "Strefi",
+      "name_latin": "Strefi"
+    },
+    "70": {
+      "code": "taxi-base-39070",
+      "name_el": "Βαρθολομιού",
+      "name_en": "Vartholomio",
+      "name_latin": "Vartholomio"
+    },
+    "71": {
+      "code": "taxi-base-39071",
+      "name_el": "Δήμητρας",
+      "name_en": "Dimitra",
+      "name_latin": "Dimitra"
+    },
+    "72": {
+      "code": "taxi-base-39072",
+      "name_el": "Καλυβίων Μυρτουντίων",
+      "name_en": "Kalyvia Myrtountion",
+      "name_latin": "Kalyvia Myrtountion"
+    },
+    "73": {
+      "code": "taxi-base-39073",
+      "name_el": "Αετορράχης",
+      "name_en": "Aetorrachi",
+      "name_latin": "Aetorrachi"
+    },
+    "74": {
+      "code": "taxi-base-39074",
+      "name_el": "Βάρδας",
+      "name_en": "Varda",
+      "name_latin": "Varda"
+    },
+    "75": {
+      "code": "taxi-base-39075",
+      "name_el": "Καπελέτου",
+      "name_en": "Kapeleto",
+      "name_latin": "Kapeleto"
+    },
+    "76": {
+      "code": "taxi-base-39076",
+      "name_el": "Κουρτεσίου",
+      "name_en": "Kourtessio",
+      "name_latin": "Kourtessio"
+    },
+    "77": {
+      "code": "taxi-base-39077",
+      "name_el": "Μανολάδος",
+      "name_en": "Manolada",
+      "name_latin": "Manolada"
+    },
+    "78": {
+      "code": "taxi-base-39078",
+      "name_el": "Νεαπόλεως",
+      "name_en": "Neapoli",
+      "name_latin": "Neapoli"
+    },
+    "79": {
+      "code": "taxi-base-39079",
+      "name_el": "Νέας Μανολάδος",
+      "name_en": "Nea Manolada",
+      "name_latin": "Nea Manolada"
+    },
+    "80": {
+      "code": "taxi-base-39080",
+      "name_el": "Νησίου",
+      "name_en": "Nissi",
+      "name_latin": "Nissi"
+    },
+    "81": {
+      "code": "taxi-base-39081",
+      "name_el": "Ξενιών (Καλυβακίων)",
+      "name_en": "Xenies",
+      "name_latin": "Xenies"
+    },
+    "82": {
+      "code": "taxi-base-39082",
+      "name_el": "Επιταλίου",
+      "name_en": "Epitalio",
+      "name_latin": "Epitalio"
+    },
+    "83": {
+      "code": "taxi-base-39083",
+      "name_el": "Αγριδίου",
+      "name_en": "Agridio",
+      "name_latin": "Agridio"
+    },
+    "84": {
+      "code": "taxi-base-39084",
+      "name_el": "Αλφειούσης",
+      "name_en": "Alfioussa",
+      "name_latin": "Alfioussa"
+    },
+    "85": {
+      "code": "taxi-base-39085",
+      "name_el": "Ανεμοχωρίου",
+      "name_en": "Anemochori",
+      "name_latin": "Anemochori"
+    },
+    "86": {
+      "code": "taxi-base-39086",
+      "name_el": "Καρδιακαυτίου",
+      "name_en": "Kardiakaftio",
+      "name_latin": "Kardiakaftio"
+    },
+    "87": {
+      "code": "taxi-base-39087",
+      "name_el": "Αγίου Ηλία",
+      "name_en": "Aghios Ilias",
+      "name_latin": "Aghios Ilias"
+    },
+    "88": {
+      "code": "taxi-base-39088",
+      "name_el": "Ανήλιου",
+      "name_en": "Anilio",
+      "name_latin": "Anilio"
+    },
+    "89": {
+      "code": "taxi-base-39089",
+      "name_el": "Αρήνης",
+      "name_en": "Arini",
+      "name_latin": "Arini"
+    },
+    "90": {
+      "code": "taxi-base-39090",
+      "name_el": "Αρτέμιδας (τ. Κουμουθέκρα)",
+      "name_en": "Artemis",
+      "name_latin": "Artemis"
+    },
+    "91": {
+      "code": "taxi-base-39091",
+      "name_el": "Γιαννιτσοχωρίου",
+      "name_en": "Giannitsochori",
+      "name_latin": "Giannitsochori"
+    },
+    "92": {
+      "code": "taxi-base-39092",
+      "name_el": "Λεπρέου",
+      "name_en": "Lepreo",
+      "name_latin": "Lepreo"
+    },
+    "93": {
+      "code": "taxi-base-39093",
+      "name_el": "Μακίστου",
+      "name_en": "Makistos",
+      "name_latin": "Makistos"
+    },
+    "94": {
+      "code": "taxi-base-39094",
+      "name_el": "Μηλέας",
+      "name_en": "Milia",
+      "name_latin": "Milia"
+    },
+    "95": {
+      "code": "taxi-base-39095",
+      "name_el": "Μίνθης",
+      "name_en": "Minthi",
+      "name_latin": "Minthi"
+    },
+    "96": {
+      "code": "taxi-base-39096",
+      "name_el": "Πρασιδακίου",
+      "name_en": "Prassidaki",
+      "name_latin": "Prassidaki"
+    },
+    "97": {
+      "code": "taxi-base-39097",
+      "name_el": "Ροδινών",
+      "name_en": "Rodina",
+      "name_latin": "Rodina"
+    },
+    "98": {
+      "code": "taxi-base-39098",
+      "name_el": "Σμέρνας",
+      "name_en": "Smerna",
+      "name_latin": "Smerna"
+    },
+    "99": {
+      "code": "taxi-base-39099",
+      "name_el": "Ταξιαρχών",
+      "name_en": "Taxiarches",
+      "name_latin": "Taxiarches"
+    },
+    "100": {
+      "code": "taxi-base-39100",
+      "name_el": "Χρυσοχωρίου (Τρυπών)",
+      "name_en": "Chryssochori",
+      "name_latin": "Chryssochori"
+    },
+    "101": {
+      "code": "taxi-base-39101",
+      "name_el": "Αγίων Αποστόλων",
+      "name_en": "Aghii Apostoli",
+      "name_latin": "Aghii Apostoli"
+    },
+    "102": {
+      "code": "taxi-base-39102",
+      "name_el": "Βροχίτσης",
+      "name_en": "Vrochitsa",
+      "name_latin": "Vrochitsa"
+    },
+    "103": {
+      "code": "taxi-base-39103",
+      "name_el": "Κορυφής",
+      "name_en": "Koryfi",
+      "name_latin": "Koryfi"
+    },
+    "104": {
+      "code": "taxi-base-39104",
+      "name_el": "Κάστρου",
+      "name_en": "Kastro",
+      "name_latin": "Kastro"
+    },
+    "105": {
+      "code": "taxi-base-39105",
+      "name_el": "Άγιος Χαράλαμπος (της πρώην Κοινότητας Μελίσ−",
+      "name_en": "Aghios Charalabos",
+      "name_latin": "Aghios Charalabos"
+    },
+    "106": {
+      "code": "taxi-base-39106",
+      "name_el": "Αρετής",
+      "name_en": "Areti",
+      "name_latin": "Areti"
+    },
+    "107": {
+      "code": "taxi-base-39107",
+      "name_el": "Λεχαινών",
+      "name_en": "Lechena",
+      "name_latin": "Lechena"
+    },
+    "108": {
+      "code": "taxi-base-39108",
+      "name_el": "Μυρσίνης",
+      "name_en": "Myrsini",
+      "name_latin": "Myrsini"
+    },
+    "109": {
+      "code": "taxi-base-39109",
+      "name_el": "Αγνάντων",
+      "name_en": "Agnanta",
+      "name_latin": "Agnanta"
+    },
+    "110": {
+      "code": "taxi-base-39110",
+      "name_el": "Αγραπιδοχωρίου",
+      "name_en": "Agrapidochori",
+      "name_latin": "Agrapidochori"
+    },
+    "111": {
+      "code": "taxi-base-39111",
+      "name_el": "Ανθώνος",
+      "name_en": "Anthonas",
+      "name_latin": "Anthonas"
+    },
+    "112": {
+      "code": "taxi-base-39112",
+      "name_el": "Αυγής",
+      "name_en": "Avgi",
+      "name_latin": "Avgi"
+    },
+    "113": {
+      "code": "taxi-base-39113",
+      "name_el": "Βελανιδίου",
+      "name_en": "Velanidi",
+      "name_latin": "Velanidi"
+    },
+    "114": {
+      "code": "taxi-base-39114",
+      "name_el": "Βουλιαγμένης",
+      "name_en": "Vouliagmeni",
+      "name_latin": "Vouliagmeni"
+    },
+    "115": {
+      "code": "taxi-base-39115",
+      "name_el": "Εφύρας",
+      "name_en": "Efyra",
+      "name_latin": "Efyra"
+    },
+    "116": {
+      "code": "taxi-base-39116",
+      "name_el": "Κάμπου",
+      "name_en": "Kabos",
+      "name_latin": "Kabos"
+    },
+    "117": {
+      "code": "taxi-base-39117",
+      "name_el": "Λαγανά",
+      "name_en": "Laganas",
+      "name_latin": "Laganas"
+    },
+    "118": {
+      "code": "taxi-base-39118",
+      "name_el": "Λάτα",
+      "name_en": "Latas",
+      "name_latin": "Latas"
+    },
+    "119": {
+      "code": "taxi-base-39119",
+      "name_el": "Λουκά",
+      "name_en": "Loukas",
+      "name_latin": "Loukas"
+    },
+    "120": {
+      "code": "taxi-base-39120",
+      "name_el": "Μαζαρακίου",
+      "name_en": "Mazaraki",
+      "name_latin": "Mazaraki"
+    },
+    "121": {
+      "code": "taxi-base-39121",
+      "name_el": "Οινόης",
+      "name_en": "Inoi",
+      "name_latin": "Inoi"
+    },
+    "122": {
+      "code": "taxi-base-39122",
+      "name_el": "Ροδιάς",
+      "name_en": "Rodia",
+      "name_latin": "Rodia"
+    },
+    "123": {
+      "code": "taxi-base-39123",
+      "name_el": "Σιμοπούλου",
+      "name_en": "Simopoulo",
+      "name_latin": "Simopoulo"
+    },
+    "124": {
+      "code": "taxi-base-39124",
+      "name_el": "Σκλίβας",
+      "name_en": "Skliva",
+      "name_latin": "Skliva"
+    },
+    "125": {
+      "code": "taxi-base-39125",
+      "name_el": "Γραίκα",
+      "name_en": "Grekas",
+      "name_latin": "Grekas"
+    },
+    "126": {
+      "code": "taxi-base-39126",
+      "name_el": "Διασελλών",
+      "name_en": "Diassella",
+      "name_latin": "Diassella"
+    },
+    "127": {
+      "code": "taxi-base-39127",
+      "name_el": "Πλατιάνας",
+      "name_en": "Platiana",
+      "name_latin": "Platiana"
+    },
+    "128": {
+      "code": "taxi-base-39128",
+      "name_el": "Τρυπητής",
+      "name_en": "Trypiti",
+      "name_latin": "Trypiti"
+    },
+    "129": {
+      "code": "taxi-base-39129",
+      "name_el": "Σιμίζα (της πρώην Κοινότητας Μελίσσης).",
+      "name_en": "Simiza",
+      "name_latin": "Simiza"
+    },
+    "130": {
+      "code": "taxi-base-39130",
+      "name_el": "Κρυονερίου Ολυμπίας",
+      "name_en": "Kryonerio Olympias",
+      "name_latin": "Kryonerio Olympias"
+    },
+    "131": {
+      "code": "taxi-base-39131",
+      "name_el": "Νέας Φιγαλείας",
+      "name_en": "Nea Figalia",
+      "name_latin": "Nea Figalia"
+    },
+    "132": {
+      "code": "taxi-base-39132",
+      "name_el": "Περιβολίων",
+      "name_en": "Perivolia",
+      "name_latin": "Perivolia"
+    },
+    "133": {
+      "code": "taxi-base-39133",
+      "name_el": "Πετραλώνων",
+      "name_en": "Petralona",
+      "name_latin": "Petralona"
+    },
+    "134": {
+      "code": "taxi-base-39134",
+      "name_el": "Στομίου",
+      "name_en": "Stomio",
+      "name_latin": "Stomio"
+    },
+    "135": {
+      "code": "taxi-base-39135",
+      "name_el": "Φιγαλείας",
+      "name_en": "Figalia",
+      "name_latin": "Figalia"
+    },
+    "136": {
+      "code": "taxi-base-39136",
+      "name_el": "Αγίας Άννης",
+      "name_en": "Aghia Anna",
+      "name_latin": "Aghia Anna"
+    },
+    "137": {
+      "code": "taxi-base-39137",
+      "name_el": "Αρβανίτη",
+      "name_en": "Arvanitis",
+      "name_latin": "Arvanitis"
+    },
+    "138": {
+      "code": "taxi-base-39138",
+      "name_el": "Γουμέρου",
+      "name_en": "Goumero",
+      "name_latin": "Goumero"
+    },
+    "139": {
+      "code": "taxi-base-39139",
+      "name_el": "Καράτουλα",
+      "name_en": "Karatoulas",
+      "name_latin": "Karatoulas"
+    },
+    "140": {
+      "code": "taxi-base-39140",
+      "name_el": "Καρυάς",
+      "name_en": "Karya",
+      "name_latin": "Karya"
+    },
+    "141": {
+      "code": "taxi-base-39141",
+      "name_el": "Κλινδιάς",
+      "name_en": "Klindia",
+      "name_latin": "Klindia"
+    },
+    "142": {
+      "code": "taxi-base-39142",
+      "name_el": "Κουτσοχέρας",
+      "name_en": "Koutsochera",
+      "name_latin": "Koutsochera"
+    },
+    "143": {
+      "code": "taxi-base-39143",
+      "name_el": "Λανθίου",
+      "name_en": "Lanthio",
+      "name_latin": "Lanthio"
+    },
+    "144": {
+      "code": "taxi-base-39144",
+      "name_el": "Λατζοΐου",
+      "name_en": "Latzoio",
+      "name_latin": "Latzoio"
+    },
+    "145": {
+      "code": "taxi-base-39145",
+      "name_el": "Μαγούλας",
+      "name_en": "Magoula",
+      "name_latin": "Magoula"
+    },
+    "146": {
+      "code": "taxi-base-39146",
+      "name_el": "Μουζακίου",
+      "name_en": "Mouzaki",
+      "name_latin": "Mouzaki"
+    },
+    "147": {
+      "code": "taxi-base-39147",
+      "name_el": "Πεύκης",
+      "name_en": "Pefki",
+      "name_latin": "Pefki"
+    },
+    "148": {
+      "code": "taxi-base-39148",
+      "name_el": "Σοπίου",
+      "name_en": "Sopio",
+      "name_latin": "Sopio"
+    },
+    "149": {
+      "code": "taxi-base-39149",
+      "name_el": "Χαριάς",
+      "name_en": "Charia",
+      "name_latin": "Charia"
+    },
+    "150": {
+      "code": "taxi-base-39150",
+      "name_el": "Χειμαδιού",
+      "name_en": "Chimadio",
+      "name_latin": "Chimadio"
+    },
+    "151": {
+      "code": "taxi-base-39151",
+      "name_el": "Ωλένης",
+      "name_en": "Oleni",
+      "name_latin": "Oleni"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010101",
+        "39010104",
+        "39010107",
+        "39010108",
+        "39010110",
+        "39010112",
+        "39010114",
+        "39010118",
+        "39010119",
+        "39010115",
+        "39010103",
+        "39010303",
+        "39010307",
+        "39010301",
+        "39010309",
+        "39010308",
+        "39010305",
+        "39010113",
+        "39010102",
+        "39010111",
+        "39010106"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39001. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040116",
+        "39040118",
+        "39040119",
+        "39040105",
+        "39040120"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39002. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories. Karoutes (3904012002) is explicitly mentioned and lies within assigned Smila; no extra duplicate settlement link.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040123",
+        "39040110"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39003. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040401",
+        "39040402",
+        "39040403",
+        "39040404",
+        "39040405",
+        "39040406",
+        "39040407",
+        "39040408",
+        "39040409"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39004. Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040301",
+        "39040302",
+        "39040303",
+        "39040304",
+        "39040305",
+        "39040306"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39005. Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories. Panopoulos is named as a district in the amendment but is currently settlement 3904030101 in already assigned Antronio; it does not create an additional community or seat.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040201",
+        "39040202",
+        "39040203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39006. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030101",
+        "39030108",
+        "39030113",
+        "39030112",
+        "39030106",
+        "39030109",
+        "39030107",
+        "39030116",
+        "39030114",
+        "39030111",
+        "39030104",
+        "39030102"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39007. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050101",
+        "39050114",
+        "39050108",
+        "39050107",
+        "39050113",
+        "39050118"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39008. Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020401",
+        "39020403"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39009. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070204"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39010. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories. Glyfa (3907020403) is explicitly mentioned and lies within assigned Lygia.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020404",
+        "39070205"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39011. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020201",
+        "39020202"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39012. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070101",
+        "39070106"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39013. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020104",
+        "39020105"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39014. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070102",
+        "39070105"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39015. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070104",
+        "39070107"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39016. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070301",
+        "39070302"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39017. Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040101",
+        "39040108",
+        "39040109",
+        "39040113",
+        "39040117",
+        "39040122"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39018. Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010116"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39019. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010117"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39020. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010105"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39021. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010109"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39022. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030202"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39023. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39024. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030204"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39025. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030201"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39026. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030205"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39027. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030206"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39028. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060102"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39029. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060103"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39030. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060101"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39031. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060104"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39032. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060105"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39033. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060106"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39034. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060107"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39035. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060108"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39036. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060109"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39037. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060110"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39038. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060111"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39039. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060112"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39040. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060113"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39041. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060114"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39042. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060115"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39043. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060116"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39044. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060117"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39045. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060118"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39046. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060119"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39047. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060120"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39048. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39049. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030301"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39050. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030302"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39051. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030303"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39052. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030304"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39053. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030305"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39054. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030306"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39055. Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. 2012 prints Λινιοταίνης; Law 2539/1997 p22 lists Λινισταίνης in Andritsaina, confirming the typographical variant.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030307"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39056. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030308"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39057. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030309"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39058. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030310"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39059. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040102"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39060. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040103"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39061. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040104"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39062. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040106"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39063. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040107"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39064. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040111"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39065. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040112"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39066. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040114"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39067. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040115"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39068. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "39040121"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39069. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070201"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39070. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070202"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39071. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39072. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020302"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39073. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020301"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39074. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020303"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39075. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020304"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39076. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020305"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39077. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020306"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39078. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020307"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39079. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020308"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39080. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020309"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39081. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010201"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39082. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010202"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39083. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39084. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010204"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39085. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070103"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39086. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 87,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050102"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39087. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 88,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050103"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39088. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 89,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050104"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39089. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 90,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050105"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39090. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 91,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050106"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39091. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 92,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050109"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39092. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 93,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050110"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39093. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 94,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050111"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39094. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 95,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050112"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39095. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 96,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050115"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39096. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 97,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050116"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39097. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 98,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050117"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39098. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 99,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050119"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39099. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 100,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050120"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39100. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 101,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010302"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39101. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 102,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010304"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39102. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 103,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010306"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39103. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 104,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020402"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39104. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 105,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020102"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39105. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 106,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020103"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39106. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 107,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020101"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39107. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 108,
+      "district_sequence": 1,
+      "community_codes": [
+        "39020106"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39108. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 109,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060202"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39109. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 110,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39110. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 111,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060204"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39111. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 112,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060205"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39112. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 113,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060206"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39113. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 114,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060207"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39114. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 115,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060208"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39115. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 116,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060209"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39116. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 117,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060210"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39117. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 118,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060211"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39118. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 119,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060212"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39119. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 120,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060213"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39120. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 121,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060214"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39121. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 122,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060215"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39122. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 123,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060201"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39123. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 124,
+      "district_sequence": 1,
+      "community_codes": [
+        "39060216"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39124. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 125,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030103"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39125. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 126,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030105"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39126. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 127,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030110"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39127. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 128,
+      "district_sequence": 1,
+      "community_codes": [
+        "39030115"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39128. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 129,
+      "district_sequence": 1,
+      "community_codes": [
+        "39070303"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39129. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 130,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050202"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39130. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 131,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050201"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39131. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 132,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050203"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39132. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 133,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050204"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39133. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 134,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050205"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39134. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 135,
+      "district_sequence": 1,
+      "community_codes": [
+        "39050206"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39135. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 136,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010402"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39136. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 137,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010403"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39137. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 138,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010404"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39138. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 139,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010401"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39139. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 140,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010405"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39140. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 141,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010406"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39141. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 142,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010407"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39142. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 143,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010408"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39143. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 144,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010409"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39144. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 145,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010410"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39145. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 146,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010411"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39146. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 147,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010412"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39147. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 148,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010413"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39148. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 149,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010414"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39149. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 150,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010415"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39150. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 151,
+      "district_sequence": 1,
+      "community_codes": [
+        "39010416"
+      ],
+      "evidence": "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json: taxi-base-39151. Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "reviewed_by": "assisted source and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted source and administrative reconciliation; pending user review",
+    "notes": "Territorial columns and continuation pages visually reviewed; see visual-review report. No claim that all ancillary pages were reviewed.",
+    "source_hashes": {
+      "western-fek-b-2549-2012": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "western-fek-b-2755-2025": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "national-conversion-b-6582-2026": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "ilia-invitation-2025": "a393da6ff7e3243eb31fbec17b5d604827c54117f67ccda0a7ccabe0eb7d5bbe"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Whole historical districts are linked through documented administrative correspondence and the current ELSTAT hierarchy, cross-checked against every seat. This is an administrative inference, not geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to find a later amendment does not prove that none exists.",
+      "License invitations and vehicle-conversion tables are follow-up evidence, not exhaustive territorial registers. Reconstructed statutory seats do not imply zero registered taxis.",
+      "Approvals remain pending_user_review. Test approvals may exist only in the isolated copy. No project database access."
+    ],
+    "missing_documents": [],
+    "evidence": [
+      "data/taxi-bases/reports/ilia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/ilia-documentary-verification.json",
+      "data/taxi-bases/reports/ilia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/ilia-taxi-bases.json": "313e6fbb7dc2aa31edbc2d2ac90f16c2649fe959fdf389359e1cbc7c72531cba",
+    "data/taxi-bases/datasets/ilia-taxi-base-municipal-communities.json": "386ca255b1001fc1c7cabef0d86c28817fcffc98b173a0b346411d3b54b77da8",
+    "data/taxi-bases/datasets/ilia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

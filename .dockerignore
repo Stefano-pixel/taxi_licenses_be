@@ -11,3 +11,17 @@ artifacts
 *.log
 Dockerfile*
 README.md
+data/taxi-bases/work
+data/taxi-bases/reports/*.zip
+
+# Documentary binaries are not needed to build or run the API/db:init.
+# Keep JSON datasets, manifests, approvals and reports available to tooling.
+data/**/*.zip
+data/**/*.pdf
+data/**/*.xlsx
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.webp
+data/**/*.tif
+data/**/*.tiff

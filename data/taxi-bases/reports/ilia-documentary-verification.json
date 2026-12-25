@@ -1,0 +1,860 @@
+{
+  "regional_unit": "39",
+  "as_of": "2026-12-24",
+  "approval_status": "pending_user_review",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "id": "western-fek-b-2549-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202549.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2549-2012.pdf",
+      "sha256": "02fb6388ee2ae488f350fd93caf9c147eead2b9fc0174535b948cf9c395bcd51",
+      "bytes": 119078,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "western-fek-b-2755-2025",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250202755.pdf",
+      "path": "data/taxi-bases/sources/western-greece/western-fek-b-2755-2025.pdf",
+      "sha256": "db410b4589201fd1529fecfcba1bebcae31b4598a84e160c8913e10c76de8302",
+      "bytes": 563252,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "national-conversion-b-6582-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260206582.pdf",
+      "path": "data/taxi-bases/sources/western-greece/national-conversion-b-6582-2026.pdf",
+      "sha256": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "bytes": 604686,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ilia-invitation-2025",
+      "url": "https://dimos-pineiou.gr/wp-content/uploads/2025/08/98%CE%A427%CE%9B6-%CE%97%CE%A3%CE%95.pdf",
+      "path": "data/taxi-bases/sources/western-greece/ilia-invitation-2025.pdf",
+      "sha256": "a393da6ff7e3243eb31fbec17b5d604827c54117f67ccda0a7ccabe0eb7d5bbe",
+      "bytes": 642035,
+      "role": "Official territorial, administrative or subsequent regulatory evidence; see row-specific citations"
+    }
+  ],
+  "limitations": [
+    "Whole historical districts are linked through documented administrative correspondence and the current ELSTAT hierarchy, cross-checked against every seat. This is an administrative inference, not geometric certification.",
+    "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to find a later amendment does not prove that none exists.",
+    "License invitations and vehicle-conversion tables are follow-up evidence, not exhaustive territorial registers. Reconstructed statutory seats do not imply zero registered taxis.",
+    "Approvals remain pending_user_review. Test approvals may exist only in the isolated copy. No project database access."
+  ],
+  "missing_documents": [],
+  "decisions_applied": [
+    {
+      "base": "taxi-base-39001",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1
+    },
+    {
+      "base": "taxi-base-39002",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1
+    },
+    {
+      "base": "taxi-base-39003",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1
+    },
+    {
+      "base": "taxi-base-39004",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7
+    },
+    {
+      "base": "taxi-base-39005",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7
+    },
+    {
+      "base": "taxi-base-39006",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1
+    },
+    {
+      "base": "taxi-base-39007",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1
+    },
+    {
+      "base": "taxi-base-39008",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7
+    },
+    {
+      "base": "taxi-base-39009",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39010",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39011",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39012",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39013",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39014",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39015",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39016",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39017",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39018",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7
+    },
+    {
+      "base": "taxi-base-39019",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39020",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39021",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39022",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39023",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39024",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39025",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39026",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39027",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39028",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39029",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39030",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39031",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39032",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39033",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39034",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39035",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39036",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39037",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39038",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39039",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39040",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39041",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39042",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39043",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39044",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39045",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39046",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39047",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39048",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39049",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39050",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39051",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39052",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39053",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39054",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39055",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39056",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39057",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39058",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39059",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39060",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39061",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39062",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39063",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39064",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39065",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39066",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39067",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39068",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39069",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39070",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39071",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39072",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39073",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39074",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39075",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39076",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39077",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2
+    },
+    {
+      "base": "taxi-base-39078",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39079",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39080",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39081",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39082",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39083",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39084",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39085",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39086",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39087",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39088",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39089",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39090",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39091",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39092",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39093",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39094",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39095",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39096",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39097",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39098",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39099",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39100",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39101",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39102",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39103",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39104",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39105",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39106",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39107",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39108",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39109",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39110",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39111",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39112",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39113",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39114",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39115",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39116",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39117",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39118",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39119",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39120",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39121",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39122",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39123",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39124",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39125",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39126",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39127",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39128",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39129",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39130",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39131",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39132",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39133",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39134",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39135",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39136",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39137",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39138",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39139",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39140",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39141",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39142",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39143",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39144",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3
+    },
+    {
+      "base": "taxi-base-39145",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    },
+    {
+      "base": "taxi-base-39146",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    },
+    {
+      "base": "taxi-base-39147",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    },
+    {
+      "base": "taxi-base-39148",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    },
+    {
+      "base": "taxi-base-39149",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    },
+    {
+      "base": "taxi-base-39150",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    },
+    {
+      "base": "taxi-base-39151",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4
+    }
+  ],
+  "project_database_access": false
+}

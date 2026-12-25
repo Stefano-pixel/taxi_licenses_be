@@ -1,0 +1,103 @@
+{
+  "regional_unit": "33",
+  "approval_status": "pending_user_review",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "id": "ionian-fek-b-3564-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120203564.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-fek-b-3564-2012.pdf",
+      "sha256": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "bytes": 2686929,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official census community and settlement hierarchy; current code correspondence"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-53863-6",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/01/Ψ26Α7ΛΕ-ΦΗΣ.pdf-ΟΡΘΗ-ΕΠΑΝΑΛΛΗΨΗ_3ης-Πρόσκλησης-εκδήλωσης-ενδιαφέροντος-για-7-θέσια-9-θέσια-ΕΔΧ-TAXI.pdf-signed.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-53863-6.pdf",
+      "sha256": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "bytes": 381656,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-59164-4",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/11/63097ΛΕ-89Λ.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-59164-4.pdf",
+      "sha256": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f",
+      "bytes": 486546,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    }
+  ],
+  "limitations": [
+    "Administrative correspondence is supported by historical lists and the current ELSTAT hierarchy, cross-checked against every seat in the unit. This is an explicit administrative inference, not a geometric certification.",
+    "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to locate a later amendment does not prove that none exists.",
+    "License invitations are follow-up evidence only and are not an exhaustive territorial register. Registered taxi counts are not inferred to be zero for reconstructed statutory seats.",
+    "Approvals remain pending_user_review. Any trial authorization exists only in the isolated test copy; no project database access is authorized."
+  ],
+  "missing_documents": [],
+  "decisions_applied": [
+    {
+      "base": "taxi-base-33001",
+      "source_id": "ionian-fek-b-3564-2012",
+      "page": 8,
+      "amendments": []
+    }
+  ],
+  "as_of": "2026-12-24",
+  "project_database_access": false
+}

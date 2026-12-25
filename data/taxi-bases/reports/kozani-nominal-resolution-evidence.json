@@ -1,0 +1,65 @@
+{
+  "regional_unit": "14",
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "source_name_el": "Δ.Κ. Αγ. Χριστοφόρου",
+      "source_page": 3,
+      "source_unit": "Δ.Ε. ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "community_elstat_code": "14040201",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Χριστοφόρου",
+      "method": "documented_variant",
+      "reason": "Abbreviation Αγ. for Αγίου; same Agios Christoforos within municipal unit 140402, source page 3."
+    },
+    {
+      "taxi_base_sequence": 6,
+      "source_name_el": "Δ.Κ. Αγ.Παρασκευής",
+      "source_page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "community_elstat_code": "14010202",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Παρασκευής",
+      "method": "documented_variant",
+      "reason": "Abbreviation Αγ. for Αγίας; source under municipal unit Aiani 140102, page 3."
+    },
+    {
+      "taxi_base_sequence": 28,
+      "source_name_el": "Δ.Κ. Ποντοκόμης",
+      "source_page": 4,
+      "source_unit": "Δ.Ε. ΔΗΜΗΤΡΙΟΥ",
+      "community_elstat_code": "14010303",
+      "community_name_el": "Δημοτική Κοινότητα Ποντοκώμης",
+      "method": "documented_variant",
+      "reason": "Orthographic difference Ποντοκόμης/Ποντοκώμης; same municipal unit 140103, page 4."
+    },
+    {
+      "taxi_base_sequence": 34,
+      "source_name_el": "Δ.Κ. Κοντοβονίου",
+      "source_page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "community_elstat_code": "14010406",
+      "community_name_el": "Δημοτική Κοινότητα Κοντοβουνίου",
+      "method": "documented_variant",
+      "reason": "Orthographic difference Κοντοβονίου/Κοντοβουνίου; same municipal unit 140104, page 4."
+    },
+    {
+      "taxi_base_sequence": 40,
+      "source_name_el": "Δ.Κ. Αγίου Δμημητρίου",
+      "source_page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "community_elstat_code": "14010502",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Δημητρίου",
+      "method": "documented_variant",
+      "reason": "PDF has typographic error Δμημητρίου; ELSTAT Αγίου Δημητρίου in municipal unit 140105, page 4."
+    },
+    {
+      "taxi_base_sequence": 73,
+      "source_name_el": "Δ.Κ. Ν. Χαραυγής",
+      "source_page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "community_elstat_code": "14010121",
+      "community_name_el": "Δημοτική Κοινότητα Χαραυγής",
+      "method": "documented_variant",
+      "reason": "Abbreviation Ν. for Νέας; ELSTAT community Χαραυγής in municipal unit 140101, page 5."
+    }
+  ]
+}

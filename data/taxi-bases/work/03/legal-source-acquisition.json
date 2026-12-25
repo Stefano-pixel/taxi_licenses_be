@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-12-19T08:54:03.709Z",
+  "sources": [
+    {
+      "id": "evros-decision-213-2012",
+      "url": "https://www.pamth.gov.gr/images/per_simvoulio/2012/apofaseis/Apospasma213.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf",
+      "sha256": "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8",
+      "status": "downloaded"
+    },
+    {
+      "id": "evros-fek-b-2376-2012",
+      "url": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20120202376",
+      "status": "unavailable",
+      "error": "fetch failed"
+    },
+    {
+      "id": "evros-fek-b-3193-2012",
+      "url": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20120203193",
+      "status": "unavailable",
+      "error": "fetch failed"
+    },
+    {
+      "id": "evros-fek-b-1318-2025",
+      "url": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20250201318",
+      "status": "unavailable",
+      "error": "fetch failed"
+    },
+    {
+      "id": "evros-fek-b-2312-2025",
+      "url": "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20250202312",
+      "status": "unavailable",
+      "error": "fetch failed"
+    },
+    {
+      "id": "evros-fek-b-1318-2025-mirror",
+      "url": "https://svbfcjrdvqksffawtciv.supabase.co/storage/v1/object/public/docs/feks/2025/02/20250201318.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf",
+      "sha256": "66b1f2a568a0cf8602051d424ae4278bf505ae9587964207162508d2c571bb3e",
+      "status": "downloaded"
+    },
+    {
+      "id": "evros-fek-b-2312-2025-mirror",
+      "url": "https://www.dikaio.ai/prod-assets/fek/2025/02/02312.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf",
+      "sha256": "698d18d21247cc9b4c45b8d2236695195c92e7734521fc94f17caa4ae224fa28",
+      "status": "downloaded"
+    },
+    {
+      "id": "evros-vehicle-replacement-2026",
+      "url": "https://orestiada.gr/wp-content/uploads/2026/11/2026-TAXI.pdf",
+      "path": "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf",
+      "sha256": "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64",
+      "status": "downloaded"
+    }
+  ]
+}

@@ -1,0 +1,684 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΤΗΝ ΠΡΕΒΕΖΑ",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Πρέβεζας",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Μύτικα",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΤΟ ΒΡΑΧΟ",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βράχου (Λυγιά)",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Χειμαδιού",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Ριζών",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΤΟ ΛΟΥΡΟ",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Λούρου",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Σταφάνη",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Άνω Ράχης",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κοτσανόπουλου",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Νέου Σφηνωτού",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΤΗ ΝΕΑ ΣΙΝΩΠΗ",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νέας Σινώπης",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Καμαρίνας",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Κρυοπηγής",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Καναλίου",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καναλίου",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "Νέας Σαμψούντας",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νέας Σαμψούντας",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "Ωρωπού",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ωρωπού",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "Βρυσούλας",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Βρυσούλας",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "Φλαμπούρων",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Φλαμπούρων",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "Ρευματιάς",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ρευματιάς",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "Τρικάστρου",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Τρικάστου",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "Σκιαδά",
+      "name_page": 16,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Σκιαδά",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "ΤΟ ΜΕΣΟΠΟΤΑΜΟ",
+      "name_page": 17,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μεσοποτάμου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Βαλανιδορράχης",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Αμμουδιάς",
+          "page": 17,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "ΤΟ ΚΑΝΑΛΛΑΚΙ",
+      "name_page": 17,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καναλακίου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δεσποτικού",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Λούτσας",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κουκουλίου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Σκεπαστού",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Βαλανιδούσας",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Αηδονιάς",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Άνω Σκαφιδωτής",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Κορυφούλας",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Εκκλησιών",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Μυρσίνης",
+          "page": 17,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "ΤΟ ΚΑΣΤΡΙ",
+      "name_page": 17,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κυψέλης",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κορώνης",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Αχερουσίας",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Βουβοποτάμου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Σταυροχωρίου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Καστρίου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Ναρκίσσου",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Μουζακαιϊκων",
+          "page": 17,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "ΤΗΝ ΠΑΡΓΑ",
+      "name_page": 17,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Πάργας",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Αγιάς",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Ανθούσας",
+          "page": 17,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Λιβαδαρίου",
+          "page": 17,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "Θεμέλιου",
+      "name_page": 17,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Θεμέλου",
+          "page": 17,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "ΤΟ ΓΟΡΓΟΜΥΛΟ",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Γοργόμυλου",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Τσαγκαρόπουλου",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Γυμνοτόπου",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Ανωγείου",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "ΤΗΝ ΠΑΝΑΓΙΑ",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Παναγιά",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Κερασώνα",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Κλεισούρας",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "ΤΗ ΦΙΛΙΠΠΙΑΔΑ",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Φιλιππιάδας",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Ρωμιάς",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "ΤΟΝ ΆΓΙΟ ΓΕΩΡΓΙΟ",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Αγίου Γεωργίου",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δρυοφύτου",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "ΤΟ ΡΙΖΟΒΟΥΝΙ",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Ριζοβουνίου",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Γαλατά",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "ΤΟΝ ΆΣΣΟ",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Άσσου",
+          "page": 18,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Νικολιτσίου",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "Πέτρας",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Πέτρας",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "Κερασούντας",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κερασούντας",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "Κρανέας",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Κρανέας",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "Θεσπρωτικού",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Θεσπρωτικού",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "Μελιανών",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Μελιανών",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "Πολυσταφύλλου",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Πολυστάφυλλου",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "Παππαδάτων",
+      "name_page": 18,
+      "source_id": "decision-2012",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Παππαδάτων",
+          "page": 18,
+          "source_id": "decision-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "ΜΙΧΑΛΙΤΣΙ",
+      "name_page": 16,
+      "source_id": "amendment-2025",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Νικοπόλεως",
+          "page": 16,
+          "source_id": "decision-2012"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Μιχαλιτσίου",
+          "page": 16,
+          "source_id": "decision-2012"
+        }
+      ]
+    }
+  ]
+}

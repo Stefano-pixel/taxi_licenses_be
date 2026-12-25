@@ -1,0 +1,1888 @@
+{
+  "version": 1,
+  "regional_unit": "22",
+  "scope": [
+    "22"
+  ],
+  "sources": [
+    {
+      "id": "seat-table-2019",
+      "path": "data/taxi-bases/sources/thessaly/larisa-seat-table-2019.pdf",
+      "sha256": "f6e1f5cc9f16fb152f7a128d1675cfeb9978100b5a9829ee88b864336a35b8a9",
+      "url": "https://argithea.gov.gr/wp-content/uploads/2019/03/thessaly.pdf",
+      "date": "2019-03",
+      "ada": null,
+      "fek": "B 3350/2012",
+      "role": "Appendix A reproduces the 47 numbered seats of decision 222/2012 and their territories."
+    },
+    {
+      "id": "invitation-2024",
+      "path": "data/taxi-bases/sources/thessaly/larisa-invitation-2024.pdf",
+      "sha256": "092782f5fa3bf9d3910b79a35f5e37ca26dbf3fb4eb489252e344acb05a318e9",
+      "url": "https://www.thessaly.gov.gr/data/anakoin/2024/an5631a.pdf",
+      "date": "2024",
+      "ada": "ΕΨ5Ι7ΛΡ-ΕΛ8",
+      "fek": null,
+      "role": "Page 2 cites decision 330 merging historical seat 2 into seat 1."
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/larisa-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/larisa-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/larisa-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/larisa-taxi-base-settlements.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-22016",
+      "settlement_elstat_code": "2205040301",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 16 table, p.11; ELSTAT 2205040301 Κρανέα,η. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22017",
+      "settlement_elstat_code": "2205040302",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 17 table, p.11; ELSTAT 2205040302 Κουλούρα,η. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22017",
+      "settlement_elstat_code": "2205040303",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 17 table, p.11; ELSTAT 2205040303 Μαθητικαί Κατασκηνώσεις,αι. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22017",
+      "settlement_elstat_code": "2205040304",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 17 table, p.11; ELSTAT 2205040304 Παραλία Κουλούρας,η. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22020",
+      "settlement_elstat_code": "2203010101",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 20 table, p.11; ELSTAT 2203010101 Ελασσών,η. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22020",
+      "settlement_elstat_code": "2203010102",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 20 table, p.11; ELSTAT 2203010102 Αγιονέριον,το. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22020",
+      "settlement_elstat_code": "2203010104",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 20 table, p.11; ELSTAT 2203010104 Μικρόν Ελευθεροχώριον,το. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22022",
+      "settlement_elstat_code": "2203010103",
+      "source_id": "seat-table-2019",
+      "source_page": 11,
+      "evidence": "Explicit settlement named in the historical seat 22 table, p.11; ELSTAT 2203010103 Αετορράχη,η. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22039",
+      "settlement_elstat_code": "2206010101",
+      "source_id": "seat-table-2019",
+      "source_page": 14,
+      "evidence": "Explicit settlement named in the historical seat 39 table, p.14; ELSTAT 2206010101 Τύρναβος,ο. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22039",
+      "settlement_elstat_code": "2206010102",
+      "source_id": "seat-table-2019",
+      "source_page": 14,
+      "evidence": "Explicit settlement named in the historical seat 39 table, p.14; ELSTAT 2206010102 Κριτήρι,το. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    },
+    {
+      "taxi_base_code": "taxi-base-22040",
+      "settlement_elstat_code": "2206010103",
+      "source_id": "seat-table-2019",
+      "source_page": 14,
+      "evidence": "Explicit settlement named in the historical seat 40 table, p.14; ELSTAT 2206010103 Λυγαριά,η. The present community is split across seats.",
+      "reviewed_by": "assisted visual documentary review; pending user approval"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted visual review; pending user approval",
+    "notes": "Territorial table pages 8–15 visually inspected. Original seat numbering preserved. Historical seat 2 merged into seat 1 in the 2024 invitation.",
+    "source_hashes": {
+      "seat-table-2019": "f6e1f5cc9f16fb152f7a128d1675cfeb9978100b5a9829ee88b864336a35b8a9",
+      "invitation-2024": "092782f5fa3bf9d3910b79a35f5e37ca26dbf3fb4eb489252e344acb05a318e9"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current validity of every seat and the complete amendment chain have not been exhaustively certified.",
+      "Three ELSTAT communities are divided across historical taxi seats; individual settlements are used.",
+      "ELSTAT settlement 2206010104 Περαχώρα is excluded pending a direct equivalence to historical Περίχωρα."
+    ],
+    "missing_documents": [
+      "Full text of regional decision 330 and any later seat-composition amendments.",
+      "Administrative alias evidence linking Περίχωρα of the historical seat 39 to ELSTAT Περαχώρα 2206010104."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/larisa-territorial-audit.json",
+      "data/taxi-bases/reports/larisa-settlement-coverage-audit.json",
+      "data/taxi-bases/reports/larisa-review-summary.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-22001",
+      "name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "1st Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "1I DIOIKITIKI MONADA E.D.CH."
+    },
+    "3": {
+      "code": "taxi-base-22003",
+      "name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "3rd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "3I DIOIKITIKI MONADA E.D.CH."
+    },
+    "4": {
+      "code": "taxi-base-22004",
+      "name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "4th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "4I DIOIKITIKI MONADA E.D.CH."
+    },
+    "5": {
+      "code": "taxi-base-22005",
+      "name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "5th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "5I DIOIKITIKI MONADA E.D.CH."
+    },
+    "6": {
+      "code": "taxi-base-22006",
+      "name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "6th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "6I DIOIKITIKI MONADA E.D.CH."
+    },
+    "7": {
+      "code": "taxi-base-22007",
+      "name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "7th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "7I DIOIKITIKI MONADA E.D.CH."
+    },
+    "8": {
+      "code": "taxi-base-22008",
+      "name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "8th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "8I DIOIKITIKI MONADA E.D.CH."
+    },
+    "9": {
+      "code": "taxi-base-22009",
+      "name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "9th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "9I DIOIKITIKI MONADA E.D.CH."
+    },
+    "10": {
+      "code": "taxi-base-22010",
+      "name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "10th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "10I DIOIKITIKI MONADA E.D.CH."
+    },
+    "11": {
+      "code": "taxi-base-22011",
+      "name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "11th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "11I DIOIKITIKI MONADA E.D.CH."
+    },
+    "12": {
+      "code": "taxi-base-22012",
+      "name_el": "12Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "12th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "12I DIOIKITIKI MONADA E.D.CH."
+    },
+    "13": {
+      "code": "taxi-base-22013",
+      "name_el": "13Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "13th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "13I DIOIKITIKI MONADA E.D.CH."
+    },
+    "14": {
+      "code": "taxi-base-22014",
+      "name_el": "14Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "14th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "14I DIOIKITIKI MONADA E.D.CH."
+    },
+    "15": {
+      "code": "taxi-base-22015",
+      "name_el": "15Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "15th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "15I DIOIKITIKI MONADA E.D.CH."
+    },
+    "16": {
+      "code": "taxi-base-22016",
+      "name_el": "16Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "16th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "16I DIOIKITIKI MONADA E.D.CH."
+    },
+    "17": {
+      "code": "taxi-base-22017",
+      "name_el": "17Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "17th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "17I DIOIKITIKI MONADA E.D.CH."
+    },
+    "18": {
+      "code": "taxi-base-22018",
+      "name_el": "18Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "18th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "18I DIOIKITIKI MONADA E.D.CH."
+    },
+    "19": {
+      "code": "taxi-base-22019",
+      "name_el": "19Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "19th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "19I DIOIKITIKI MONADA E.D.CH."
+    },
+    "20": {
+      "code": "taxi-base-22020",
+      "name_el": "20Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "20th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "20I DIOIKITIKI MONADA E.D.CH."
+    },
+    "21": {
+      "code": "taxi-base-22021",
+      "name_el": "21Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "21st Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "21I DIOIKITIKI MONADA E.D.CH."
+    },
+    "22": {
+      "code": "taxi-base-22022",
+      "name_el": "22Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "22nd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "22I DIOIKITIKI MONADA E.D.CH."
+    },
+    "23": {
+      "code": "taxi-base-22023",
+      "name_el": "23Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "23rd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "23I DIOIKITIKI MONADA E.D.CH."
+    },
+    "24": {
+      "code": "taxi-base-22024",
+      "name_el": "24Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "24th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "24I DIOIKITIKI MONADA E.D.CH."
+    },
+    "25": {
+      "code": "taxi-base-22025",
+      "name_el": "25Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "25th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "25I DIOIKITIKI MONADA E.D.CH."
+    },
+    "26": {
+      "code": "taxi-base-22026",
+      "name_el": "26Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "26th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "26I DIOIKITIKI MONADA E.D.CH."
+    },
+    "27": {
+      "code": "taxi-base-22027",
+      "name_el": "27Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "27th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "27I DIOIKITIKI MONADA E.D.CH."
+    },
+    "28": {
+      "code": "taxi-base-22028",
+      "name_el": "28Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "28th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "28I DIOIKITIKI MONADA E.D.CH."
+    },
+    "29": {
+      "code": "taxi-base-22029",
+      "name_el": "29Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "29th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "29I DIOIKITIKI MONADA E.D.CH."
+    },
+    "30": {
+      "code": "taxi-base-22030",
+      "name_el": "30Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "30th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "30I DIOIKITIKI MONADA E.D.CH."
+    },
+    "31": {
+      "code": "taxi-base-22031",
+      "name_el": "31Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "31st Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "31I DIOIKITIKI MONADA E.D.CH."
+    },
+    "32": {
+      "code": "taxi-base-22032",
+      "name_el": "32Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "32nd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "32I DIOIKITIKI MONADA E.D.CH."
+    },
+    "33": {
+      "code": "taxi-base-22033",
+      "name_el": "33Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "33rd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "33I DIOIKITIKI MONADA E.D.CH."
+    },
+    "34": {
+      "code": "taxi-base-22034",
+      "name_el": "34Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "34th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "34I DIOIKITIKI MONADA E.D.CH."
+    },
+    "35": {
+      "code": "taxi-base-22035",
+      "name_el": "35Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "35th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "35I DIOIKITIKI MONADA E.D.CH."
+    },
+    "36": {
+      "code": "taxi-base-22036",
+      "name_el": "36Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "36th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "36I DIOIKITIKI MONADA E.D.CH."
+    },
+    "37": {
+      "code": "taxi-base-22037",
+      "name_el": "37Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "37th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "37I DIOIKITIKI MONADA E.D.CH."
+    },
+    "38": {
+      "code": "taxi-base-22038",
+      "name_el": "38Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "38th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "38I DIOIKITIKI MONADA E.D.CH."
+    },
+    "39": {
+      "code": "taxi-base-22039",
+      "name_el": "39Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "39th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "39I DIOIKITIKI MONADA E.D.CH."
+    },
+    "40": {
+      "code": "taxi-base-22040",
+      "name_el": "40Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "40th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "40I DIOIKITIKI MONADA E.D.CH."
+    },
+    "41": {
+      "code": "taxi-base-22041",
+      "name_el": "41Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "41st Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "41I DIOIKITIKI MONADA E.D.CH."
+    },
+    "42": {
+      "code": "taxi-base-22042",
+      "name_el": "42Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "42nd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "42I DIOIKITIKI MONADA E.D.CH."
+    },
+    "43": {
+      "code": "taxi-base-22043",
+      "name_el": "43Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "43rd Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "43I DIOIKITIKI MONADA E.D.CH."
+    },
+    "44": {
+      "code": "taxi-base-22044",
+      "name_el": "44Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "44th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "44I DIOIKITIKI MONADA E.D.CH."
+    },
+    "45": {
+      "code": "taxi-base-22045",
+      "name_el": "45Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "45th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "45I DIOIKITIKI MONADA E.D.CH."
+    },
+    "46": {
+      "code": "taxi-base-22046",
+      "name_el": "46Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "46th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "46I DIOIKITIKI MONADA E.D.CH."
+    },
+    "47": {
+      "code": "taxi-base-22047",
+      "name_el": "47Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "name_en": "47th Administrative Unit of Public-Use Passenger Vehicles",
+      "name_latin": "47I DIOIKITIKI MONADA E.D.CH."
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "22020101"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Αγιάς; ELSTAT 22020101 Δημοτική Κοινότητα Αγιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 2,
+      "community_codes": [
+        "22020102"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Αετολόφου; ELSTAT 22020102 Δημοτική Κοινότητα Αετολόφου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 3,
+      "community_codes": [
+        "22020103"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Ανάβρας; ELSTAT 22020103 Δημοτική Κοινότητα Ανάβρας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 4,
+      "community_codes": [
+        "22020104"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Γερακαρίου; ELSTAT 22020104 Δημοτική Κοινότητα Γερακαρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 5,
+      "community_codes": [
+        "22020105"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Ελάφου; ELSTAT 22020105 Δημοτική Κοινότητα Ελάφου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 6,
+      "community_codes": [
+        "22020106"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Μεγαλοβρύσου; ELSTAT 22020106 Δημοτική Κοινότητα Μεγαλοβρύσου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 7,
+      "community_codes": [
+        "22020107"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Μεταξοχωρίου; ELSTAT 22020107 Δημοτική Κοινότητα Μεταξοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 8,
+      "community_codes": [
+        "22020108"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Νερομύλων; ELSTAT 22020108 Δημοτική Κοινότητα Νερομύλων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 9,
+      "community_codes": [
+        "22020109"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Ποταμιάς; ELSTAT 22020109 Δημοτική Κοινότητα Ποταμιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 10,
+      "community_codes": [
+        "22020401"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Σωτηρίτσης; ELSTAT 22020401 Δημοτική Κοινότητα Σωτηρίτσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 11,
+      "community_codes": [
+        "22020402"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Μελιβοίας; ELSTAT 22020402 Δημοτική Κοινότητα Μελιβοίας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 12,
+      "community_codes": [
+        "22020403"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Σκήτης; ELSTAT 22020403 Δημοτική Κοινότητα Σκήτης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 13,
+      "community_codes": [
+        "22020404"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Σκλήθρου; ELSTAT 22020404 Δημοτική Κοινότητα Σκλήθρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 14,
+      "community_codes": [
+        "22020301"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Δήμητρας; ELSTAT 22020301 Δημοτική Κοινότητα Δήμητρας. The 2024 invitation p.2 cites the merger of historical seat 2 into seat 1.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 15,
+      "community_codes": [
+        "22020302"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Αμυγδαλής; ELSTAT 22020302 Δημοτική Κοινότητα Αμυγδαλής. The 2024 invitation p.2 cites the merger of historical seat 2 into seat 1.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 16,
+      "community_codes": [
+        "22020303"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Ανατολής; ELSTAT 22020303 Δημοτική Κοινότητα Ανατολής. The 2024 invitation p.2 cites the merger of historical seat 2 into seat 1.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 17,
+      "community_codes": [
+        "22020304"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Καστρίου; ELSTAT 22020304 Δημοτική Κοινότητα Καστρίου. The 2024 invitation p.2 cites the merger of historical seat 2 into seat 1.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 18,
+      "community_codes": [
+        "22020305"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Μαρμαρίνης; ELSTAT 22020305 Δημοτική Κοινότητα Μαρμαρίνης. The 2024 invitation p.2 cites the merger of historical seat 2 into seat 1.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "22020201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.8: Δ.Δ.Στομίου; ELSTAT 22020201 Δημοτική Κοινότητα Στομίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "22020202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Καρίτσης; ELSTAT 22020202 Δημοτική Κοινότητα Καρίτσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "22020203"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Ομολίου; ELSTAT 22020203 Δημοτική Κοινότητα Ομολίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 2,
+      "community_codes": [
+        "22020204"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Παλαιοπύργου; ELSTAT 22020204 Δημοτική Κοινότητα Παλαιοπύργου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "22040301"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Κιλελέρ (Κυψέλης); ELSTAT 22040301 Δημοτική Κοινότητα Κιλελέρ. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 2,
+      "community_codes": [
+        "22040302"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Αγναντερής; ELSTAT 22040302 Δημοτική Κοινότητα Αγναντερής. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 3,
+      "community_codes": [
+        "22040303"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Καλαμακίου; ELSTAT 22040303 Δημοτική Κοινότητα Καλαμακίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 4,
+      "community_codes": [
+        "22040304"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Μελίσσης; ELSTAT 22040304 Δημοτική Κοινότητα Μελίσσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 5,
+      "community_codes": [
+        "22040305"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Νέου Περιβολίου; ELSTAT 22040305 Δημοτική Κοινότητα Νέου Περιβολίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "22040201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Αρμενίου; ELSTAT 22040201 Δημοτική Κοινότητα Αρμενίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 2,
+      "community_codes": [
+        "22040202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Μεγάλου Μοναστηρίου; ELSTAT 22040202 Δημοτική Κοινότητα Μεγάλου Μοναστηρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 3,
+      "community_codes": [
+        "22040203"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Νίκης; ELSTAT 22040203 Δημοτική Κοινότητα Νίκης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 4,
+      "community_codes": [
+        "22040204"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Σωτηρίου; ELSTAT 22040204 Δημοτική Κοινότητα Σωτηρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "22040106"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Νέας Λεύκης; ELSTAT 22040106 Δημοτική Κοινότητα Νέας Λεύκης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 2,
+      "community_codes": [
+        "22040107"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Νέων Καρυών; ELSTAT 22040107 Δημοτική Κοινότητα Νέων Καρυών. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 3,
+      "community_codes": [
+        "22040108"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Χαράς; ELSTAT 22040108 Δημοτική Κοινότητα Χαράς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 4,
+      "community_codes": [
+        "22040102"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Διλόφου Λαρίσης; ELSTAT 22040102 Δημοτική Κοινότητα Διλόφου Λαρίσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 5,
+      "community_codes": [
+        "22040103"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Ζαππείου; ELSTAT 22040103 Δημοτική Κοινότητα Ζαππείου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 6,
+      "community_codes": [
+        "22040104"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Μοσχοχωρίου; ELSTAT 22040104 Δημοτική Κοινότητα Μοσχοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 7,
+      "community_codes": [
+        "22040105"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Μύρων; ELSTAT 22040105 Δημοτική Κοινότητα Μύρων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "22040501"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Πλατυκάμπου; ELSTAT 22040501 Δημοτική Κοινότητα Πλατυκάμπου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 2,
+      "community_codes": [
+        "22040502"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Γαλήνης; ELSTAT 22040502 Δημοτική Κοινότητα Γαλήνης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 3,
+      "community_codes": [
+        "22040503"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.9: Δ.Δ.Γλαύκης; ELSTAT 22040503 Δημοτική Κοινότητα Γλαύκης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 4,
+      "community_codes": [
+        "22040504"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ελευθερίου; ELSTAT 22040504 Δημοτική Κοινότητα Ελευθερίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 5,
+      "community_codes": [
+        "22040505"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Μελίας; ELSTAT 22040505 Δημοτική Κοινότητα Μελίας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 6,
+      "community_codes": [
+        "22040506"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Μελισσοχωρίου; ELSTAT 22040506 Δημοτική Κοινότητα Μελισσοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 7,
+      "community_codes": [
+        "22040507"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ναμάτων; ELSTAT 22040507 Δημοτική Κοινότητα Ναμάτων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 8,
+      "community_codes": [
+        "22040508"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ομορφοχωρίου; ELSTAT 22040508 Δημοτική Κοινότητα Ομορφοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "22040509"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Χάλκης; ELSTAT 22040509 Δημοτική Κοινότητα Χάλκης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "22040401"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Αγίων Αναργύρων; ELSTAT 22040401 Δημοτική Κοινότητα Αγίων Αναργύρων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 2,
+      "community_codes": [
+        "22040402"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Αγίου Γεωργίου Λαρίσης; ELSTAT 22040402 Δημοτική Κοινότητα Αγίου Γεωργίου Λαρίσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 3,
+      "community_codes": [
+        "22040403"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Βουναίνων; ELSTAT 22040403 Δημοτική Κοινότητα Βουναίνων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 4,
+      "community_codes": [
+        "22040404"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Δοξαρά; ELSTAT 22040404 Δημοτική Κοινότητα Δοξαρά. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 5,
+      "community_codes": [
+        "22040405"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Κραννώνος; ELSTAT 22040405 Δημοτική Κοινότητα Κραννώνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 6,
+      "community_codes": [
+        "22040406"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Κυπαρίσσου; ELSTAT 22040406 Δημοτική Κοινότητα Κυπαρίσσου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 7,
+      "community_codes": [
+        "22040407"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Μαυροβουνίου; ELSTAT 22040407 Δημοτική Κοινότητα Μαυροβουνίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 8,
+      "community_codes": [
+        "22040408"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Μικρού Βουνού; ELSTAT 22040408 Δημοτική Κοινότητα Μικρού Βουνού. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 9,
+      "community_codes": [
+        "22040409"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ψυχικού; ELSTAT 22040409 Δημοτική Κοινότητα Ψυχικού. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Κ.Δ.Αμπελακίων; ELSTAT 22050201 Δημοτική Κοινότητα Αμπελακίων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 2,
+      "community_codes": [
+        "22050202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Κ.Δ.Τεμπών; ELSTAT 22050202 Δημοτική Κοινότητα Τεμπών. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050101"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Μακρυχωρίου; ELSTAT 22050101 Δημοτική Κοινότητα Μακρυχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 2,
+      "community_codes": [
+        "22050102"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ελατείας; ELSTAT 22050102 Δημοτική Κοινότητα Ελατείας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 3,
+      "community_codes": [
+        "22050103"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ευαγγελισμού Λαρίσης; ELSTAT 22050103 Δημοτική Κοινότητα Ευαγγελισμού Λαρίσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 4,
+      "community_codes": [
+        "22050104"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Παραποτάμου; ELSTAT 22050104 Δημοτική Κοινότητα Παραποτάμου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050301"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Γόννων; ELSTAT 22050301 Δημοτική Κοινότητα Γόννων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 2,
+      "community_codes": [
+        "22050302"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Ιτέας; ELSTAT 22050302 Δημοτική Κοινότητα Ιτέας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050303"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.10: Δ.Δ.Καλλιπεύκης; ELSTAT 22050303 Δημοτική Κοινότητα Καλλιπεύκης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050401"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Πυργετού; ELSTAT 22050401 Δημοτική Κοινότητα Πυργετού. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050402"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Αιγάνης; ELSTAT 22050402 Δημοτική Κοινότητα Αιγάνης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050404"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Ραψάνης; ELSTAT 22050404 Δημοτική Κοινότητα Ραψάνης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "22050501"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Συκουρίου; ELSTAT 22050501 Δημοτική Κοινότητα Συκουρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 2,
+      "community_codes": [
+        "22050502"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Καλοχωρίου; ELSTAT 22050502 Δημοτική Κοινότητα Καλοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 3,
+      "community_codes": [
+        "22050503"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Κυψελοχωρίου; ELSTAT 22050503 Δημοτική Κοινότητα Κυψελοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 4,
+      "community_codes": [
+        "22050504"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Νέσσωνος; ELSTAT 22050504 Δημοτική Κοινότητα Νέσσωνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 5,
+      "community_codes": [
+        "22050505"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Όσσης; ELSTAT 22050505 Δημοτική Κοινότητα Όσσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 6,
+      "community_codes": [
+        "22050506"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Πουρναρίου; ELSTAT 22050506 Δημοτική Κοινότητα Πουρναρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 7,
+      "community_codes": [
+        "22050507"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Σπηλιάς; ELSTAT 22050507 Δημοτική Κοινότητα Σπηλιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030104"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Δρυμού; ELSTAT 22030104 Δημοτική Κοινότητα Δρυμού. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030102"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Βαλανίδας; ELSTAT 22030102 Δημοτική Κοινότητα Βαλανίδας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030106"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Κεφαλοβρύσου; ELSTAT 22030106 Δημοτική Κοινότητα Κεφαλοβρύσου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030103"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Γαλανόβρυσης; ELSTAT 22030103 Δημοτική Κοινότητα Γαλανόβρυσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030108"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Στεφανοβούνου; ELSTAT 22030108 Δημοτική Κοινότητα Στεφανοβούνου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030105"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Ευαγγελισμού Ελασσόνος; ELSTAT 22030105 Δημοτική Κοινότητα Ευαγγελισμού Ελασσόνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030107"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Παλαιοκάστρου; ELSTAT 22030107 Δημοτική Κοινότητα Παλαιοκάστρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030901"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.11: Δ.Δ.Τσαριτσάνης; ELSTAT 22030901 Δημοτική Κοινότητα Τσαριτσάνης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030701"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Βλαχογιαννίου; ELSTAT 22030701 Δημοτική Κοινότητα Βλαχογιαννίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030706"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Μεσοχωρίου; ELSTAT 22030706 Δημοτική Κοινότητα Μεσοχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 3,
+      "community_codes": [
+        "22030705"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Μεγάλου Ελευθεροχωρίου; ELSTAT 22030705 Δημοτική Κοινότητα Μεγάλου Ελευθεροχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 4,
+      "community_codes": [
+        "22030301"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Κ.Δ.Βερδικούσσης; ELSTAT 22030301 Δημοτική Κοινότητα Βερδικούσσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 5,
+      "community_codes": [
+        "22030707"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Πραιτωρίου; ELSTAT 22030707 Δημοτική Κοινότητα Πραιτωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030702"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Αμουρίου; ELSTAT 22030702 Δημοτική Κοινότητα Αμουρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030703"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Δομενίκου; ELSTAT 22030703 Δημοτική Κοινότητα Δομενίκου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030704"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Μαγούλας; ELSTAT 22030704 Δημοτική Κοινότητα Μαγούλας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030801"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Σαρανταπόρου; ELSTAT 22030801 Δημοτική Κοινότητα Σαρανταπόρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030802"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Αζώρου (Βουβάλας); ELSTAT 22030802 Δημοτική Κοινότητα Αζώρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 3,
+      "community_codes": [
+        "22030803"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Γερανίων; ELSTAT 22030803 Δημοτική Κοινότητα Γερανίων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 4,
+      "community_codes": [
+        "22030804"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Γιαννωτών; ELSTAT 22030804 Δημοτική Κοινότητα Γιαννωτών. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 5,
+      "community_codes": [
+        "22030805"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Λυκουδίου; ELSTAT 22030805 Δημοτική Κοινότητα Λυκουδίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 6,
+      "community_codes": [
+        "22030806"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Μηλέας; ELSTAT 22030806 Δημοτική Κοινότητα Μηλέας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 7,
+      "community_codes": [
+        "22030807"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Τσαπουρνιάς; ELSTAT 22030807 Δημοτική Κοινότητα Τσαπουρνιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030708"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Συκέας; ELSTAT 22030708 Δημοτική Κοινότητα Συκέας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030603"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Κοκκινοπηλού; ELSTAT 22030603 Δημοτική Κοινότητα Κοκκινοπηλού. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030606"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Πυθίου; ELSTAT 22030606 Δημοτική Κοινότητα Πυθίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 3,
+      "community_codes": [
+        "22030607"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Φλαμπούρου; ELSTAT 22030607 Δημοτική Κοινότητα Φλαμπούρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 4,
+      "community_codes": [
+        "22030601"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Καλλιθέας Ελασσόνος; ELSTAT 22030601 Δημοτική Κοινότητα Καλλιθέας Ελασσόνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 5,
+      "community_codes": [
+        "22030602"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Κοκκινογείου; ELSTAT 22030602 Δημοτική Κοινότητα Κοκκινογείου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 6,
+      "community_codes": [
+        "22030604"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.12: Δ.Δ.Λόφου; ELSTAT 22030604 Δημοτική Κοινότητα Λόφου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 7,
+      "community_codes": [
+        "22030605"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Ολυμπιάδος; ELSTAT 22030605 Δημοτική Κοινότητα Ολυμπιάδος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030401"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Κ.Δ.Καρυάς; ELSTAT 22030401 Δημοτική Κοινότητα Καρυάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030402"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Κ.Δ.Κρυόβρυσης; ELSTAT 22030402 Δημοτική Κοινότητα Κρυόβρυσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 3,
+      "community_codes": [
+        "22030403"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Κ.Δ.Συκαμινέας; ELSTAT 22030403 Δημοτική Κοινότητα Συκαμινέας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030501"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Λιβαδίου; ELSTAT 22030501 Δημοτική Κοινότητα Λιβαδίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030502"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Δολίχης; ELSTAT 22030502 Δημοτική Κοινότητα Δολίχης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Κρανέας Ελασσόνος; ELSTAT 22030201 Δημοτική Κοινότητα Κρανέας Ελασσόνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "22030203"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Λουτρού Ελασσόνος; ELSTAT 22030203 Δημοτική Κοινότητα Λουτρού Ελασσόνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 2,
+      "community_codes": [
+        "22030202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Άκρης; ELSTAT 22030202 Δημοτική Κοινότητα Άκρης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "22070101"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Φαρσάλων; ELSTAT 22070101 Δημοτική Κοινότητα Φαρσάλων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 2,
+      "community_codes": [
+        "22070102"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Αχιλλείου; ELSTAT 22070102 Δημοτική Κοινότητα Αχιλλείου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 3,
+      "community_codes": [
+        "22070103"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Βρυσιών; ELSTAT 22070103 Δημοτική Κοινότητα Βρυσιών. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "22070401"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Βαμβακούς; ELSTAT 22070401 Δημοτική Κοινότητα Βαμβακούς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 2,
+      "community_codes": [
+        "22070402"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Αμπελείας; ELSTAT 22070402 Δημοτική Κοινότητα Αμπελείας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 3,
+      "community_codes": [
+        "22070403"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Δασολόφου; ELSTAT 22070403 Δημοτική Κοινότητα Δασολόφου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 4,
+      "community_codes": [
+        "22070404"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Ερετρίας; ELSTAT 22070404 Δημοτική Κοινότητα Ερετρίας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 5,
+      "community_codes": [
+        "22070405"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Ζωοδόχου Πηγής; ELSTAT 22070405 Δημοτική Κοινότητα Ζωοδόχου Πηγής. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 6,
+      "community_codes": [
+        "22070406"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Κάτω Βασιλικών; ELSTAT 22070406 Δημοτική Κοινότητα Κάτω Βασιλικών. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 7,
+      "community_codes": [
+        "22070407"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Νεράιδας; ELSTAT 22070407 Δημοτική Κοινότητα Νεράιδας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 8,
+      "community_codes": [
+        "22070408"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Πολυδαμείου; ELSTAT 22070408 Δημοτική Κοινότητα Πολυδαμείου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 9,
+      "community_codes": [
+        "22070409"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Ρευματιάς; ELSTAT 22070409 Δημοτική Κοινότητα Ρευματιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 10,
+      "community_codes": [
+        "22070410"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.13: Δ.Δ.Σιτοχώρου; ELSTAT 22070410 Δημοτική Κοινότητα Σιτοχώρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 11,
+      "community_codes": [
+        "22070411"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Σκοτούσσης; ELSTAT 22070411 Δημοτική Κοινότητα Σκοτούσσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 12,
+      "community_codes": [
+        "22070412"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Χαλκιάδων; ELSTAT 22070412 Δημοτική Κοινότητα Χαλκιάδων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "22070301"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Ναρθακίου; ELSTAT 22070301 Δημοτική Κοινότητα Ναρθακίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 2,
+      "community_codes": [
+        "22070302"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Δένδρων Φαρσάλων; ELSTAT 22070302 Δημοτική Κοινότητα Δένδρων Φαρσάλων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 3,
+      "community_codes": [
+        "22070303"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Διλόφου Φαρσάλων; ELSTAT 22070303 Δημοτική Κοινότητα Διλόφου Φαρσάλων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 4,
+      "community_codes": [
+        "22070304"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Καλλιθέας Φαρσάλων; ELSTAT 22070304 Δημοτική Κοινότητα Καλλιθέας Φαρσάλων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 5,
+      "community_codes": [
+        "22070305"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Σκοπιάς; ELSTAT 22070305 Δημοτική Κοινότητα Σκοπιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "22070201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Μεγάλου Ευυδρίου; ELSTAT 22070201 Δημοτική Κοινότητα Μεγάλου Ευυδρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 2,
+      "community_codes": [
+        "22070202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Αγίου Γεωργίου Φαρσάλων; ELSTAT 22070202 Δημοτική Κοινότητα Αγίου Γεωργίου Φαρσάλων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 3,
+      "community_codes": [
+        "22070203"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Βασιλή; ELSTAT 22070203 Δημοτική Κοινότητα Βασιλή. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 4,
+      "community_codes": [
+        "22070204"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Κατωχωρίου; ELSTAT 22070204 Δημοτική Κοινότητα Κατωχωρίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 5,
+      "community_codes": [
+        "22070205"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Κρήνης; ELSTAT 22070205 Δημοτική Κοινότητα Κρήνης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 6,
+      "community_codes": [
+        "22070206"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Πολυνερίου; ELSTAT 22070206 Δημοτική Κοινότητα Πολυνερίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 7,
+      "community_codes": [
+        "22070207"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Σταυρού; ELSTAT 22070207 Δημοτική Κοινότητα Σταυρού. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 8,
+      "community_codes": [
+        "22070208"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Υπερείας; ELSTAT 22070208 Δημοτική Κοινότητα Υπερείας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "22060102"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Αργυροπουλείου; ELSTAT 22060102 Δημοτική Κοινότητα Αργυροπουλείου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "22060103"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Δαμασίου; ELSTAT 22060103 Δημοτική Κοινότητα Δαμασίου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "22060104"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.14: Δ.Δ.Δένδρων Τυρνάβου; ELSTAT 22060104 Δημοτική Κοινότητα Δένδρων Τυρνάβου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "22060201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ. Αμπελώνα; ELSTAT 22060201 Δημοτική Κοινότητα Αμπελώνος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 2,
+      "community_codes": [
+        "22060202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Βρυοτόπου; ELSTAT 22060202 Δημοτική Κοινότητα Βρυοτόπου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 3,
+      "community_codes": [
+        "22060203"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Δελερίων; ELSTAT 22060203 Δημοτική Κοινότητα Δελερίων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "22060204"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Ροδιάς; ELSTAT 22060204 Δημοτική Κοινότητα Ροδιάς. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "22010202"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Φαλάννης; ELSTAT 22010202 Δημοτική Κοινότητα Φαλάννης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "22010100"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Λαρίσης; ELSTAT 22010100 Ψευδοδημοτική Κοινότητα Λαρισαίων. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 2,
+      "community_codes": [
+        "22010101"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Τερψιθέας; ELSTAT 22010101 Δημοτική Κοινότητα Τερψιθέας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 3,
+      "community_codes": [
+        "22010201"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Γιάννουλης; ELSTAT 22010201 Δημοτική Κοινότητα Γιάννουλης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 4,
+      "community_codes": [
+        "22040101"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Νικαίας; ELSTAT 22040101 Δημοτική Κοινότητα Νικαίας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "22010301"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Κοιλάδος; ELSTAT 22010301 Δημοτική Κοινότητα Κοιλάδος. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 2,
+      "community_codes": [
+        "22010302"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Αμυγδαλέας; ELSTAT 22010302 Δημοτική Κοινότητα Αμυγδαλέας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 3,
+      "community_codes": [
+        "22010303"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Ελευθερών; ELSTAT 22010303 Δημοτική Κοινότητα Ελευθερών. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 4,
+      "community_codes": [
+        "22010304"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Κουτσοχέρου; ELSTAT 22010304 Δημοτική Κοινότητα Κουτσοχέρου. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 5,
+      "community_codes": [
+        "22010305"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Λουτρού Λαρίσης; ELSTAT 22010305 Δημοτική Κοινότητα Λουτρού Λαρίσης. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 6,
+      "community_codes": [
+        "22010306"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Μάνδρας; ELSTAT 22010306 Δημοτική Κοινότητα Μάνδρας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 7,
+      "community_codes": [
+        "22010307"
+      ],
+      "evidence": "Official 2019 appendix to decision 222/2012 p.15: Δ.Δ.Ραχούλας; ELSTAT 22010307 Δημοτική Κοινότητα Ραχούλας. No conflicting seat assignment identified in the complete historical table.",
+      "reviewed_by": "assisted documentary review; pending user approval"
+    }
+  ],
+  "accepted_anomalies": [],
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/larisa-taxi-bases.json": "f8bf2799722cc8d637b610f1271228a855f0569625c086fc3208cda93f98548f",
+    "data/taxi-bases/datasets/larisa-taxi-base-municipal-communities.json": "6a578396a479d4d94b77d92f0fef5a0d061ea68306bc86bb9f0cd90bb752a971",
+    "data/taxi-bases/datasets/larisa-taxi-base-settlements.json": "fba10f5dd349b143b46603dfdbbf866f8c5626b084df8884368b91dfc3760365"
+  },
+  "approval": {
+    "approval_status": "pending_user_review"
+  }
+}

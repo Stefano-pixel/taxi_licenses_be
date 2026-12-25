@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "regional_unit": "03",
+  "approved_by": "User - explicit provisional local development approval in conversation",
+  "approved_at": "2026-12-25T00:38:24.917Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/evros-taxi-base-municipal-communities.json": "9ae3cb294004354d322f30ca359e2db31f2432a514adf4be2f3b2f7412f548c2",
+    "data/taxi-bases/datasets/evros-taxi-bases-raw.json": "7326d3829195c06c442a646f350ee0cd4ce069307a138598454cfe370e7f0a0f",
+    "data/taxi-bases/datasets/evros-taxi-bases.json": "b5d9eccf919939eaba1b388af265485ccb4889aaf644f6ebd2694ad5c8709331",
+    "data/taxi-bases/manifests/03.json": "0f72772b97145333f70540b7723580a57720f52e9c36b9adb77fd2395abd0436",
+    "data/taxi-bases/reports/evros-documentary-verification.json": "20934324b8bac1554bdd14f0319fd3455f72ba61a138ebad04d36831010f9027",
+    "data/taxi-bases/reports/evros-legal-history-review.json": "754fd9e65384ee9a827f29e47271478f90d995af820a47ea7d00a7e3dded6f60",
+    "data/taxi-bases/reports/evros-local-development-approval.json": "49ad84c838b87e2d6f4f3e1aa0c12b599d58de751b63fe138af227daa2f50a04",
+    "data/taxi-bases/reports/evros-nominal-resolution-evidence.json": "224accb6a2ab49175df964714e1be36dd788c8869aa84c2e0ef0ea449605e2c7",
+    "data/taxi-bases/sources/eastern-macedonia-and-thrace/03-3d075c31bdf19a96.pdf": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba",
+    "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf": "42ea3179b50ce9103c7d3fd1e60f443e5261f9df2ee1d14295b3a0dbd7b271e8",
+    "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf": "66b1f2a568a0cf8602051d424ae4278bf505ae9587964207162508d2c571bb3e",
+    "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf": "698d18d21247cc9b4c45b8d2236695195c92e7734521fc94f17caa4ae224fa28",
+    "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf": "e81932c539afcd2e1b1f10beaa64868825595d0e2176d32480e47f85b0144a64",
+    "data/taxi-bases/work/03/legal-source-acquisition.json": "8dd126b79b06fc1e5d6fe341b2c2d7350e481c43bbd7b204283e6e96c7e29623",
+    "data/taxi-bases/work/03/official-source-check.json": "6a0aca324f18f754362ecec9ba3f106a0c01bfc6e6187c1adbdb6cf25d31ef27"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Nominal correspondence does not prove historical territorial identity or current legal validity.",
+      "Source ADA cannot be fully read from supplied PDF text/render; left null.",
+      "16 candidate nominal resolutions and the additional Galini community proposal retained at explicit user request, without seed approval. Galini settlement/community level discrepancy and Samothraki statistical pseudo-community remain explicit; territorial continuity is not established.",
+      "Official regional URL consulted and downloaded: SHA-256 identical to archived PDF. Review confirms 2025 source wording, not historical succession or regulatory validity today. Proposed ELSTAT codes derive from local ELSTAT 2026 datasets, not from the PDF.",
+      "Research updated 2026-12-19: 2012 council decision and 2025 gazettes reviewed. Partial historic base evidence does not establish all current community boundaries. No later Evros territorial amendment identified in limited searches; current validity remains unverified. See evros-legal-history-review.json."
+    ],
+    "missing_documents": [
+      "Gazette B 2376/2012 and full B 3193/2012 / decision 378/2012, including territorial annexes.",
+      "Complete chain of later amendments or authoritative current consolidated territorial schedule.",
+      "Official historical district-to-current community boundary/succession crosswalk, particularly Galini/Kyprinos and Samothraki statistical unit.",
+      "Official-host copies or independently authenticated versions of the two 2025 gazettes."
+    ],
+    "evidence": [
+      "data/taxi-bases/datasets/evros-taxi-bases-raw.json",
+      "data/elstat/settlements.json",
+      "data/taxi-bases/reports/evros-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/evros-documentary-verification.json",
+      "data/taxi-bases/work/03/official-source-check.json",
+      "data/taxi-bases/reports/evros-legal-history-review.json",
+      "data/taxi-bases/work/03/legal-source-acquisition.json",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-decision-213-2012.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-1318-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-fek-b-2312-2025-mirror.pdf",
+      "data/taxi-bases/sources/eastern-macedonia-and-thrace/evros-vehicle-replacement-2026.pdf",
+      "data/taxi-bases/reports/evros-local-development-approval.json"
+    ]
+  },
+  "origin": "user_authorized_national_metadata_remediation_only; unchanged previously approved datasets and documentary limitations"
+}

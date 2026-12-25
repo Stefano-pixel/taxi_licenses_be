@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "regional_unit": "42",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T17:29:10.407Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/corinthia-taxi-base-municipal-communities.json": "77ab629d50c3dccf3dc36fe4bb95cb4d6f0d69d77ee66a7005652e078745f712",
+    "data/taxi-bases/datasets/corinthia-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/taxi-bases/datasets/corinthia-taxi-bases-raw.json": "8e3053c9328e189aa55010d9be91aa7f9b53ae56f7c9bbe7dc693f7830dc6c3d",
+    "data/taxi-bases/datasets/corinthia-taxi-bases.json": "bad7293087d6e25c372b4823e4ab72de18a3f762cc7098cbac42b69fce99ecf2",
+    "data/taxi-bases/manifests/42.json": "f4c267eb253915d9b0ff0596f33a390b9d1a3712f40271a14d7b3e12b92b4f2d",
+    "data/taxi-bases/reports/corinthia-documentary-verification.json": "4dbf78aaa83441c8429531328d8d38a71a3ad192339b541a425451b26560e99e",
+    "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json": "a6da83f79d29c785ded6a0affb1f13e5b29149a93c13b0f16a40027d50e245a1",
+    "data/taxi-bases/reports/corinthia-territorial-register.json": "f7db9901947fb93b7fca01729b3db90ff3f0fbd622a5e81060583aa6ea5ca9dd",
+    "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+    "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+      "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+      "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+      "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+      "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+      "Kalentzi is a settlement within Zevgolatio, not a seventh independent community in the adopted merger. Deferred merger requests on p8 were not applied."
+    ],
+    "missing_documents": [],
+    "evidence": [
+      "data/taxi-bases/reports/corinthia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/corinthia-documentary-verification.json",
+      "data/taxi-bases/reports/corinthia-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

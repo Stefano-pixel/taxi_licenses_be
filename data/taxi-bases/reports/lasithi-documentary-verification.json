@@ -1,0 +1,137 @@
+{
+  "regional_unit": "72",
+  "as_of": "2026-12-25",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "crete-fek-b-2080-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202080.pdf",
+      "path": "data/taxi-bases/sources/crete/crete-fek-b-2080-2012.pdf",
+      "sha256": "4c1175efdfb2fa1506fb4e2d3e16426127ef1eeb67ade98d2202b7209db54062",
+      "bytes": 133823
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "crete-fek-b-2060-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202060.pdf",
+      "path": "data/taxi-bases/sources/crete/crete-fek-b-2060-2012.pdf",
+      "sha256": "4ef114b7b435926a8821b97d8ea14c5fdcf4e1fd56b6c7cee1a5f9691df7d263",
+      "bytes": 134414
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "crete-fek-b-462-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200462.pdf",
+      "path": "data/taxi-bases/sources/crete/crete-fek-b-462-2026.pdf",
+      "sha256": "44dad1f46a5ae90eb0cf4a1b323c6073c94621b2769efb6d73adfdd37a6519d7",
+      "bytes": 653427
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "sitia-pd-105-2011",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2011/20110100239.pdf",
+      "path": "data/taxi-bases/sources/crete/sitia-pd-105-2011.pdf",
+      "sha256": "30a80a01e7fdf3e800ab464c42e8d906c6a81a5ef5361903adf0ed958a39c024",
+      "bytes": 275135
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "sitia-law-4257-2014",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2014/20140100093.pdf",
+      "path": "data/taxi-bases/sources/crete/sitia-law-4257-2014.pdf",
+      "sha256": "eeea586c4d55aceeffd2a9ca8cca42c2888f4dc5571be65b1799ba270343040a",
+      "bytes": 209805
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    }
+  ],
+  "limitations": [
+    "Territories derive from published decisions82-85/2012 and adopted amendments40/2014,115/2022,104/2024. The2026 capacity act corroborates24 seats but is not used as the sole boundary source.",
+    "ELSTAT descendants of expressly assigned whole municipalities or municipal units are administrative inferences. All24 scopes were compared; no competing assignment or demonstrated community split was found. Exclusion alone was not used.",
+    "Full administrative coverage does not certify geometric boundaries, road accessibility, taxi availability, stands, airport rights, fares or maritime services. Offshore islands remain administrative descendants where the act assigns the entire municipality, unlike a physical-island-only definition.",
+    "No further adopted territorial amendment was located in the bounded official-source search through2026-12-25. Exhaustive current validity and every historical boundary change remain pending review. Later vehicle replacement notices do not modify territorial seats.",
+    "The2026 Rethymno invitation erroneously cites84/2012 B2080; the actual territorial decision is83/2012 B2060, correctly cited in FEKB462/2026. The original published acts control this reconstruction.",
+    "Licence counts are not inferred from absence. Gavdos is a documented EDX seat even though the2026 table records zero metered TAXI and two EIDMISTH; no licence inventory is seeded.",
+    "Original approvals remain pending_user_review. Only disposable-copy test approvals may be created; project and production databases are not accessed."
+  ],
+  "missing_documents": [
+    "Exhaustive confirmation of the subsequent territorial amendment chain through2026-12-25."
+  ],
+  "territorial_evidence_sufficient_for_application": true,
+  "completeness": "complete_documented_administrative_scope",
+  "project_database_access": false
+}

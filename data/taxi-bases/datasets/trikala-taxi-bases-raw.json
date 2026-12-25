@@ -1,0 +1,1420 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "1η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 8,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Τρικκαίων",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260101"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κεφαλοβρύσου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260108"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Διποτάμου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260108"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Μεγάλου Κεφαλοβρύσου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260108"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Παλαιοπύργου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Αγρελιάς",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Αρδανίου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Ζηλευτής",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Κουμαριάς",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ.Κρηνίτσης",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ.Λιοπράσου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260106"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "2η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 8,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Καλαμπάκας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αύρας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Βλαχάβας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Σαρακήνας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Κλεινού",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260205"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Αηδόνος",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260205"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Γλυκομηλέας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260205"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Καλογριανής",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260205"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Παλαιοχωρίου",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260205"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ.Χρυσομηλέας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260205"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ.Περιστέρας",
+          "page": 8,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260203"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "3η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Πύλης",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αγίου Βησσαρίωνος",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Αγίου Προκοπίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Κοτρωνίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Παλαιοκαρυάς",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Παλαιομοναστήρου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260303"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "4η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Φαρκαδόνος",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κεραμιδίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "5η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Οιχαλίας",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260402"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κρήνης",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260402"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "6η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ελάτης",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αγίου Νικολάου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Αθαμανίας",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Βροντερού",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Γαρδικίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Δέσης",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Δροσοχωρίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Καλογήρων",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Νεραϊδοχωρίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ.Περτουλίου",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Δ.Δ.Πύρρας",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260302"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Κ.Δ.Αγίας Παρασκευής",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "7η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Βασιλικής",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260203"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Θεοπέτρας",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260203"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "8η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Δροσερού",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260303"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Μουριάς",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260303"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "9η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ   (ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 9,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Λυγαριάς",
+          "page": 9,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260303"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Πηγής",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260303"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Γόμφων",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260303"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "10η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Διάβας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κρύας Βρύσης",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "11η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Καστρακίου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "12η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Φήκης",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260306"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Ελευθεροχωρίου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260306"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Παραποτάμου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260306"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Πιαλείας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260306"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Φιλύρας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260306"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Φωτάδας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260103"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "13η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αμπελοχωρίου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260204"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Καλομοίρας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260204"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Ματονερίου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260204"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "14η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Καστανέας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260204"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αμαράντου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260204"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Κ.Δ.Καλλιρρόης",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Κ.Δ.Ανθούσης",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Κ.Δ.Καταφύτου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Κ.Δ.Κρανέας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Κ.Δ.Πολυθέας",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Κ.Δ.Στεφανίου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Κ.Δ.Χαλικίου",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260202"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "15η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Μεγάλων Καλυβίων",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260105"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αγίας Κυριακής",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260105"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "16η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Πετρωτού",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260402"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "17η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 10,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Γεωργανάδων",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260402"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κλοκοτού",
+          "page": 10,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260402"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "18η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 11,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ριζώματος",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260107"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Ελληνοκάστρου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260107"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Πλατάνου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260107"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Σπαθάδων",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260107"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Ράξας",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260107"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "19η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 11,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Πετροχωρίου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Ροποτού",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260301"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "20η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 11,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Στουρναραιίκων",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "21η ΔΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "21η ΔΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "21η  ΔΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 11,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Βαθυρρεύματος",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Βαλκάνου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Λιβαδοχωρίου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Μεσοχώρας",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Μοσχοφύτου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Νέας Πεύκης",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Παραμέρου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Πολυνερίου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260307"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Κ.Δ.Μυροφύλλου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260304"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Κ.Δ.Νεράιδας",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260305"
+        },
+        {
+          "sequence": 11,
+          "name_el": "Κ.Δ.Αρματολικού",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260305"
+        },
+        {
+          "sequence": 12,
+          "name_el": "Κ.Δ.Κορυφής",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260305"
+        },
+        {
+          "sequence": 13,
+          "name_el": "Κ.Δ.Παχτουρίου",
+          "page": 11,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260305"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "22η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Κονισκού",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Γερακαρίου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Καλλιθέας",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Λογγάς",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Μαυρελίου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Φλαμπουρεσίου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Φωτεινού",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260207"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "23η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Παναγίτσας",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "24η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αχλαδοχωρίου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Γριζάνου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Διασέλλου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "25η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ζάρκου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Πηνειάδος",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260401"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "26η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Ασπροκκλησιάς",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Γάβρου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Σκεπαρίου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "27η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αγιοφύλλου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Αχλαδέας",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "28η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Αγναντιάς",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "29η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Κακοπλευρίου",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "30η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Οξυνείας",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260208"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "31η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "31η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "31η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 12,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Μεγάρχης",
+          "page": 12,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260108"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Διαλεκτού",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260108"
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "name_el": "32η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "32η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "32η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 13,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Μεγαλοχωρίου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260102"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Πατουλιάς",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260102"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Χρυσαυγής",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260102"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Λόγγου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260102"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Γλίνου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260105"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ. Ταξιαρχών",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260403"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Νομής",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260403"
+        },
+        {
+          "sequence": 8,
+          "name_el": "Δ.Δ.Πετροπόρου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260403"
+        },
+        {
+          "sequence": 9,
+          "name_el": "Δ.Δ.Σερβωτών",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260403"
+        },
+        {
+          "sequence": 10,
+          "name_el": "Δ.Δ.Φανερωμένης",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260403"
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "name_el": "33η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "33η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "33η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 13,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Πρίνου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260104"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Γενεσίου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260104"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Γοργογυρίου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260104"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Ξυλοπαροίκου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260104"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Προδρόμου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260104"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Βαλτινού",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260103"
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "name_el": "35η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "canonical_name_el": "35η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "source_text_verbatim": "35η  ΔΙΟΙΚΗΤΙΚΗ  ΜΟΝΑΔΑ  ΕΔΧ(ΤΑΧΙ)",
+      "source_id": "trikala-seat-table-2021",
+      "name_page": 13,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading joins the visually reviewed header lines; verbatim preserves the entire heading and exact whitespace from the unsorted PDF text items.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δ.Δ.Παναγίας",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260206"
+        },
+        {
+          "sequence": 2,
+          "name_el": "Δ.Δ.Κορυδαλλού",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260206"
+        },
+        {
+          "sequence": 3,
+          "name_el": "Δ.Δ.Μαλακασίου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260206"
+        },
+        {
+          "sequence": 4,
+          "name_el": "Δ.Δ.Πεύκης",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260206"
+        },
+        {
+          "sequence": 5,
+          "name_el": "Δ.Δ.Τρυγόνος",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260206"
+        },
+        {
+          "sequence": 6,
+          "name_el": "Δ.Δ.Μεγάλης Κερασέας",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        },
+        {
+          "sequence": 7,
+          "name_el": "Δ.Δ.Ορθοβουνίου",
+          "page": 13,
+          "source_id": "trikala-seat-table-2021",
+          "municipal_unit_elstat_code": "260201"
+        }
+      ]
+    }
+  ]
+}

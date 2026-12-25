@@ -1,0 +1,1356 @@
+{
+  "regional_unit": "14",
+  "source": "data/taxi-bases/sources/western-macedonia/western-macedonia-maximum-licences-2025.pdf",
+  "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "method": "rendered_pdf_visual_review_cross_checked_with_text_extraction",
+  "source_rows": [
+    {
+      "sequence": 1,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "name_el": "Δ.Κ. Αγ. Χριστοφόρου",
+      "selected_community_elstat_code": "140402",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 2,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "name_el": "Δ.Κ. Ερμακιάς",
+      "selected_community_elstat_code": "140402",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 3,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "name_el": "Δ.Κ. Καρυοχωρίου",
+      "selected_community_elstat_code": "140402",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 4,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "name_el": "Δ.Κ.Σπηλιάς",
+      "selected_community_elstat_code": "140402",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 5,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ. Αιανής",
+      "selected_community_elstat_code": "140102",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 6,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ. Αγ.Παρασκευής",
+      "selected_community_elstat_code": "140102",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 7,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ.Κερασέα",
+      "selected_community_elstat_code": "140102",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 8,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ. Κτένιον",
+      "selected_community_elstat_code": "140102",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 9,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ. Ροδιανής",
+      "selected_community_elstat_code": "140102",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 10,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ. Ρυμνίου",
+      "selected_community_elstat_code": "140102",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 11,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "name_el": "Δ.Κ. Χρωμίου",
+      "selected_community_elstat_code": "140102",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 12,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΣΚΙΟΥ",
+      "name_el": "Δ.Κ. Γαλατινής",
+      "selected_community_elstat_code": "140302",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 13,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΣΚΙΟΥ",
+      "name_el": "Δ.Κ. Ερατύρας",
+      "selected_community_elstat_code": "140302",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 14,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΣΚΙΟΥ",
+      "name_el": "Δ.Κ. Καλονερίου",
+      "selected_community_elstat_code": "140302",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 15,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΣΚΙΟΥ",
+      "name_el": "Δ.Κ. Ναμάτων",
+      "selected_community_elstat_code": "140302",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 16,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΣΚΙΟΥ",
+      "name_el": "Δ.Κ. Πελεκάνου",
+      "selected_community_elstat_code": "140302",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 17,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΑΣΚΙΟΥ",
+      "name_el": "Δ.Κ. Σισανίου",
+      "selected_community_elstat_code": "140302",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 18,
+      "page": 3,
+      "source_unit": "Δ.Ε.ΒΕΛΒΕΝΤΟΥ",
+      "name_el": "Δ.Κ. Βελβεντού",
+      "selected_community_elstat_code": "140200",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 19,
+      "page": 3,
+      "source_unit": "Δ.Ε.ΒΕΛΒΕΝΤΟΥ",
+      "name_el": "Δ.Κ. Αγίας Κυριακής",
+      "selected_community_elstat_code": "140200",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 20,
+      "page": 3,
+      "source_unit": "Δ.Ε.ΒΕΛΒΕΝΤΟΥ",
+      "name_el": "Δ.Κ. Καταφυγίου",
+      "selected_community_elstat_code": "140200",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 21,
+      "page": 3,
+      "source_unit": "Δ.Ε.ΒΕΛΒΕΝΤΟΥ",
+      "name_el": "Δ.Κ. Πολυφύτου",
+      "selected_community_elstat_code": "140200",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 22,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΒΕΡΜΙΟΥ",
+      "name_el": "Δ.Κ. Ανατολικού",
+      "selected_community_elstat_code": "140403",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 23,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΒΕΡΜΙΟΥ",
+      "name_el": "Δ.Κ. Κομνηνών",
+      "selected_community_elstat_code": "140403",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 24,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΒΕΡΜΙΟΥ",
+      "name_el": "Δ.Κ. Μεσοβούνου",
+      "selected_community_elstat_code": "140403",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 25,
+      "page": 3,
+      "source_unit": "Δ.Ε. ΒΕΡΜΙΟΥ",
+      "name_el": "Δ.Κ. Πύργων",
+      "selected_community_elstat_code": "140403",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 26,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΔΗΜΗΤΡΙΟΥ",
+      "name_el": "Δ.Κ. Λιβερών",
+      "selected_community_elstat_code": "140103",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 27,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΔΗΜΗΤΡΙΟΥ",
+      "name_el": "Δ.Κ. Μαυροδενδρίου",
+      "selected_community_elstat_code": "140103",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 28,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΔΗΜΗΤΡΙΟΥ",
+      "name_el": "Δ.Κ. Ποντοκόμης",
+      "selected_community_elstat_code": "140103",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 29,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΔΗΜΗΤΡΙΟΥ",
+      "name_el": "Δ.Κ. Σιδερά",
+      "selected_community_elstat_code": "140103",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 30,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Αμυγδαλέας",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 31,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Ανω Κώμης",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 32,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Καισάρειας",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 33,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Κάτω Κώμης",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 34,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Κοντοβονίου",
+      "selected_community_elstat_code": "140104",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 35,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Κρόκου",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 36,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Μηλέα",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 37,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "name_el": "Δ.Κ. Σπάρτου",
+      "selected_community_elstat_code": "140104",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 38,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Πολυμύλου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 39,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Τετραλόφου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 40,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Αγίου Δμημητρίου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 41,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Αγίου Χαραλάμπους",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 42,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Ακρινής",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 43,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Αυγής",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 44,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ Βοσκοχωρίου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 45,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Δρεπάνου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 46,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Καπνοχωρίου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 47,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Κλείτου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 48,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Κοιλάδος",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 49,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "name_el": "Δ.Κ. Ρυακίου",
+      "selected_community_elstat_code": "140105",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 50,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΑΜΒΟΥΝΙΩΝ",
+      "name_el": "Δ.Κ. Ελάτης",
+      "selected_community_elstat_code": "140502",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 51,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΑΜΒΟΥΝΙΩΝ",
+      "name_el": "Δ.Κ. Μικροβάλτου",
+      "selected_community_elstat_code": "140502",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 52,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΑΜΒΟΥΝΙΩΝ",
+      "name_el": "Δ.Κ. Τρανοβάλτου",
+      "selected_community_elstat_code": "140502",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 53,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Κοζάνης",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 54,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Αλωνακίων",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 55,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ.Ανθοτόπου",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 56,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Αργίλου",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 57,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Βατερού",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 58,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Εξοχής",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 59,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Καλαμιάς",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 60,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Καρυδίτσας",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 61,
+      "page": 4,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Κοίλων",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 62,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ.Λευκόβρυσης",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 63,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ.Λευκοπηγής",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 64,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Λυγερής",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 65,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Μεταμορφώσεως",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 66,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Νέας Νικόπολης",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 67,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ.Ξηρολίμνης",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 68,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Οινόης",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 69,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Πετρανών",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 70,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Πρωτοχωρίου",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 71,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Πτελέας",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 72,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Σκήτης",
+      "selected_community_elstat_code": "140101",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 73,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "name_el": "Δ.Κ. Ν. Χαραυγής",
+      "selected_community_elstat_code": "140101",
+      "confidence": "reviewed_variant"
+    },
+    {
+      "sequence": 74,
+      "page": 5,
+      "source_unit": "Δ.Ε ΜΟΥΡΙΚΙΟΥ",
+      "name_el": "Δ.Κ. Αναρράχης",
+      "selected_community_elstat_code": "140405",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 75,
+      "page": 5,
+      "source_unit": "Δ.Ε ΜΟΥΡΙΚΙΟΥ",
+      "name_el": "Δ.Κ. Αρδάσσης",
+      "selected_community_elstat_code": "140405",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 76,
+      "page": 5,
+      "source_unit": "Δ.Ε ΜΟΥΡΙΚΙΟΥ",
+      "name_el": "Δ.Κ. Εμπορίου",
+      "selected_community_elstat_code": "140405",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 77,
+      "page": 5,
+      "source_unit": "Δ.Ε ΜΟΥΡΙΚΙΟΥ",
+      "name_el": "Δ.Κ. Μηλοχωρίου",
+      "selected_community_elstat_code": "140405",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 78,
+      "page": 5,
+      "source_unit": "Δ.Ε ΜΟΥΡΙΚΙΟΥ",
+      "name_el": "Δ.Κ. Φούφα",
+      "selected_community_elstat_code": "140405",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 79,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Νεάπολης",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 80,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Αηδονοχωρίου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 81,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Αλιάκμονος",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 82,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Αξιοκάστρου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 83,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Ασπρούλας",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 84,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Βελανιδιάς",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 85,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ Δρυοβούνου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 86,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ Λευκοθέας",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 87,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Μεσολόγγου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 88,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Μολόχας",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 89,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Πεπονιάς",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 90,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Περιστέρας",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 91,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Πλατανιάς",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 92,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Πολυλάκκου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 93,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Πυλωρίου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 94,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ Σημάντρου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 95,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Σκαλοχωρίου",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 96,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Τραπεζίτσης",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 97,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Χειμερινού",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 98,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΝΕΑΠΟΛΗΣ",
+      "name_el": "Δ.Κ. Χορηγού",
+      "selected_community_elstat_code": "140301",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 99,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Πτολεμαΐδος",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 100,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ Ασβεστοπέτρας",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 101,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Γαλατείας",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 102,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Δροσερού",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 103,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Καρδίας",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 104,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ Κομάνου",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 105,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Μαυροπηγής",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 106,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Ολυμπιάδος",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 107,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Πενταβρύσου",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 108,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Περδίκκα",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 109,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Προαστίου",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 110,
+      "page": 5,
+      "source_unit": "Δ.Ε. ΠΤΟΛΕΜΑΪΔΑΣ",
+      "name_el": "Δ.Κ. Πτελεώνος",
+      "selected_community_elstat_code": "140401",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 111,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Σερβίων",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 112,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Αυλών",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 113,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Βαθυλάκκου",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 114,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Γουλών",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 115,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Ιμέρων",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 116,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Καστανιάς",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 117,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Κρανιδίων",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 118,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Λευκάρων",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 119,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Μεσιανής",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 120,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Μεταξά",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 121,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Νεράιδας",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 122,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Πλατανορρεύματος",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 123,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Πολυρράχου",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 124,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Ροδίτου",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 125,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΕΡΒΙΩΝ",
+      "name_el": "Δ.Κ. Τριγωνικού",
+      "selected_community_elstat_code": "140501",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 126,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΙΑΤΙΣΤΑΣ",
+      "name_el": "Δ.Κ. Σιατίστης",
+      "selected_community_elstat_code": "140304",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 127,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΙΑΤΙΣΤΑΣ",
+      "name_el": "Δ.Κ. Μικροκάστρου",
+      "selected_community_elstat_code": "140304",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 128,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΣΙΑΤΙΣΤΑΣ",
+      "name_el": "Δ.Κ. Παλαιοκάστρου",
+      "selected_community_elstat_code": "140304",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 129,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Τσοτυλίου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 130,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Αγιάσματος",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 131,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Αγίων Αναργύρων",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 132,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Ανθούσης",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 133,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Ανθοχωρίου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 134,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Αυγερινού",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 135,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ Βουχωρίνας",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 136,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Βροντής",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 137,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Δαμασκηνιάς",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 138,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Δάφνης",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 139,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Διχειμάρρου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 140,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ Δραγασιάς",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 141,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Ζώνης",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 142,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Κλεισωρείας",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 143,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Κορυφής",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 144,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Κριμηνίου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 145,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Λικνάδων",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 146,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Λούβρης",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 147,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Λουκομίου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 148,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ Μόρφης",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 149,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ Ομαλής",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 150,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Πλακίδας",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 151,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Πολυκαστάνου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 152,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Ροδοχωρίου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 153,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Σταυροδρομίου",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 154,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΤΣΟΤΥΛΙΟΥ",
+      "name_el": "Δ.Κ. Χρυσαυγής",
+      "selected_community_elstat_code": "140305",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 155,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΠΕΝΤΑΛΟΦΟΥ",
+      "name_el": "Δ.Κ. Αγίας Σωτήρας",
+      "selected_community_elstat_code": "140303",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 156,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΠΕΝΤΑΛΟΦΟΥ",
+      "name_el": "Δ.Κ. Βυθού",
+      "selected_community_elstat_code": "140303",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 157,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΠΕΝΤΑΛΟΦΟΥ",
+      "name_el": "Δ.Κ. Διλόφου",
+      "selected_community_elstat_code": "140303",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 158,
+      "page": 6,
+      "source_unit": "Δ.Ε. ΠΕΝΤΑΛΟΦΟΥ",
+      "name_el": "Δ.Κ. Πενταλόφου",
+      "selected_community_elstat_code": "140303",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 159,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΒΛΑΣΤΗΣ",
+      "name_el": "Δ.Κ. Βλάστης",
+      "selected_community_elstat_code": "140404",
+      "confidence": "exact_within_unit"
+    },
+    {
+      "sequence": 160,
+      "page": 7,
+      "source_unit": "Δ.Ε. ΛΙΒΑΔΕΡΟΥ",
+      "name_el": "Δ.Κ. Λιβαδερού",
+      "selected_community_elstat_code": "140503",
+      "confidence": "exact_within_unit"
+    }
+  ],
+  "exceptions": [
+    {
+      "taxi_base_sequence": 1,
+      "source_name_el": "Δ.Κ. Αγ. Χριστοφόρου",
+      "source_page": 3,
+      "source_unit": "Δ.Ε. ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "community_elstat_code": "14040201",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Χριστοφόρου",
+      "method": "documented_variant",
+      "reason": "Abbreviation Αγ. for Αγίου; same Agios Christoforos within municipal unit 140402, source page 3."
+    },
+    {
+      "taxi_base_sequence": 6,
+      "source_name_el": "Δ.Κ. Αγ.Παρασκευής",
+      "source_page": 3,
+      "source_unit": "Δ.Ε. ΑΙΑΝΗΣ",
+      "community_elstat_code": "14010202",
+      "community_name_el": "Δημοτική Κοινότητα Αγίας Παρασκευής",
+      "method": "documented_variant",
+      "reason": "Abbreviation Αγ. for Αγίας; source under municipal unit Aiani 140102, page 3."
+    },
+    {
+      "taxi_base_sequence": 28,
+      "source_name_el": "Δ.Κ. Ποντοκόμης",
+      "source_page": 4,
+      "source_unit": "Δ.Ε. ΔΗΜΗΤΡΙΟΥ",
+      "community_elstat_code": "14010303",
+      "community_name_el": "Δημοτική Κοινότητα Ποντοκώμης",
+      "method": "documented_variant",
+      "reason": "Orthographic difference Ποντοκόμης/Ποντοκώμης; same municipal unit 140103, page 4."
+    },
+    {
+      "taxi_base_sequence": 34,
+      "source_name_el": "Δ.Κ. Κοντοβονίου",
+      "source_page": 4,
+      "source_unit": "Δ.Ε. ΕΛΙΜΕΙΑΣ",
+      "community_elstat_code": "14010406",
+      "community_name_el": "Δημοτική Κοινότητα Κοντοβουνίου",
+      "method": "documented_variant",
+      "reason": "Orthographic difference Κοντοβονίου/Κοντοβουνίου; same municipal unit 140104, page 4."
+    },
+    {
+      "taxi_base_sequence": 40,
+      "source_name_el": "Δ.Κ. Αγίου Δμημητρίου",
+      "source_page": 4,
+      "source_unit": "Δ.Ε. ΕΛΛΗΣΠΟΝΤΟΥ",
+      "community_elstat_code": "14010502",
+      "community_name_el": "Δημοτική Κοινότητα Αγίου Δημητρίου",
+      "method": "documented_variant",
+      "reason": "PDF has typographic error Δμημητρίου; ELSTAT Αγίου Δημητρίου in municipal unit 140105, page 4."
+    },
+    {
+      "taxi_base_sequence": 73,
+      "source_name_el": "Δ.Κ. Ν. Χαραυγής",
+      "source_page": 5,
+      "source_unit": "Δ.Ε. ΚΟΖΑΝΗΣ",
+      "community_elstat_code": "14010121",
+      "community_name_el": "Δημοτική Κοινότητα Χαραυγής",
+      "method": "documented_variant",
+      "reason": "Abbreviation Ν. for Νέας; ELSTAT community Χαραυγής in municipal unit 140101, page 5."
+    }
+  ]
+}

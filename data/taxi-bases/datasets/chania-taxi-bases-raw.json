@@ -1,0 +1,130 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Δήμος Χανίων",
+      "canonical_name_el": "Δήμος Χανίων",
+      "source_text_verbatim": "1) Δήμος Χανίων",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "1) Δήμος Χανίων",
+          "page": 3,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Δήμος Πλατανιά",
+      "canonical_name_el": "Δήμος Πλατανιά",
+      "source_text_verbatim": "2) Δήμος Πλατανιά",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "2) Δήμος Πλατανιά",
+          "page": 3,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Δήμος Σφακίων",
+      "canonical_name_el": "Δήμος Σφακίων",
+      "source_text_verbatim": "3) Δήμος Σφακίων",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "3) Δήμος Σφακίων",
+          "page": 3,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Δήμος Σελίνου",
+      "canonical_name_el": "Δήμος Σελίνου",
+      "source_text_verbatim": "4) Δήμος Σελίνου",
+      "name_page": 3,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Historical short designation Selinos corresponds to Kandanos-Selinos municipality7404, explicitly corroborated by the 2026 table.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "4) Δήμος Σελίνου",
+          "page": 3,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Δήμος Αποκορώνου",
+      "canonical_name_el": "Δήμος Αποκορώνου",
+      "source_text_verbatim": "Καθορίζει ενιαία έδρα ταξί στο Δήμο Αποκορώνου",
+      "name_page": 5,
+      "source_id": "chania-fek-b-1977-2015",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Supersedes independent Apokoronas seats retained in82/2012.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Καθορίζει ενιαία έδρα ταξί στο Δήμο Αποκορώνου",
+          "page": 5,
+          "source_id": "chania-fek-b-1977-2015"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "Δήμος Γαύδου",
+      "canonical_name_el": "Δήμος Γαύδου",
+      "source_text_verbatim": "στον Δήμο Γαύδου",
+      "name_page": 7,
+      "source_id": "chania-fek-b-6700-2022",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Express municipality seat; includes its ELSTAT island records administratively. Does not imply road access, actual service or water-taxi rights.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "στον Δήμο Γαύδου",
+          "page": 7,
+          "source_id": "chania-fek-b-6700-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "Δήμος Κισσάμου",
+      "canonical_name_el": "Δήμος Κισσάμου",
+      "source_text_verbatim": "Εγκρίνει για τον Δήμο Κισσάμου",
+      "name_page": 3,
+      "source_id": "chania-fek-b-3664-2024",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Published merger of existing seats across the Kallikratis municipality, not merely the seven licensed places mentioned in the preamble.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Εγκρίνει για τον Δήμο Κισσάμου",
+          "page": 3,
+          "source_id": "chania-fek-b-3664-2024"
+        }
+      ]
+    }
+  ]
+}

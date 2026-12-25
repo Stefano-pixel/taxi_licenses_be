@@ -1,0 +1,39 @@
+{
+  "regional_unit": "23",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "id": "karditsa-seat-decision-2013",
+      "path": "data/taxi-bases/sources/thessaly/karditsa-seat-decision-2013.pdf",
+      "sha256": "01b1d3c5913314aeaea8408d55acc5e5a0647aeb0d136511c6b5dcfbe89aa39a",
+      "url": "https://argithea.gov.gr/wp-content/uploads/2019/03/edres_fek.pdf",
+      "role": "Territorial table"
+    },
+    {
+      "id": "karditsa-invitation-2024",
+      "path": "data/taxi-bases/sources/thessaly/karditsa-invitation-2024.pdf",
+      "sha256": "0cb7e525ed5a2833e42abbc28f5e89190b3c855f501346f11500440370a81029",
+      "url": "https://www.thessaly.gov.gr/data/anakoin/2024/an5640a.pdf",
+      "role": "2024 subsequent citation of founding decision"
+    }
+  ],
+  "decision": "13/2013; FEK B 313/2013",
+  "territorial_basis": "All included districts are explicit in the territorial table. Complete-seat comparison finds no duplicate district assignment. Explicit settlement exceptions override whole-community inference.",
+  "follow_up": {
+    "source": "karditsa-invitation-2024",
+    "page": 2,
+    "result": "2024 invitation continues to cite the founding territorial decision; licensing maxima do not independently redefine boundaries."
+  },
+  "subsequent_search": "data/taxi-bases/reports/thessaly-23-26-supplemental-evidence.json",
+  "limitations": [
+    "Current regulatory validity and the complete amendment chain through 2026-12-24 have not been exhaustively certified.",
+    "Full-district to current-community relationships use administrative continuity and the complete-seat exclusion cross-check; they are not independent boundary certifications.",
+    "The 2024 invitation p.1 lists 3/2013 but p.2 explicitly cites 13/2013. The territorial source is FEK B313/2013.",
+    "Agioi Apostoloi occurs in more than one historical context; no cross-parent link is inferred from its name alone."
+  ],
+  "historical_continuity": "partial",
+  "current_validity": "not_verified",
+  "unresolved": [],
+  "approval_status": "pending_user_review",
+  "project_database_access": false
+}

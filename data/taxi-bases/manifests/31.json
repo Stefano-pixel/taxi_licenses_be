@@ -1,0 +1,1327 @@
+{
+  "version": 1,
+  "regional_unit": "31",
+  "scope": [
+    "31"
+  ],
+  "sources": [
+    {
+      "id": "central-greece-decision-90-2012",
+      "url": "https://diavgeia.gov.gr/doc/Β4Λ17ΛΗ-Α0Ε",
+      "path": "data/taxi-bases/sources/central-greece/central-greece-decision-90-2012.pdf",
+      "sha256": "0969d8d96f19fcecd886ffdab594260a77a76ec118b68e4f8cf7e1c63e88e148",
+      "bytes": 105436,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "phocis-invitation-2022",
+      "url": "https://www.dorida.gr/wp-content/uploads/ΠΡΟΚΗΡΥΞΗ-ΓΙΑ-ΕΔΧ_ΠΕ-ΦΩΚΙΔΑΣ_20220128_AA-2.pdf",
+      "path": "data/taxi-bases/sources/central-greece/phocis-invitation-2022.pdf",
+      "sha256": "d47f09c086a4dbd738adecdded3146d64c303bd7259eef48de1c6f842475252b",
+      "bytes": 92540,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "phocis-efpalio-merger-110-2021",
+      "url": "https://diavgeia.gov.gr/doc/ΩΞΩ77ΛΗ-Ι0Γ",
+      "path": "data/taxi-bases/sources/central-greece/phocis-efpalio-merger-110-2021.pdf",
+      "sha256": "e406a0613cf7f0349a2c78634375ebbe216ba8ef68c366b266a1a5e4569c1557",
+      "bytes": 347214,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "central-greece-fek-b-824-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200824.pdf",
+      "path": "data/taxi-bases/sources/central-greece/central-greece-fek-b-824-2026.pdf",
+      "sha256": "585110bb43814a4177f72fdc66aedf56a9ff7ff38c81dca0c647b7ab9a2a8fb0",
+      "bytes": 661288,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "phocis-invitation-2026",
+      "url": "https://pste.gov.gr/wp-content/uploads/2026/03/προκηρυξη-για-εδχ_πε-φωκιδασ_20260320-1.pdf",
+      "path": "data/taxi-bases/sources/central-greece/phocis-invitation-2026.pdf",
+      "sha256": "8a79ea6d304b444ebabb6d6c4eef8ec9a010e2ce8f1830164ce788806371c9fb",
+      "bytes": 130350,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "central-greece-gis-155-2016",
+      "url": "https://diavgeia.gov.gr/doc/6Ξ8Ψ7ΛΗ-ΞΡ5",
+      "path": "data/taxi-bases/sources/central-greece/central-greece-gis-155-2016.pdf",
+      "sha256": "06237fa1ac4b70cde6ca9f9eaa18494911a5bb1a4b5d9ccb622384dcbc3250f5",
+      "bytes": 258315,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "gis-contract-amendment-2017",
+      "url": "https://pste.gov.gr/wp-content/uploads/Ω7Ξ67ΛΗ-ΧΟΙ-ΟΡΘΗ-ΕΠΑΝΑΛΗΨΗ.pdf",
+      "path": "data/taxi-bases/sources/central-greece/gis-contract-amendment-2017.pdf",
+      "sha256": "35d169bc9b4e67cdcf107db2014abbd8b7e7040db1e99b44097ddbb4a6aadf3a",
+      "bytes": 921867,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official census community and settlement hierarchy; current code correspondence"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/phocis-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/phocis-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/phocis-taxi-base-municipal-communities.json",
+  "layout_review": {
+    "reviewed_by": "assisted statutory, administrative and visual review; pending user approval",
+    "notes": "Existing territorial tables retained. Historical municipal-member lists reviewed by prefecture; exceptional names, early mergers and post-2012 subdivisions checked on cited rendered pages. Exact extractor strings kept separately.",
+    "source_hashes": {
+      "central-greece-decision-90-2012": "0969d8d96f19fcecd886ffdab594260a77a76ec118b68e4f8cf7e1c63e88e148",
+      "phocis-invitation-2022": "d47f09c086a4dbd738adecdded3146d64c303bd7259eef48de1c6f842475252b",
+      "phocis-efpalio-merger-110-2021": "e406a0613cf7f0349a2c78634375ebbe216ba8ef68c366b266a1a5e4569c1557",
+      "central-greece-fek-b-824-2026": "585110bb43814a4177f72fdc66aedf56a9ff7ff38c81dca0c647b7ab9a2a8fb0",
+      "phocis-invitation-2026": "8a79ea6d304b444ebabb6d6c4eef8ec9a010e2ce8f1830164ce788806371c9fb",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "central-greece-gis-155-2016": "06237fa1ac4b70cde6ca9f9eaa18494911a5bb1a4b5d9ccb622384dcbc3250f5",
+      "gis-contract-amendment-2017": "35d169bc9b4e67cdcf107db2014abbd8b7e7040db1e99b44097ddbb4a6aadf3a",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "The acquired 90/2012 decision maintains existing seats; its detailed territorial annex remains missing. Diavgeia decision metadata lists no attachments. The additional seats are a statutory/administrative reconstruction, not a transcription of the missing annex.",
+      "Article 83(2) of Law 4070/2012, Article 2(4) of Law 3463/2006 and circular A24679/2067 support territorial seats independently of registered taxis. Not appearing in an invitation does not establish zero registered vehicles.",
+      "Former-community to current-community identity is a supported administrative inference using historical membership, current ELSTAT hierarchy and a complete cross-seat exclusion check. Geometrical certification is not required in the absence of a concrete contradiction.",
+      "GIS decision 155/2016 and the 2017 contract amendment concern a study, not operative territorial mergers. The acquired later invitations describe delivered study stages; the complete deliverables and territorial annex were not obtained. Unapproved study proposals are not applied.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Only acquired operative merger decisions are applied; no guarantee is made that no further amendment exists.",
+      "Current regulatory validity and exhaustive amendment-chain completeness through 2026-12-24 are not certified.",
+      "Current ELSTAT administrative hierarchy and complete-table exclusion checks support whole-district continuity; geographical proximity and population alone never establish an assignment.",
+      "Decision 110/2021 explicitly merges Efpalio and lists all 16 communities. The 2022 invitation still lists 11 older seats. The operative merger is applied; unexplained later table inconsistency remains a regulatory-review issue.",
+      "The study proposes four seats for Doris, but only Efpalio is approved by decision 110/2021. No other proposed merger is applied."
+    ],
+    "missing_documents": [
+      "Detailed territorial annex to decision 90/2012.",
+      "Full GIS study delivered under contract 16SYMV005502215, distinguishing approved amendments from proposals."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/phocis-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/phocis-documentary-verification.json",
+      "data/taxi-bases/reports/central-greece-historical-revision.json",
+      "data/taxi-bases/reports/central-greece-supplemental-evidence.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-31001",
+      "name_el": "ΑΜΦΙΣΣΑΣ",
+      "name_en": "Amfissa",
+      "name_latin": "Amfissa"
+    },
+    "2": {
+      "code": "taxi-base-31002",
+      "name_el": "ΓΑΛΑΞΙΔΙΟΥ",
+      "name_en": "Galaxidi",
+      "name_latin": "Galaxidi"
+    },
+    "3": {
+      "code": "taxi-base-31003",
+      "name_el": "ΒΟΥΝΙΧΩΡΑΣ",
+      "name_en": "Vounichora",
+      "name_latin": "Vounichora"
+    },
+    "4": {
+      "code": "taxi-base-31004",
+      "name_el": "ΓΡΑΒΙΑΣ",
+      "name_en": "Gravia",
+      "name_latin": "Gravia"
+    },
+    "5": {
+      "code": "taxi-base-31005",
+      "name_el": "ΚΑΣΤΕΛΛΙΩΝ",
+      "name_en": "Kastellia",
+      "name_latin": "Kastellia"
+    },
+    "6": {
+      "code": "taxi-base-31006",
+      "name_el": "ΜΑΡΙΟΛΑΤΑΣ",
+      "name_en": "Mariolata",
+      "name_latin": "Mariolata"
+    },
+    "7": {
+      "code": "taxi-base-31007",
+      "name_el": "ΔΕΛΦΩΝ",
+      "name_en": "Delfi",
+      "name_latin": "Delfi"
+    },
+    "8": {
+      "code": "taxi-base-31008",
+      "name_el": "ΔΕΣΦΙΝΑΣ",
+      "name_en": "Desfina",
+      "name_latin": "Desfina"
+    },
+    "9": {
+      "code": "taxi-base-31009",
+      "name_el": "ΙΤΕΑΣ",
+      "name_en": "Itea",
+      "name_latin": "Itea"
+    },
+    "10": {
+      "code": "taxi-base-31010",
+      "name_el": "ΚΙΡΡΑΣ",
+      "name_en": "Kirra",
+      "name_latin": "Kirra"
+    },
+    "11": {
+      "code": "taxi-base-31011",
+      "name_el": "ΑΘ.ΔΙΑΚΟΥ",
+      "name_en": "Athanassios Diakos",
+      "name_latin": "Athanassios Diakos"
+    },
+    "12": {
+      "code": "taxi-base-31012",
+      "name_el": "ΜΑΥΡΟΛΙΘΑΡΙΟΥ",
+      "name_en": "Mavrolithari",
+      "name_latin": "Mavrolithari"
+    },
+    "13": {
+      "code": "taxi-base-31013",
+      "name_el": "ΕΠΤΑΛΟΦΟΥ",
+      "name_en": "Eptalofos",
+      "name_latin": "Eptalofos"
+    },
+    "14": {
+      "code": "taxi-base-31014",
+      "name_el": "ΛΙΛΑΙΑΣ",
+      "name_en": "Lilea",
+      "name_latin": "Lilea"
+    },
+    "15": {
+      "code": "taxi-base-31015",
+      "name_el": "ΠΟΛΥΔΡΟΣΟΥ",
+      "name_en": "Polydrossos",
+      "name_latin": "Polydrossos"
+    },
+    "16": {
+      "code": "taxi-base-31016",
+      "name_el": "ΛΙΔΟΡΙΚΙΟΥ",
+      "name_en": "Lidoriki",
+      "name_latin": "Lidoriki"
+    },
+    "17": {
+      "code": "taxi-base-31017",
+      "name_el": "Δημοτικής Ενότητας Ευπαλίου",
+      "name_en": "Municipal Unit of Efpalio",
+      "name_latin": "Municipal Unit of Efpalio"
+    },
+    "28": {
+      "code": "taxi-base-31028",
+      "name_el": "ΑΜΥΓΔΑΛΙΑΣ",
+      "name_en": "Amygdalia",
+      "name_latin": "Amygdalia"
+    },
+    "29": {
+      "code": "taxi-base-31029",
+      "name_el": "ΣΩΤΑΙΝΑΣ",
+      "name_en": "Sotena",
+      "name_latin": "Sotena"
+    },
+    "30": {
+      "code": "taxi-base-31030",
+      "name_el": "ΓΛΥΦΑΔΑΣ",
+      "name_en": "Glyfada",
+      "name_latin": "Glyfada"
+    },
+    "31": {
+      "code": "taxi-base-31031",
+      "name_el": "ΕΡΑΤΕΙΝΗΣ",
+      "name_en": "Eratini",
+      "name_latin": "Eratini"
+    },
+    "32": {
+      "code": "taxi-base-31032",
+      "name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea"
+    },
+    "33": {
+      "code": "taxi-base-31033",
+      "name_el": "ΤΟΛΟΦΩΝΑΣ",
+      "name_en": "Tolofon",
+      "name_latin": "Tolofon"
+    },
+    "34": {
+      "code": "taxi-base-31034",
+      "name_el": "Αγίας Ευθυμίας",
+      "name_en": "Aghia Efthymia",
+      "name_latin": "Aghia Efthymia"
+    },
+    "35": {
+      "code": "taxi-base-31035",
+      "name_el": "Αγίου Γεωργίου",
+      "name_en": "Aghios Georgios",
+      "name_latin": "Aghios Georgios"
+    },
+    "36": {
+      "code": "taxi-base-31036",
+      "name_el": "Αγίου Κωνσταντίνου",
+      "name_en": "Aghios Konstantinos",
+      "name_latin": "Aghios Konstantinos"
+    },
+    "37": {
+      "code": "taxi-base-31037",
+      "name_el": "Δροσοχωρίου",
+      "name_en": "Drossochori",
+      "name_latin": "Drossochori"
+    },
+    "38": {
+      "code": "taxi-base-31038",
+      "name_el": "Ελαιώνος",
+      "name_en": "Eleonas",
+      "name_latin": "Eleonas"
+    },
+    "39": {
+      "code": "taxi-base-31039",
+      "name_el": "Προσηλίου",
+      "name_en": "Prossilio",
+      "name_latin": "Prossilio"
+    },
+    "40": {
+      "code": "taxi-base-31040",
+      "name_el": "Σερνικακίου",
+      "name_en": "Sernikaki",
+      "name_latin": "Sernikaki"
+    },
+    "41": {
+      "code": "taxi-base-31041",
+      "name_el": "Αγίων Πάντων",
+      "name_en": "Aghii Pantes",
+      "name_latin": "Aghii Pantes"
+    },
+    "42": {
+      "code": "taxi-base-31042",
+      "name_el": "Πεντεορίων",
+      "name_en": "Penteoria",
+      "name_latin": "Penteoria"
+    },
+    "43": {
+      "code": "taxi-base-31043",
+      "name_el": "Αποστολιά",
+      "name_en": "Apostolias",
+      "name_latin": "Apostolias"
+    },
+    "44": {
+      "code": "taxi-base-31044",
+      "name_el": "Βαργιάνης",
+      "name_en": "Vargiani",
+      "name_latin": "Vargiani"
+    },
+    "45": {
+      "code": "taxi-base-31045",
+      "name_el": "Καλοσκοπής",
+      "name_en": "Kaloskopi",
+      "name_latin": "Kaloskopi"
+    },
+    "46": {
+      "code": "taxi-base-31046",
+      "name_el": "Οινοχωρίου",
+      "name_en": "Oinochori",
+      "name_latin": "Oinochori"
+    },
+    "47": {
+      "code": "taxi-base-31047",
+      "name_el": "Σκλήθρου",
+      "name_en": "Sklithro",
+      "name_latin": "Sklithro"
+    },
+    "48": {
+      "code": "taxi-base-31048",
+      "name_el": "Χρισσού",
+      "name_en": "Chrisso",
+      "name_latin": "Chrisso"
+    },
+    "49": {
+      "code": "taxi-base-31049",
+      "name_el": "Τριταίας",
+      "name_en": "Tritea",
+      "name_latin": "Tritea"
+    },
+    "50": {
+      "code": "taxi-base-31050",
+      "name_el": "Καστριωτίσσης",
+      "name_en": "Kastriotissa",
+      "name_latin": "Kastriotissa"
+    },
+    "51": {
+      "code": "taxi-base-31051",
+      "name_el": "Μουσουνίτσης",
+      "name_en": "Moussounitsa",
+      "name_latin": "Moussounitsa"
+    },
+    "52": {
+      "code": "taxi-base-31052",
+      "name_el": "Πανουργιά",
+      "name_en": "Panourgias",
+      "name_latin": "Panourgias"
+    },
+    "53": {
+      "code": "taxi-base-31053",
+      "name_el": "Πυράς",
+      "name_en": "Pyra",
+      "name_latin": "Pyra"
+    },
+    "54": {
+      "code": "taxi-base-31054",
+      "name_el": "Στρόμης",
+      "name_en": "Stromi",
+      "name_latin": "Stromi"
+    },
+    "55": {
+      "code": "taxi-base-31055",
+      "name_el": "Αβόρου",
+      "name_en": "Avoros",
+      "name_latin": "Avoros"
+    },
+    "56": {
+      "code": "taxi-base-31056",
+      "name_el": "Βραΐλας",
+      "name_en": "Vraila",
+      "name_latin": "Vraila"
+    },
+    "57": {
+      "code": "taxi-base-31057",
+      "name_el": "Δάφνου",
+      "name_en": "Dafnos",
+      "name_latin": "Dafnos"
+    },
+    "58": {
+      "code": "taxi-base-31058",
+      "name_el": "Διακοπίου",
+      "name_en": "Diakopio",
+      "name_latin": "Diakopio"
+    },
+    "59": {
+      "code": "taxi-base-31059",
+      "name_el": "Δωρικού",
+      "name_en": "Doriko",
+      "name_latin": "Doriko"
+    },
+    "60": {
+      "code": "taxi-base-31060",
+      "name_el": "Καλλίου",
+      "name_en": "Kallio",
+      "name_latin": "Kallio"
+    },
+    "61": {
+      "code": "taxi-base-31061",
+      "name_el": "Καρουτών",
+      "name_en": "Karoutes",
+      "name_latin": "Karoutes"
+    },
+    "62": {
+      "code": "taxi-base-31062",
+      "name_el": "Κονιάκου",
+      "name_en": "Koniakos",
+      "name_latin": "Koniakos"
+    },
+    "63": {
+      "code": "taxi-base-31063",
+      "name_el": "Λευκαδιτίου",
+      "name_en": "Lefkaditio",
+      "name_latin": "Lefkaditio"
+    },
+    "64": {
+      "code": "taxi-base-31064",
+      "name_el": "Μαλανδρίνου",
+      "name_en": "Malandrino",
+      "name_latin": "Malandrino"
+    },
+    "65": {
+      "code": "taxi-base-31065",
+      "name_el": "Πενταπόλεως",
+      "name_en": "Pentapoli",
+      "name_latin": "Pentapoli"
+    },
+    "66": {
+      "code": "taxi-base-31066",
+      "name_el": "Περιθιωτίσσης",
+      "name_en": "Perithiotissa",
+      "name_latin": "Perithiotissa"
+    },
+    "67": {
+      "code": "taxi-base-31067",
+      "name_el": "Στίλιας",
+      "name_en": "Stilia",
+      "name_latin": "Stilia"
+    },
+    "68": {
+      "code": "taxi-base-31068",
+      "name_el": "Συκέας",
+      "name_en": "Sykia",
+      "name_latin": "Sykia"
+    },
+    "69": {
+      "code": "taxi-base-31069",
+      "name_el": "Κροκυλείου",
+      "name_en": "Krokylio",
+      "name_latin": "Krokylio"
+    },
+    "70": {
+      "code": "taxi-base-31070",
+      "name_el": "Αλποχωρίου",
+      "name_en": "Alpochori",
+      "name_latin": "Alpochori"
+    },
+    "71": {
+      "code": "taxi-base-31071",
+      "name_el": "Αρτοτίνας",
+      "name_en": "Artotina",
+      "name_latin": "Artotina"
+    },
+    "72": {
+      "code": "taxi-base-31072",
+      "name_el": "Διχωρίου",
+      "name_en": "Dichori",
+      "name_latin": "Dichori"
+    },
+    "73": {
+      "code": "taxi-base-31073",
+      "name_el": "Ζωριάνου",
+      "name_en": "Zoriano",
+      "name_latin": "Zoriano"
+    },
+    "74": {
+      "code": "taxi-base-31074",
+      "name_el": "Κερασεών",
+      "name_en": "Kerassies",
+      "name_latin": "Kerassies"
+    },
+    "75": {
+      "code": "taxi-base-31075",
+      "name_el": "Κοκκίνου",
+      "name_en": "Kokkino",
+      "name_latin": "Kokkino"
+    },
+    "76": {
+      "code": "taxi-base-31076",
+      "name_el": "Κουπακίου",
+      "name_en": "Koupakio",
+      "name_latin": "Koupakio"
+    },
+    "77": {
+      "code": "taxi-base-31077",
+      "name_el": "Κριατσίου",
+      "name_en": "Kriatsio",
+      "name_latin": "Kriatsio"
+    },
+    "78": {
+      "code": "taxi-base-31078",
+      "name_el": "Πενταγιών",
+      "name_en": "Pentagii",
+      "name_latin": "Pentagii"
+    },
+    "79": {
+      "code": "taxi-base-31079",
+      "name_el": "Περιβολίου",
+      "name_en": "Perivoli",
+      "name_latin": "Perivoli"
+    },
+    "80": {
+      "code": "taxi-base-31080",
+      "name_el": "Τριστένου",
+      "name_en": "Tristeno",
+      "name_latin": "Tristeno"
+    },
+    "81": {
+      "code": "taxi-base-31081",
+      "name_el": "Υψηλού Χωρίου",
+      "name_en": "Ypsilo Chorio",
+      "name_latin": "Ypsilo Chorio"
+    },
+    "82": {
+      "code": "taxi-base-31082",
+      "name_el": "Ελαίας",
+      "name_en": "Elea",
+      "name_latin": "Elea"
+    },
+    "83": {
+      "code": "taxi-base-31083",
+      "name_el": "Μακρινής",
+      "name_en": "Makrini",
+      "name_latin": "Makrini"
+    },
+    "84": {
+      "code": "taxi-base-31084",
+      "name_el": "Μηλέας",
+      "name_en": "Milia",
+      "name_latin": "Milia"
+    },
+    "85": {
+      "code": "taxi-base-31085",
+      "name_el": "Πανόρμου",
+      "name_en": "Panormos",
+      "name_latin": "Panormos"
+    },
+    "86": {
+      "code": "taxi-base-31086",
+      "name_el": "Τριζονίων",
+      "name_en": "Trizonia",
+      "name_latin": "Trizonia"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010101"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.2, seat/table row 1: ΑΜΦΙΣΣΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010201"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.2, seat/table row 2: ΓΑΛΑΞΙΔΙΟΥ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010203"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.2, seat/table row 3: ΒΟΥΝΙΧΩΡΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010301"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.2, seat/table row 4: ΓΡΑΒΙΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010305"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 5: ΚΑΣΤΕΛΛΙΩΝ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010306"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 6: ΜΑΡΙΟΛΑΤΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010401"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 7: ΔΕΛΦΩΝ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010501"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 8: ΔΕΣΦΙΝΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010601"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 9: ΙΤΕΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010602"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 10: ΚΙΡΡΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010702"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 11: ΑΘ.ΔΙΑΚΟΥ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010701"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 12: ΜΑΥΡΟΛΙΘΑΡΙΟΥ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010802"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 13: ΕΠΤΑΛΟΦΟΥ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010803"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 14: ΛΙΛΑΙΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010801"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 15: ΠΟΛΥΔΡΟΣΟΥ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020101"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 16: ΛΙΔΟΡΙΚΙΟΥ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020301",
+        "31020302",
+        "31020303",
+        "31020304",
+        "31020305",
+        "31020306",
+        "31020307",
+        "31020308",
+        "31020309",
+        "31020310",
+        "31020311",
+        "31020312",
+        "31020313",
+        "31020314",
+        "31020315",
+        "31020316"
+      ],
+      "evidence": "phocis-efpalio-merger-110-2021, PDF p.4, seat/table row 17: Δημοτικής Ενότητας Ευπαλίου. The operative decision explicitly adopts the full named administrative boundary; all current child communities are enumerated through ELSTAT. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020103"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 28: ΑΜΥΓΔΑΛΙΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020117"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 29: ΣΩΤΑΙΝΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020402"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 30: ΓΛΥΦΑΔΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020401"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 31: ΕΡΑΤΕΙΝΗΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020404"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 32: ΚΑΛΛΙΘΕΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020408"
+      ],
+      "evidence": "phocis-invitation-2022, PDF p.3, seat/table row 33: ΤΟΛΟΦΩΝΑΣ. The official DK/TK seat row identifies the district. ELSTAT name, municipality and municipal-unit context identify its current community; the complete regional table has no incompatible assignment. Full-district continuity is an administrative inference for development. Current regulatory completeness remains pending review.",
+      "reviewed_by": "assisted source, hierarchy and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010102"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010102, PDF p.210, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010103"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010103, PDF p.210, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010104"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010104, PDF p.210, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010105"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010105, PDF p.211, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010106"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010106, PDF p.211, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010107"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010107, PDF p.211, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010108"
+      ],
+      "evidence": "Historical district 1.48.1, law-2539-1997-institutional-text, PDF p.73: 48.1. Δήμος Αμφίσσης αποτελούμενος από το δήμο Αμφίσσης και τις κοινότητες:\n1. Αγίας Ευθυμίας, 2. Αγίου Γεωργίου, 3. Αγίου Κωνσταντίνου, 4. Δροσοχωρίου, 5.\nΕλαιώνος, 6. Προσηλίου, 7. Σερνικακίου, οι οποίοι καταργούνται. 'Εδρα του δήμου\nορίζεται ο οικισμός 'Αμφισσα του τέως δήμου Αμφίσσης.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010108, PDF p.211, identifies the same community within Δημοτική ενότητα Αμφίσσης. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010202"
+      ],
+      "evidence": "Historical district 1.48.3, law-2539-1997-institutional-text, PDF p.73: 48.3. Δήμος Γαλαξιδίου αποτελούμενος από το δήμο Γαλαξιδίου και τις κοινότητες:\n1. Αγίων Πάντων, 2. Βουνιχώρας, 3. Πεντεορίων, οι οποίοι καταργούνται. 'Εδρα\nτου δήμου ορίζεται ο οικισμός Γαλαξίδι του τέως δήμου Γαλαξιδίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010202, PDF p.211, identifies the same community within Δημοτική ενότητα Γαλαξιδίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010204"
+      ],
+      "evidence": "Historical district 1.48.3, law-2539-1997-institutional-text, PDF p.73: 48.3. Δήμος Γαλαξιδίου αποτελούμενος από το δήμο Γαλαξιδίου και τις κοινότητες:\n1. Αγίων Πάντων, 2. Βουνιχώρας, 3. Πεντεορίων, οι οποίοι καταργούνται. 'Εδρα\nτου δήμου ορίζεται ο οικισμός Γαλαξίδι του τέως δήμου Γαλαξιδίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010204, PDF p.211, identifies the same community within Δημοτική ενότητα Γαλαξιδίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010302"
+      ],
+      "evidence": "Historical district 1.48.4, law-2539-1997-institutional-text, PDF p.74: 48.4. Δήμος Γραβιάς αποτελούμενος από τις κοινότητες: 1. Αποστολιά, 2.\nΒαργιάνης, 3. Γραβιάς, 4. Καλοσκοπής, 5. Καστελλίων, 6. Μαριολάτας, 7.\nΟινοχωρίου, 8. Σκλήθρου, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Γραβιά της τέως κοινότητας Γραβιάς.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010302, PDF p.211, identifies the same community within Δημοτική ενότητα Γραβιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010303"
+      ],
+      "evidence": "Historical district 1.48.4, law-2539-1997-institutional-text, PDF p.74: 48.4. Δήμος Γραβιάς αποτελούμενος από τις κοινότητες: 1. Αποστολιά, 2.\nΒαργιάνης, 3. Γραβιάς, 4. Καλοσκοπής, 5. Καστελλίων, 6. Μαριολάτας, 7.\nΟινοχωρίου, 8. Σκλήθρου, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Γραβιά της τέως κοινότητας Γραβιάς.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010303, PDF p.211, identifies the same community within Δημοτική ενότητα Γραβιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010304"
+      ],
+      "evidence": "Historical district 1.48.4, law-2539-1997-institutional-text, PDF p.74: 48.4. Δήμος Γραβιάς αποτελούμενος από τις κοινότητες: 1. Αποστολιά, 2.\nΒαργιάνης, 3. Γραβιάς, 4. Καλοσκοπής, 5. Καστελλίων, 6. Μαριολάτας, 7.\nΟινοχωρίου, 8. Σκλήθρου, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Γραβιά της τέως κοινότητας Γραβιάς.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010304, PDF p.211, identifies the same community within Δημοτική ενότητα Γραβιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010307"
+      ],
+      "evidence": "Historical district 1.48.4, law-2539-1997-institutional-text, PDF p.74: 48.4. Δήμος Γραβιάς αποτελούμενος από τις κοινότητες: 1. Αποστολιά, 2.\nΒαργιάνης, 3. Γραβιάς, 4. Καλοσκοπής, 5. Καστελλίων, 6. Μαριολάτας, 7.\nΟινοχωρίου, 8. Σκλήθρου, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Γραβιά της τέως κοινότητας Γραβιάς.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010307, PDF p.211, identifies the same community within Δημοτική ενότητα Γραβιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010308"
+      ],
+      "evidence": "Historical district 1.48.4, law-2539-1997-institutional-text, PDF p.74: 48.4. Δήμος Γραβιάς αποτελούμενος από τις κοινότητες: 1. Αποστολιά, 2.\nΒαργιάνης, 3. Γραβιάς, 4. Καλοσκοπής, 5. Καστελλίων, 6. Μαριολάτας, 7.\nΟινοχωρίου, 8. Σκλήθρου, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Γραβιά της τέως κοινότητας Γραβιάς.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010308, PDF p.211, identifies the same community within Δημοτική ενότητα Γραβιάς. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010402"
+      ],
+      "evidence": "Historical district 1.48.5, law-2539-1997-institutional-text, PDF p.74: 48.5. Δήμος Δελφών αποτελούμενος από το δήμο Δελφών και την κοινότητα\nΧρισσού, οι οποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Δελφοί του\nτέως δήμου Δελφών.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010402, PDF p.212, identifies the same community within Δημοτική ενότητα Δελφών. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010603"
+      ],
+      "evidence": "Historical district 1.48.7, law-2539-1997-institutional-text, PDF p.74: 48.7. Δήμος Ιτέας αποτελούμενος από το δήμο Ιτέας και τις κοινότητες: 1. Κίρρας,\n2. Τριταίας, οι οποίοι καταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Ιτέα του\nτέως δήμου Ιτέας.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010603, PDF p.212, identifies the same community within Δημοτική ενότητα Ιτέας. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010703"
+      ],
+      "evidence": "Historical district 1.48.8, law-2539-1997-institutional-text, PDF p.74: 48.8. Δήμος Καλλιέων αποτελούμενος από τις κοινότητες: 1. Αθανασίου Διάκου, 2.\nΚαστριωτίσσης, 3. Μαυρολιθαρίου, 4. Μουσουνίτσης, 5. Πανουργιά, 6. Πυράς, 7.\nΣτρόμης, οι οποίες καταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Μαυρολιθάρι\nτης τέως κοινότητας Μαυρολιθαρίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010703, PDF p.212, identifies the same community within Δημοτική ενότητα Καλλιέων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010704"
+      ],
+      "evidence": "Historical district 1.48.8, law-2539-1997-institutional-text, PDF p.74: 48.8. Δήμος Καλλιέων αποτελούμενος από τις κοινότητες: 1. Αθανασίου Διάκου, 2.\nΚαστριωτίσσης, 3. Μαυρολιθαρίου, 4. Μουσουνίτσης, 5. Πανουργιά, 6. Πυράς, 7.\nΣτρόμης, οι οποίες καταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Μαυρολιθάρι\nτης τέως κοινότητας Μαυρολιθαρίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010704, PDF p.212, identifies the same community within Δημοτική ενότητα Καλλιέων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010705"
+      ],
+      "evidence": "Historical district 1.48.8, law-2539-1997-institutional-text, PDF p.74: 48.8. Δήμος Καλλιέων αποτελούμενος από τις κοινότητες: 1. Αθανασίου Διάκου, 2.\nΚαστριωτίσσης, 3. Μαυρολιθαρίου, 4. Μουσουνίτσης, 5. Πανουργιά, 6. Πυράς, 7.\nΣτρόμης, οι οποίες καταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Μαυρολιθάρι\nτης τέως κοινότητας Μαυρολιθαρίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010705, PDF p.212, identifies the same community within Δημοτική ενότητα Καλλιέων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010706"
+      ],
+      "evidence": "Historical district 1.48.8, law-2539-1997-institutional-text, PDF p.74: 48.8. Δήμος Καλλιέων αποτελούμενος από τις κοινότητες: 1. Αθανασίου Διάκου, 2.\nΚαστριωτίσσης, 3. Μαυρολιθαρίου, 4. Μουσουνίτσης, 5. Πανουργιά, 6. Πυράς, 7.\nΣτρόμης, οι οποίες καταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Μαυρολιθάρι\nτης τέως κοινότητας Μαυρολιθαρίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010706, PDF p.212, identifies the same community within Δημοτική ενότητα Καλλιέων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "31010707"
+      ],
+      "evidence": "Historical district 1.48.8, law-2539-1997-institutional-text, PDF p.74: 48.8. Δήμος Καλλιέων αποτελούμενος από τις κοινότητες: 1. Αθανασίου Διάκου, 2.\nΚαστριωτίσσης, 3. Μαυρολιθαρίου, 4. Μουσουνίτσης, 5. Πανουργιά, 6. Πυράς, 7.\nΣτρόμης, οι οποίες καταργούνται 'Εδρα του δήμου ορίζεται ο οικισμός Μαυρολιθάρι\nτης τέως κοινότητας Μαυρολιθαρίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31010707, PDF p.212, identifies the same community within Δημοτική ενότητα Καλλιέων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020102"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020102, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020104"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020104, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020105"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020105, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020106"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020106, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020107"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020107, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020108"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020108, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020109"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020109, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020110"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020110, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020111"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020111, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020112"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020112, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020113"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020113, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020114"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020114, PDF p.213, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020115"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020115, PDF p.214, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020116"
+      ],
+      "evidence": "Historical district 1.48.9, law-2539-1997-institutional-text, PDF p.74: 48.9. Δήμος Λιδορικίου αποτελούμενος από το δήμο Λιδορικίου και τις κοινότητες:\n1. Αβόρου, 2. Αμυγδαλιάς, 3. Βραϊλας, 4. Δάφνου. 5. Διακοπίου, 6. Δωρικού, 7.\nΚαλλίου, 8. Καρουτών, 9. Κονιάκου, 10. Λευκαδιτίου, 11. Μαλανδρίνου, 12.\nΠενταπόλεως, 13. Περιθιωτίσσης, 14. Στίλιας, 15. Συκέας, 16. Σωταίνης, οι οποίοι\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Λιδορίκι του τέως δήμου\nΛιδορικίου.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020116, PDF p.214, identifies the same community within Δημοτική ενότητα Λιδωρικίου. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020201"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020201, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020202"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020202, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020203"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020203, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020204"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020204, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020205"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020205, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020206"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020206, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020207"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020207, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020208"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020208, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020209"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020209, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020210"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020210, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020211"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020211, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020212"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020212, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020213"
+      ],
+      "evidence": "Historical district 1.48.2, law-2539-1997-institutional-text, PDF p.73: 48.2. Δήμος Βαρδουσίων αποτελούμενος από τις κοινότητες: 1. Αλποχωρίου\n(Αλεποχωρίου), 2. Αρτοτίνας, 3. Διχωρίου, 4. Ζοριάνου, 5.\nΚερασεών, 6. Κοκκίνου, 7. Κουπακίου, 8. Κριατσίου, 9. Κροκυλείου, 10.\nΠενταγιών, 11. Περιβολίου, 12. Τριστένου, 13. Υψηλού Χωρίου, οι οποίες\nκαταργούνται. 'Εδρα του δήμου ορίζεται ο οικισμός Κροκύλειο της τέως κοινότητας\nΚροκυλείου.\n(Σημείωση : Το όνομα του Δημοτικού Διαμερίσματος Ζοριάνου του Δήμου\nΒαρδουσίων του Ν. Φωκίδος του υποεδαφίου 4 του εδαφίου 482 της περιπτώσεως\nΑ΄ της παραγράφου 48 του άρθρου 1 του Ν.2539/97 (Α΄ 244) διορθώνεται στο\nορθό «Δημοτικό Διαμέρισμα Ζωριάνου» - ΜΕ ΤΟ Π.Δ. 124/02, ΦΕΚ-106 Α')\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020213, PDF p.214, identifies the same community within Δημοτική ενότητα Βαρδουσίων. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020403"
+      ],
+      "evidence": "Historical district 1.48.11, law-2539-1997-institutional-text, PDF p.74: 48.11. Δήμος Τολοφώνος αποτελούμενος από τις κοινότητες: 1. Γλυφάδας, 2.\nΕλαίας, 3. Ερατεινής, 4. Καλλιθέος, 5. Μακρινής, 6. Μηλέας, 7. Πανόρμου, 8.\nΤολοφώνος, 9. Τριζονίων, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Ερατεινή της τέως κοινότητας Ερατεινής.\nΓ. Η κοινότητα Δεσφίνας αναγνωρίζεται σε δήμο με όνομα, έδρα και εδαφική\nπεριφέρεια αυτά της τέως κοινότητας.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020403, PDF p.215, identifies the same community within Δημοτική ενότητα Τολοφώνος. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020405"
+      ],
+      "evidence": "Historical district 1.48.11, law-2539-1997-institutional-text, PDF p.74: 48.11. Δήμος Τολοφώνος αποτελούμενος από τις κοινότητες: 1. Γλυφάδας, 2.\nΕλαίας, 3. Ερατεινής, 4. Καλλιθέος, 5. Μακρινής, 6. Μηλέας, 7. Πανόρμου, 8.\nΤολοφώνος, 9. Τριζονίων, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Ερατεινή της τέως κοινότητας Ερατεινής.\nΓ. Η κοινότητα Δεσφίνας αναγνωρίζεται σε δήμο με όνομα, έδρα και εδαφική\nπεριφέρεια αυτά της τέως κοινότητας.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020405, PDF p.216, identifies the same community within Δημοτική ενότητα Τολοφώνος. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020406"
+      ],
+      "evidence": "Historical district 1.48.11, law-2539-1997-institutional-text, PDF p.74: 48.11. Δήμος Τολοφώνος αποτελούμενος από τις κοινότητες: 1. Γλυφάδας, 2.\nΕλαίας, 3. Ερατεινής, 4. Καλλιθέος, 5. Μακρινής, 6. Μηλέας, 7. Πανόρμου, 8.\nΤολοφώνος, 9. Τριζονίων, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Ερατεινή της τέως κοινότητας Ερατεινής.\nΓ. Η κοινότητα Δεσφίνας αναγνωρίζεται σε δήμο με όνομα, έδρα και εδαφική\nπεριφέρεια αυτά της τέως κοινότητας.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020406, PDF p.216, identifies the same community within Δημοτική ενότητα Τολοφώνος. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020407"
+      ],
+      "evidence": "Historical district 1.48.11, law-2539-1997-institutional-text, PDF p.74: 48.11. Δήμος Τολοφώνος αποτελούμενος από τις κοινότητες: 1. Γλυφάδας, 2.\nΕλαίας, 3. Ερατεινής, 4. Καλλιθέος, 5. Μακρινής, 6. Μηλέας, 7. Πανόρμου, 8.\nΤολοφώνος, 9. Τριζονίων, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Ερατεινή της τέως κοινότητας Ερατεινής.\nΓ. Η κοινότητα Δεσφίνας αναγνωρίζεται σε δήμο με όνομα, έδρα και εδαφική\nπεριφέρεια αυτά της τέως κοινότητας.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020407, PDF p.216, identifies the same community within Δημοτική ενότητα Τολοφώνος. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "31020409"
+      ],
+      "evidence": "Historical district 1.48.11, law-2539-1997-institutional-text, PDF p.74: 48.11. Δήμος Τολοφώνος αποτελούμενος από τις κοινότητες: 1. Γλυφάδας, 2.\nΕλαίας, 3. Ερατεινής, 4. Καλλιθέος, 5. Μακρινής, 6. Μηλέας, 7. Πανόρμου, 8.\nΤολοφώνος, 9. Τριζονίων, οι οποίες καταργούνται. 'Εδρα του δήμου ορίζεται ο\nοικισμός Ερατεινή της τέως κοινότητας Ερατεινής.\nΓ. Η κοινότητα Δεσφίνας αναγνωρίζεται σε δήμο με όνομα, έδρα και εδαφική\nπεριφέρεια αυτά της τέως κοινότητας.\n. Law 4070/2012 article 83(2)(a), Law 3463/2006 article 2(4), circular A24679/2067 p.2 and maintenance decision 90/2012 p.2 supply the positive statutory basis for a territorial seat, even when absent from license invitations. Current ELSTAT 31020409, PDF p.216, identifies the same community within Δημοτική ενότητα Τολοφώνος. All acquired seat rows, adopted administrative mergers and explicit settlement exceptions were compared: no competing assignment covers this community or its settlements. Exclusion corroborates the positive historical basis; absence alone is not used as proof. This is an administrative inference for development, pending review of the missing 90/2012 annex and complete subsequent amendment chain.",
+      "reviewed_by": "assisted statutory, administrative and visual review; pending user approval"
+    }
+  ],
+  "accepted_anomalies": [],
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/phocis-taxi-bases.json": "75fac169b4bdcef554021e86fc2f8ba32f99e492f39254a402016e2068e0a8f0",
+    "data/taxi-bases/datasets/phocis-taxi-base-municipal-communities.json": "39ac6460d9aa9fb89133f395949ef6b0eaf8bd3236e331d0444c7832b9111a24"
+  },
+  "approval": {
+    "approval_status": "pending_user_review"
+  }
+}

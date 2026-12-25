@@ -1,4 +1,4 @@
-import { sql } from 'drizzle-orm';
+import { relations, sql } from 'drizzle-orm';
 import {
   boolean,
   check,
@@ -15,7 +15,7 @@ import {
   uuid,
   varchar,
 } from 'drizzle-orm/pg-core';
-import { cities } from './geographical-places.schema';
+import { taxiBases } from './taxi-bases.schema';
 import { users } from './users.schema';
 
 const bytea = customType<{ data: Buffer; driverData: Buffer }>({
@@ -31,11 +31,14 @@ export const taxiLicenses = pgTable(
   'taxi_licenses',
   {
     id: uuid('id').defaultRandom().primaryKey(),
-    cityId: integer('city_id')
+    taxiBaseId: integer('taxi_base_id')
       .notNull()
-      .references(() => cities.id),
+      .references(() => taxiBases.id, {
+        onDelete: 'no action',
+        onUpdate: 'no action',
+      }),
     ownerUserId: uuid('owner_user_id').references(() => users.id, {
-      onDelete: 'set null',
+      onDelete: 'cascade',
     }),
     email: varchar('email', { length: 320 }),
     phone: varchar('phone', { length: 30 }),
@@ -56,6 +59,7 @@ export const taxiLicenses = pgTable(
       .defaultNow(),
   },
   (table) => [
+    index('taxi_licenses_taxi_base_id_idx').on(table.taxiBaseId),
     index('taxi_licenses_owner_created_idx').on(
       table.ownerUserId,
       table.createdAt,
@@ -109,3 +113,10 @@ export const vehiclePhotos = pgTable(
 
 export type TaxiLicense = typeof taxiLicenses.$inferSelect;
 export type NewTaxiLicense = typeof taxiLicenses.$inferInsert;
+
+export const taxiLicensesRelations = relations(taxiLicenses, ({ one }) => ({
+  taxiBase: one(taxiBases, {
+    fields: [taxiLicenses.taxiBaseId],
+    references: [taxiBases.id],
+  }),
+}));

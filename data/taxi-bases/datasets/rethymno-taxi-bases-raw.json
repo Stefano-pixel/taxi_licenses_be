@@ -1,0 +1,112 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Δήμος Ανωγείων",
+      "canonical_name_el": "Δήμος Ανωγείων",
+      "source_text_verbatim": "1. Δήμος Ανωγείων",
+      "name_page": 2,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "1. Δήμος Ανωγείων",
+          "page": 2,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Δημοτική Ενότητα Αρκαδίου Δήμου Ρεθύμνου",
+      "canonical_name_el": "Δημοτική Ενότητα Αρκαδίου Δήμου Ρεθύμνου",
+      "source_text_verbatim": "2. Δημοτική Ενότητα Αρκαδίου Δήμου Ρεθύμνου",
+      "name_page": 2,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Arkadi remains distinct from the remaining Rethymno units, corroborated in FEKB462/2026.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "2. Δημοτική Ενότητα Αρκαδίου Δήμου Ρεθύμνου",
+          "page": 2,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "Δήμος Μυλοποτάμου",
+      "canonical_name_el": "Δήμος Μυλοποτάμου",
+      "source_text_verbatim": "3. Δήμος Μυλοποτάμου",
+      "name_page": 2,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "3. Δήμος Μυλοποτάμου",
+          "page": 2,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "Δήμος Αμαρίου",
+      "canonical_name_el": "Δήμος Αμαρίου",
+      "source_text_verbatim": "4. Δήμος Αμαρίου",
+      "name_page": 2,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "4. Δήμος Αμαρίου",
+          "page": 2,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "Δήμος Αγίου Βασιλείου",
+      "canonical_name_el": "Δήμος Αγίου Βασιλείου",
+      "source_text_verbatim": "5. Δήμος Αγίου Βασιλείου",
+      "name_page": 2,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. ",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "5. Δήμος Αγίου Βασιλείου",
+          "page": 2,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "Δήμος Ρεθύμνης (τέως Δήμοι Ρεθύμνης - Νικηφόρου Φωκά - Λαππαίων)",
+      "canonical_name_el": "Δήμος Ρεθύμνης (τέως Δήμοι Ρεθύμνης - Νικηφόρου Φωκά - Λαππαίων)",
+      "source_text_verbatim": "6. Δήμος Ρεθύμνης (τέως Δήμοι Ρεθύμνης − Νικηφόρου",
+      "name_page": 2,
+      "source_id": "crete-fek-b-2060-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical heading omits numbering/punctuation and joins line wraps where necessary; verbatim anchor unchanged. Canonical heading joins the next visual line; exact first extracted line is retained for source verification. Arkadi excluded positively by clause 2.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "6. Δήμος Ρεθύμνης (τέως Δήμοι Ρεθύμνης − Νικηφόρου",
+          "page": 2,
+          "source_id": "crete-fek-b-2060-2012"
+        }
+      ]
+    }
+  ]
+}

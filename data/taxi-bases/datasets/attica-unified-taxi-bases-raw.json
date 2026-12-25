@@ -1,0 +1,22 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "canonical_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "name_page": 36,
+      "source_id": "law-4663-2020",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the territorial designation; exact source anchor is retained separately. The unified label expands the statutory exclusion; Galatas follows the adopted correction, not the superseded Troizina label.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+          "page": 36,
+          "source_id": "law-4663-2020"
+        }
+      ]
+    }
+  ]
+}

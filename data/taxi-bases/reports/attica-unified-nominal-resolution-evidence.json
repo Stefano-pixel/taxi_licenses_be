@@ -1,0 +1,4501 @@
+{
+  "owner_manifest": "45",
+  "scope": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "associations": [
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45010000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αθηναίων",
+      "municipality_elstat_code": "4501",
+      "municipal_unit_elstat_code": "450100",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 355,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Βύρωνος",
+      "municipality_elstat_code": "4502",
+      "municipal_unit_elstat_code": "450200",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45030000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Γαλατσίου",
+      "municipality_elstat_code": "4503",
+      "municipal_unit_elstat_code": "450300",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45040101",
+      "name_el": "Δημοτική Κοινότητα Δάφνης",
+      "municipality_elstat_code": "4504",
+      "municipal_unit_elstat_code": "450401",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45040201",
+      "name_el": "Δημοτική Κοινότητα Υμηττού",
+      "municipality_elstat_code": "4504",
+      "municipal_unit_elstat_code": "450402",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45050000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ζωγράφου",
+      "municipality_elstat_code": "4505",
+      "municipal_unit_elstat_code": "450500",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45060000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ηλιουπόλεως",
+      "municipality_elstat_code": "4506",
+      "municipal_unit_elstat_code": "450600",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45070000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Καισαριανής",
+      "municipality_elstat_code": "4507",
+      "municipal_unit_elstat_code": "450700",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45080101",
+      "name_el": "Δημοτική Κοινότητα Νέας Φιλαδελφείας",
+      "municipality_elstat_code": "4508",
+      "municipal_unit_elstat_code": "450801",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "45080201",
+      "name_el": "Δημοτική Κοινότητα Νέας Χαλκηδόνος",
+      "municipality_elstat_code": "4508",
+      "municipal_unit_elstat_code": "450802",
+      "regional_unit_elstat_code": "45",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46010000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αμαρουσίου",
+      "municipality_elstat_code": "4601",
+      "municipal_unit_elstat_code": "460100",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αγίας Παρασκευής",
+      "municipality_elstat_code": "4602",
+      "municipal_unit_elstat_code": "460200",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46030000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Βριλησσίων",
+      "municipality_elstat_code": "4603",
+      "municipal_unit_elstat_code": "460300",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 356,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46040000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ηρακλείου",
+      "municipality_elstat_code": "4604",
+      "municipal_unit_elstat_code": "460400",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46050101",
+      "name_el": "Δημοτική Κοινότητα Κηφισιάς",
+      "municipality_elstat_code": "4605",
+      "municipal_unit_elstat_code": "460501",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46050201",
+      "name_el": "Δημοτική Κοινότητα Εκάλης",
+      "municipality_elstat_code": "4605",
+      "municipal_unit_elstat_code": "460502",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46050301",
+      "name_el": "Δημοτική Κοινότητα Νέας Ερυθραίας",
+      "municipality_elstat_code": "4605",
+      "municipal_unit_elstat_code": "460503",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46060101",
+      "name_el": "Δημοτική Κοινότητα Πεύκης",
+      "municipality_elstat_code": "4606",
+      "municipal_unit_elstat_code": "460601",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46060201",
+      "name_el": "Δημοτική Κοινότητα Λυκοβρύσεως",
+      "municipality_elstat_code": "4606",
+      "municipal_unit_elstat_code": "460602",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46070000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Μεταμορφώσεως",
+      "municipality_elstat_code": "4607",
+      "municipal_unit_elstat_code": "460700",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46080000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Νέας Ιωνίας",
+      "municipality_elstat_code": "4608",
+      "municipal_unit_elstat_code": "460800",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46090101",
+      "name_el": "Δημοτική Κοινότητα Χολαργού",
+      "municipality_elstat_code": "4609",
+      "municipal_unit_elstat_code": "460901",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46090201",
+      "name_el": "Δημοτική Κοινότητα Παπάγου",
+      "municipality_elstat_code": "4609",
+      "municipal_unit_elstat_code": "460902",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46100101",
+      "name_el": "Δημοτική Κοινότητα Μελισσίων",
+      "municipality_elstat_code": "4610",
+      "municipal_unit_elstat_code": "461001",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46100201",
+      "name_el": "Δημοτική Κοινότητα Νέας Πεντέλης",
+      "municipality_elstat_code": "4610",
+      "municipal_unit_elstat_code": "461002",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 357,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46100301",
+      "name_el": "Δημοτική Κοινότητα Πεντέλης",
+      "municipality_elstat_code": "4610",
+      "municipal_unit_elstat_code": "461003",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46110101",
+      "name_el": "Δημοτική Κοινότητα Ψυχικού",
+      "municipality_elstat_code": "4611",
+      "municipal_unit_elstat_code": "461101",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46110201",
+      "name_el": "Δημοτική Κοινότητα Νέου Ψυχικού",
+      "municipality_elstat_code": "4611",
+      "municipal_unit_elstat_code": "461102",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46110301",
+      "name_el": "Δημοτική Κοινότητα Φιλοθέης",
+      "municipality_elstat_code": "4611",
+      "municipal_unit_elstat_code": "461103",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "46120000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Χαλανδρίου",
+      "municipality_elstat_code": "4612",
+      "municipal_unit_elstat_code": "461200",
+      "regional_unit_elstat_code": "46",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47010000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Περιστερίου",
+      "municipality_elstat_code": "4701",
+      "municipal_unit_elstat_code": "470100",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αγίας Βαρβάρας",
+      "municipality_elstat_code": "4702",
+      "municipal_unit_elstat_code": "470200",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47030101",
+      "name_el": "Δημοτική Κοινότητα Αγίων Αναργύρων",
+      "municipality_elstat_code": "4703",
+      "municipal_unit_elstat_code": "470301",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47030201",
+      "name_el": "Δημοτική Κοινότητα Καματερού",
+      "municipality_elstat_code": "4703",
+      "municipal_unit_elstat_code": "470302",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47040000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αιγάλεω",
+      "municipality_elstat_code": "4704",
+      "municipal_unit_elstat_code": "470400",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47050000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ιλίου",
+      "municipality_elstat_code": "4705",
+      "municipal_unit_elstat_code": "470500",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47060000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Πετρουπόλεως",
+      "municipality_elstat_code": "4706",
+      "municipal_unit_elstat_code": "470600",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 358,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "47070000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Χαϊδαρίου",
+      "municipality_elstat_code": "4707",
+      "municipal_unit_elstat_code": "470700",
+      "regional_unit_elstat_code": "47",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48010000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Καλλιθέας",
+      "municipality_elstat_code": "4801",
+      "municipal_unit_elstat_code": "480100",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αγίου Δημητρίου",
+      "municipality_elstat_code": "4802",
+      "municipal_unit_elstat_code": "480200",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48030000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αλίμου",
+      "municipality_elstat_code": "4803",
+      "municipal_unit_elstat_code": "480300",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48040000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Γλυφάδας",
+      "municipality_elstat_code": "4804",
+      "municipal_unit_elstat_code": "480400",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48050101",
+      "name_el": "Δημοτική Κοινότητα Αργυρούπολης",
+      "municipality_elstat_code": "4805",
+      "municipal_unit_elstat_code": "480501",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48050201",
+      "name_el": "Δημοτική Κοινότητα Ελληνικού",
+      "municipality_elstat_code": "4805",
+      "municipal_unit_elstat_code": "480502",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48060101",
+      "name_el": "Δημοτική Κοινότητα Μοσχάτου",
+      "municipality_elstat_code": "4806",
+      "municipal_unit_elstat_code": "480601",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48060201",
+      "name_el": "Δημοτική Κοινότητα Ταύρου",
+      "municipality_elstat_code": "4806",
+      "municipal_unit_elstat_code": "480602",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48070000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Νέας Σμύρνης",
+      "municipality_elstat_code": "4807",
+      "municipal_unit_elstat_code": "480700",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "48080000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Παλαιού Φαλήρου",
+      "municipality_elstat_code": "4808",
+      "municipal_unit_elstat_code": "480800",
+      "regional_unit_elstat_code": "48",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 359,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49010101",
+      "name_el": "Δημοτική Κοινότητα Αχαρνών",
+      "municipality_elstat_code": "4901",
+      "municipal_unit_elstat_code": "490101",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49010201",
+      "name_el": "Δημοτική Κοινότητα Θρακομακεδόνων",
+      "municipality_elstat_code": "4901",
+      "municipal_unit_elstat_code": "490102",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49020101",
+      "name_el": "Δημοτική Κοινότητα Βούλας",
+      "municipality_elstat_code": "4902",
+      "municipal_unit_elstat_code": "490201",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49020201",
+      "name_el": "Δημοτική Κοινότητα Βάρης",
+      "municipality_elstat_code": "4902",
+      "municipal_unit_elstat_code": "490202",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49020301",
+      "name_el": "Δημοτική Κοινότητα Βουλιαγμένης",
+      "municipality_elstat_code": "4902",
+      "municipal_unit_elstat_code": "490203",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030101",
+      "name_el": "Δημοτική Κοινότητα Αγίου Στεφάνου",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490301",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030201",
+      "name_el": "Δημοτική Κοινότητα Ανοίξεως",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490302",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030301",
+      "name_el": "Δημοτική Κοινότητα Διονύσου",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490303",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030401",
+      "name_el": "Δημοτική Κοινότητα Δροσιάς",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490304",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030501",
+      "name_el": "Δημοτική Κοινότητα Κρυονερίου",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490305",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030601",
+      "name_el": "Δημοτική Κοινότητα Ροδοπόλεως",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490306",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49030701",
+      "name_el": "Δημοτική Κοινότητα Σταμάτας",
+      "municipality_elstat_code": "4903",
+      "municipal_unit_elstat_code": "490307",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 360,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49040000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Κρωπίας",
+      "municipality_elstat_code": "4904",
+      "municipal_unit_elstat_code": "490400",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 361,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49050101",
+      "name_el": "Δημοτική Κοινότητα Λαυρεωτικής",
+      "municipality_elstat_code": "4905",
+      "municipal_unit_elstat_code": "490501",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 361,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 12,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49050201",
+      "name_el": "Δημοτική Κοινότητα Αγίου Κωνσταντίνου",
+      "municipality_elstat_code": "4905",
+      "municipal_unit_elstat_code": "490502",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 361,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49050301",
+      "name_el": "Δημοτική Κοινότητα Κερατέας",
+      "municipality_elstat_code": "4905",
+      "municipal_unit_elstat_code": "490503",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 361,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 63,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49060101",
+      "name_el": "Δημοτική Κοινότητα Μαραθώνος",
+      "municipality_elstat_code": "4906",
+      "municipal_unit_elstat_code": "490601",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 363,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 8,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49060201",
+      "name_el": "Δημοτική Κοινότητα Βαρνάβα",
+      "municipality_elstat_code": "4906",
+      "municipal_unit_elstat_code": "490602",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 363,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 8,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49060301",
+      "name_el": "Δημοτική Κοινότητα Γραμματικού",
+      "municipality_elstat_code": "4906",
+      "municipal_unit_elstat_code": "490603",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 363,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49060401",
+      "name_el": "Δημοτική Κοινότητα Νέας Μάκρης",
+      "municipality_elstat_code": "4906",
+      "municipal_unit_elstat_code": "490604",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 363,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49070000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Μαρκοπούλου Μεσογαίας",
+      "municipality_elstat_code": "4907",
+      "municipal_unit_elstat_code": "490700",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 363,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49080101",
+      "name_el": "Δημοτική Κοινότητα Παιανίας",
+      "municipality_elstat_code": "4908",
+      "municipal_unit_elstat_code": "490801",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 363,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49080201",
+      "name_el": "Δημοτική Κοινότητα Γλυκών Νερών",
+      "municipality_elstat_code": "4908",
+      "municipal_unit_elstat_code": "490802",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49090101",
+      "name_el": "Δημοτική Κοινότητα Γέρακα",
+      "municipality_elstat_code": "4909",
+      "municipal_unit_elstat_code": "490901",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49090201",
+      "name_el": "Δημοτική Κοινότητα Ανθούσας",
+      "municipality_elstat_code": "4909",
+      "municipal_unit_elstat_code": "490902",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49090301",
+      "name_el": "Δημοτική Κοινότητα Παλλήνης",
+      "municipality_elstat_code": "4909",
+      "municipal_unit_elstat_code": "490903",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49100101",
+      "name_el": "Δημοτική Κοινότητα Ραφήνας",
+      "municipality_elstat_code": "4910",
+      "municipal_unit_elstat_code": "491001",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49100201",
+      "name_el": "Δημοτική Κοινότητα Πικερμίου",
+      "municipality_elstat_code": "4910",
+      "municipal_unit_elstat_code": "491002",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49110101",
+      "name_el": "Δημοτική Κοινότητα Καλυβίων Θορικού",
+      "municipality_elstat_code": "4911",
+      "municipal_unit_elstat_code": "491101",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49110201",
+      "name_el": "Δημοτική Κοινότητα Αναβύσσου",
+      "municipality_elstat_code": "4911",
+      "municipal_unit_elstat_code": "491102",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49110301",
+      "name_el": "Δημοτική Κοινότητα Κουβαρά",
+      "municipality_elstat_code": "4911",
+      "municipal_unit_elstat_code": "491103",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49110401",
+      "name_el": "Δημοτική Κοινότητα Παλαιάς Φωκαίας",
+      "municipality_elstat_code": "4911",
+      "municipal_unit_elstat_code": "491104",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49110501",
+      "name_el": "Δημοτική Κοινότητα Σαρωνίδος",
+      "municipality_elstat_code": "4911",
+      "municipal_unit_elstat_code": "491105",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 364,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49120101",
+      "name_el": "Δημοτική Κοινότητα Σπάτων - Λούτσας",
+      "municipality_elstat_code": "4912",
+      "municipal_unit_elstat_code": "491201",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 10,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49120201",
+      "name_el": "Δημοτική Κοινότητα Αρτέμιδας",
+      "municipality_elstat_code": "4912",
+      "municipal_unit_elstat_code": "491202",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130101",
+      "name_el": "Δημοτική Κοινότητα Σκάλας Ωρωπού",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491301",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130102",
+      "name_el": "Δημοτική Κοινότητα Νέων Παλατίων",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491301",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130103",
+      "name_el": "Δημοτική Κοινότητα Χαλκουτσίου",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491301",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130104",
+      "name_el": "Δημοτική Κοινότητα Ωρωπού",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491301",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130201",
+      "name_el": "Δημοτική Κοινότητα Αυλώνος",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491302",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130301",
+      "name_el": "Δημοτική Κοινότητα Αφιδνών",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491303",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 365,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130401",
+      "name_el": "Δημοτική Κοινότητα Καλάμου",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491304",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130501",
+      "name_el": "Δημοτική Κοινότητα Καπανδριτίου",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491305",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130601",
+      "name_el": "Δημοτική Κοινότητα Μαλακάσης",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491306",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130701",
+      "name_el": "Δημοτική Κοινότητα Μαρκοπούλου Ωρωπού",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491307",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130801",
+      "name_el": "Δημοτική Κοινότητα Πολυδενδρίου",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491308",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "49130901",
+      "name_el": "Δημοτική Κοινότητα Συκαμίνου",
+      "municipality_elstat_code": "4913",
+      "municipal_unit_elstat_code": "491309",
+      "regional_unit_elstat_code": "49",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50010101",
+      "name_el": "Δημοτική Κοινότητα Ελευσίνος",
+      "municipality_elstat_code": "5001",
+      "municipal_unit_elstat_code": "500101",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50010201",
+      "name_el": "Δημοτική Κοινότητα Μαγούλας",
+      "municipality_elstat_code": "5001",
+      "municipal_unit_elstat_code": "500102",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ασπροπύργου",
+      "municipality_elstat_code": "5002",
+      "municipal_unit_elstat_code": "500200",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 366,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50030101",
+      "name_el": "Δημοτική Κοινότητα Μάνδρας",
+      "municipality_elstat_code": "5003",
+      "municipal_unit_elstat_code": "500301",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 367,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 12,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50030201",
+      "name_el": "Δημοτική Κοινότητα Βιλίων",
+      "municipality_elstat_code": "5003",
+      "municipal_unit_elstat_code": "500302",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 367,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 13,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50030301",
+      "name_el": "Δημοτική Κοινότητα Ερυθρών",
+      "municipality_elstat_code": "5003",
+      "municipal_unit_elstat_code": "500303",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 367,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50030401",
+      "name_el": "Δημοτική Κοινότητα Οινόης",
+      "municipality_elstat_code": "5003",
+      "municipal_unit_elstat_code": "500304",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 367,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50040101",
+      "name_el": "Δημοτική Κοινότητα Μεγαρέων",
+      "municipality_elstat_code": "5004",
+      "municipal_unit_elstat_code": "500401",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 367,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 16,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50040102",
+      "name_el": "Δημοτική Κοινότητα Κινέτας",
+      "municipality_elstat_code": "5004",
+      "municipal_unit_elstat_code": "500401",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50040201",
+      "name_el": "Δημοτική Κοινότητα Νέας Περάμου",
+      "municipality_elstat_code": "5004",
+      "municipal_unit_elstat_code": "500402",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50050101",
+      "name_el": "Δημοτική Κοινότητα Άνω Λιοσίων",
+      "municipality_elstat_code": "5005",
+      "municipal_unit_elstat_code": "500501",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50050201",
+      "name_el": "Δημοτική Κοινότητα Ζεφυρίου",
+      "municipality_elstat_code": "5005",
+      "municipal_unit_elstat_code": "500502",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "50050301",
+      "name_el": "Δημοτική Κοινότητα Φυλής",
+      "municipality_elstat_code": "5005",
+      "municipal_unit_elstat_code": "500503",
+      "regional_unit_elstat_code": "50",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51010000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Πειραιώς",
+      "municipality_elstat_code": "5101",
+      "municipal_unit_elstat_code": "510100",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51020101",
+      "name_el": "Δημοτική Κοινότητα Κερατσινίου",
+      "municipality_elstat_code": "5102",
+      "municipal_unit_elstat_code": "510201",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51020201",
+      "name_el": "Δημοτική Κοινότητα Δραπετσώνας",
+      "municipality_elstat_code": "5102",
+      "municipal_unit_elstat_code": "510202",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51030000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Κορυδαλλού",
+      "municipality_elstat_code": "5103",
+      "municipal_unit_elstat_code": "510300",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 368,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51040101",
+      "name_el": "Δημοτική Κοινότητα Νικαίας",
+      "municipality_elstat_code": "5104",
+      "municipal_unit_elstat_code": "510401",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51040201",
+      "name_el": "Δημοτική Κοινότητα Αγίου Ιωάννου Ρέντη",
+      "municipality_elstat_code": "5104",
+      "municipal_unit_elstat_code": "510402",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-45001",
+      "level": "municipal_community",
+      "elstat_code": "51050000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Περάματος",
+      "municipality_elstat_code": "5105",
+      "municipal_unit_elstat_code": "510500",
+      "regional_unit_elstat_code": "51",
+      "source_name_el": "Περιφέρεια Αττικής πλην της Περιφερειακής Ενότητας Νήσων",
+      "source_id": "law-4663-2020",
+      "source_page": 36,
+      "source_text_verbatim": "η Περιφέρεια Αττικής, πλην της Περιφερειακής",
+      "resolution_type": "direct_statutory_scope",
+      "evidence": [
+        {
+          "source_id": "law-4663-2020",
+          "page": 36
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Law4070/2012 article83(2)(b)(aa), restated by Law4663/2020 article39 p36, and decision159/2012 p4 expressly define the whole region except Islands. ELSTAT hierarchy identifies all communities in45-51; no competing island seat can include them.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    }
+  ],
+  "unresolved": [],
+  "approval_status": "pending_user_review"
+}

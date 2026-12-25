@@ -1,0 +1,76 @@
+{
+  "provenance": "Explicit user verification supplied in conversation; documents not independently re-fetched or rechecked by assistant.",
+  "sources": [
+    {
+      "decision": "87470/4795",
+      "date": "2025-03-17",
+      "fek": "1616/B/2025",
+      "section": "annex",
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "publisher": "ELSTAT",
+      "census_year": 2021,
+      "publication_date": "2023-04-21",
+      "subject": "Municipal community population results",
+      "pages": [
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "verification": "User compared names, administrative context and population; all 11 populations coincide. Individual population figures were not supplied and are not invented.",
+  "resolutions": [
+    {
+      "taxi_base_code": "taxi-base-0213",
+      "municipal_community_elstat_code": "02010111"
+    },
+    {
+      "taxi_base_code": "taxi-base-0215",
+      "municipal_community_elstat_code": "02030002"
+    },
+    {
+      "taxi_base_code": "taxi-base-0217",
+      "municipal_community_elstat_code": "02030004"
+    },
+    {
+      "taxi_base_code": "taxi-base-0218",
+      "municipal_community_elstat_code": "02030005"
+    },
+    {
+      "taxi_base_code": "taxi-base-0225",
+      "municipal_community_elstat_code": "02030012"
+    },
+    {
+      "taxi_base_code": "taxi-base-0232",
+      "municipal_community_elstat_code": "02020201"
+    },
+    {
+      "taxi_base_code": "taxi-base-0239",
+      "municipal_community_elstat_code": "02020103"
+    },
+    {
+      "taxi_base_code": "taxi-base-0240",
+      "municipal_community_elstat_code": "02020104"
+    },
+    {
+      "taxi_base_code": "taxi-base-0258",
+      "municipal_community_elstat_code": "02050107"
+    },
+    {
+      "taxi_base_code": "taxi-base-0260",
+      "municipal_community_elstat_code": "02050109"
+    },
+    {
+      "taxi_base_code": "taxi-base-0269",
+      "municipal_community_elstat_code": "02050202"
+    }
+  ],
+  "scope": "Nominal/administrative resolution only, not certification of historical boundaries or present regulatory validity.",
+  "nominal_verification_attribution": "Assisted analysis supplied in conversation",
+  "local_development_approval_attribution": "User, explicit approval in conversation"
+}

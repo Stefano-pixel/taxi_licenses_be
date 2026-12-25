@@ -16,6 +16,19 @@
   "loginTheme": "taxi-licenses",
   "clients": [
     {
+      "clientId": "taxi-licenses-account-manager",
+      "name": "Account deletion worker",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "${KEYCLOAK_ACCOUNT_CLIENT_SECRET}",
+      "standardFlowEnabled": false,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": true
+    },
+    {
       "clientId": "taxi-licenses-bff",
       "name": "Taxi Licenses BFF",
       "enabled": true,
@@ -52,6 +65,14 @@
         "offline_access",
         "microprofile-jwt"
       ]
+    }
+  ],
+  "users": [
+    {
+      "username": "service-account-taxi-licenses-account-manager",
+      "enabled": true,
+      "serviceAccountClientId": "taxi-licenses-account-manager",
+      "clientRoles": { "realm-management": ["manage-users"] }
     }
   ]
 }

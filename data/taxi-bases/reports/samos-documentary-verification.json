@@ -1,0 +1,152 @@
+{
+  "regional_unit": "56",
+  "as_of": "2026-12-24",
+  "documentary_status": "pending_review",
+  "sources": [
+    {
+      "date": "2012-10-11",
+      "ada": null,
+      "fek": "B2753/2012",
+      "id": "north-aegean-fek-b-2753-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120202753.pdf",
+      "path": "data/taxi-bases/sources/north-aegean/north-aegean-fek-b-2753-2012.pdf",
+      "sha256": "c179519cfe0e07c979ac23ee2e71b645a92ad29635f26a452b7495b9b883ccd2",
+      "bytes": 122235
+    },
+    {
+      "date": "2026-12-11",
+      "ada": null,
+      "fek": null,
+      "id": "samos-ikaria-invitation-2026",
+      "url": "https://ikaria.gov.gr/index.php?id=2977&option=com_attachments&task=download",
+      "protocol": "170099",
+      "path": "data/taxi-bases/sources/north-aegean/samos-ikaria-invitation-2026.pdf",
+      "sha256": "7d6e89fe623f33345526726d29be21716663e09bd00ee37fb4b14fb71c55363e",
+      "bytes": 333933
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "north-aegean-fek-b-6226-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260206226.pdf",
+      "role": "vehicle-capacity replacement only; not territorial merger",
+      "path": "data/taxi-bases/sources/north-aegean/north-aegean-fek-b-6226-2026.pdf",
+      "sha256": "2a1082f4f0e85213ebb00b818c88ea68e128f78a3ff811c3b2217551efe2f19f",
+      "bytes": 861305
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "north-aegean-fek-b-6582-2026",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260206582.pdf",
+      "role": "vehicle-capacity replacement only; not territorial merger",
+      "path": "data/taxi-bases/sources/north-aegean/north-aegean-fek-b-6582-2026.pdf",
+      "sha256": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+      "bytes": 604686
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "samos-parliament-question-2025",
+      "url": "https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/13028765.pdf",
+      "role": "Parliamentary question, not adopted territorial amendment",
+      "path": "data/taxi-bases/sources/north-aegean/samos-parliament-question-2025.pdf",
+      "sha256": "d2da71e377aa815a33a4efdf759013c7e7e53bda5c1b451e8bcfdcf9f06e9871",
+      "bytes": 847512
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-4600-2019",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100043.pdf",
+      "role": "Article154 municipal split Lesbos and Samos; not taxi seat amendment",
+      "path": "data/taxi-bases/sources/north-aegean/law-4600-2019.pdf",
+      "sha256": "0e73dc838b2d4de4f251d6451a9a180b0d6bded98dca3953c22517ab25fdc4e3",
+      "bytes": 43848649
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    },
+    {
+      "date": null,
+      "ada": null,
+      "fek": null,
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial definition or administrative continuity; precise pages recorded in evidence"
+    }
+  ],
+  "limitations": [
+    "Territorial assignments are supported for the application model. Complete legal currency through 2026-12-24 and historical geometric continuity are not conclusively certified.",
+    "Decision114/2012 defines whole former municipalities for Lesbos and Ikaria, three Chios groups, thirty-five Samos districts and separate minor-island municipalities. Decision87/2012 unifies Limnos. Licence numbers are unknown, not zero.",
+    "Law4600/2019 article154 pp72-73 reassigns unchanged municipal units between new Lesbos and Samos municipalities. This does not itself merge or split taxi seats.",
+    "ELSTAT whole-community expansion, including subordinate seasonal settlements and uninhabited islets, is an explicit administrative inference from the assigned territory, checked against every other seat. It does not assert road access, actual taxi service, vehicle registrations or maritime taxi rights.",
+    "The acquired 2026 vehicle-capacity measures and Samos/Ikaria invitation do not redefine territorial seats. A parliamentary question, a study or a request is not an adopted merger.",
+    "Original approvals remain pending_user_review. Any executable trial approval is confined to the disposable repository and temporary PostgreSQL."
+  ],
+  "missing_documents": [
+    "Adopted territorial decision, if any, following the 29/2017 study commission and February2020 transport study; the study itself and 2025 requests are not territorial enactments.",
+    "Ministerial response to parliamentary question of7August2025 and any later adopted territorial merger; no such adopted merger located."
+  ],
+  "territorial_evidence_sufficient_for_application": true,
+  "completeness": "complete_documented_administrative_scope",
+  "project_database_access": false
+}

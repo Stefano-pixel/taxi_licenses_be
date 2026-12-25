@@ -9,8 +9,9 @@ EXPOSE 3000
 CMD ["npm", "run", "start:dev"]
 
 FROM dependencies AS migration
+# Compatibility target name used by Compose: creates/checks the initial schema only.
 COPY . .
-CMD ["sh", "-c", "npm run db:migrate && npm run db:seed"]
+CMD ["npm", "run", "db:init"]
 
 FROM dependencies AS build
 COPY . .
@@ -28,9 +29,10 @@ ENV NODE_ENV=production \
 WORKDIR /app
 COPY --from=production-dependencies --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./dist
+COPY --from=build --chown=node:node /app/data/reference-data ./data/reference-data
 COPY --chown=node:node package.json ./
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-  CMD node -e "fetch('http://127.0.0.1:3000/cities').then(r=>{if(r.status>=500)process.exit(1)}).catch(()=>process.exit(1))"
+  CMD node -e "fetch('http://127.0.0.1:3000/taxi-bases').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"
 CMD ["node", "dist/main.js"]

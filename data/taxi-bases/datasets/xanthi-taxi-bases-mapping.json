@@ -1,0 +1,574 @@
+{
+  "stage": "preliminary_nominal_reconciliation",
+  "source": "data/taxi-bases/datasets/xanthi-taxi-bases-raw.json",
+  "geographic_sources": [
+    "data/elstat/regional_units.json",
+    "data/elstat/municipalities.json",
+    "data/elstat/municipal_units.json",
+    "data/elstat/municipal_communities.json"
+  ],
+  "regional_unit_elstat_code": "06",
+  "normalization": "Solo durante il confronto: Unicode NFD, rimozione accenti, maiuscole greche, rimozione del prefisso Δημοτική Κοινότητα, spazi uniformati. Dati originali conservati.",
+  "historical_territorial_identity_verified": false,
+  "notes": [
+    "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate.",
+    "Perimetro ricostruito tramite le relazioni ELSTAT: regional_units -> municipalities -> municipal_units -> municipal_communities. settlements.json non necessario: nessuna ambiguità nominale."
+  ],
+  "mappings": [
+    {
+      "taxi_base_sequence": 1,
+      "district_name_el_original": "ΞΑΝΘΗΣ",
+      "municipal_community_elstat_code": "06010101",
+      "municipal_community_code": "xanthi",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ξάνθης",
+      "municipal_community_name_latin": "Municipal Commune of Xanthi",
+      "municipal_unit_elstat_code": "060101",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_name_el_original": "ΕΥΜΟΙΡΟΥ",
+      "municipal_community_elstat_code": "06010102",
+      "municipal_community_code": "evmiro",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ευμοίρου",
+      "municipal_community_name_latin": "Municipal Commune of Evmiro",
+      "municipal_unit_elstat_code": "060101",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 1,
+      "district_name_el_original": "ΚΙΜΜΕΡΙΩΝ",
+      "municipal_community_elstat_code": "06010103",
+      "municipal_community_code": "kimmeria",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κιμμερίων",
+      "municipal_community_name_latin": "Municipal Commune of Kimmeria",
+      "municipal_unit_elstat_code": "060101",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΣΤΑΥΡΟΥΠΟΛΕΩΣ",
+      "municipal_community_elstat_code": "06010201",
+      "municipal_community_code": "stavroupoli-stavroupoli-xanthi",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σταυρουπόλεως",
+      "municipal_community_name_latin": "Municipal Commune of Stavroupoli",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΠΑΣΧΑΛΙΑΣ",
+      "municipal_community_elstat_code": "06010207",
+      "municipal_community_code": "paschalia",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Πασχαλιάς",
+      "municipal_community_name_latin": "Municipal Commune of Paschalia",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΝΕΟΧΩΡΙΟΥ",
+      "municipal_community_elstat_code": "06010206",
+      "municipal_community_code": "neochori-stavroupoli-xanthi",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Νεοχωρίου",
+      "municipal_community_name_latin": "Municipal Commune of Neochori",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΚΟΜΝΗΝΩΝ",
+      "municipal_community_elstat_code": "06010205",
+      "municipal_community_code": "komnina-stavroupoli-xanthi",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κομνηνών",
+      "municipal_community_name_latin": "Municipal Commune of Komnina",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΚΑΡΥΟΦΥΤΟΥ",
+      "municipal_community_elstat_code": "06010204",
+      "municipal_community_code": "karyofyto",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Καρυοφύτου",
+      "municipal_community_name_latin": "Municipal Commune of Karyofyto",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΔΑΦΝΩΝΟΣ",
+      "municipal_community_elstat_code": "06010203",
+      "municipal_community_code": "dafnonas",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Δαφνώνος",
+      "municipal_community_name_latin": "Municipal Commune of Dafnonas",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_name_el_original": "ΓΕΡΑΚΑ",
+      "municipal_community_elstat_code": "06010202",
+      "municipal_community_code": "gerakas-stavroupoli-xanthi",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Γέρακα",
+      "municipal_community_name_latin": "Municipal Commune of Gerakas",
+      "municipal_unit_elstat_code": "060102",
+      "municipality_elstat_code": "0601",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_name_el_original": "ΑΒΔΗΡΩΝ",
+      "municipal_community_elstat_code": "06020201",
+      "municipal_community_code": "avdira",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αβδήρων",
+      "municipal_community_name_latin": "Municipal Commune of Avdira",
+      "municipal_unit_elstat_code": "060202",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_name_el_original": "ΝΕΑΣ ΚΕΣΣΑΝΗΣ",
+      "municipal_community_elstat_code": "06020204",
+      "municipal_community_code": "nea-kessani",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Νέας Κεσσάνης",
+      "municipal_community_name_latin": "Municipal Commune of Nea Kessani",
+      "municipal_unit_elstat_code": "060202",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_name_el_original": "ΜΥΡΩΔΑΤΟΥ",
+      "municipal_community_elstat_code": "06020203",
+      "municipal_community_code": "myrodato",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μυρωδάτου",
+      "municipal_community_name_latin": "Municipal Commune of Myrodato",
+      "municipal_unit_elstat_code": "060202",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_name_el_original": "ΜΑΝΔΡΑΣ",
+      "municipal_community_elstat_code": "06020202",
+      "municipal_community_code": "mandra-avdira",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μάνδρας",
+      "municipal_community_name_latin": "Municipal Commune of Mandra",
+      "municipal_unit_elstat_code": "060202",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΓΕΝΙΣΕΑΣ",
+      "municipal_community_elstat_code": "06020101",
+      "municipal_community_code": "genissea",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Γενισέας",
+      "municipal_community_name_latin": "Municipal Commune of Genissea",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΣΟΥΝΙΟΥ",
+      "municipal_community_elstat_code": "06020108",
+      "municipal_community_code": "sounio",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σουνίου",
+      "municipal_community_name_latin": "Municipal Commune of Sounio",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΣΕΛΙΝΟΥ",
+      "municipal_community_elstat_code": "06020107",
+      "municipal_community_code": "selino",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σελίνου",
+      "municipal_community_name_latin": "Municipal Commune of Selino",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΠΟΛΥΣΙΤΟΥ",
+      "municipal_community_elstat_code": "06020106",
+      "municipal_community_code": "polyssito",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Πολυσίτου",
+      "municipal_community_name_latin": "Municipal Commune of Polyssito",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΠΗΓΑΔΙΩΝ",
+      "municipal_community_elstat_code": "06020105",
+      "municipal_community_code": "pigadia-vistonida",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Πηγαδίων",
+      "municipal_community_name_latin": "Municipal Commune of Pigadia",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΜΑΓΙΚΟΥ",
+      "municipal_community_elstat_code": "06020104",
+      "municipal_community_code": "magiko",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μαγικού",
+      "municipal_community_name_latin": "Municipal Commune of Magiko",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΚΟΥΤΣΟΥ",
+      "municipal_community_elstat_code": "06020103",
+      "municipal_community_code": "koutso",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κουτσού",
+      "municipal_community_name_latin": "Municipal Commune of Koutso",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_name_el_original": "ΔΙΟΜΗΔΕΙΑΣ",
+      "municipal_community_elstat_code": "06020102",
+      "municipal_community_code": "diomidia",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Διομηδείας",
+      "municipal_community_name_latin": "Municipal Commune of Diomidia",
+      "municipal_unit_elstat_code": "060201",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_name_el_original": "ΣΕΛΕΡΟΥ",
+      "municipal_community_elstat_code": "06020301",
+      "municipal_community_code": "selero",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σελέρου",
+      "municipal_community_name_latin": "Municipal Commune of Selero",
+      "municipal_unit_elstat_code": "060203",
+      "municipality_elstat_code": "0602",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_name_el_original": "ΜΥΚΗΣ",
+      "municipal_community_elstat_code": "06030101",
+      "municipal_community_code": "myki",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μύκης",
+      "municipal_community_name_latin": "Municipal Commune of Myki",
+      "municipal_unit_elstat_code": "060301",
+      "municipality_elstat_code": "0603",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_name_el_original": "ΩΡΑΙΟΥ",
+      "municipal_community_elstat_code": "06030103",
+      "municipal_community_code": "oreo",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ωραίου",
+      "municipal_community_name_latin": "Municipal Commune of Oreo",
+      "municipal_unit_elstat_code": "060301",
+      "municipality_elstat_code": "0603",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_name_el_original": "ΕΧΙΝΟΥ",
+      "municipal_community_elstat_code": "06030102",
+      "municipal_community_code": "echinos",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Εχίνου",
+      "municipal_community_name_latin": "Municipal Commune of Echinos",
+      "municipal_unit_elstat_code": "060301",
+      "municipality_elstat_code": "0603",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_name_el_original": "ΘΕΡΜΩΝ",
+      "municipal_community_elstat_code": "06030201",
+      "municipal_community_code": "thermes",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Θερμών",
+      "municipal_community_name_latin": "Municipal Commune of Thermes",
+      "municipal_unit_elstat_code": "060302",
+      "municipality_elstat_code": "0603",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_name_el_original": "ΚΟΤΥΛΗΣ",
+      "municipal_community_elstat_code": "06030301",
+      "municipal_community_code": "kotyli-kotyli",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κοτύλης",
+      "municipal_community_name_latin": "Municipal Commune of Kotyli",
+      "municipal_unit_elstat_code": "060303",
+      "municipality_elstat_code": "0603",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_name_el_original": "ΣΑΤΡΩΝ",
+      "municipal_community_elstat_code": "06030401",
+      "municipal_community_code": "satres",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σατρών",
+      "municipal_community_name_latin": "Municipal Commune of Satres",
+      "municipal_unit_elstat_code": "060304",
+      "municipality_elstat_code": "0603",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΤΟΞΟΤΩΝ",
+      "municipal_community_elstat_code": "06040008",
+      "municipal_community_code": "toxotes",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Τοξοτών",
+      "municipal_community_name_latin": "Municipal Commune of Toxotes",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΟΛΒΙΟΥ",
+      "municipal_community_elstat_code": "06040007",
+      "municipal_community_code": "olvio",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ολβίου",
+      "municipal_community_name_latin": "Municipal Commune of Olvio",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΜΑΓΓΑΝΩΝ",
+      "municipal_community_elstat_code": "06040006",
+      "municipal_community_code": "magana",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Μαγγάνων",
+      "municipal_community_name_latin": "Municipal Commune of Magana",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΕΡΑΣΜΙΟΥ",
+      "municipal_community_elstat_code": "06040005",
+      "municipal_community_code": "erasmio",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ερασμίου",
+      "municipal_community_name_latin": "Municipal Commune of Erasmio",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΕΞΟΧΗΣ",
+      "municipal_community_elstat_code": "06040004",
+      "municipal_community_code": "exochi-topiros",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Εξοχής",
+      "municipal_community_name_latin": "Municipal Commune of Exochi",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΓΑΛΑΝΗΣ",
+      "municipal_community_elstat_code": "06040003",
+      "municipal_community_code": "galani",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Γαλάνης",
+      "municipal_community_name_latin": "Municipal Commune of Galani",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΑΒΑΤΟΥ",
+      "municipal_community_elstat_code": "06040002",
+      "municipal_community_code": "avato",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Αβάτου",
+      "municipal_community_name_latin": "Municipal Commune of Avato",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_name_el_original": "ΕΥΛΑΛΟΥ",
+      "municipal_community_elstat_code": "06040001",
+      "municipal_community_code": "evlalo",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Ευλάλου",
+      "municipal_community_name_latin": "Municipal Commune of Evlalo",
+      "municipal_unit_elstat_code": "060400",
+      "municipality_elstat_code": "0604",
+      "match_status": "exact_match",
+      "match_method": "normalized_greek_name_unique_within_regional_unit_06",
+      "notes": [
+        "Corrispondenza nominale preliminare; identità e continuità territoriale storica non verificate."
+      ]
+    }
+  ]
+}

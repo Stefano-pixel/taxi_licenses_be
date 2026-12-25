@@ -1,0 +1,2019 @@
+{
+  "owner_manifest": "52",
+  "scope": [
+    "52"
+  ],
+  "associations": [
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040101",
+      "name_el": "Δημοτική Κοινότητα Κυθήρων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040102",
+      "name_el": "Δημοτική Κοινότητα Αρωνιαδίκων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040103",
+      "name_el": "Δημοτική Κοινότητα Καραβά",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040104",
+      "name_el": "Δημοτική Κοινότητα Καρβουνάδων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040105",
+      "name_el": "Δημοτική Κοινότητα Κοντολιανίκων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040106",
+      "name_el": "Δημοτική Κοινότητα Λιβαδίου",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040107",
+      "name_el": "Δημοτική Κοινότητα Λογοθετιανίκων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040108",
+      "name_el": "Δημοτική Κοινότητα Μητάτων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 371,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040109",
+      "name_el": "Δημοτική Κοινότητα Μυλοποτάμου",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040110",
+      "name_el": "Δημοτική Κοινότητα Μυρτιδίων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040111",
+      "name_el": "Δημοτική Κοινότητα Ποταμού",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040112",
+      "name_el": "Δημοτική Κοινότητα Φρατσίων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040113",
+      "name_el": "Δημοτική Κοινότητα Φριλιγκιανίκων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520401",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52001",
+      "level": "municipal_community",
+      "elstat_code": "52040201",
+      "name_el": "Δημοτική Κοινότητα Αντικυθήρων",
+      "municipality_elstat_code": "5204",
+      "municipal_unit_elstat_code": "520402",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Κύθηρα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Κύθηρα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The municipality includes Antikythira under Law3852/2010, documented in EETAA p31. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52002",
+      "level": "municipal_community",
+      "elstat_code": "52030001",
+      "name_el": "Δημοτική Κοινότητα Αίγινας",
+      "municipality_elstat_code": "5203",
+      "municipal_unit_elstat_code": "520300",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Αίγινα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αίγινα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 370,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 15,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52002",
+      "level": "municipal_community",
+      "elstat_code": "52030002",
+      "name_el": "Δημοτική Κοινότητα Βαθέος",
+      "municipality_elstat_code": "5203",
+      "municipal_unit_elstat_code": "520300",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Αίγινα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αίγινα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 370,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52002",
+      "level": "municipal_community",
+      "elstat_code": "52030003",
+      "name_el": "Δημοτική Κοινότητα Κυψέλης",
+      "municipality_elstat_code": "5203",
+      "municipal_unit_elstat_code": "520300",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Αίγινα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αίγινα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 370,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 1,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52002",
+      "level": "municipal_community",
+      "elstat_code": "52030004",
+      "name_el": "Δημοτική Κοινότητα Μεσαγρού",
+      "municipality_elstat_code": "5203",
+      "municipal_unit_elstat_code": "520300",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Αίγινα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αίγινα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 370,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52002",
+      "level": "municipal_community",
+      "elstat_code": "52030005",
+      "name_el": "Δημοτική Κοινότητα Πέρδικας",
+      "municipality_elstat_code": "5203",
+      "municipal_unit_elstat_code": "520300",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Αίγινα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αίγινα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 370,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070101",
+      "name_el": "Δημοτική Κοινότητα Γαλατά",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520701",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070102",
+      "name_el": "Δημοτική Κοινότητα Άνω Φαναρίου",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520701",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070103",
+      "name_el": "Δημοτική Κοινότητα Δρυόπης",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520701",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070104",
+      "name_el": "Δημοτική Κοινότητα Καρατζά",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520701",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070105",
+      "name_el": "Δημοτική Κοινότητα Τακτικουπόλεως",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520701",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 6,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070106",
+      "name_el": "Δημοτική Κοινότητα Τροιζήνος",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520701",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070201",
+      "name_el": "Δημοτική Κοινότητα Λουτροπόλεως Μεθάνων",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520702",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 374,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070202",
+      "name_el": "Δημοτική Κοινότητα Κουνουπίτσης",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520702",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 374,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070203",
+      "name_el": "Δημοτική Κοινότητα Κυψέλης Μεθάνων",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520702",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 374,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52003",
+      "level": "municipal_community",
+      "elstat_code": "52070204",
+      "name_el": "Δημοτική Κοινότητα Μεγαλοχωρίου",
+      "municipality_elstat_code": "5207",
+      "municipal_unit_elstat_code": "520702",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Γαλατάς",
+      "source_id": "attica-amendment-337-2012",
+      "source_page": 4,
+      "source_text_verbatim": "Γαλατάς",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-amendment-337-2012",
+          "page": 4
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        },
+        {
+          "source_id": "attica-troizinia-rename-2014",
+          "page": 2
+        },
+        {
+          "source_id": "attica-eetaa-kallikratis",
+          "page": 31
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 374,
+      "rationale": "Decision159/2012 p5 as corrected by adopted337/2012 p4 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. Troizinia includes Methana; PD14/2014 renames it Troizinia-Methana without division. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 4,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52004",
+      "level": "municipal_community",
+      "elstat_code": "52010101",
+      "name_el": "Δημοτική Κοινότητα Σαλαμίνος",
+      "municipality_elstat_code": "5201",
+      "municipal_unit_elstat_code": "520101",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Σαλαμίνα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σαλαμίνα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 12,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52004",
+      "level": "municipal_community",
+      "elstat_code": "52010102",
+      "name_el": "Δημοτική Κοινότητα Αιαντείου",
+      "municipality_elstat_code": "5201",
+      "municipal_unit_elstat_code": "520101",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Σαλαμίνα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σαλαμίνα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 12,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52004",
+      "level": "municipal_community",
+      "elstat_code": "52010201",
+      "name_el": "Δημοτική Κοινότητα Αμπελακίων",
+      "municipality_elstat_code": "5201",
+      "municipal_unit_elstat_code": "520102",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Σαλαμίνα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σαλαμίνα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 3,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52004",
+      "level": "municipal_community",
+      "elstat_code": "52010202",
+      "name_el": "Δημοτική Κοινότητα Σεληνίων",
+      "municipality_elstat_code": "5201",
+      "municipal_unit_elstat_code": "520102",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Σαλαμίνα",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σαλαμίνα",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 369,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 2,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52005",
+      "level": "municipal_community",
+      "elstat_code": "52020000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Αγκιστρίου",
+      "municipality_elstat_code": "5202",
+      "municipal_unit_elstat_code": "520200",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Αγκίστρι",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Αγκίστρι",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 370,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 5,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52006",
+      "level": "municipal_community",
+      "elstat_code": "52050000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Πόρου",
+      "municipality_elstat_code": "5205",
+      "municipal_unit_elstat_code": "520500",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Πόρος",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Πόρος",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 372,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 10,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    },
+    {
+      "taxi_base_code": "taxi-base-52007",
+      "level": "municipal_community",
+      "elstat_code": "52060000",
+      "name_el": "Ψευδοδημοτική Κοινότητα Σπετσών",
+      "municipality_elstat_code": "5206",
+      "municipal_unit_elstat_code": "520600",
+      "regional_unit_elstat_code": "52",
+      "source_name_el": "Σπέτσες",
+      "source_id": "attica-fek-b-1890-2012",
+      "source_page": 5,
+      "source_text_verbatim": "Σπέτσες",
+      "resolution_type": "supported_administrative_inference",
+      "evidence": [
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-fek-b-1890-2012",
+          "page": 5
+        },
+        {
+          "source_id": "attica-invitation-2017-diavgeia",
+          "page": 1
+        },
+        {
+          "source_id": "attica-fek-b-4524-2025-mirror",
+          "page": 5
+        }
+      ],
+      "elstat_source": "elstat-fek-b-2090-2024",
+      "elstat_page": 373,
+      "rationale": "Decision159/2012 p5 defines the seat. Invitation21894/2017 p1 expressly equates the seat with the municipality; ELSTAT identifies its current communities. All seven municipalities compared: no competing assignment or settlement split found. The 2025 seat population independently matches the sum of the municipality settlements.",
+      "whole_community": true,
+      "settlement_count": 7,
+      "competing_seats": [],
+      "current_validity": "pending_review"
+    }
+  ],
+  "unresolved": [
+    {
+      "elstat_code": "5208000001",
+      "name_el": "Ύδρα,η",
+      "community_elstat_code": "52080000",
+      "population": 1988,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "high"
+    },
+    {
+      "elstat_code": "5208000002",
+      "name_el": "Άγιος Γεώργιος,ο (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000003",
+      "name_el": "Άγιος Ιωάννης,ο (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000004",
+      "name_el": "Άγιος Κωνσταντίνος,ο",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000005",
+      "name_el": "Άγιος Νικόλαος,ο (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000006",
+      "name_el": "Βένιζα,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000007",
+      "name_el": "Βλυχός,ο",
+      "community_elstat_code": "52080000",
+      "population": 32,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000008",
+      "name_el": "Δοκός,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 15,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000009",
+      "name_el": "Επισκοπή,η",
+      "community_elstat_code": "52080000",
+      "population": 2,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000010",
+      "name_el": "Ζώγερι,το",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000011",
+      "name_el": "Ζωγκαίϊκα,τα",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000012",
+      "name_el": "Κιβωτός,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000013",
+      "name_el": "Κλιμάκι,το",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000014",
+      "name_el": "Λιμιόνιζα,η (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000015",
+      "name_el": "Μανδράκι,το",
+      "community_elstat_code": "52080000",
+      "population": 8,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000016",
+      "name_el": "Μονή Αγίας Ευπραξίας,η",
+      "community_elstat_code": "52080000",
+      "population": 1,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000017",
+      "name_el": "Μονή Αγίας Τριάδος,η",
+      "community_elstat_code": "52080000",
+      "population": 2,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000018",
+      "name_el": "Μονή Αγίου Νικολάου,η",
+      "community_elstat_code": "52080000",
+      "population": 3,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000019",
+      "name_el": "Μονή Γεννήσεως Θεοτόκου Ζούρβας,η",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000020",
+      "name_el": "Μονή Προφήτου Ηλιού,η",
+      "community_elstat_code": "52080000",
+      "population": 3,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000021",
+      "name_el": "Μώλος,ο",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000022",
+      "name_el": "Παλαμιδάς,ο",
+      "community_elstat_code": "52080000",
+      "population": 4,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000023",
+      "name_el": "Πέτασι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000024",
+      "name_el": "Πλατονήσι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 374,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000025",
+      "name_el": "Σταυρονήσι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 375,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    },
+    {
+      "elstat_code": "5208000026",
+      "name_el": "Τρίκερι,το (νησίς)",
+      "community_elstat_code": "52080000",
+      "population": 0,
+      "elstat_page": 375,
+      "status": "unresolved_unassigned",
+      "candidate_seat": null,
+      "source_ids": [
+        "attica-fek-b-1890-2012",
+        "attica-invitation-2017-diavgeia",
+        "attica-fek-b-4524-2025-mirror",
+        "law-4663-2020"
+      ],
+      "reason": "Hydra is excluded from the statutory unified seat and absent from the acquired island seat designations. No positive assignment or specific statutory retention confirmation obtained; no extension from Salamina tourism footnote.",
+      "document_needed": "Written clarification from Attica Transport Directorate of the territorial EDX seat status of municipality5208 Hydra and all its settlements.",
+      "priority": "deferred"
+    }
+  ],
+  "approval_status": "pending_user_review"
+}

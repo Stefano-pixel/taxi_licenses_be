@@ -1,0 +1,76 @@
+{
+  "regional_unit": "25",
+  "associations": [
+    {
+      "taxi_base_code": "taxi-base-25010",
+      "source_name_el": "Δ.Δ. ΣΚΙΑΘΟΥ",
+      "source": "magnesia-sporades-decision-88-2013",
+      "source_page": 19,
+      "source_column": "territory",
+      "municipal_community_elstat_code": "25010000",
+      "municipal_community_name_el": "Ψευδοδημοτική Κοινότητα Σκιάθου",
+      "municipal_unit_elstat_code": "250100",
+      "match_method": "exact_normalized_name",
+      "association_status": "supported_administrative_inference",
+      "motivation": "The complete historical district Δ.Δ. ΣΚΙΑΘΟΥ is explicitly assigned to numbered seat 10, 88/2013; FEK B 1128/2013, PDF p.19 (territory). Its unique regional ELSTAT counterpart is 25010000 Ψευδοδημοτική Κοινότητα Σκιάθου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "alias_evidence": null
+    },
+    {
+      "taxi_base_code": "taxi-base-25011",
+      "source_name_el": "Δ.Δ. ΣΚΟΠΕΛΟΥ",
+      "source": "magnesia-sporades-decision-88-2013",
+      "source_page": 19,
+      "source_column": "territory",
+      "municipal_community_elstat_code": "25030001",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Σκοπέλου",
+      "municipal_unit_elstat_code": "250300",
+      "match_method": "exact_normalized_name",
+      "association_status": "supported_administrative_inference",
+      "motivation": "The complete historical district Δ.Δ. ΣΚΟΠΕΛΟΥ is explicitly assigned to numbered seat 11, 88/2013; FEK B 1128/2013, PDF p.19 (territory). Its unique regional ELSTAT counterpart is 25030001 Δημοτική Κοινότητα Σκοπέλου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "alias_evidence": null
+    },
+    {
+      "taxi_base_code": "taxi-base-25011",
+      "source_name_el": "Δ.Δ. ΓΛΩΣΣΗΣ",
+      "source": "magnesia-sporades-decision-88-2013",
+      "source_page": 19,
+      "source_column": "territory",
+      "municipal_community_elstat_code": "25030002",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Γλώσσης",
+      "municipal_unit_elstat_code": "250300",
+      "match_method": "exact_normalized_name",
+      "association_status": "supported_administrative_inference",
+      "motivation": "The complete historical district Δ.Δ. ΓΛΩΣΣΗΣ is explicitly assigned to numbered seat 11, 88/2013; FEK B 1128/2013, PDF p.19 (territory). Its unique regional ELSTAT counterpart is 25030002 Δημοτική Κοινότητα Γλώσσης; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "alias_evidence": null
+    },
+    {
+      "taxi_base_code": "taxi-base-25011",
+      "source_name_el": "Δ.Δ. ΚΛΗΜΑΤΟΣ",
+      "source": "magnesia-sporades-decision-88-2013",
+      "source_page": 19,
+      "source_column": "territory",
+      "municipal_community_elstat_code": "25030003",
+      "municipal_community_name_el": "Δημοτική Κοινότητα Κλήματος",
+      "municipal_unit_elstat_code": "250300",
+      "match_method": "exact_normalized_name",
+      "association_status": "supported_administrative_inference",
+      "motivation": "The complete historical district Δ.Δ. ΚΛΗΜΑΤΟΣ is explicitly assigned to numbered seat 11, 88/2013; FEK B 1128/2013, PDF p.19 (territory). Its unique regional ELSTAT counterpart is 25030003 Δημοτική Κοινότητα Κλήματος; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "alias_evidence": null
+    },
+    {
+      "taxi_base_code": "taxi-base-25012",
+      "source_name_el": "Δ.Δ. ΑΛΟΝΝΗΣΟΥ",
+      "source": "magnesia-sporades-decision-88-2013",
+      "source_page": 19,
+      "source_column": "territory",
+      "municipal_community_elstat_code": "25020000",
+      "municipal_community_name_el": "Ψευδοδημοτική Κοινότητα Αλοννήσου",
+      "municipal_unit_elstat_code": "250200",
+      "match_method": "exact_normalized_name",
+      "association_status": "supported_administrative_inference",
+      "motivation": "The complete historical district Δ.Δ. ΑΛΟΝΝΗΣΟΥ is explicitly assigned to numbered seat 12, 88/2013; FEK B 1128/2013, PDF p.19 (territory). Its unique regional ELSTAT counterpart is 25020000 Ψευδοδημοτική Κοινότητα Αλοννήσου; the full table contains no competing district assignment. Historical-to-current continuity is an administrative inference for development, not a geometric or legal certification.",
+      "alias_evidence": null
+    }
+  ],
+  "unresolved": []
+}

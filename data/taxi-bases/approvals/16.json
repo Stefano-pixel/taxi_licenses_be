@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "regional_unit": "16",
+  "approved_by": "user",
+  "approved_at": "2026-12-20T16:41:24.581Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/taxi-bases/datasets/kastoria-taxi-base-municipal-communities.json": "013f0827207732f3d8d600ecc9da72189be13ebbc77fc87f38fb112be1cd5eae",
+    "data/taxi-bases/datasets/kastoria-taxi-bases-raw.json": "92944b53bde5bc0acb18674cdc60fa39fd48932b9a1b8d1ee6f2edaa50de0701",
+    "data/taxi-bases/datasets/kastoria-taxi-bases.json": "d4aced5d6a7d30d9f82309fbedb336cf029abd1714f21288846500f687e7372c",
+    "data/taxi-bases/manifests/16.json": "7764f24d4cd23da2a134fe79cdef20d9c7714df87166f886d71992d1c6229297",
+    "data/taxi-bases/reports/kastoria-documentary-verification.json": "226a7147388b66393f9bd43163dae556bf766d812666a530f2a1670a3aec72a2",
+    "data/taxi-bases/reports/kastoria-reconciliation.json": "d615c1962299943a066b086188bee33ea17ebe2aa711801865244451273c830f",
+    "data/taxi-bases/reports/kastoria-visual-review.json": "c1567833cad0224f98b3dd920dae2c5c54b4f0c77333415651eb7f9b067cecfc",
+    "data/taxi-bases/sources/western-macedonia/fek-b-2436-2012.pdf": "a34a81d4929f51941bede97452c270bc3132f597f3ec853352ee481dcbc37743",
+    "data/taxi-bases/sources/western-macedonia/western-macedonia-maximum-licences-2025.pdf": "46c7930451ae85602cc023b8692f4d963dd913a04f60f3e46309227060d01e08"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Decision 198/2012 retains historical seats but does not individually re-enact each Kastoria boundary.",
+      "The 2025 retained-seat table has no entry for ELSTAT community 16010906 Kolokynthou; no seat is inferred.",
+      "Complete chain of territorial amendments and post-2025 validity has not been exhaustively certified."
+    ],
+    "missing_documents": [
+      "Official determination of taxi-seat status of ELSTAT 16010906 Kolokynthou, if any.",
+      "Complete territorial amendment chain between 2012 and 2025 and after 2025."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/kastoria-visual-review.json",
+      "data/taxi-bases/reports/kastoria-documentary-verification.json",
+      "data/taxi-bases/reports/kastoria-reconciliation.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-24",
+  "evidence": [
+    {
+      "topic": "Kalamaki renamed Propan",
+      "community_elstat_code": "24040204",
+      "url": "https://www.ypes.gr/wp-content/uploads/2019/04/FEK1327-17042019.pdf",
+      "page": 1,
+      "item": 16,
+      "result": "The official administrative register cites Presidential Decree 2/2014, FEK A 5, renaming Kalamaki of South Pelion to Propan.",
+      "corroboration_url": "https://eetaa.gr/eetaa/metaboles/dkmet_details.php?id=7117",
+      "access": "Ministry PDF read through web extraction; local download returned Access Denied. EETAA indexed result corroborates the rename; direct page fetch failed."
+    },
+    {
+      "topic": "Mesiaka",
+      "url": "https://eetaa.gr/eetaa/metaboles/nommet_details.php?id=36",
+      "page": null,
+      "section": "Μεσιακά",
+      "result": "Administrative history records recognition in 1920, transfer from Valtino to Asprovaltos in 1966, transfers in 1997 and 2010 and abolition on 2011-05-09.",
+      "limitation": "Does not identify the precise extent of the taxi territory assigned to seat 12 relative to current Kato Elati, assigned by name to seat 33. No equivalence is asserted."
+    }
+  ],
+  "search_queries": [
+    "site:thessaly.gov.gr Καρδίτσας έδρες ταξί τροποποίηση 2025 2026",
+    "site:thessaly.gov.gr Μαγνησίας Σποράδων έδρες 88/2013 τροποποίηση",
+    "site:thessaly.gov.gr Τρικάλων έδρες 273/2012 τροποποίηση",
+    "site:eetaa.gr Καλαμακίου Πρόπαν μετονομάστηκε",
+    "site:thessaly.gov.gr \"έδρες\" \"Καρδίτσας\" \"2025\"",
+    "site:thessaly.gov.gr \"έδρες\" \"Μαγνησίας\" \"2026\"",
+    "site:thessaly.gov.gr \"έδρες\" \"Τρικάλων\" \"2025\"",
+    "\"Μεσιακά\" \"Ματσουκιώτικα\"",
+    "site:eetaa.gr \"Μεσιακά\"",
+    "site:trikalacity.gr \"Μεσιακά\"",
+    "site:statistics.gr \"Μεσιακά\" \"Ελάτη\""
+  ],
+  "search_result": "No additional territorial amendment was established by these searches. The 2024 invitations still cite the founding decisions. Absence of a discovered amendment is not certification of current law.",
+  "project_database_access": false
+}

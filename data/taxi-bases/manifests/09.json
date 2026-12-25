@@ -1,0 +1,591 @@
+{
+  "version": 1,
+  "regional_unit": "09",
+  "scope": [
+    "09"
+  ],
+  "sources": [
+    {
+      "id": "fek-b-2506-2012",
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+      "sha256": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb",
+      "url": "https://api.et.gr/apiFEK/2/2012/2506/pdf",
+      "date": "2012-09-13",
+      "ada": null,
+      "fek": "B 2506/2012",
+      "role": "Founding seat composition for Kilkis, 84 individual seats, PDF pages 5-7"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/kilkis-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/kilkis-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/kilkis-taxi-base-municipal-communities.json",
+  "layout_review": {
+    "reviewed_by": "Assisted visual review of rendered FEK pages 5-7; pending user review",
+    "notes": "Scanned tables visually transcribed row by row; page 7 ends Kilkis at seat 84.",
+    "source_hashes": {
+      "fek-b-2506-2012": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Founding FEK table is scanned and not available to the PDF text extractor; visual review supports transcription but strict source text audit remains pending.",
+      "Name matches do not establish historical territorial continuity.",
+      "Later amendment chain and current regulatory validity have not been verified."
+    ],
+    "missing_documents": [
+      "Consolidated current Kilkis seat decision and all amendments since 2012.",
+      "Boundary succession evidence for communities."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/kilkis-visual-review.json",
+      "data/taxi-bases/reports/kilkis-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/kilkis-documentary-verification.json"
+    ]
+  },
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-0901",
+      "name_el": "ΑΜΑΡΑΝΤΩΝ",
+      "name_en": "Taxi Base of Amaranta",
+      "name_latin": "Edra Amaranta"
+    },
+    "2": {
+      "code": "taxi-base-0902",
+      "name_el": "ΔΡΟΣΑΤΟΥ",
+      "name_en": "Taxi Base of Drossato",
+      "name_latin": "Edra Drossato"
+    },
+    "3": {
+      "code": "taxi-base-0903",
+      "name_el": "ΑΚΡΙΤΑ",
+      "name_en": "Taxi Base of Akritas",
+      "name_latin": "Edra Akritas"
+    },
+    "4": {
+      "code": "taxi-base-0904",
+      "name_el": "ΓΑΛΛΙΚΟΥ",
+      "name_en": "Taxi Base of Gallikos",
+      "name_latin": "Edra Gallikos"
+    },
+    "5": {
+      "code": "taxi-base-0905",
+      "name_el": "ΚΑΜΠΑΝΗ",
+      "name_en": "Taxi Base of Kabanis",
+      "name_latin": "Edra Kabanis"
+    },
+    "6": {
+      "code": "taxi-base-0906",
+      "name_el": "ΜΑΝΔΡΩΝ",
+      "name_en": "Taxi Base of Mandres",
+      "name_latin": "Edra Mandres"
+    },
+    "7": {
+      "code": "taxi-base-0907",
+      "name_el": "ΝΕΑΣ ΣΑΝΤΑΣ",
+      "name_en": "Taxi Base of Nea Santa",
+      "name_latin": "Edra Nea Santa"
+    },
+    "8": {
+      "code": "taxi-base-0908",
+      "name_el": "ΠΕΔΙΝΟΥ",
+      "name_en": "Taxi Base of Pedino",
+      "name_latin": "Edra Pedino"
+    },
+    "9": {
+      "code": "taxi-base-0909",
+      "name_el": "ΧΡΥΣΟΠΕΤΡΑΣ",
+      "name_en": "Taxi Base of Chryssopetra",
+      "name_latin": "Edra Chryssopetra"
+    },
+    "10": {
+      "code": "taxi-base-0910",
+      "name_el": "ΚΙΛΚΙΣ",
+      "name_en": "Taxi Base of Kilkis",
+      "name_latin": "Edra Kilkis"
+    },
+    "11": {
+      "code": "taxi-base-0911",
+      "name_el": "ΒΑΠΤΙΣΤΟΥ",
+      "name_en": "Taxi Base of Vaptistis",
+      "name_latin": "Edra Vaptistis"
+    },
+    "12": {
+      "code": "taxi-base-0912",
+      "name_el": "ΚΡΗΣΤΩΝΗΣ",
+      "name_en": "Taxi Base of Kristoni",
+      "name_latin": "Edra Kristoni"
+    },
+    "13": {
+      "code": "taxi-base-0913",
+      "name_el": "ΛΕΙΨΥΔΡΙΟΥ",
+      "name_en": "Taxi Base of Lipsydrio",
+      "name_latin": "Edra Lipsydrio"
+    },
+    "14": {
+      "code": "taxi-base-0914",
+      "name_el": "ΜΕΓΑΛΗΣ ΒΡΥΣΗΣ",
+      "name_en": "Taxi Base of Megali Vryssi",
+      "name_latin": "Edra Megali Vryssi"
+    },
+    "15": {
+      "code": "taxi-base-0915",
+      "name_el": "ΜΕΛΑΝΘΙΟΥ",
+      "name_en": "Taxi Base of Melanthio",
+      "name_latin": "Edra Melanthio"
+    },
+    "16": {
+      "code": "taxi-base-0916",
+      "name_el": "ΜΕΣΙΑΝΟΥ",
+      "name_en": "Taxi Base of Messiano",
+      "name_latin": "Edra Messiano"
+    },
+    "17": {
+      "code": "taxi-base-0917",
+      "name_el": "ΣΤΑΥΡΟΧΩΡΙΟΥ",
+      "name_en": "Taxi Base of Stavrochori",
+      "name_latin": "Edra Stavrochori"
+    },
+    "18": {
+      "code": "taxi-base-0918",
+      "name_el": "ΧΩΡΥΓΙΟΥ",
+      "name_en": "Taxi Base of Chorygio",
+      "name_latin": "Edra Chorygio"
+    },
+    "19": {
+      "code": "taxi-base-0919",
+      "name_el": "ΚΑΣΤΑΝΕΩΝ",
+      "name_en": "Taxi Base of Kastanies",
+      "name_latin": "Edra Kastanies"
+    },
+    "20": {
+      "code": "taxi-base-0920",
+      "name_el": "ΑΓΙΟΥ ΜΑΡΚΟΥ",
+      "name_en": "Taxi Base of Aghios Markos",
+      "name_latin": "Edra Aghios Markos"
+    },
+    "21": {
+      "code": "taxi-base-0921",
+      "name_el": "ΑΝΑΒΡΥΤΟΥ",
+      "name_en": "Taxi Base of Anavryto",
+      "name_latin": "Edra Anavryto"
+    },
+    "22": {
+      "code": "taxi-base-0922",
+      "name_el": "ΑΝΤΙΓΟΝΕΙΑΣ",
+      "name_en": "Taxi Base of Antigonia",
+      "name_latin": "Edra Antigonia"
+    },
+    "23": {
+      "code": "taxi-base-0923",
+      "name_el": "ΒΑΘΗΣ",
+      "name_en": "Taxi Base of Vathi",
+      "name_latin": "Edra Vathi"
+    },
+    "24": {
+      "code": "taxi-base-0924",
+      "name_el": "ΓΕΡΑΚΑΡΙΟΥ",
+      "name_en": "Taxi Base of Gerakari",
+      "name_latin": "Edra Gerakari"
+    },
+    "25": {
+      "code": "taxi-base-0925",
+      "name_el": "ΕΛΛΗΝΙΚΟΥ",
+      "name_en": "Taxi Base of Elliniko",
+      "name_latin": "Edra Elliniko"
+    },
+    "26": {
+      "code": "taxi-base-0926",
+      "name_el": "ΕΠΤΑΛΟΦΟΥ",
+      "name_en": "Taxi Base of Eptalofos",
+      "name_latin": "Edra Eptalofos"
+    },
+    "27": {
+      "code": "taxi-base-0927",
+      "name_el": "ΕΥΚΑΡΠΙΑΣ",
+      "name_en": "Taxi Base of Efkarpia",
+      "name_latin": "Edra Efkarpia"
+    },
+    "28": {
+      "code": "taxi-base-0928",
+      "name_el": "ΘΕΟΔΟΣΙΩΝ",
+      "name_en": "Taxi Base of Theodossia",
+      "name_latin": "Edra Theodossia"
+    },
+    "29": {
+      "code": "taxi-base-0929",
+      "name_el": "ΙΣΩΜΑΤΟΣ",
+      "name_en": "Taxi Base of Issoma",
+      "name_latin": "Edra Issoma"
+    },
+    "30": {
+      "code": "taxi-base-0930",
+      "name_el": "ΚΑΤΩ ΘΕΟΔΩΡΑΚΙΟΥ",
+      "name_en": "Taxi Base of Kato Theodorakio",
+      "name_latin": "Edra Kato Theodorakio"
+    },
+    "31": {
+      "code": "taxi-base-0931",
+      "name_el": "ΚΕΝΤΡΙΚΟΥ",
+      "name_en": "Taxi Base of Kentriko",
+      "name_latin": "Edra Kentriko"
+    },
+    "32": {
+      "code": "taxi-base-0932",
+      "name_el": "ΚΟΙΛΑΔΙΟΥ",
+      "name_en": "Taxi Base of Kiladio",
+      "name_latin": "Edra Kiladio"
+    },
+    "33": {
+      "code": "taxi-base-0933",
+      "name_el": "ΚΟΚΚΙΝΙΑΣ",
+      "name_en": "Taxi Base of Kokkinia",
+      "name_latin": "Edra Kokkinia"
+    },
+    "34": {
+      "code": "taxi-base-0934",
+      "name_el": "ΚΟΡΩΝΟΥΔΑΣ",
+      "name_en": "Taxi Base of Koronouda",
+      "name_latin": "Edra Koronouda"
+    },
+    "35": {
+      "code": "taxi-base-0935",
+      "name_el": "ΠΟΝΤΟΚΕΡΑΣΕΑΣ",
+      "name_en": "Taxi Base of Pontokerassea",
+      "name_latin": "Edra Pontokerassea"
+    },
+    "36": {
+      "code": "taxi-base-0936",
+      "name_el": "ΤΕΡΠΥΛΛΟΥ",
+      "name_en": "Taxi Base of Terpyllos",
+      "name_latin": "Edra Terpyllos"
+    },
+    "37": {
+      "code": "taxi-base-0937",
+      "name_el": "ΤΡΙΠΟΤΑΜΟΥ",
+      "name_en": "Taxi Base of Tripotamos",
+      "name_latin": "Edra Tripotamos"
+    },
+    "38": {
+      "code": "taxi-base-0938",
+      "name_el": "ΦΥΣΚΑΣ",
+      "name_en": "Taxi Base of Fyska",
+      "name_latin": "Edra Fyska"
+    },
+    "39": {
+      "code": "taxi-base-0939",
+      "name_el": "ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ",
+      "name_en": "Taxi Base of Aghia Paraskevi",
+      "name_latin": "Edra Aghia Paraskevi"
+    },
+    "40": {
+      "code": "taxi-base-0940",
+      "name_el": "ΜΟΥΡΙΩΝ",
+      "name_en": "Taxi Base of Mouries",
+      "name_latin": "Edra Mouries"
+    },
+    "41": {
+      "code": "taxi-base-0941",
+      "name_el": "ΜΥΡΙΟΦΥΤΟΥ",
+      "name_en": "Taxi Base of Myriofyto",
+      "name_latin": "Edra Myriofyto"
+    },
+    "42": {
+      "code": "taxi-base-0942",
+      "name_el": "ΣΤΑΘΜΟΥ ΜΟΥΡΙΩΝ",
+      "name_en": "Taxi Base of Stathmos Mourion",
+      "name_latin": "Edra Stathmos Mourion"
+    },
+    "43": {
+      "code": "taxi-base-0943",
+      "name_el": "ΑΝΘΟΦΥΤΟΥ",
+      "name_en": "Taxi Base of Anthofyto",
+      "name_latin": "Edra Anthofyto"
+    },
+    "44": {
+      "code": "taxi-base-0944",
+      "name_el": "ΜΑΥΡΟΝΕΡΙΟΥ",
+      "name_en": "Taxi Base of Mavroneri",
+      "name_latin": "Edra Mavroneri"
+    },
+    "45": {
+      "code": "taxi-base-0945",
+      "name_el": "ΜΙΚΡΟΚΑΜΠΟΥ",
+      "name_en": "Taxi Base of Mikrokabos",
+      "name_latin": "Edra Mikrokabos"
+    },
+    "46": {
+      "code": "taxi-base-0946",
+      "name_el": "ΝΕΟΥ ΑΓΙΟΝΕΡΙΟΥ",
+      "name_en": "Taxi Base of Neo Aghioneri",
+      "name_latin": "Edra Neo Aghioneri"
+    },
+    "47": {
+      "code": "taxi-base-0947",
+      "name_el": "ΝΕΟΥ ΓΥΝΑΙΚΟΚΑΣΤΡΟΥ",
+      "name_en": "Taxi Base of Neo Gynekokastro",
+      "name_latin": "Edra Neo Gynekokastro"
+    },
+    "48": {
+      "code": "taxi-base-0948",
+      "name_el": "ΞΥΛΟΚΕΡΑΤΕΑΣ",
+      "name_en": "Taxi Base of Xylokeratea",
+      "name_latin": "Edra Xylokeratea"
+    },
+    "49": {
+      "code": "taxi-base-0949",
+      "name_el": "ΠΑΛΑΙΟΥ ΑΓΙΟΝΕΡΙΟΥ",
+      "name_en": "Taxi Base of Paleo Aghioneri",
+      "name_latin": "Edra Paleo Aghioneri"
+    },
+    "50": {
+      "code": "taxi-base-0950",
+      "name_el": "ΜΕΓΑΛΗΣ ΣΤΕΡΝΑΣ",
+      "name_en": "Taxi Base of Megali Sterna",
+      "name_latin": "Edra Megali Sterna"
+    },
+    "51": {
+      "code": "taxi-base-0951",
+      "name_el": "ΠΛΑΓΙΑΣ",
+      "name_en": "Taxi Base of Plagia",
+      "name_latin": "Edra Plagia"
+    },
+    "52": {
+      "code": "taxi-base-0952",
+      "name_el": "ΧΕΡΣΟΥ",
+      "name_en": "Taxi Base of Cherso",
+      "name_latin": "Edra Cherso"
+    },
+    "53": {
+      "code": "taxi-base-0953",
+      "name_el": "ΗΛΙΟΛΟΥΣΤΟΥ",
+      "name_en": "Taxi Base of Iliolousto",
+      "name_latin": "Edra Iliolousto"
+    },
+    "54": {
+      "code": "taxi-base-0954",
+      "name_el": "ΑΞΙΟΥΠΟΛΕΩΣ",
+      "name_en": "Taxi Base of Axioupoli",
+      "name_latin": "Edra Axioupoli"
+    },
+    "55": {
+      "code": "taxi-base-0955",
+      "name_el": "ΕΙΔΟΜΕΝΗΣ",
+      "name_en": "Taxi Base of Eidomeni",
+      "name_latin": "Edra Eidomeni"
+    },
+    "56": {
+      "code": "taxi-base-0956",
+      "name_el": "ΠΛΑΓΙΩΝ",
+      "name_en": "Taxi Base of Plagia",
+      "name_latin": "Edra Plagia"
+    },
+    "57": {
+      "code": "taxi-base-0957",
+      "name_el": "ΡΥΖΙΩΝ",
+      "name_en": "Taxi Base of Ryzia",
+      "name_latin": "Edra Ryzia"
+    },
+    "58": {
+      "code": "taxi-base-0958",
+      "name_el": "ΣΚΡΑ",
+      "name_en": "Taxi Base of Skra",
+      "name_latin": "Edra Skra"
+    },
+    "59": {
+      "code": "taxi-base-0959",
+      "name_el": "ΦΑΝΟΥ",
+      "name_en": "Taxi Base of Fanos",
+      "name_latin": "Edra Fanos"
+    },
+    "60": {
+      "code": "taxi-base-0960",
+      "name_el": "ΓΟΡΓΟΠΗΣ",
+      "name_en": "Taxi Base of Gorgopi",
+      "name_latin": "Edra Gorgopi"
+    },
+    "61": {
+      "code": "taxi-base-0961",
+      "name_el": "ΓΟΥΜΕΝΙΣΣΑΣ",
+      "name_en": "Taxi Base of Goumenissa",
+      "name_latin": "Edra Goumenissa"
+    },
+    "62": {
+      "code": "taxi-base-0962",
+      "name_el": "ΓΡΙΒΑΣ",
+      "name_en": "Taxi Base of Griva",
+      "name_latin": "Edra Griva"
+    },
+    "63": {
+      "code": "taxi-base-0963",
+      "name_el": "ΚΑΡΠΗΣ",
+      "name_en": "Taxi Base of Karpi",
+      "name_latin": "Edra Karpi"
+    },
+    "64": {
+      "code": "taxi-base-0964",
+      "name_el": "ΚΑΣΤΑΝΕΡΗΣ",
+      "name_en": "Taxi Base of Kastaneri",
+      "name_latin": "Edra Kastaneri"
+    },
+    "65": {
+      "code": "taxi-base-0965",
+      "name_el": "ΦΙΛΥΡΙΑΣ",
+      "name_en": "Taxi Base of Filyria",
+      "name_latin": "Edra Filyria"
+    },
+    "66": {
+      "code": "taxi-base-0966",
+      "name_el": "ΣΤΑΘΗΣ",
+      "name_en": "Taxi Base of Stathis",
+      "name_latin": "Edra Stathis"
+    },
+    "67": {
+      "code": "taxi-base-0967",
+      "name_el": "ΠΕΝΤΑΛΟΦΟΥ",
+      "name_en": "Taxi Base of Pentalofo",
+      "name_latin": "Edra Pentalofo"
+    },
+    "68": {
+      "code": "taxi-base-0968",
+      "name_el": "ΑΓΙΟΥ ΠΕΤΡΟΥ",
+      "name_en": "Taxi Base of Aghios Petros",
+      "name_latin": "Edra Aghios Petros"
+    },
+    "69": {
+      "code": "taxi-base-0969",
+      "name_el": "ΕΥΡΩΠΟΥ",
+      "name_en": "Taxi Base of Evropos",
+      "name_latin": "Edra Evropos"
+    },
+    "70": {
+      "code": "taxi-base-0970",
+      "name_el": "ΜΕΣΙΑΣ",
+      "name_en": "Taxi Base of Messia",
+      "name_latin": "Edra Messia"
+    },
+    "71": {
+      "code": "taxi-base-0971",
+      "name_el": "ΠΟΛΥΠΕΤΡΟΥ",
+      "name_en": "Taxi Base of Polypetro",
+      "name_latin": "Edra Polypetro"
+    },
+    "72": {
+      "code": "taxi-base-0972",
+      "name_el": "ΤΟΥΜΠΑΣ",
+      "name_en": "Taxi Base of Touba",
+      "name_latin": "Edra Touba"
+    },
+    "73": {
+      "code": "taxi-base-0973",
+      "name_el": "ΠΟΛΥΚΑΣΤΡΟΥ",
+      "name_en": "Taxi Base of Polykastro",
+      "name_latin": "Edra Polykastro"
+    },
+    "74": {
+      "code": "taxi-base-0974",
+      "name_el": "ΑΞΙΟΧΩΡΙΟΥ",
+      "name_en": "Taxi Base of Axiochori",
+      "name_latin": "Edra Axiochori"
+    },
+    "75": {
+      "code": "taxi-base-0975",
+      "name_el": "ΑΣΠΡΟΥ",
+      "name_en": "Taxi Base of Aspros",
+      "name_latin": "Edra Aspros"
+    },
+    "76": {
+      "code": "taxi-base-0976",
+      "name_el": "ΒΑΦΙΟΧΩΡΙΟΥ",
+      "name_en": "Taxi Base of Vafiochori",
+      "name_latin": "Edra Vafiochori"
+    },
+    "77": {
+      "code": "taxi-base-0977",
+      "name_el": "ΕΥΖΩΝΩΝ",
+      "name_en": "Taxi Base of Evzoni",
+      "name_latin": "Edra Evzoni"
+    },
+    "78": {
+      "code": "taxi-base-0978",
+      "name_el": "ΜΙΚΡΟΥ ΔΑΣΟΥΣ",
+      "name_en": "Taxi Base of Mikro Dassos",
+      "name_latin": "Edra Mikro Dassos"
+    },
+    "79": {
+      "code": "taxi-base-0979",
+      "name_el": "ΠΕΥΚΟΔΑΣΟΥΣ",
+      "name_en": "Taxi Base of Pefkodassos",
+      "name_latin": "Edra Pefkodassos"
+    },
+    "80": {
+      "code": "taxi-base-0980",
+      "name_el": "ΠΟΝΤΟΗΡΑΚΛΕΙΑΣ",
+      "name_en": "Taxi Base of Pontoiraklia",
+      "name_latin": "Edra Pontoiraklia"
+    },
+    "81": {
+      "code": "taxi-base-0981",
+      "name_el": "ΚΟΡΩΝΑΣ",
+      "name_en": "Taxi Base of Korona",
+      "name_latin": "Edra Korona"
+    },
+    "82": {
+      "code": "taxi-base-0982",
+      "name_el": "ΕΙΡΗΝΙΚΟΥ",
+      "name_en": "Taxi Base of Eiriniko",
+      "name_latin": "Edra Eiriniko"
+    },
+    "83": {
+      "code": "taxi-base-0983",
+      "name_el": "ΛΙΜΝΟΤΟΠΟΥ",
+      "name_en": "Taxi Base of Limnotopos",
+      "name_latin": "Edra Limnotopos"
+    },
+    "84": {
+      "code": "taxi-base-0984",
+      "name_el": "ΛΙΒΑΔΙΩΝ",
+      "name_en": "Taxi Base of Livadia",
+      "name_latin": "Edra Livadia"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "09010302"
+      ],
+      "evidence": "FEK B 2506/2012 PDF page 5, Kilkis seat 3, shows ΑΚΡΙΤΑ. ELSTAT 2026 09010302 names Δημοτική Κοινότητα Ακρίτας; the grammatical form differs. Territorial succession remains unverified.",
+      "reviewed_by": "Assisted visual transcription; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "09010502"
+      ],
+      "evidence": "FEK B 2506/2012 PDF page 6, Kilkis seat 39, shows ΑΓΙΑ ΠΑΡΑΣΚΕΥΗ. ELSTAT 2026 09010502 names Δημοτική Κοινότητα Αγίας Παρασκευής; the grammatical form differs. Territorial succession remains unverified.",
+      "reviewed_by": "Assisted visual transcription; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "09020306"
+      ],
+      "evidence": "FEK B 2506/2012 PDF page 6, Kilkis seat 66, shows ΣΤΑΘΗΣ. ELSTAT 2026 09020306 names Δημοτική Κοινότητα Στάθη; the grammatical form differs. Territorial succession remains unverified.",
+      "reviewed_by": "Assisted visual transcription; pending user review"
+    }
+  ],
+  "accepted_anomalies": [],
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/kilkis-taxi-bases.json": "ed5e3754a5ba911f55e4a5abafd4ea42a3c4a4e5eeb00f32b46f329e3e5b42f2",
+    "data/taxi-bases/datasets/kilkis-taxi-base-municipal-communities.json": "70ed610bf6745a4e5b84480845b88b697eb67f631a3bb09a0f0b26e5477b3afa"
+  },
+  "approval": {
+    "approval_status": "pending_user_review"
+  }
+}

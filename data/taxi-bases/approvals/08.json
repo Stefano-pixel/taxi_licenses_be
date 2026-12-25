@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "regional_unit": "08",
+  "approved_by": "User - local development authorization in Central Macedonia task",
+  "approved_at": "2026-12-20T09:58:52.994Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/taxi-bases/datasets/imathia-taxi-base-municipal-communities.json": "76292646cea3e4dc93f6e20b0c088831ed02a1a15ff93de0123d232aa6417883",
+    "data/taxi-bases/datasets/imathia-taxi-bases-raw.json": "1ea924e7f199dfa2e107f491dab059b15e7f89837e9cc6d21261d2e29e84f8c1",
+    "data/taxi-bases/datasets/imathia-taxi-bases.json": "6782da966723341a493a526eabb352d6c6a5cf87d54fba15b001e27fc7311621",
+    "data/taxi-bases/manifests/08.json": "896179c304864041d41609619297e055140f3cd0ef5a4e975d2725b31808966c",
+    "data/taxi-bases/reports/08-documentary-audit.json": "26e0455cdd8ee9ae215f5655901ea90e3ebb6b80aa3c32692ce75847f56d8136",
+    "data/taxi-bases/reports/imathia-documentary-verification.json": "c2c5430878254c7ba81742e63dea6c1ed34d5f9696865a2e0ee281e41765c6f6",
+    "data/taxi-bases/reports/imathia-nominal-resolution-evidence.json": "c93b02b9d58d167b311d89d3539d734162031498cafec77b394a2025d2449ff2",
+    "data/taxi-bases/reports/imathia-visual-review.json": "12f8db9b40a836d3054010642d31fa0550d342efad0a7caabcd6a2f350a30ce7",
+    "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf": "1d0ec7991a125ec78fe96efafd6cbbae415e6e619a96a65ad630923b558e38cb",
+    "data/taxi-bases/sources/central-macedonia/imathia-invitation-2023.pdf": "731ed17db1ff7ecfac6293c9e02919c02fdb98bb2acd59f22ba723afef102bad"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "FEK B 2506/2012 establishes seat composition at its date; matching names and ELSTAT 2026 hierarchy do not by themselves prove unchanged historical territory.",
+      "2023 invitation confirms continuing use of decision 284/2012 for licensing, but is not a complete amendment chain or proof of current validity in 2026.",
+      "The founding FEK table is scanned; PDF text extraction does not expose the territorial rows. Visual review of rendered pages supports this transcription; documentary text-verbatim check remains pending."
+    ],
+    "missing_documents": [
+      "Consolidated current seat decision and all amendments after decision 284/2012.",
+      "Boundary/succession evidence for former local districts to 2026 communities."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/imathia-visual-review.json",
+      "data/taxi-bases/reports/imathia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/imathia-documentary-verification.json",
+      "data/taxi-bases/reports/08-documentary-audit.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

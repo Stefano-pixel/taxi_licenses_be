@@ -1,0 +1,162 @@
+{
+  "regional_unit": "35",
+  "seats": [
+    {
+      "sequence": 1,
+      "code": "taxi-base-35001",
+      "name_el": "Αργοστολίου",
+      "name_en": "Argostoli",
+      "name_latin": "Argostoli",
+      "source_id": "ionian-fek-b-3564-2012",
+      "page": 8,
+      "position": "page 8, regional decision identified in rationale",
+      "amendments": [
+        {
+          "source_id": "kefallinia-merger-173-2023",
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source_id": "kefallinia-merger-126-2026",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "rationale": "Decision 109-7/2012 p8 initially combines Argostoli, Leivatho and Omala. Adopted decision 173-21/30-06-2023 p8 adds Elio-Pronnoi. The 2026 decision 126-15 p5 expressly cites 173-21 as an amendment. This equals current municipality 3501.",
+      "classification": "documented_merger_with_administrative_crosswalk",
+      "exclusion_check": "All seats in this regional unit compared; no competing assigned community or settlement.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred_from_license_invitation",
+      "community_codes": [
+        "35010101",
+        "35010102",
+        "35010103",
+        "35010104",
+        "35010105",
+        "35010106",
+        "35010107",
+        "35010108",
+        "35010109",
+        "35010110",
+        "35010111",
+        "35010201",
+        "35010202",
+        "35010203",
+        "35010204",
+        "35010205",
+        "35010206",
+        "35010207",
+        "35010208",
+        "35010209",
+        "35010210",
+        "35010211",
+        "35010301",
+        "35010302",
+        "35010303",
+        "35010304",
+        "35010305",
+        "35010306",
+        "35010307",
+        "35010308",
+        "35010309",
+        "35010310",
+        "35010311",
+        "35010401"
+      ],
+      "settlement_codes": []
+    },
+    {
+      "sequence": 2,
+      "code": "taxi-base-35002",
+      "name_el": "Παλλικής",
+      "name_en": "Paliki",
+      "name_latin": "Paliki",
+      "source_id": "ionian-fek-b-3564-2012",
+      "page": 8,
+      "position": "page 8, regional decision identified in rationale",
+      "amendments": [],
+      "rationale": "Decision 109-7/2012, FEK B3564 p8 left upper column item 4 assigns the whole former municipality of Paliki, current municipal unit 350200 (municipality Lixouri).",
+      "classification": "documented_merger_with_administrative_crosswalk",
+      "exclusion_check": "All seats in this regional unit compared; no competing assigned community or settlement.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred_from_license_invitation",
+      "community_codes": [
+        "35020001",
+        "35020002",
+        "35020003",
+        "35020004",
+        "35020005",
+        "35020006",
+        "35020007",
+        "35020008",
+        "35020009",
+        "35020010",
+        "35020011",
+        "35020012",
+        "35020013",
+        "35020014",
+        "35020015"
+      ],
+      "settlement_codes": []
+    },
+    {
+      "sequence": 3,
+      "code": "taxi-base-35003",
+      "name_el": "Σάμης",
+      "name_en": "Sami",
+      "name_latin": "Sami",
+      "source_id": "ionian-fek-b-3564-2012",
+      "page": 8,
+      "position": "page 8, regional decision identified in rationale",
+      "amendments": [
+        {
+          "source_id": "kefallinia-merger-126-2026",
+          "pages": [
+            5,
+            7
+          ]
+        }
+      ],
+      "rationale": "Decision 109-7/2012 originally established separate Sami, Erissos and Pylarei seats. Adopted decision 126-15/20-06-2026 pp5,7 merges all three into the whole current municipality of Sami (3503). The 2025 proposal alone was not treated as an approval.",
+      "classification": "documented_merger_with_administrative_crosswalk",
+      "exclusion_check": "All seats in this regional unit compared; no competing assigned community or settlement.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred_from_license_invitation",
+      "community_codes": [
+        "35030101",
+        "35030102",
+        "35030103",
+        "35030104",
+        "35030105",
+        "35030106",
+        "35030201",
+        "35030202",
+        "35030203",
+        "35030204",
+        "35030205",
+        "35030206",
+        "35030207",
+        "35030208",
+        "35030209",
+        "35030210",
+        "35030211",
+        "35030212",
+        "35030213",
+        "35030301",
+        "35030302",
+        "35030303"
+      ],
+      "settlement_codes": []
+    }
+  ],
+  "unresolved": []
+}

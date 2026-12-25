@@ -1,0 +1,2557 @@
+{
+  "version": 1,
+  "regional_unit": "43",
+  "scope": [
+    "43"
+  ],
+  "sources": [
+    {
+      "id": "peloponnese-decision-340-2013",
+      "url": "https://diavgeia.gov.gr/doc/ΒΛ9Ω7Λ1-ΡΒΧ",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-decision-340-2013.pdf",
+      "sha256": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "bytes": 321785,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "peloponnese-conversion-2026",
+      "url": "https://www.ppel.gov.gr/wp-content/uploads/2026/11/PROSKLISI-EKDILOSIS-ENDIAFERONTOS-ANTIKATASTASI-EDCH-TAXI-SE-POLYTHESIA-Ps6OS7L1-M3A.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/peloponnese-conversion-2026.pdf",
+      "sha256": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "bytes": 686407,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-253-2005",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2005/20050100253.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-253-2005.pdf",
+      "sha256": "51543cd8f6e88a96c22f23c27af171277625badc6381069792d30b0637dd7164",
+      "bytes": 133341,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-136-1994",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1994/19940100136.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-136-1994.pdf",
+      "sha256": "766a625f90aa2666f907b9b8708e9e15957c170cce012798d7f9620501cf4c41",
+      "bytes": 657385,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-127-1994",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1994/19940100127.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-127-1994.pdf",
+      "sha256": "bd059e764e7d4e7f122bac8559d1aafcdc020b5f483f89a1d1a224685e0439dd",
+      "bytes": 484754,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-134-1996",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1996/19960100134.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-134-1996.pdf",
+      "sha256": "3f5cc832681fffcb58b152bbe2549db6c1def53627132971b289804e8231399f",
+      "bytes": 608702,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-102-1994",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/1994/19940100102.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-102-1994.pdf",
+      "sha256": "ed33eb614d8a364b201d27d04f39ff3621fa53edf89b36986ed282b55692833b",
+      "bytes": 568951,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    },
+    {
+      "id": "administrative-fek-a-118-2017",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2017/20170100118.pdf",
+      "path": "data/taxi-bases/sources/peloponnese/administrative-fek-a-118-2017.pdf",
+      "sha256": "6735994677b562293467b2d747a61c6e91416d95561c401c81c9d1491d5d2036",
+      "bytes": 116639,
+      "role": "Territorial, administrative or regulatory evidence; precise role and page recorded per association"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/laconia-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/laconia-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/laconia-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/laconia-taxi-base-settlements.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-43127",
+      "settlement_elstat_code": "4305020103",
+      "source_id": "peloponnese-decision-340-2013",
+      "source_page": 16,
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43127/4305020103. The territorial table expressly retains this settlement as a separate seat inside the parent community. Current ELSTAT settlement code identifies its exact administrative level. The parent seat is restricted to the remaining settlements.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-43128",
+      "settlement_elstat_code": "4305020101",
+      "source_id": "peloponnese-decision-340-2013",
+      "source_page": 13,
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43128/4305020101. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments. Separate Plytra seat is retained in the final table p16; Papadianika is therefore split at settlement level. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-43128",
+      "settlement_elstat_code": "4305020102",
+      "source_id": "peloponnese-decision-340-2013",
+      "source_page": 13,
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43128/4305020102. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments. Separate Plytra seat is retained in the final table p16; Papadianika is therefore split at settlement level. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-43001",
+      "name_el": "ΣΠΑΡΤΗ-ΑΜΥΚΛΕΣ",
+      "name_en": "Sparti - Amykles",
+      "name_latin": "Sparti - Amykles"
+    },
+    "2": {
+      "code": "taxi-base-43002",
+      "name_el": "Αφισίου",
+      "name_en": "Afissio",
+      "name_latin": "Afissio"
+    },
+    "3": {
+      "code": "taxi-base-43003",
+      "name_el": "Καλυβίων Σοχάς",
+      "name_en": "Kalyvia Sochas",
+      "name_latin": "Kalyvia Sochas"
+    },
+    "4": {
+      "code": "taxi-base-43004",
+      "name_el": "Κλαδά",
+      "name_en": "Kladas",
+      "name_latin": "Kladas"
+    },
+    "5": {
+      "code": "taxi-base-43005",
+      "name_el": "Γκοριτσάς",
+      "name_en": "Goritsa",
+      "name_latin": "Goritsa"
+    },
+    "6": {
+      "code": "taxi-base-43006",
+      "name_el": "Αγίων Αναργύρων",
+      "name_en": "Aghii Anargyri",
+      "name_latin": "Aghii Anargyri"
+    },
+    "7": {
+      "code": "taxi-base-43007",
+      "name_el": "Αγριάνων",
+      "name_en": "Agriani",
+      "name_latin": "Agriani"
+    },
+    "8": {
+      "code": "taxi-base-43008",
+      "name_el": "Καλλονής",
+      "name_en": "Kalloni",
+      "name_latin": "Kalloni"
+    },
+    "9": {
+      "code": "taxi-base-43009",
+      "name_el": "Κεφαλά",
+      "name_en": "Kefalas",
+      "name_latin": "Kefalas"
+    },
+    "10": {
+      "code": "taxi-base-43010",
+      "name_el": "Πλατάνας",
+      "name_en": "Platana",
+      "name_latin": "Platana"
+    },
+    "11": {
+      "code": "taxi-base-43011",
+      "name_el": "Σκούρας",
+      "name_en": "Skoura",
+      "name_latin": "Skoura"
+    },
+    "12": {
+      "code": "taxi-base-43012",
+      "name_el": "Χρυσάφων",
+      "name_en": "Chryssafa",
+      "name_latin": "Chryssafa"
+    },
+    "13": {
+      "code": "taxi-base-43013",
+      "name_el": "Καρυών",
+      "name_en": "Karyes",
+      "name_latin": "Karyes"
+    },
+    "14": {
+      "code": "taxi-base-43014",
+      "name_el": "Αγίας Ειρήνης",
+      "name_en": "Aghia Irini",
+      "name_latin": "Aghia Irini"
+    },
+    "15": {
+      "code": "taxi-base-43015",
+      "name_el": "ΑΓΙΟΣ ΙΩΑΝΝΗΣ-ΜΑΓΟΥΛΑ-ΜΥΣΤΡΑ",
+      "name_en": "Aghios Ioannis Lakedaemonos - Magoula - Mystras",
+      "name_latin": "Aghios Ioannis Lakedaemonos - Magoula - Mystras"
+    },
+    "16": {
+      "code": "taxi-base-43016",
+      "name_el": "Αναβρυτής",
+      "name_en": "Anavryti",
+      "name_latin": "Anavryti"
+    },
+    "17": {
+      "code": "taxi-base-43017",
+      "name_el": "Λογγάστρας",
+      "name_en": "Logastra",
+      "name_latin": "Logastra"
+    },
+    "18": {
+      "code": "taxi-base-43018",
+      "name_el": "Παρορείου",
+      "name_en": "Parorio",
+      "name_latin": "Parorio"
+    },
+    "19": {
+      "code": "taxi-base-43019",
+      "name_el": "Σουστιάνων",
+      "name_en": "Soustiani",
+      "name_latin": "Soustiani"
+    },
+    "20": {
+      "code": "taxi-base-43020",
+      "name_el": "Τρύπης",
+      "name_en": "Trypi",
+      "name_latin": "Trypi"
+    },
+    "21": {
+      "code": "taxi-base-43021",
+      "name_el": "Σελλασίας",
+      "name_en": "Selassia",
+      "name_latin": "Selassia"
+    },
+    "22": {
+      "code": "taxi-base-43022",
+      "name_el": "Βαμβακούς",
+      "name_en": "Vamvakou",
+      "name_latin": "Vamvakou"
+    },
+    "23": {
+      "code": "taxi-base-43023",
+      "name_el": "Βαρβίτσης",
+      "name_en": "Varvitsa",
+      "name_latin": "Varvitsa"
+    },
+    "24": {
+      "code": "taxi-base-43024",
+      "name_el": "Βασαρά",
+      "name_en": "Vassaras",
+      "name_latin": "Vassaras"
+    },
+    "25": {
+      "code": "taxi-base-43025",
+      "name_el": "Βουτιάνων",
+      "name_en": "Voutiani",
+      "name_latin": "Voutiani"
+    },
+    "26": {
+      "code": "taxi-base-43026",
+      "name_el": "Βρεσθένων",
+      "name_en": "Vresthena",
+      "name_latin": "Vresthena"
+    },
+    "27": {
+      "code": "taxi-base-43027",
+      "name_el": "Θεολόγου",
+      "name_en": "Theologos",
+      "name_latin": "Theologos"
+    },
+    "28": {
+      "code": "taxi-base-43028",
+      "name_el": "Κονιδίτσης",
+      "name_en": "Koniditsa",
+      "name_latin": "Koniditsa"
+    },
+    "29": {
+      "code": "taxi-base-43029",
+      "name_el": "Καστορείου",
+      "name_en": "Kastorio",
+      "name_latin": "Kastorio"
+    },
+    "30": {
+      "code": "taxi-base-43030",
+      "name_el": "Αγίου Κωνσταντίνου",
+      "name_en": "Aghios Konstantinos",
+      "name_latin": "Aghios Konstantinos"
+    },
+    "31": {
+      "code": "taxi-base-43031",
+      "name_el": "Αγόριανης",
+      "name_en": "Agoriani",
+      "name_latin": "Agoriani"
+    },
+    "32": {
+      "code": "taxi-base-43032",
+      "name_el": "Αλευρούς",
+      "name_en": "Alevrou",
+      "name_latin": "Alevrou"
+    },
+    "33": {
+      "code": "taxi-base-43033",
+      "name_el": "Βορδονίας",
+      "name_en": "Vordonia",
+      "name_latin": "Vordonia"
+    },
+    "34": {
+      "code": "taxi-base-43034",
+      "name_el": "Γεωργιτσίου",
+      "name_en": "Georgitsi",
+      "name_latin": "Georgitsi"
+    },
+    "35": {
+      "code": "taxi-base-43035",
+      "name_el": "Λογκανίκου",
+      "name_en": "Loganikos",
+      "name_latin": "Loganikos"
+    },
+    "36": {
+      "code": "taxi-base-43036",
+      "name_el": "Πελλάνας",
+      "name_en": "Pellana",
+      "name_latin": "Pellana"
+    },
+    "37": {
+      "code": "taxi-base-43037",
+      "name_el": "Περιβολίων",
+      "name_en": "Perivolia",
+      "name_latin": "Perivolia"
+    },
+    "38": {
+      "code": "taxi-base-43038",
+      "name_el": "Ξηροκαμπίου",
+      "name_en": "Xirokabi",
+      "name_latin": "Xirokabi"
+    },
+    "39": {
+      "code": "taxi-base-43039",
+      "name_el": "Ανωγείων",
+      "name_en": "Anogia",
+      "name_latin": "Anogia"
+    },
+    "40": {
+      "code": "taxi-base-43040",
+      "name_el": "Άρνης",
+      "name_en": "Arna",
+      "name_latin": "Arna"
+    },
+    "41": {
+      "code": "taxi-base-43041",
+      "name_el": "Βασιλικής",
+      "name_en": "Vassiliki",
+      "name_latin": "Vassiliki"
+    },
+    "42": {
+      "code": "taxi-base-43042",
+      "name_el": "Γοράνων",
+      "name_en": "Gorani",
+      "name_latin": "Gorani"
+    },
+    "43": {
+      "code": "taxi-base-43043",
+      "name_el": "Καμινίων",
+      "name_en": "Kaminia",
+      "name_latin": "Kaminia"
+    },
+    "44": {
+      "code": "taxi-base-43044",
+      "name_el": "Λευκοχώματος",
+      "name_en": "Lefkochoma",
+      "name_latin": "Lefkochoma"
+    },
+    "45": {
+      "code": "taxi-base-43045",
+      "name_el": "Παλαιοπαναγίας",
+      "name_en": "Paleopanaghia",
+      "name_latin": "Paleopanaghia"
+    },
+    "46": {
+      "code": "taxi-base-43046",
+      "name_el": "Πολοβίτσης",
+      "name_en": "Polovitsa",
+      "name_latin": "Polovitsa"
+    },
+    "47": {
+      "code": "taxi-base-43047",
+      "name_el": "Ποταμιάς",
+      "name_en": "Potamia",
+      "name_latin": "Potamia"
+    },
+    "48": {
+      "code": "taxi-base-43048",
+      "name_el": "Σπαρτιάς",
+      "name_en": "Spartia",
+      "name_latin": "Spartia"
+    },
+    "49": {
+      "code": "taxi-base-43049",
+      "name_el": "Τραπεζαντής",
+      "name_en": "Trapezanti",
+      "name_latin": "Trapezanti"
+    },
+    "50": {
+      "code": "taxi-base-43050",
+      "name_el": "Γυθείου",
+      "name_en": "Gythio",
+      "name_latin": "Gythio"
+    },
+    "51": {
+      "code": "taxi-base-43051",
+      "name_el": "Αγίου Βασιλείου",
+      "name_en": "Aghios Vassilios",
+      "name_latin": "Aghios Vassilios"
+    },
+    "52": {
+      "code": "taxi-base-43052",
+      "name_el": "Αιγιών",
+      "name_en": "Aegies",
+      "name_latin": "Aegies"
+    },
+    "53": {
+      "code": "taxi-base-43053",
+      "name_el": "Δροσοπηγής",
+      "name_en": "Drossopigi",
+      "name_latin": "Drossopigi"
+    },
+    "54": {
+      "code": "taxi-base-43054",
+      "name_el": "Καλυβίων",
+      "name_en": "Kalyvia",
+      "name_latin": "Kalyvia"
+    },
+    "55": {
+      "code": "taxi-base-43055",
+      "name_el": "Καρβελά",
+      "name_en": "Karvelas",
+      "name_latin": "Karvelas"
+    },
+    "56": {
+      "code": "taxi-base-43056",
+      "name_el": "Καρυουπόλεως",
+      "name_en": "Karyoupoli",
+      "name_latin": "Karyoupoli"
+    },
+    "57": {
+      "code": "taxi-base-43057",
+      "name_el": "Κονακίων",
+      "name_en": "Konakia",
+      "name_latin": "Konakia"
+    },
+    "58": {
+      "code": "taxi-base-43058",
+      "name_el": "Κρήνης",
+      "name_en": "Krini",
+      "name_latin": "Krini"
+    },
+    "59": {
+      "code": "taxi-base-43059",
+      "name_el": "Λυγερέα",
+      "name_en": "Lygereas",
+      "name_latin": "Lygereas"
+    },
+    "60": {
+      "code": "taxi-base-43060",
+      "name_el": "Μαραθέας",
+      "name_en": "Marathea",
+      "name_latin": "Marathea"
+    },
+    "61": {
+      "code": "taxi-base-43061",
+      "name_el": "Μυρσίνης",
+      "name_en": "Myrsini",
+      "name_latin": "Myrsini"
+    },
+    "62": {
+      "code": "taxi-base-43062",
+      "name_el": "Νεοχωρίου",
+      "name_en": "Neochori",
+      "name_latin": "Neochori"
+    },
+    "63": {
+      "code": "taxi-base-43063",
+      "name_el": "Πλατάνου",
+      "name_en": "Platanos",
+      "name_latin": "Platanos"
+    },
+    "64": {
+      "code": "taxi-base-43064",
+      "name_el": "Σιδηροκάστρου",
+      "name_en": "Sidirokastro",
+      "name_latin": "Sidirokastro"
+    },
+    "65": {
+      "code": "taxi-base-43065",
+      "name_el": "Σκαμνακίου",
+      "name_en": "Skamnaki",
+      "name_latin": "Skamnaki"
+    },
+    "66": {
+      "code": "taxi-base-43066",
+      "name_el": "Σκουταρίου",
+      "name_en": "Skoutari",
+      "name_latin": "Skoutari"
+    },
+    "67": {
+      "code": "taxi-base-43067",
+      "name_el": "Χωσιαρίου",
+      "name_en": "Chossiario",
+      "name_latin": "Chossiario"
+    },
+    "68": {
+      "code": "taxi-base-43068",
+      "name_el": "Κότρωνα",
+      "name_en": "Kotronas",
+      "name_latin": "Kotronas"
+    },
+    "69": {
+      "code": "taxi-base-43069",
+      "name_el": "Δρυμού",
+      "name_en": "Drymos",
+      "name_latin": "Drymos"
+    },
+    "70": {
+      "code": "taxi-base-43070",
+      "name_el": "Έξω Νυμφίου",
+      "name_en": "Exo Nymfio",
+      "name_latin": "Exo Nymfio"
+    },
+    "71": {
+      "code": "taxi-base-43071",
+      "name_el": "Κοκκάλας",
+      "name_en": "Kokkala",
+      "name_latin": "Kokkala"
+    },
+    "72": {
+      "code": "taxi-base-43072",
+      "name_el": "Λαγίας",
+      "name_en": "Lagia",
+      "name_latin": "Lagia"
+    },
+    "73": {
+      "code": "taxi-base-43073",
+      "name_el": "Πυρρίχου",
+      "name_en": "Pyrrichos",
+      "name_latin": "Pyrrichos"
+    },
+    "74": {
+      "code": "taxi-base-43074",
+      "name_el": "Αρεοπόλεως",
+      "name_en": "Areopoli",
+      "name_latin": "Areopoli"
+    },
+    "75": {
+      "code": "taxi-base-43075",
+      "name_el": "Αλίκων",
+      "name_en": "Alika",
+      "name_latin": "Alika"
+    },
+    "76": {
+      "code": "taxi-base-43076",
+      "name_el": "Άνω Μπουλαριών",
+      "name_en": "Ano Boularii",
+      "name_latin": "Ano Boularii"
+    },
+    "77": {
+      "code": "taxi-base-43077",
+      "name_el": "Βάθειας",
+      "name_en": "Vathia",
+      "name_latin": "Vathia"
+    },
+    "78": {
+      "code": "taxi-base-43078",
+      "name_el": "Βαχού",
+      "name_en": "Vachos",
+      "name_latin": "Vachos"
+    },
+    "79": {
+      "code": "taxi-base-43079",
+      "name_el": "Γέρμας",
+      "name_en": "Germa",
+      "name_latin": "Germa"
+    },
+    "80": {
+      "code": "taxi-base-43080",
+      "name_el": "Γερολιμένος",
+      "name_en": "Gerolimenas",
+      "name_latin": "Gerolimenas"
+    },
+    "81": {
+      "code": "taxi-base-43081",
+      "name_el": "Δρυάλου",
+      "name_en": "Dryalos",
+      "name_latin": "Dryalos"
+    },
+    "82": {
+      "code": "taxi-base-43082",
+      "name_el": "Καρέας",
+      "name_en": "Karea",
+      "name_latin": "Karea"
+    },
+    "83": {
+      "code": "taxi-base-43083",
+      "name_el": "Κελεφάς",
+      "name_en": "Kelefa",
+      "name_latin": "Kelefa"
+    },
+    "84": {
+      "code": "taxi-base-43084",
+      "name_el": "Κοίτας",
+      "name_en": "Kita",
+      "name_latin": "Kita"
+    },
+    "85": {
+      "code": "taxi-base-43085",
+      "name_el": "Κούνου",
+      "name_en": "Kounos",
+      "name_latin": "Kounos"
+    },
+    "86": {
+      "code": "taxi-base-43086",
+      "name_el": "Κρυονερίου",
+      "name_en": "Kryoneri",
+      "name_latin": "Kryoneri"
+    },
+    "87": {
+      "code": "taxi-base-43087",
+      "name_el": "Μίνας",
+      "name_en": "Mina",
+      "name_latin": "Mina"
+    },
+    "88": {
+      "code": "taxi-base-43088",
+      "name_el": "Νέου Οιτύλου",
+      "name_en": "Neo Itylo",
+      "name_latin": "Neo Itylo"
+    },
+    "89": {
+      "code": "taxi-base-43089",
+      "name_el": "Οιτύλου",
+      "name_en": "Itylo",
+      "name_latin": "Itylo"
+    },
+    "90": {
+      "code": "taxi-base-43090",
+      "name_el": "Πύργου Διρού",
+      "name_en": "Pyrgos Dirou",
+      "name_latin": "Pyrgos Dirou"
+    },
+    "91": {
+      "code": "taxi-base-43091",
+      "name_el": "Τσικκαλιών",
+      "name_en": "Tsikkalia",
+      "name_latin": "Tsikkalia"
+    },
+    "92": {
+      "code": "taxi-base-43092",
+      "name_el": "Αγίου Νικολάου",
+      "name_en": "Aghios Nikolaos",
+      "name_latin": "Aghios Nikolaos"
+    },
+    "93": {
+      "code": "taxi-base-43093",
+      "name_el": "Αρχοντικού",
+      "name_en": "Archontiko",
+      "name_latin": "Archontiko"
+    },
+    "94": {
+      "code": "taxi-base-43094",
+      "name_el": "Καστανιάς",
+      "name_en": "Kastania",
+      "name_latin": "Kastania"
+    },
+    "95": {
+      "code": "taxi-base-43095",
+      "name_el": "Κόκκινων Λουριών",
+      "name_en": "Kokkina Louria",
+      "name_latin": "Kokkina Louria"
+    },
+    "96": {
+      "code": "taxi-base-43096",
+      "name_el": "Μελίσσης",
+      "name_en": "Melissa",
+      "name_latin": "Melissa"
+    },
+    "97": {
+      "code": "taxi-base-43097",
+      "name_el": "Μελιτίνης",
+      "name_en": "Melitini",
+      "name_latin": "Melitini"
+    },
+    "98": {
+      "code": "taxi-base-43098",
+      "name_el": "Παλαιόβρυσης",
+      "name_en": "Paleovryssi",
+      "name_latin": "Paleovryssi"
+    },
+    "99": {
+      "code": "taxi-base-43099",
+      "name_el": "Πετρίνας",
+      "name_en": "Petrina",
+      "name_latin": "Petrina"
+    },
+    "100": {
+      "code": "taxi-base-43100",
+      "name_el": "Προσηλίου",
+      "name_en": "Prossilio",
+      "name_latin": "Prossilio"
+    },
+    "101": {
+      "code": "taxi-base-43101",
+      "name_el": "Σελεγουδίου",
+      "name_en": "Selegoudi",
+      "name_latin": "Selegoudi"
+    },
+    "102": {
+      "code": "taxi-base-43102",
+      "name_el": "Ψευδοδημοτική Κοινότητα Ελαφονήσου",
+      "name_en": "Elafonissos (psevdo)",
+      "name_latin": "Elafonissos (psevdo)"
+    },
+    "103": {
+      "code": "taxi-base-43103",
+      "name_el": "Σκάλας",
+      "name_en": "Skala",
+      "name_latin": "Skala"
+    },
+    "104": {
+      "code": "taxi-base-43104",
+      "name_el": "Βρονταμά",
+      "name_en": "Vrontamas",
+      "name_latin": "Vrontamas"
+    },
+    "105": {
+      "code": "taxi-base-43105",
+      "name_el": "Γραμμούσης",
+      "name_en": "Gramoussa",
+      "name_latin": "Gramoussa"
+    },
+    "106": {
+      "code": "taxi-base-43106",
+      "name_el": "Λεήμονα",
+      "name_en": "Leimonas",
+      "name_latin": "Leimonas"
+    },
+    "107": {
+      "code": "taxi-base-43107",
+      "name_el": "Περιστερίου",
+      "name_en": "Peristeri",
+      "name_latin": "Peristeri"
+    },
+    "108": {
+      "code": "taxi-base-43108",
+      "name_el": "Στεφανιάς",
+      "name_en": "Stefania",
+      "name_latin": "Stefania"
+    },
+    "109": {
+      "code": "taxi-base-43109",
+      "name_el": "Γερακίου",
+      "name_en": "Geraki",
+      "name_latin": "Geraki"
+    },
+    "110": {
+      "code": "taxi-base-43110",
+      "name_el": "Αλεποχωρίου",
+      "name_en": "Alepochori",
+      "name_latin": "Alepochori"
+    },
+    "111": {
+      "code": "taxi-base-43111",
+      "name_el": "Ζαραφώνας",
+      "name_en": "Zarafona",
+      "name_latin": "Zarafona"
+    },
+    "112": {
+      "code": "taxi-base-43112",
+      "name_el": "Καρίτσης",
+      "name_en": "Karitsa",
+      "name_latin": "Karitsa"
+    },
+    "113": {
+      "code": "taxi-base-43113",
+      "name_el": "ΒΛΑΧΙΩΤΗ-ΕΛΟΥΣ-ΓΛΥΚΟΒΡΥΣΗΣ-ΜΥΡΤΙΑΣ-ΑΣΤΕΡΙΟΥ-ΓΟΥΒΩΝ",
+      "name_en": "Vlachiotis - Elos - Glykovryssi - Myrtea - Asteri - Gouves",
+      "name_latin": "Vlachiotis - Elos - Glykovryssi - Myrtea - Asteri - Gouves"
+    },
+    "114": {
+      "code": "taxi-base-43114",
+      "name_el": "Αγίου Ιωάννη",
+      "name_en": "Aghios Ioannis",
+      "name_latin": "Aghios Ioannis"
+    },
+    "115": {
+      "code": "taxi-base-43115",
+      "name_el": "Κροκεών",
+      "name_en": "Krokees",
+      "name_latin": "Krokees"
+    },
+    "116": {
+      "code": "taxi-base-43116",
+      "name_el": "Βασιλακίου",
+      "name_en": "Vassilaki",
+      "name_latin": "Vassilaki"
+    },
+    "117": {
+      "code": "taxi-base-43117",
+      "name_el": "Δαφνίου",
+      "name_en": "Dafnio",
+      "name_latin": "Dafnio"
+    },
+    "118": {
+      "code": "taxi-base-43118",
+      "name_el": "Λάγιου",
+      "name_en": "Lagio",
+      "name_latin": "Lagio"
+    },
+    "119": {
+      "code": "taxi-base-43119",
+      "name_el": "ΑΓΙΟΣ ΔΗΜΗΤΡΙΟΣ-ΑΠΙΔΕΑ-ΝΙΑΤΑ",
+      "name_en": "Aghios Dimitrios Zaraka - Apidia - Niata",
+      "name_latin": "Aghios Dimitrios Zaraka - Apidia - Niata"
+    },
+    "120": {
+      "code": "taxi-base-43120",
+      "name_el": "Κρεμαστής",
+      "name_en": "Kremasti",
+      "name_latin": "Kremasti"
+    },
+    "121": {
+      "code": "taxi-base-43121",
+      "name_el": "Μολάων",
+      "name_en": "Molai",
+      "name_latin": "Molai"
+    },
+    "122": {
+      "code": "taxi-base-43122",
+      "name_el": "Ελαίας",
+      "name_en": "Elea",
+      "name_latin": "Elea"
+    },
+    "123": {
+      "code": "taxi-base-43123",
+      "name_el": "Κουπιών",
+      "name_en": "Koupia",
+      "name_latin": "Koupia"
+    },
+    "124": {
+      "code": "taxi-base-43124",
+      "name_el": "Μεταμορφώσεως",
+      "name_en": "Metamorfossi",
+      "name_latin": "Metamorfossi"
+    },
+    "125": {
+      "code": "taxi-base-43125",
+      "name_el": "Πακίων",
+      "name_en": "Pakia",
+      "name_latin": "Pakia"
+    },
+    "126": {
+      "code": "taxi-base-43126",
+      "name_el": "Συκέας",
+      "name_en": "Sykia",
+      "name_latin": "Sykia"
+    },
+    "127": {
+      "code": "taxi-base-43127",
+      "name_el": "ΠΛΥΤΡΑ",
+      "name_en": "Plytra",
+      "name_latin": "Plytra"
+    },
+    "128": {
+      "code": "taxi-base-43128",
+      "name_el": "ΑΣΩΠΟΥ-ΠΑΠΑΔΙΑΝΙΚΩΝ-ΦΟΙΝΙΚΙΟΥ-ΔΑΙΜΟΝΙΑΣ",
+      "name_en": "Assopos - Papadianika - Finikio - Demonia",
+      "name_latin": "Assopos - Papadianika - Finikio - Demonia"
+    },
+    "129": {
+      "code": "taxi-base-43129",
+      "name_el": "Νεαπόλεως",
+      "name_en": "Neapoli",
+      "name_latin": "Neapoli"
+    },
+    "130": {
+      "code": "taxi-base-43130",
+      "name_el": "Αγίου Γεωργίου",
+      "name_en": "Aghios Georgios",
+      "name_latin": "Aghios Georgios"
+    },
+    "131": {
+      "code": "taxi-base-43131",
+      "name_el": "Αγίου Νικολάου Βοιών",
+      "name_en": "Aghios Nikolaos Voion",
+      "name_latin": "Aghios Nikolaos Voion"
+    },
+    "132": {
+      "code": "taxi-base-43132",
+      "name_el": "Αγίων Αποστόλων",
+      "name_en": "Aghii Apostoli",
+      "name_latin": "Aghii Apostoli"
+    },
+    "133": {
+      "code": "taxi-base-43133",
+      "name_el": "Άνω Καστανέας",
+      "name_en": "Ano Kastania",
+      "name_latin": "Ano Kastania"
+    },
+    "134": {
+      "code": "taxi-base-43134",
+      "name_el": "Βελανιδίων",
+      "name_en": "Velanidia",
+      "name_latin": "Velanidia"
+    },
+    "135": {
+      "code": "taxi-base-43135",
+      "name_el": "Ελίκας",
+      "name_en": "Elika",
+      "name_latin": "Elika"
+    },
+    "136": {
+      "code": "taxi-base-43136",
+      "name_el": "Κάμπου",
+      "name_en": "Kabos",
+      "name_latin": "Kabos"
+    },
+    "137": {
+      "code": "taxi-base-43137",
+      "name_el": "Καστανέας Επιδαύρου Λιμηράς",
+      "name_en": "Kastania Epidavrou Limiras",
+      "name_latin": "Kastania Epidavrou Limiras"
+    },
+    "138": {
+      "code": "taxi-base-43138",
+      "name_el": "Λαχίου",
+      "name_en": "Lachio",
+      "name_latin": "Lachio"
+    },
+    "139": {
+      "code": "taxi-base-43139",
+      "name_el": "Μεσοχωρίου",
+      "name_en": "Messochori",
+      "name_latin": "Messochori"
+    },
+    "140": {
+      "code": "taxi-base-43140",
+      "name_el": "Παντανάσσης",
+      "name_en": "Pantanassa",
+      "name_latin": "Pantanassa"
+    },
+    "141": {
+      "code": "taxi-base-43141",
+      "name_el": "Φαρακλού",
+      "name_en": "Faraklo",
+      "name_latin": "Faraklo"
+    },
+    "142": {
+      "code": "taxi-base-43142",
+      "name_el": "Ρειχέας",
+      "name_en": "Richea",
+      "name_latin": "Richea"
+    },
+    "143": {
+      "code": "taxi-base-43143",
+      "name_el": "Ιέρακος",
+      "name_en": "Ierax",
+      "name_latin": "Ierax"
+    },
+    "144": {
+      "code": "taxi-base-43144",
+      "name_el": "Κυπαρισσίου",
+      "name_en": "Kyparissi",
+      "name_latin": "Kyparissi"
+    },
+    "145": {
+      "code": "taxi-base-43145",
+      "name_el": "Λαμποκάμπου",
+      "name_en": "Labokabos",
+      "name_latin": "Labokabos"
+    },
+    "146": {
+      "code": "taxi-base-43146",
+      "name_el": "Χάρακος",
+      "name_en": "Charakas",
+      "name_latin": "Charakas"
+    },
+    "147": {
+      "code": "taxi-base-43147",
+      "name_el": "Μονεμβασίας",
+      "name_en": "Monemvassia",
+      "name_latin": "Monemvassia"
+    },
+    "148": {
+      "code": "taxi-base-43148",
+      "name_el": "Αγγελώνας",
+      "name_en": "Aghelona",
+      "name_latin": "Aghelona"
+    },
+    "149": {
+      "code": "taxi-base-43149",
+      "name_el": "Αγίου Δημητρίου Μονεμβασίας",
+      "name_en": "Aghios Dimitrios Monemvassias",
+      "name_latin": "Aghios Dimitrios Monemvassias"
+    },
+    "150": {
+      "code": "taxi-base-43150",
+      "name_el": "Αγίου Ιωάννου Επιδαύρου Λιμήρας",
+      "name_en": "Aghios Ioannis Epidavrou Limiras",
+      "name_latin": "Aghios Ioannis Epidavrou Limiras"
+    },
+    "151": {
+      "code": "taxi-base-43151",
+      "name_el": "Αγίου Νικολάου Μονεμβασίας",
+      "name_en": "Aghios Nikolaos Monemvassias",
+      "name_latin": "Aghios Nikolaos Monemvassias"
+    },
+    "152": {
+      "code": "taxi-base-43152",
+      "name_el": "Βελιών",
+      "name_en": "Velies",
+      "name_latin": "Velies"
+    },
+    "153": {
+      "code": "taxi-base-43153",
+      "name_el": "Κουλεντίων",
+      "name_en": "Koulenti",
+      "name_latin": "Koulenti"
+    },
+    "154": {
+      "code": "taxi-base-43154",
+      "name_el": "Λιρών",
+      "name_en": "Lira",
+      "name_latin": "Lira"
+    },
+    "155": {
+      "code": "taxi-base-43155",
+      "name_el": "Νομίων",
+      "name_en": "Nomia",
+      "name_latin": "Nomia"
+    },
+    "156": {
+      "code": "taxi-base-43156",
+      "name_el": "Ταλάντων",
+      "name_en": "Talanta",
+      "name_latin": "Talanta"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010101",
+        "43010102"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43001. The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010103"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43002. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010104"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43003. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010105"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43004. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010201"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43005. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010202"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43006. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 7,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010203"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43007. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 8,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010204"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43008. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010205"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43009. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010206"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43010. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010207"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43011. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 12,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010208"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43012. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 13,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010301"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43013. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010402"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43014. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 15,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010403",
+        "43010401",
+        "43010406"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43015. The official 2026 invitation explicitly names a combined seat with hyphenated component territories. The administrative crosswalk supports whole-community inclusion. Constitutive merger act not recovered; current normative validity and amendment-chain completeness remain pending review.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 16,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010404"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43016. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010405"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43017. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 18,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010407"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43018. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010408"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43019. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010409"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43020. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010501"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43021. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 22,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010502"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43022. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 23,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010503"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43023. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010504"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43024. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 25,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010505"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43025. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 26,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010506"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43026. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 27,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010507"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43027. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 28,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010508"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43028. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010601"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43029. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010602"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43030. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010603"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43031. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 32,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010604"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43032. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 33,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010605"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43033. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 34,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010606"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43034. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 35,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010607"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43035. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 36,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010608"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43036. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 37,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010609"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43037. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 38,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010701"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43038. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 39,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010702"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43039. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 40,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010703"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43040. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 41,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010704"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43041. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 42,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010705"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43042. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 43,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010706"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43043. PD208/2005 explicitly renames the entire Dafni district of Farida to Kaminia; Law2539 Farida district correspondence retained.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 44,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010707"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43044. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 45,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010708"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43045. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 46,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010709"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43046. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 47,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010710"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43047. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 48,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010711"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43048. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 49,
+      "district_sequence": 1,
+      "community_codes": [
+        "43010712"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43049. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 50,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020101"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43050. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 51,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020102"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43051. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 52,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020103"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43052. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 53,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020104"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43053. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 54,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020105"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43054. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 55,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020106"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43055. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 56,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020107"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43056. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 57,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020108"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43057. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 58,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020109"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43058. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 59,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020110"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43059. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 60,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020111"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43060. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 61,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020112"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43061. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 62,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020113"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43062. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 63,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020114"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43063. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 64,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020115"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43064. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 65,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020116"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43065. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 66,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020117"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43066. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 67,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020118"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43067. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 68,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020201"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43068. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 69,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020202"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43069. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 70,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020203"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43070. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 71,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020204"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43071. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 72,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020205"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43072. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 73,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020206"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43073. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 74,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020301"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43074. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 75,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020302"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43075. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 76,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020303"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43076. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 77,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020304"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43077. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 78,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020305"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43078. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 79,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020306"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43079. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 80,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020307"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43080. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 81,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020308"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43081. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 82,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020309"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43082. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 83,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020310"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43083. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 84,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020311"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43084. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 85,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020312"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43085. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 86,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020313"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43086. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 87,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020314"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43087. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 88,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020315"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43088. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 89,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020316"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43089. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 90,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020317"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43090. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 91,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020318"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43091. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 92,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020401"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43092. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 93,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020402"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43093. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 94,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020403"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43094. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 95,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020404"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43095. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 96,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020405"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43096. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 97,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020406"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43097. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 98,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020407"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43098. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 99,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020408"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43099. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 100,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020409"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43100. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 101,
+      "district_sequence": 1,
+      "community_codes": [
+        "43020410"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43101. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 102,
+      "district_sequence": 1,
+      "community_codes": [
+        "43030000"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43102. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 103,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040101"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43103. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 104,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040102"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43104. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 105,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040103"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43105. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 106,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040104"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43106. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 107,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040105"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43107. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 108,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040106"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43108. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 109,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040201"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43109. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 110,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040202"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43110. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 111,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040203"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43111. PD85/2017 explicitly renames the whole Kallithea community of Evrotas and the eponymous settlement to Zarafona; Law2539 district of Geronthres.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 112,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040204"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43112. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 113,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040301",
+        "43040306",
+        "43040304",
+        "43040307",
+        "43040303",
+        "43040305"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43113. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 114,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040302"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43114. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 115,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040401"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43115. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 116,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040402"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43116. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 117,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040403"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43117. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 118,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040404"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43118. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 119,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040501",
+        "43040502",
+        "43040504"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43119. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 120,
+      "district_sequence": 1,
+      "community_codes": [
+        "43040503"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43120. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 121,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050101"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43121. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 122,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050102"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43122. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 123,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050103"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43123. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 124,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050104"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43124. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 125,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050105"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43125. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 126,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050106"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43126. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 128,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050202",
+        "43050204",
+        "43050203"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43128. Decision 340/2013 adopted the recommendation and tables on p27. The named historical districts are combined; current ELSTAT communities correspond administratively. All other seats checked for competing assignments. Separate Plytra seat is retained in the final table p16; Papadianika is therefore split at settlement level. Whole historical district minus the separately documented settlement seat; the remainder is an explicit supported administrative/exclusion inference, not an arbitrary radius.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 129,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050301"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43129. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 130,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050302"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43130. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 131,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050303"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43131. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 132,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050304"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43132. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 133,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050305"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43133. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 134,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050306"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43134. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 135,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050307"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43135. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 136,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050308"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43136. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 137,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050309"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43137. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 138,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050310"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43138. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 139,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050311"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43139. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 140,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050312"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43140. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 141,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050313"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43141. Historical commune positively identified in the cited pre-1997 presidential decree. Law 3463/2006 article 2(4) preserves earlier merged communes as local districts; Law 4070/2012 article 83(2) and decision 340/2013 retain statutory seats unless expressly merged. Current ELSTAT correspondence in the same territory is a supported administrative inference.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 142,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050401"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43142. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 143,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050402"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43143. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 144,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050403"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43144. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 145,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050404"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43145. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 146,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050405"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43146. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 147,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050501"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43147. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 148,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050502"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43148. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 149,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050503"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43149. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 150,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050504"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43150. Explicit spelling, grammatical form, administrative qualifier or extractor Latin-lookalike variant in Law 2539/1997, reconciled within the same named historical municipality; not a fuzzy match.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 151,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050505"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43151. Explicit retained community or annexed historical district in Law 2539/1997; exact current administrative hierarchy disambiguates the name. For Monemvasia and Ithomi the municipality qualifier continues on the next PDF page.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 152,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050506"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43152. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 153,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050507"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43153. PD210/2005 explicitly renames the entire Elliniko district of Monemvasia to Koulentia.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 154,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050508"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43154. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 155,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050509"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43155. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 156,
+      "district_sequence": 1,
+      "community_codes": [
+        "43050510"
+      ],
+      "evidence": "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json: taxi-base-43156. Historical district/current community administrative correspondence in the same former municipality, with whole-territory continuity and all other seats checked for competing assignments.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Adopted2013 decision p27, merger paragraphs and ambiguous table cells visually inspected. Exact canonical/verbatim separation retained. See visual review and historical crosswalk.",
+    "source_hashes": {
+      "peloponnese-decision-340-2013": "8e75bfb5198d379fde9fe1a24c1c44bb1e5c1ddc09b30f13837f94a4a580e47b",
+      "peloponnese-conversion-2026": "874b235c6974ddf4940d59e0e0af68c6fcfa475142533f5bd314ebe79250936b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "administrative-fek-a-253-2005": "51543cd8f6e88a96c22f23c27af171277625badc6381069792d30b0637dd7164",
+      "administrative-fek-a-136-1994": "766a625f90aa2666f907b9b8708e9e15957c170cce012798d7f9620501cf4c41",
+      "administrative-fek-a-127-1994": "bd059e764e7d4e7f122bac8559d1aafcdc020b5f483f89a1d1a224685e0439dd",
+      "administrative-fek-a-134-1996": "3f5cc832681fffcb58b152bbe2549db6c1def53627132971b289804e8231399f",
+      "administrative-fek-a-102-1994": "ed33eb614d8a364b201d27d04f39ff3621fa53edf89b36986ed282b55692833b",
+      "administrative-fek-a-118-2017": "6735994677b562293467b2d747a61c6e91416d95561c401c81c9d1491d5d2036"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 are not exhaustively certified. No later act found is not proof that no later act exists.",
+      "Historical district/current community identity is an explicit administrative inference from Law2539/1997, Law3463/2006 article2(4), the current official ELSTAT register and named territorial decisions. No geometric certification is claimed or required in the absence of a concrete discrepancy.",
+      "Decision340/2013 p27 adopts the recommendation and tables. Its retention clauses preserve statutory seats independently of licensed taxi presence. Earlier municipal mergers do not automatically abolish local districts preserved by Law3463/2006 article2(4).",
+      "License/conversion invitations are corroborating evidence, not an exhaustive territorial register. No reconstructed seat is assigned a zero license count.",
+      "No user approval or project database access. Any test approval is confined to the isolated temporary repository.",
+      "The combined Agios Ioannis-Magoula-Mystras and Sparta-Amykles seats are explicit in the 2026 official table, but their original constitutive merger publications have not been recovered.",
+      "Plytra is a separate seat inside Papadianika; the Asopos combined seat includes the other Papadianika settlements, not the whole community. Geraki and Gerakas are distinct communities and are not conflated."
+    ],
+    "missing_documents": [
+      "Constitutive merger decisions for Agios Ioannis-Magoula-Mystras and Sparta-Amykles."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/laconia-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/laconia-documentary-verification.json",
+      "data/taxi-bases/reports/laconia-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/laconia-taxi-bases.json": "f8cb5fef8b20e720b7dcd5d3044758968a0b983da33c237b2bc084af7b7221b8",
+    "data/taxi-bases/datasets/laconia-taxi-base-municipal-communities.json": "8e4fad5b4fc7c71912eaf9326576e2ed4ce9d4b5d066e621ff335d05168d7cfe",
+    "data/taxi-bases/datasets/laconia-taxi-base-settlements.json": "d12ed1f29d293d9207183cb6955bb2223359dc29dbe1af058ab561aefc477cce"
+  }
+}

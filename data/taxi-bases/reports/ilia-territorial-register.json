@@ -1,0 +1,4152 @@
+{
+  "regional_unit": "39",
+  "seats": [
+    {
+      "sequence": 1,
+      "code": "taxi-base-39001",
+      "name_el": "ΠΥΡΓΟ",
+      "name_en": "Pyrgos",
+      "name_latin": "Pyrgos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1,
+      "position": "column 2",
+      "source_text_verbatim": "ΠΥΡΓΟ",
+      "territory_expression_original": "ΠΥΡΓΟ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010101"
+      ],
+      "community_codes": [
+        "39010101",
+        "39010104",
+        "39010107",
+        "39010108",
+        "39010110",
+        "39010112",
+        "39010114",
+        "39010118",
+        "39010119",
+        "39010115",
+        "39010103",
+        "39010303",
+        "39010307",
+        "39010301",
+        "39010309",
+        "39010308",
+        "39010305",
+        "39010113",
+        "39010102",
+        "39010111",
+        "39010106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 2,
+      "code": "taxi-base-39002",
+      "name_el": "ΠΕΛΟΠΙΟ",
+      "name_en": "Pelopio",
+      "name_latin": "Pelopio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1,
+      "position": "column 2",
+      "source_text_verbatim": "ΠΕΛΟΠΙΟ",
+      "territory_expression_original": "ΠΕΛΟΠΙΟ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories. Karoutes (3904012002) is explicitly mentioned and lies within assigned Smila; no extra duplicate settlement link.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040116"
+      ],
+      "community_codes": [
+        "39040116",
+        "39040118",
+        "39040119",
+        "39040105",
+        "39040120"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 3,
+      "code": "taxi-base-39003",
+      "name_el": "ΧΕΛΙΔΟΝΙ",
+      "name_en": "Chelidoni",
+      "name_latin": "Chelidoni",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1,
+      "position": "column 2",
+      "source_text_verbatim": "ΧΕΛΙΔΟΝΙ",
+      "territory_expression_original": "ΧΕΛΙΔΟΝΙ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040123"
+      ],
+      "community_codes": [
+        "39040123",
+        "39040110"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 4,
+      "code": "taxi-base-39004",
+      "name_el": "ΛΑΛΑ",
+      "name_en": "Lalas",
+      "name_latin": "Lalas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7,
+      "position": "column 2",
+      "source_text_verbatim": "ΛΑΛΑ",
+      "territory_expression_original": "ΛΑΛΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040401"
+      ],
+      "community_codes": [
+        "39040401",
+        "39040402",
+        "39040403",
+        "39040404",
+        "39040405",
+        "39040406",
+        "39040407",
+        "39040408",
+        "39040409"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 5,
+      "code": "taxi-base-39005",
+      "name_el": "ΠΑΝΟΠΟΥΛΟ",
+      "name_en": "Panopoulos",
+      "name_latin": "Panopoulos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7,
+      "position": "column 2",
+      "source_text_verbatim": "ΠΑΝΟΠΟΥΛΟ",
+      "territory_expression_original": "ΠΑΝΟΠΟΥΛΟ",
+      "supporting_sources": [],
+      "rationale": "Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories. Panopoulos is named as a district in the amendment but is currently settlement 3904030101 in already assigned Antronio; it does not create an additional community or seat.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "3904030101"
+      ],
+      "community_codes": [
+        "39040301",
+        "39040302",
+        "39040303",
+        "39040304",
+        "39040305",
+        "39040306"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 6,
+      "code": "taxi-base-39006",
+      "name_el": "ΔΙΒΡΗ",
+      "name_en": "Labia",
+      "name_latin": "Labia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1,
+      "position": "column 2",
+      "source_text_verbatim": "ΔΙΒΡΗ",
+      "territory_expression_original": "ΔΙΒΡΗ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040201"
+      ],
+      "community_codes": [
+        "39040201",
+        "39040202",
+        "39040203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 7,
+      "code": "taxi-base-39007",
+      "name_el": "ΚΡΕΣΤΕΝΑ",
+      "name_en": "Krestena",
+      "name_latin": "Krestena",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 1,
+      "position": "column 2",
+      "source_text_verbatim": "ΚΡΕΣΤΕΝΑ",
+      "territory_expression_original": "ΚΡΕΣΤΕΝΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030101"
+      ],
+      "community_codes": [
+        "39030101",
+        "39030108",
+        "39030113",
+        "39030112",
+        "39030106",
+        "39030109",
+        "39030107",
+        "39030116",
+        "39030114",
+        "39030111",
+        "39030104",
+        "39030102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 8,
+      "code": "taxi-base-39008",
+      "name_el": "ΖΑΧΑΡΩ",
+      "name_en": "Zacharo",
+      "name_latin": "Zacharo",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7,
+      "position": "column 2",
+      "source_text_verbatim": "ΖΑΧΑΡΩ",
+      "territory_expression_original": "ΖΑΧΑΡΩ",
+      "supporting_sources": [],
+      "rationale": "Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050101"
+      ],
+      "community_codes": [
+        "39050101",
+        "39050114",
+        "39050108",
+        "39050107",
+        "39050113",
+        "39050118"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 9,
+      "code": "taxi-base-39009",
+      "name_el": "ΚΥΛΛΗΝΗ",
+      "name_en": "Kyllini",
+      "name_latin": "Kyllini",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΚΥΛΛΗΝΗ",
+      "territory_expression_original": "ΚΥΛΛΗΝΗ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020401"
+      ],
+      "community_codes": [
+        "39020401",
+        "39020403"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 10,
+      "code": "taxi-base-39010",
+      "name_el": "ΛΥΓΙΑ",
+      "name_en": "Lygia",
+      "name_latin": "Lygia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΛΥΓΙΑ",
+      "territory_expression_original": "ΛΥΓΙΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories. Glyfa (3907020403) is explicitly mentioned and lies within assigned Lygia.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070204"
+      ],
+      "community_codes": [
+        "39070204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 11,
+      "code": "taxi-base-39011",
+      "name_el": "ΝΕΟΧΩΡΙ ΚΥΛΛΗΝΗΣ",
+      "name_en": "Neochori Myrtountion",
+      "name_latin": "Neochori Myrtountion",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΝΕΟΧΩΡΙ ΚΥΛΛΗΝΗΣ",
+      "territory_expression_original": "ΝΕΟΧΩΡΙ ΚΥΛΛΗΝΗΣ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020404"
+      ],
+      "community_codes": [
+        "39020404",
+        "39070205"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 12,
+      "code": "taxi-base-39012",
+      "name_el": "ΑΝΔΡΑΒΙΔΑ",
+      "name_en": "Andravida",
+      "name_latin": "Andravida",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΑΝΔΡΑΒΙΔΑ",
+      "territory_expression_original": "ΑΝΔΡΑΒΙΔΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020201"
+      ],
+      "community_codes": [
+        "39020201",
+        "39020202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 13,
+      "code": "taxi-base-39013",
+      "name_el": "ΓΑΣΤΟΥΝΗ",
+      "name_en": "Gastouni",
+      "name_latin": "Gastouni",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΓΑΣΤΟΥΝΗ",
+      "territory_expression_original": "ΓΑΣΤΟΥΝΗ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070101"
+      ],
+      "community_codes": [
+        "39070101",
+        "39070106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 14,
+      "code": "taxi-base-39014",
+      "name_el": "ΜΕΛΙΣΣΑ",
+      "name_en": "Melissa",
+      "name_latin": "Melissa",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΜΕΛΙΣΣΑ",
+      "territory_expression_original": "ΜΕΛΙΣΣΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020104"
+      ],
+      "community_codes": [
+        "39020104",
+        "39020105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 15,
+      "code": "taxi-base-39015",
+      "name_el": "ΚΑΒΑΣΙΛΑ",
+      "name_en": "Kavassilas",
+      "name_latin": "Kavassilas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΚΑΒΑΣΙΛΑ",
+      "territory_expression_original": "ΚΑΒΑΣΙΛΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070102"
+      ],
+      "community_codes": [
+        "39070102",
+        "39070105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 16,
+      "code": "taxi-base-39016",
+      "name_el": "ΚΟΡΟΙΒΟ",
+      "name_en": "Korivos",
+      "name_latin": "Korivos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΚΟΡΟΙΒΟ",
+      "territory_expression_original": "ΚΟΡΟΙΒΟ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070104"
+      ],
+      "community_codes": [
+        "39070104",
+        "39070107"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 17,
+      "code": "taxi-base-39017",
+      "name_el": "ΤΡΑΓΑΝΟ",
+      "name_en": "Tragano",
+      "name_latin": "Tragano",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "ΤΡΑΓΑΝΟ",
+      "territory_expression_original": "ΤΡΑΓΑΝΟ",
+      "supporting_sources": [],
+      "rationale": "Decision 102/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070301"
+      ],
+      "community_codes": [
+        "39070301",
+        "39070302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 18,
+      "code": "taxi-base-39018",
+      "name_el": "ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ",
+      "name_en": "Archea Olympia",
+      "name_latin": "Archea Olympia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 7,
+      "position": "column 2",
+      "source_text_verbatim": "ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ",
+      "territory_expression_original": "ΑΡΧΑΙΑ ΟΛΥΜΠΙΑ",
+      "supporting_sources": [],
+      "rationale": "Decision 132/2012 expressly combines the named districts. Current ELSTAT communities matched within the historical municipality; all other seats checked for competing territories.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040101"
+      ],
+      "community_codes": [
+        "39040101",
+        "39040108",
+        "39040109",
+        "39040113",
+        "39040117",
+        "39040122"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 19,
+      "code": "taxi-base-39019",
+      "name_el": "Παλαιοβαρβασαίνης",
+      "name_en": "Paleovarvassena",
+      "name_latin": "Paleovarvassena",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Παλαιοβαρβασαίνης",
+      "territory_expression_original": "Παλαιοβαρβασαίνης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010116"
+      ],
+      "community_codes": [
+        "39010116"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 20,
+      "code": "taxi-base-39020",
+      "name_el": "Σαλμώνης",
+      "name_en": "Salmoni",
+      "name_latin": "Salmoni",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Σαλμώνης",
+      "territory_expression_original": "Σαλμώνης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010117"
+      ],
+      "community_codes": [
+        "39010117"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 21,
+      "code": "taxi-base-39021",
+      "name_el": "Αμπελώνος",
+      "name_en": "Abelonas",
+      "name_latin": "Abelonas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αμπελώνος",
+      "territory_expression_original": "Αμπελώνος",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010105"
+      ],
+      "community_codes": [
+        "39010105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 22,
+      "code": "taxi-base-39022",
+      "name_el": "Ελαιώνος",
+      "name_en": "Eleonas",
+      "name_latin": "Eleonas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Ελαιώνος",
+      "territory_expression_original": "Ελαιώνος",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010109"
+      ],
+      "community_codes": [
+        "39010109"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 23,
+      "code": "taxi-base-39023",
+      "name_el": "Αλιφείρας",
+      "name_en": "Alifira",
+      "name_latin": "Alifira",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αλιφείρας",
+      "territory_expression_original": "Αλιφείρας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030202"
+      ],
+      "community_codes": [
+        "39030202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 24,
+      "code": "taxi-base-39024",
+      "name_el": "Αμυγδαλεών",
+      "name_en": "Amygdalies",
+      "name_latin": "Amygdalies",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αμυγδαλεών",
+      "territory_expression_original": "Αμυγδαλεών",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030203"
+      ],
+      "community_codes": [
+        "39030203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 25,
+      "code": "taxi-base-39025",
+      "name_el": "Βρεστού",
+      "name_en": "Vresto",
+      "name_latin": "Vresto",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Βρεστού",
+      "territory_expression_original": "Βρεστού",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030204"
+      ],
+      "community_codes": [
+        "39030204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 26,
+      "code": "taxi-base-39026",
+      "name_el": "Καλλιθέας",
+      "name_en": "Kallithea",
+      "name_latin": "Kallithea",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Καλλιθέας",
+      "territory_expression_original": "Καλλιθέας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030201"
+      ],
+      "community_codes": [
+        "39030201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 27,
+      "code": "taxi-base-39027",
+      "name_el": "Λιβαδακίου",
+      "name_en": "Livadaki",
+      "name_latin": "Livadaki",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Λιβαδακίου",
+      "territory_expression_original": "Λιβαδακίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030205"
+      ],
+      "community_codes": [
+        "39030205"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 28,
+      "code": "taxi-base-39028",
+      "name_el": "Μυρωνίων",
+      "name_en": "Myronia",
+      "name_latin": "Myronia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Μυρωνίων",
+      "territory_expression_original": "Μυρωνίων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030206"
+      ],
+      "community_codes": [
+        "39030206"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 29,
+      "code": "taxi-base-39029",
+      "name_el": "Αγίου Δημητρίου",
+      "name_en": "Aghios Dimitrios",
+      "name_latin": "Aghios Dimitrios",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αγίου Δημητρίου",
+      "territory_expression_original": "Αγίου Δημητρίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060102"
+      ],
+      "community_codes": [
+        "39060102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 30,
+      "code": "taxi-base-39030",
+      "name_el": "Αγίου Ηλία Πηνηίων",
+      "name_en": "Aghios Ilias Piniion",
+      "name_latin": "Aghios Ilias Piniion",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αγίου Ηλία Πηνηίων",
+      "territory_expression_original": "Αγίου Ηλία Πηνηίων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060103"
+      ],
+      "community_codes": [
+        "39060103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 31,
+      "code": "taxi-base-39031",
+      "name_el": "Αμαλιάδας",
+      "name_en": "Amaliada",
+      "name_latin": "Amaliada",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αμαλιάδας",
+      "territory_expression_original": "Αμαλιάδας",
+      "supporting_sources": [],
+      "rationale": "Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. Grammatical, spelling or geographic-qualifier variation; original source spelling preserved.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060101"
+      ],
+      "community_codes": [
+        "39060101"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 32,
+      "code": "taxi-base-39032",
+      "name_el": "Αμπελοκάμπου",
+      "name_en": "Abelokabos",
+      "name_latin": "Abelokabos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αμπελοκάμπου",
+      "territory_expression_original": "Αμπελοκάμπου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060104"
+      ],
+      "community_codes": [
+        "39060104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 33,
+      "code": "taxi-base-39033",
+      "name_el": "Αρχαίας Ήλιδας (τ.Δ.Δ. Ήλιδος)",
+      "name_en": "Archea Ilida",
+      "name_latin": "Archea Ilida",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αρχαίας Ήλιδας (τ.Δ.Δ. Ήλιδος)",
+      "territory_expression_original": "Αρχαίας Ήλιδας (τ.Δ.Δ. Ήλιδος)",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060105"
+      ],
+      "community_codes": [
+        "39060105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 34,
+      "code": "taxi-base-39034",
+      "name_el": "Αυγείου",
+      "name_en": "Avgio",
+      "name_latin": "Avgio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Αυγείου",
+      "territory_expression_original": "Αυγείου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060106"
+      ],
+      "community_codes": [
+        "39060106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 35,
+      "code": "taxi-base-39035",
+      "name_el": "Γερακίου",
+      "name_en": "Gerakio",
+      "name_latin": "Gerakio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Γερακίου",
+      "territory_expression_original": "Γερακίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060107"
+      ],
+      "community_codes": [
+        "39060107"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 36,
+      "code": "taxi-base-39036",
+      "name_el": "Δάφνης",
+      "name_en": "Dafni",
+      "name_latin": "Dafni",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Δάφνης",
+      "territory_expression_original": "Δάφνης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060108"
+      ],
+      "community_codes": [
+        "39060108"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 37,
+      "code": "taxi-base-39037",
+      "name_el": "Δαφνιωτίσσης",
+      "name_en": "Dafniotissa",
+      "name_latin": "Dafniotissa",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Δαφνιωτίσσης",
+      "territory_expression_original": "Δαφνιωτίσσης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060109"
+      ],
+      "community_codes": [
+        "39060109"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 38,
+      "code": "taxi-base-39038",
+      "name_el": "Δουναίικων",
+      "name_en": "Douneika",
+      "name_latin": "Douneika",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 1",
+      "source_text_verbatim": "Δουναίικων",
+      "territory_expression_original": "Δουναίικων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060110"
+      ],
+      "community_codes": [
+        "39060110"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 39,
+      "code": "taxi-base-39039",
+      "name_el": "Καλυβίων Ήλιδος",
+      "name_en": "Kalyvia Ilidas",
+      "name_latin": "Kalyvia Ilidas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Καλυβίων Ήλιδος",
+      "territory_expression_original": "Καλυβίων Ήλιδος",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060111"
+      ],
+      "community_codes": [
+        "39060111"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 40,
+      "code": "taxi-base-39040",
+      "name_el": "Καρδαμά",
+      "name_en": "Kardamas",
+      "name_latin": "Kardamas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Καρδαμά",
+      "territory_expression_original": "Καρδαμά",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060112"
+      ],
+      "community_codes": [
+        "39060112"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 41,
+      "code": "taxi-base-39041",
+      "name_el": "Κέντρου",
+      "name_en": "Kentro",
+      "name_latin": "Kentro",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Κέντρου",
+      "territory_expression_original": "Κέντρου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060113"
+      ],
+      "community_codes": [
+        "39060113"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 42,
+      "code": "taxi-base-39042",
+      "name_el": "Κεραμιδιάς",
+      "name_en": "Keramidia",
+      "name_latin": "Keramidia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Κεραμιδιάς",
+      "territory_expression_original": "Κεραμιδιάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060114"
+      ],
+      "community_codes": [
+        "39060114"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 43,
+      "code": "taxi-base-39043",
+      "name_el": "Κρυονέρου",
+      "name_en": "Kryonero",
+      "name_latin": "Kryonero",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Κρυονέρου",
+      "territory_expression_original": "Κρυονέρου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060115"
+      ],
+      "community_codes": [
+        "39060115"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 44,
+      "code": "taxi-base-39044",
+      "name_el": "Περιστερίου",
+      "name_en": "Peristeri",
+      "name_latin": "Peristeri",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Περιστερίου",
+      "territory_expression_original": "Περιστερίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060116"
+      ],
+      "community_codes": [
+        "39060116"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 45,
+      "code": "taxi-base-39045",
+      "name_el": "Ροβιάτας",
+      "name_en": "Roviata",
+      "name_latin": "Roviata",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Ροβιάτας",
+      "territory_expression_original": "Ροβιάτας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060117"
+      ],
+      "community_codes": [
+        "39060117"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 46,
+      "code": "taxi-base-39046",
+      "name_el": "Σαβαλίων",
+      "name_en": "Savalia",
+      "name_latin": "Savalia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Σαβαλίων",
+      "territory_expression_original": "Σαβαλίων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060118"
+      ],
+      "community_codes": [
+        "39060118"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 47,
+      "code": "taxi-base-39047",
+      "name_el": "Σωστίου",
+      "name_en": "Sostio",
+      "name_latin": "Sostio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Σωστίου",
+      "territory_expression_original": "Σωστίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060119"
+      ],
+      "community_codes": [
+        "39060119"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 48,
+      "code": "taxi-base-39048",
+      "name_el": "Χαβαρίου",
+      "name_en": "Chavari",
+      "name_latin": "Chavari",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Χαβαρίου",
+      "territory_expression_original": "Χαβαρίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060120"
+      ],
+      "community_codes": [
+        "39060120"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 49,
+      "code": "taxi-base-39049",
+      "name_el": "Στρουσίου",
+      "name_en": "Stroussio",
+      "name_latin": "Stroussio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Στρουσίου",
+      "territory_expression_original": "Στρουσίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020203"
+      ],
+      "community_codes": [
+        "39020203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 50,
+      "code": "taxi-base-39050",
+      "name_el": "Ανδριτσαίνης",
+      "name_en": "Andritsena",
+      "name_latin": "Andritsena",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Ανδριτσαίνης",
+      "territory_expression_original": "Ανδριτσαίνης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030301"
+      ],
+      "community_codes": [
+        "39030301"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 51,
+      "code": "taxi-base-39051",
+      "name_el": "Δαφνούλας",
+      "name_en": "Dafnoula",
+      "name_latin": "Dafnoula",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Δαφνούλας",
+      "territory_expression_original": "Δαφνούλας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030302"
+      ],
+      "community_codes": [
+        "39030302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 52,
+      "code": "taxi-base-39052",
+      "name_el": "Δραγωγίου",
+      "name_en": "Dragogio",
+      "name_latin": "Dragogio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Δραγωγίου",
+      "territory_expression_original": "Δραγωγίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030303"
+      ],
+      "community_codes": [
+        "39030303"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 53,
+      "code": "taxi-base-39053",
+      "name_el": "Θεισόας",
+      "name_en": "Thissoa",
+      "name_latin": "Thissoa",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Θεισόας",
+      "territory_expression_original": "Θεισόας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030304"
+      ],
+      "community_codes": [
+        "39030304"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 54,
+      "code": "taxi-base-39054",
+      "name_el": "Κουφοπούλου",
+      "name_en": "Koufopoulo",
+      "name_latin": "Koufopoulo",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Κουφοπούλου",
+      "territory_expression_original": "Κουφοπούλου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030305"
+      ],
+      "community_codes": [
+        "39030305"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 55,
+      "code": "taxi-base-39055",
+      "name_el": "Λινιοταίνης",
+      "name_en": "Linistena",
+      "name_latin": "Linistena",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Λινιοταίνης",
+      "territory_expression_original": "Λινιοταίνης",
+      "supporting_sources": [],
+      "rationale": "Explicit 2012 historical-municipality heading disambiguates the name; ELSTAT 2026 provides the current community code. 2012 prints Λινιοταίνης; Law 2539/1997 p22 lists Λινισταίνης in Andritsaina, confirming the typographical variant.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030306"
+      ],
+      "community_codes": [
+        "39030306"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 56,
+      "code": "taxi-base-39056",
+      "name_el": "Ματεσίου",
+      "name_en": "Matessio",
+      "name_latin": "Matessio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Ματεσίου",
+      "territory_expression_original": "Ματεσίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030307"
+      ],
+      "community_codes": [
+        "39030307"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 57,
+      "code": "taxi-base-39057",
+      "name_el": "Ροβίων",
+      "name_en": "Rovia",
+      "name_latin": "Rovia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Ροβίων",
+      "territory_expression_original": "Ροβίων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030308"
+      ],
+      "community_codes": [
+        "39030308"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 58,
+      "code": "taxi-base-39058",
+      "name_el": "Σέκουλα",
+      "name_en": "Sekoulas",
+      "name_latin": "Sekoulas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Σέκουλα",
+      "territory_expression_original": "Σέκουλα",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030309"
+      ],
+      "community_codes": [
+        "39030309"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 59,
+      "code": "taxi-base-39059",
+      "name_el": "Φαναρίου",
+      "name_en": "Fanari",
+      "name_latin": "Fanari",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Φαναρίου",
+      "territory_expression_original": "Φαναρίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030310"
+      ],
+      "community_codes": [
+        "39030310"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 60,
+      "code": "taxi-base-39060",
+      "name_el": "Αρχαίας Πίσας (τ. Δ.Δ. Μιράκας)",
+      "name_en": "Archea Pissa",
+      "name_latin": "Archea Pissa",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Αρχαίας Πίσας (τ. Δ.Δ. Μιράκας)",
+      "territory_expression_original": "Αρχαίας Πίσας (τ. Δ.Δ. Μιράκας)",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040102"
+      ],
+      "community_codes": [
+        "39040102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 61,
+      "code": "taxi-base-39061",
+      "name_el": "Άσπρων Σπιτιών",
+      "name_en": "Aspra Spitia",
+      "name_latin": "Aspra Spitia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Άσπρων Σπιτιών",
+      "territory_expression_original": "Άσπρων Σπιτιών",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040103"
+      ],
+      "community_codes": [
+        "39040103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 62,
+      "code": "taxi-base-39062",
+      "name_el": "Βασιλακίου",
+      "name_en": "Vassilaki",
+      "name_latin": "Vassilaki",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Βασιλακίου",
+      "territory_expression_original": "Βασιλακίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040104"
+      ],
+      "community_codes": [
+        "39040104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 63,
+      "code": "taxi-base-39063",
+      "name_el": "Καμένης",
+      "name_en": "Kamena",
+      "name_latin": "Kamena",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Καμένης",
+      "territory_expression_original": "Καμένης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040106"
+      ],
+      "community_codes": [
+        "39040106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 64,
+      "code": "taxi-base-39064",
+      "name_el": "Καυκωνίας",
+      "name_en": "Kafkonia",
+      "name_latin": "Kafkonia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Καυκωνίας",
+      "territory_expression_original": "Καυκωνίας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040107"
+      ],
+      "community_codes": [
+        "39040107"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 65,
+      "code": "taxi-base-39065",
+      "name_el": "Λιναριάς",
+      "name_en": "Linaria",
+      "name_latin": "Linaria",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Λιναριάς",
+      "territory_expression_original": "Λιναριάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040111"
+      ],
+      "community_codes": [
+        "39040111"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 66,
+      "code": "taxi-base-39066",
+      "name_el": "Λούβρου",
+      "name_en": "Louvro",
+      "name_latin": "Louvro",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Λούβρου",
+      "territory_expression_original": "Λούβρου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040112"
+      ],
+      "community_codes": [
+        "39040112"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 67,
+      "code": "taxi-base-39067",
+      "name_el": "Μουριάς",
+      "name_en": "Mouria",
+      "name_latin": "Mouria",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Μουριάς",
+      "territory_expression_original": "Μουριάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040114"
+      ],
+      "community_codes": [
+        "39040114"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 68,
+      "code": "taxi-base-39068",
+      "name_el": "Ξηροκάμπου",
+      "name_en": "Xirokabos",
+      "name_latin": "Xirokabos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Ξηροκάμπου",
+      "territory_expression_original": "Ξηροκάμπου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040115"
+      ],
+      "community_codes": [
+        "39040115"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 69,
+      "code": "taxi-base-39069",
+      "name_el": "Στρεφίου",
+      "name_en": "Strefi",
+      "name_latin": "Strefi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Στρεφίου",
+      "territory_expression_original": "Στρεφίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39040121"
+      ],
+      "community_codes": [
+        "39040121"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 70,
+      "code": "taxi-base-39070",
+      "name_el": "Βαρθολομιού",
+      "name_en": "Vartholomio",
+      "name_latin": "Vartholomio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Βαρθολομιού",
+      "territory_expression_original": "Βαρθολομιού",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070201"
+      ],
+      "community_codes": [
+        "39070201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 71,
+      "code": "taxi-base-39071",
+      "name_el": "Δήμητρας",
+      "name_en": "Dimitra",
+      "name_latin": "Dimitra",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Δήμητρας",
+      "territory_expression_original": "Δήμητρας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070202"
+      ],
+      "community_codes": [
+        "39070202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 72,
+      "code": "taxi-base-39072",
+      "name_el": "Καλυβίων Μυρτουντίων",
+      "name_en": "Kalyvia Myrtountion",
+      "name_latin": "Kalyvia Myrtountion",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Καλυβίων Μυρτουντίων",
+      "territory_expression_original": "Καλυβίων Μυρτουντίων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070203"
+      ],
+      "community_codes": [
+        "39070203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 73,
+      "code": "taxi-base-39073",
+      "name_el": "Αετορράχης",
+      "name_en": "Aetorrachi",
+      "name_latin": "Aetorrachi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Αετορράχης",
+      "territory_expression_original": "Αετορράχης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020302"
+      ],
+      "community_codes": [
+        "39020302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 74,
+      "code": "taxi-base-39074",
+      "name_el": "Βάρδας",
+      "name_en": "Varda",
+      "name_latin": "Varda",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Βάρδας",
+      "territory_expression_original": "Βάρδας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020301"
+      ],
+      "community_codes": [
+        "39020301"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 75,
+      "code": "taxi-base-39075",
+      "name_el": "Καπελέτου",
+      "name_en": "Kapeleto",
+      "name_latin": "Kapeleto",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Καπελέτου",
+      "territory_expression_original": "Καπελέτου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020303"
+      ],
+      "community_codes": [
+        "39020303"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 76,
+      "code": "taxi-base-39076",
+      "name_el": "Κουρτεσίου",
+      "name_en": "Kourtessio",
+      "name_latin": "Kourtessio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Κουρτεσίου",
+      "territory_expression_original": "Κουρτεσίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020304"
+      ],
+      "community_codes": [
+        "39020304"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 77,
+      "code": "taxi-base-39077",
+      "name_el": "Μανολάδος",
+      "name_en": "Manolada",
+      "name_latin": "Manolada",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 2,
+      "position": "column 2",
+      "source_text_verbatim": "Μανολάδος",
+      "territory_expression_original": "Μανολάδος",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020305"
+      ],
+      "community_codes": [
+        "39020305"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 78,
+      "code": "taxi-base-39078",
+      "name_el": "Νεαπόλεως",
+      "name_en": "Neapoli",
+      "name_latin": "Neapoli",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Νεαπόλεως",
+      "territory_expression_original": "Νεαπόλεως",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020306"
+      ],
+      "community_codes": [
+        "39020306"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 79,
+      "code": "taxi-base-39079",
+      "name_el": "Νέας Μανολάδος",
+      "name_en": "Nea Manolada",
+      "name_latin": "Nea Manolada",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Νέας Μανολάδος",
+      "territory_expression_original": "Νέας Μανολάδος",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020307"
+      ],
+      "community_codes": [
+        "39020307"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 80,
+      "code": "taxi-base-39080",
+      "name_el": "Νησίου",
+      "name_en": "Nissi",
+      "name_latin": "Nissi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Νησίου",
+      "territory_expression_original": "Νησίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020308"
+      ],
+      "community_codes": [
+        "39020308"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 81,
+      "code": "taxi-base-39081",
+      "name_el": "Ξενιών (Καλυβακίων)",
+      "name_en": "Xenies",
+      "name_latin": "Xenies",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Ξενιών (Καλυβακίων)",
+      "territory_expression_original": "Ξενιών (Καλυβακίων)",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020309"
+      ],
+      "community_codes": [
+        "39020309"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 82,
+      "code": "taxi-base-39082",
+      "name_el": "Επιταλίου",
+      "name_en": "Epitalio",
+      "name_latin": "Epitalio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Επιταλίου",
+      "territory_expression_original": "Επιταλίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010201"
+      ],
+      "community_codes": [
+        "39010201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 83,
+      "code": "taxi-base-39083",
+      "name_el": "Αγριδίου",
+      "name_en": "Agridio",
+      "name_latin": "Agridio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αγριδίου",
+      "territory_expression_original": "Αγριδίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010202"
+      ],
+      "community_codes": [
+        "39010202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 84,
+      "code": "taxi-base-39084",
+      "name_el": "Αλφειούσης",
+      "name_en": "Alfioussa",
+      "name_latin": "Alfioussa",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αλφειούσης",
+      "territory_expression_original": "Αλφειούσης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010203"
+      ],
+      "community_codes": [
+        "39010203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 85,
+      "code": "taxi-base-39085",
+      "name_el": "Ανεμοχωρίου",
+      "name_en": "Anemochori",
+      "name_latin": "Anemochori",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Ανεμοχωρίου",
+      "territory_expression_original": "Ανεμοχωρίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010204"
+      ],
+      "community_codes": [
+        "39010204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 86,
+      "code": "taxi-base-39086",
+      "name_el": "Καρδιακαυτίου",
+      "name_en": "Kardiakaftio",
+      "name_latin": "Kardiakaftio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Καρδιακαυτίου",
+      "territory_expression_original": "Καρδιακαυτίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070103"
+      ],
+      "community_codes": [
+        "39070103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 87,
+      "code": "taxi-base-39087",
+      "name_el": "Αγίου Ηλία",
+      "name_en": "Aghios Ilias",
+      "name_latin": "Aghios Ilias",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αγίου Ηλία",
+      "territory_expression_original": "Αγίου Ηλία",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050102"
+      ],
+      "community_codes": [
+        "39050102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 88,
+      "code": "taxi-base-39088",
+      "name_el": "Ανήλιου",
+      "name_en": "Anilio",
+      "name_latin": "Anilio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Ανήλιου",
+      "territory_expression_original": "Ανήλιου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050103"
+      ],
+      "community_codes": [
+        "39050103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 89,
+      "code": "taxi-base-39089",
+      "name_el": "Αρήνης",
+      "name_en": "Arini",
+      "name_latin": "Arini",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αρήνης",
+      "territory_expression_original": "Αρήνης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050104"
+      ],
+      "community_codes": [
+        "39050104"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 90,
+      "code": "taxi-base-39090",
+      "name_el": "Αρτέμιδας (τ. Κουμουθέκρα)",
+      "name_en": "Artemis",
+      "name_latin": "Artemis",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αρτέμιδας (τ. Κουμουθέκρα)",
+      "territory_expression_original": "Αρτέμιδας (τ. Κουμουθέκρα)",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050105"
+      ],
+      "community_codes": [
+        "39050105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 91,
+      "code": "taxi-base-39091",
+      "name_el": "Γιαννιτσοχωρίου",
+      "name_en": "Giannitsochori",
+      "name_latin": "Giannitsochori",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Γιαννιτσοχωρίου",
+      "territory_expression_original": "Γιαννιτσοχωρίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050106"
+      ],
+      "community_codes": [
+        "39050106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 92,
+      "code": "taxi-base-39092",
+      "name_el": "Λεπρέου",
+      "name_en": "Lepreo",
+      "name_latin": "Lepreo",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Λεπρέου",
+      "territory_expression_original": "Λεπρέου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050109"
+      ],
+      "community_codes": [
+        "39050109"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 93,
+      "code": "taxi-base-39093",
+      "name_el": "Μακίστου",
+      "name_en": "Makistos",
+      "name_latin": "Makistos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Μακίστου",
+      "territory_expression_original": "Μακίστου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050110"
+      ],
+      "community_codes": [
+        "39050110"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 94,
+      "code": "taxi-base-39094",
+      "name_el": "Μηλέας",
+      "name_en": "Milia",
+      "name_latin": "Milia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Μηλέας",
+      "territory_expression_original": "Μηλέας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050111"
+      ],
+      "community_codes": [
+        "39050111"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 95,
+      "code": "taxi-base-39095",
+      "name_el": "Μίνθης",
+      "name_en": "Minthi",
+      "name_latin": "Minthi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Μίνθης",
+      "territory_expression_original": "Μίνθης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050112"
+      ],
+      "community_codes": [
+        "39050112"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 96,
+      "code": "taxi-base-39096",
+      "name_el": "Πρασιδακίου",
+      "name_en": "Prassidaki",
+      "name_latin": "Prassidaki",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Πρασιδακίου",
+      "territory_expression_original": "Πρασιδακίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050115"
+      ],
+      "community_codes": [
+        "39050115"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 97,
+      "code": "taxi-base-39097",
+      "name_el": "Ροδινών",
+      "name_en": "Rodina",
+      "name_latin": "Rodina",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Ροδινών",
+      "territory_expression_original": "Ροδινών",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050116"
+      ],
+      "community_codes": [
+        "39050116"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 98,
+      "code": "taxi-base-39098",
+      "name_el": "Σμέρνας",
+      "name_en": "Smerna",
+      "name_latin": "Smerna",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Σμέρνας",
+      "territory_expression_original": "Σμέρνας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050117"
+      ],
+      "community_codes": [
+        "39050117"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 99,
+      "code": "taxi-base-39099",
+      "name_el": "Ταξιαρχών",
+      "name_en": "Taxiarches",
+      "name_latin": "Taxiarches",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Ταξιαρχών",
+      "territory_expression_original": "Ταξιαρχών",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050119"
+      ],
+      "community_codes": [
+        "39050119"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 100,
+      "code": "taxi-base-39100",
+      "name_el": "Χρυσοχωρίου (Τρυπών)",
+      "name_en": "Chryssochori",
+      "name_latin": "Chryssochori",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Χρυσοχωρίου (Τρυπών)",
+      "territory_expression_original": "Χρυσοχωρίου (Τρυπών)",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050120"
+      ],
+      "community_codes": [
+        "39050120"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 101,
+      "code": "taxi-base-39101",
+      "name_el": "Αγίων Αποστόλων",
+      "name_en": "Aghii Apostoli",
+      "name_latin": "Aghii Apostoli",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αγίων Αποστόλων",
+      "territory_expression_original": "Αγίων Αποστόλων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010302"
+      ],
+      "community_codes": [
+        "39010302"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 102,
+      "code": "taxi-base-39102",
+      "name_el": "Βροχίτσης",
+      "name_en": "Vrochitsa",
+      "name_latin": "Vrochitsa",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Βροχίτσης",
+      "territory_expression_original": "Βροχίτσης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010304"
+      ],
+      "community_codes": [
+        "39010304"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 103,
+      "code": "taxi-base-39103",
+      "name_el": "Κορυφής",
+      "name_en": "Koryfi",
+      "name_latin": "Koryfi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Κορυφής",
+      "territory_expression_original": "Κορυφής",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010306"
+      ],
+      "community_codes": [
+        "39010306"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 104,
+      "code": "taxi-base-39104",
+      "name_el": "Κάστρου",
+      "name_en": "Kastro",
+      "name_latin": "Kastro",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Κάστρου",
+      "territory_expression_original": "Κάστρου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020402"
+      ],
+      "community_codes": [
+        "39020402"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 105,
+      "code": "taxi-base-39105",
+      "name_el": "Άγιος Χαράλαμπος (της πρώην Κοινότητας Μελίσ−",
+      "name_en": "Aghios Charalabos",
+      "name_latin": "Aghios Charalabos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Άγιος Χαράλαμπος (της πρώην Κοινότητας Μελίσ−",
+      "territory_expression_original": "Άγιος Χαράλαμπος (της πρώην Κοινότητας Μελίσ−",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020102"
+      ],
+      "community_codes": [
+        "39020102"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 106,
+      "code": "taxi-base-39106",
+      "name_el": "Αρετής",
+      "name_en": "Areti",
+      "name_latin": "Areti",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Αρετής",
+      "territory_expression_original": "Αρετής",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020103"
+      ],
+      "community_codes": [
+        "39020103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 107,
+      "code": "taxi-base-39107",
+      "name_el": "Λεχαινών",
+      "name_en": "Lechena",
+      "name_latin": "Lechena",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Λεχαινών",
+      "territory_expression_original": "Λεχαινών",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020101"
+      ],
+      "community_codes": [
+        "39020101"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 108,
+      "code": "taxi-base-39108",
+      "name_el": "Μυρσίνης",
+      "name_en": "Myrsini",
+      "name_latin": "Myrsini",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 1",
+      "source_text_verbatim": "Μυρσίνης",
+      "territory_expression_original": "Μυρσίνης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39020106"
+      ],
+      "community_codes": [
+        "39020106"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 109,
+      "code": "taxi-base-39109",
+      "name_el": "Αγνάντων",
+      "name_en": "Agnanta",
+      "name_latin": "Agnanta",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Αγνάντων",
+      "territory_expression_original": "Αγνάντων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060202"
+      ],
+      "community_codes": [
+        "39060202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 110,
+      "code": "taxi-base-39110",
+      "name_el": "Αγραπιδοχωρίου",
+      "name_en": "Agrapidochori",
+      "name_latin": "Agrapidochori",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Αγραπιδοχωρίου",
+      "territory_expression_original": "Αγραπιδοχωρίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060203"
+      ],
+      "community_codes": [
+        "39060203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 111,
+      "code": "taxi-base-39111",
+      "name_el": "Ανθώνος",
+      "name_en": "Anthonas",
+      "name_latin": "Anthonas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Ανθώνος",
+      "territory_expression_original": "Ανθώνος",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060204"
+      ],
+      "community_codes": [
+        "39060204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 112,
+      "code": "taxi-base-39112",
+      "name_el": "Αυγής",
+      "name_en": "Avgi",
+      "name_latin": "Avgi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Αυγής",
+      "territory_expression_original": "Αυγής",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060205"
+      ],
+      "community_codes": [
+        "39060205"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 113,
+      "code": "taxi-base-39113",
+      "name_el": "Βελανιδίου",
+      "name_en": "Velanidi",
+      "name_latin": "Velanidi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Βελανιδίου",
+      "territory_expression_original": "Βελανιδίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060206"
+      ],
+      "community_codes": [
+        "39060206"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 114,
+      "code": "taxi-base-39114",
+      "name_el": "Βουλιαγμένης",
+      "name_en": "Vouliagmeni",
+      "name_latin": "Vouliagmeni",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Βουλιαγμένης",
+      "territory_expression_original": "Βουλιαγμένης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060207"
+      ],
+      "community_codes": [
+        "39060207"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 115,
+      "code": "taxi-base-39115",
+      "name_el": "Εφύρας",
+      "name_en": "Efyra",
+      "name_latin": "Efyra",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Εφύρας",
+      "territory_expression_original": "Εφύρας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060208"
+      ],
+      "community_codes": [
+        "39060208"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 116,
+      "code": "taxi-base-39116",
+      "name_el": "Κάμπου",
+      "name_en": "Kabos",
+      "name_latin": "Kabos",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Κάμπου",
+      "territory_expression_original": "Κάμπου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060209"
+      ],
+      "community_codes": [
+        "39060209"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 117,
+      "code": "taxi-base-39117",
+      "name_el": "Λαγανά",
+      "name_en": "Laganas",
+      "name_latin": "Laganas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Λαγανά",
+      "territory_expression_original": "Λαγανά",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060210"
+      ],
+      "community_codes": [
+        "39060210"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 118,
+      "code": "taxi-base-39118",
+      "name_el": "Λάτα",
+      "name_en": "Latas",
+      "name_latin": "Latas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Λάτα",
+      "territory_expression_original": "Λάτα",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060211"
+      ],
+      "community_codes": [
+        "39060211"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 119,
+      "code": "taxi-base-39119",
+      "name_el": "Λουκά",
+      "name_en": "Loukas",
+      "name_latin": "Loukas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Λουκά",
+      "territory_expression_original": "Λουκά",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060212"
+      ],
+      "community_codes": [
+        "39060212"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 120,
+      "code": "taxi-base-39120",
+      "name_el": "Μαζαρακίου",
+      "name_en": "Mazaraki",
+      "name_latin": "Mazaraki",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Μαζαρακίου",
+      "territory_expression_original": "Μαζαρακίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060213"
+      ],
+      "community_codes": [
+        "39060213"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 121,
+      "code": "taxi-base-39121",
+      "name_el": "Οινόης",
+      "name_en": "Inoi",
+      "name_latin": "Inoi",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Οινόης",
+      "territory_expression_original": "Οινόης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060214"
+      ],
+      "community_codes": [
+        "39060214"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 122,
+      "code": "taxi-base-39122",
+      "name_el": "Ροδιάς",
+      "name_en": "Rodia",
+      "name_latin": "Rodia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Ροδιάς",
+      "territory_expression_original": "Ροδιάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060215"
+      ],
+      "community_codes": [
+        "39060215"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 123,
+      "code": "taxi-base-39123",
+      "name_el": "Σιμοπούλου",
+      "name_en": "Simopoulo",
+      "name_latin": "Simopoulo",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Σιμοπούλου",
+      "territory_expression_original": "Σιμοπούλου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060201"
+      ],
+      "community_codes": [
+        "39060201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 124,
+      "code": "taxi-base-39124",
+      "name_el": "Σκλίβας",
+      "name_en": "Skliva",
+      "name_latin": "Skliva",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Σκλίβας",
+      "territory_expression_original": "Σκλίβας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39060216"
+      ],
+      "community_codes": [
+        "39060216"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 125,
+      "code": "taxi-base-39125",
+      "name_el": "Γραίκα",
+      "name_en": "Grekas",
+      "name_latin": "Grekas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Γραίκα",
+      "territory_expression_original": "Γραίκα",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030103"
+      ],
+      "community_codes": [
+        "39030103"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 126,
+      "code": "taxi-base-39126",
+      "name_el": "Διασελλών",
+      "name_en": "Diassella",
+      "name_latin": "Diassella",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Διασελλών",
+      "territory_expression_original": "Διασελλών",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030105"
+      ],
+      "community_codes": [
+        "39030105"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 127,
+      "code": "taxi-base-39127",
+      "name_el": "Πλατιάνας",
+      "name_en": "Platiana",
+      "name_latin": "Platiana",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Πλατιάνας",
+      "territory_expression_original": "Πλατιάνας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030110"
+      ],
+      "community_codes": [
+        "39030110"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 128,
+      "code": "taxi-base-39128",
+      "name_el": "Τρυπητής",
+      "name_en": "Trypiti",
+      "name_latin": "Trypiti",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Τρυπητής",
+      "territory_expression_original": "Τρυπητής",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39030115"
+      ],
+      "community_codes": [
+        "39030115"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 129,
+      "code": "taxi-base-39129",
+      "name_el": "Σιμίζα (της πρώην Κοινότητας Μελίσσης).",
+      "name_en": "Simiza",
+      "name_latin": "Simiza",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Σιμίζα (της πρώην Κοινότητας Μελίσσης).",
+      "territory_expression_original": "Σιμίζα (της πρώην Κοινότητας Μελίσσης).",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39070303"
+      ],
+      "community_codes": [
+        "39070303"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 130,
+      "code": "taxi-base-39130",
+      "name_el": "Κρυονερίου Ολυμπίας",
+      "name_en": "Kryonerio Olympias",
+      "name_latin": "Kryonerio Olympias",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Κρυονερίου Ολυμπίας",
+      "territory_expression_original": "Κρυονερίου Ολυμπίας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050202"
+      ],
+      "community_codes": [
+        "39050202"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 131,
+      "code": "taxi-base-39131",
+      "name_el": "Νέας Φιγαλείας",
+      "name_en": "Nea Figalia",
+      "name_latin": "Nea Figalia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Νέας Φιγαλείας",
+      "territory_expression_original": "Νέας Φιγαλείας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050201"
+      ],
+      "community_codes": [
+        "39050201"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 132,
+      "code": "taxi-base-39132",
+      "name_el": "Περιβολίων",
+      "name_en": "Perivolia",
+      "name_latin": "Perivolia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Περιβολίων",
+      "territory_expression_original": "Περιβολίων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050203"
+      ],
+      "community_codes": [
+        "39050203"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 133,
+      "code": "taxi-base-39133",
+      "name_el": "Πετραλώνων",
+      "name_en": "Petralona",
+      "name_latin": "Petralona",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Πετραλώνων",
+      "territory_expression_original": "Πετραλώνων",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050204"
+      ],
+      "community_codes": [
+        "39050204"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 134,
+      "code": "taxi-base-39134",
+      "name_el": "Στομίου",
+      "name_en": "Stomio",
+      "name_latin": "Stomio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Στομίου",
+      "territory_expression_original": "Στομίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050205"
+      ],
+      "community_codes": [
+        "39050205"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 135,
+      "code": "taxi-base-39135",
+      "name_el": "Φιγαλείας",
+      "name_en": "Figalia",
+      "name_latin": "Figalia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Φιγαλείας",
+      "territory_expression_original": "Φιγαλείας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39050206"
+      ],
+      "community_codes": [
+        "39050206"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 136,
+      "code": "taxi-base-39136",
+      "name_el": "Αγίας Άννης",
+      "name_en": "Aghia Anna",
+      "name_latin": "Aghia Anna",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Αγίας Άννης",
+      "territory_expression_original": "Αγίας Άννης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010402"
+      ],
+      "community_codes": [
+        "39010402"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 137,
+      "code": "taxi-base-39137",
+      "name_el": "Αρβανίτη",
+      "name_en": "Arvanitis",
+      "name_latin": "Arvanitis",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Αρβανίτη",
+      "territory_expression_original": "Αρβανίτη",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010403"
+      ],
+      "community_codes": [
+        "39010403"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 138,
+      "code": "taxi-base-39138",
+      "name_el": "Γουμέρου",
+      "name_en": "Goumero",
+      "name_latin": "Goumero",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Γουμέρου",
+      "territory_expression_original": "Γουμέρου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010404"
+      ],
+      "community_codes": [
+        "39010404"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 139,
+      "code": "taxi-base-39139",
+      "name_el": "Καράτουλα",
+      "name_en": "Karatoulas",
+      "name_latin": "Karatoulas",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Καράτουλα",
+      "territory_expression_original": "Καράτουλα",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010401"
+      ],
+      "community_codes": [
+        "39010401"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 140,
+      "code": "taxi-base-39140",
+      "name_el": "Καρυάς",
+      "name_en": "Karya",
+      "name_latin": "Karya",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Καρυάς",
+      "territory_expression_original": "Καρυάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010405"
+      ],
+      "community_codes": [
+        "39010405"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 141,
+      "code": "taxi-base-39141",
+      "name_el": "Κλινδιάς",
+      "name_en": "Klindia",
+      "name_latin": "Klindia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Κλινδιάς",
+      "territory_expression_original": "Κλινδιάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010406"
+      ],
+      "community_codes": [
+        "39010406"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 142,
+      "code": "taxi-base-39142",
+      "name_el": "Κουτσοχέρας",
+      "name_en": "Koutsochera",
+      "name_latin": "Koutsochera",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Κουτσοχέρας",
+      "territory_expression_original": "Κουτσοχέρας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010407"
+      ],
+      "community_codes": [
+        "39010407"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 143,
+      "code": "taxi-base-39143",
+      "name_el": "Λανθίου",
+      "name_en": "Lanthio",
+      "name_latin": "Lanthio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Λανθίου",
+      "territory_expression_original": "Λανθίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010408"
+      ],
+      "community_codes": [
+        "39010408"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 144,
+      "code": "taxi-base-39144",
+      "name_el": "Λατζοΐου",
+      "name_en": "Latzoio",
+      "name_latin": "Latzoio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 3,
+      "position": "column 2",
+      "source_text_verbatim": "Λατζοΐου",
+      "territory_expression_original": "Λατζοΐου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010409"
+      ],
+      "community_codes": [
+        "39010409"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 145,
+      "code": "taxi-base-39145",
+      "name_el": "Μαγούλας",
+      "name_en": "Magoula",
+      "name_latin": "Magoula",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Μαγούλας",
+      "territory_expression_original": "Μαγούλας",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010410"
+      ],
+      "community_codes": [
+        "39010410"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 146,
+      "code": "taxi-base-39146",
+      "name_el": "Μουζακίου",
+      "name_en": "Mouzaki",
+      "name_latin": "Mouzaki",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Μουζακίου",
+      "territory_expression_original": "Μουζακίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010411"
+      ],
+      "community_codes": [
+        "39010411"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 147,
+      "code": "taxi-base-39147",
+      "name_el": "Πεύκης",
+      "name_en": "Pefki",
+      "name_latin": "Pefki",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Πεύκης",
+      "territory_expression_original": "Πεύκης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010412"
+      ],
+      "community_codes": [
+        "39010412"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 148,
+      "code": "taxi-base-39148",
+      "name_el": "Σοπίου",
+      "name_en": "Sopio",
+      "name_latin": "Sopio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Σοπίου",
+      "territory_expression_original": "Σοπίου",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010413"
+      ],
+      "community_codes": [
+        "39010413"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 149,
+      "code": "taxi-base-39149",
+      "name_el": "Χαριάς",
+      "name_en": "Charia",
+      "name_latin": "Charia",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Χαριάς",
+      "territory_expression_original": "Χαριάς",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010414"
+      ],
+      "community_codes": [
+        "39010414"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 150,
+      "code": "taxi-base-39150",
+      "name_el": "Χειμαδιού",
+      "name_en": "Chimadio",
+      "name_latin": "Chimadio",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Χειμαδιού",
+      "territory_expression_original": "Χειμαδιού",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010415"
+      ],
+      "community_codes": [
+        "39010415"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    },
+    {
+      "sequence": 151,
+      "code": "taxi-base-39151",
+      "name_el": "Ωλένης",
+      "name_en": "Oleni",
+      "name_latin": "Oleni",
+      "source_id": "western-fek-b-2549-2012",
+      "page": 4,
+      "position": "column 1",
+      "source_text_verbatim": "Ωλένης",
+      "territory_expression_original": "Ωλένης",
+      "supporting_sources": [],
+      "rationale": "Unique normalized name within the source historical municipality and current ELSTAT municipal unit.",
+      "classification": "documented_territory_with_administrative_crosswalk",
+      "exclusion_check": "All sourced seats of this regional unit compared; duplicate ownership and settlement-level overlaps checked programmatically.",
+      "historical_geometric_certification": false,
+      "current_validity": "pending_review",
+      "naming_elstat_codes": [
+        "39010416"
+      ],
+      "community_codes": [
+        "39010416"
+      ],
+      "settlement_codes": [],
+      "registered_taxis": null,
+      "registered_taxis_status": "not_inferred"
+    }
+  ],
+  "unresolved": []
+}

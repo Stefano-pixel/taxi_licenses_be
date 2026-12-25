@@ -1,0 +1,135 @@
+{
+  "status": "proposals_not_approved_for_seed",
+  "provenance": "Assisted nominal analysis retained at explicit user request in this conversation; no new documentary research.",
+  "retained_candidates": [
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 2,
+      "community_codes": [
+        "03010102"
+      ]
+    },
+    {
+      "taxi_base_sequence": 6,
+      "district_sequence": 4,
+      "community_codes": [
+        "03010304"
+      ]
+    },
+    {
+      "taxi_base_sequence": 9,
+      "district_sequence": 1,
+      "community_codes": [
+        "03050302"
+      ]
+    },
+    {
+      "taxi_base_sequence": 10,
+      "district_sequence": 1,
+      "community_codes": [
+        "03050304"
+      ]
+    },
+    {
+      "taxi_base_sequence": 11,
+      "district_sequence": 2,
+      "community_codes": [
+        "03050103"
+      ]
+    },
+    {
+      "taxi_base_sequence": 14,
+      "district_sequence": 1,
+      "community_codes": [
+        "03040000"
+      ]
+    },
+    {
+      "taxi_base_sequence": 17,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030402"
+      ]
+    },
+    {
+      "taxi_base_sequence": 19,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030409"
+      ]
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 2,
+      "community_codes": [
+        "03030404"
+      ]
+    },
+    {
+      "taxi_base_sequence": 20,
+      "district_sequence": 3,
+      "community_codes": [
+        "03030407"
+      ]
+    },
+    {
+      "taxi_base_sequence": 21,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030301"
+      ]
+    },
+    {
+      "taxi_base_sequence": 24,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030101"
+      ]
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 1,
+      "community_codes": [
+        "03030201"
+      ]
+    },
+    {
+      "taxi_base_sequence": 29,
+      "district_sequence": 2,
+      "community_codes": [
+        "03030203"
+      ]
+    },
+    {
+      "taxi_base_sequence": 30,
+      "district_sequence": 1,
+      "community_codes": [
+        "03020101"
+      ]
+    },
+    {
+      "taxi_base_sequence": 31,
+      "district_sequence": 2,
+      "community_codes": [
+        "03020115"
+      ]
+    }
+  ],
+  "galini": {
+    "taxi_base_code": "taxi-base-0321",
+    "municipal_community_elstat_code": "03030302",
+    "source": "data/taxi-bases/sources/eastern-macedonia-and-thrace/03-3d075c31bdf19a96.pdf",
+    "source_sha256": "3d075c31bdf19a964a683ddaf08438f1755ebb412b9bcaf270cf13e1a46c63ba",
+    "page": 5,
+    "pdf_statement": "Αποτελείται από το διαμέρισμα ΚΥΠΡΙΝΟΥ στο οποίο υπάγεται ΚΥΠΡΙΝΟΣ και ΓΑΛΗΝΗ",
+    "evidence_origin": "Existing PDF extraction and explicit user proposal",
+    "level_discrepancy": "The PDF lists Galini as a settlement under Kyprinos; ELSTAT 2026 lists Galini as a municipal community. Proposed one-to-many reconciliation of the historical Kyprinos district, not an additional PDF district.",
+    "historical_identity_verified": false
+  },
+  "samothraki": {
+    "municipal_community_elstat_code": "03040000",
+    "classification": "statistical_pseudo_community",
+    "territorial_identity_verified": false
+  },
+  "approval_created": false
+}

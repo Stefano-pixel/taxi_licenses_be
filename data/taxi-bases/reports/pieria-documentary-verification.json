@@ -1,0 +1,35 @@
+{
+  "regional_unit": "11",
+  "founding_source": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+  "founding_seats": {
+    "individual": 29,
+    "merged": 5,
+    "total": 34
+  },
+  "amendment_source": "data/taxi-bases/sources/central-macedonia/fek-b-4582-2021.pdf",
+  "amendment": {
+    "decision": "52/2021",
+    "fek": "B 4582/2021",
+    "pdf_page": 8,
+    "merged_into_katerini": 7
+  },
+  "active_seats": {
+    "individual": 22,
+    "merged": 5,
+    "total": 27
+  },
+  "nominal_territories": 55,
+  "administrative_match": "proposed_pending_user_review",
+  "historical_continuity": "partial_not_certified",
+  "current_validity": "not_verified",
+  "limitations": [
+    "The 2012 FEK table is scanned and unavailable to the PDF text extractor; visual review supports transcription but strict source text audit remains pending.",
+    "Decision 52/2021 (FEK B 4582/2021 page 8) merges seven formerly individual seats into Katerini.",
+    "Name matches do not establish historical territorial continuity.",
+    "No complete later amendment chain has been verified."
+  ],
+  "missing_documents": [
+    "Consolidated current Pieria seat decision and any amendments after 2021.",
+    "Boundary succession evidence for communities."
+  ]
+}

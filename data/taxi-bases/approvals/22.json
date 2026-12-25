@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "regional_unit": "22",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T13:56:08.115Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/larisa-taxi-base-municipal-communities.json": "6a578396a479d4d94b77d92f0fef5a0d061ea68306bc86bb9f0cd90bb752a971",
+    "data/taxi-bases/datasets/larisa-taxi-base-settlements.json": "fba10f5dd349b143b46603dfdbbf866f8c5626b084df8884368b91dfc3760365",
+    "data/taxi-bases/datasets/larisa-taxi-bases-raw.json": "12512862f30360c04aeb455c7c1af3a5958cf38278ebb99577a12626e396aeb1",
+    "data/taxi-bases/datasets/larisa-taxi-bases.json": "f8bf2799722cc8d637b610f1271228a855f0569625c086fc3208cda93f98548f",
+    "data/taxi-bases/manifests/22.json": "f77be4f6b5f31f44626b722d308f9808a3e1332b08e9c1e6346c1355482299ea",
+    "data/taxi-bases/reports/larisa-review-summary.json": "dcd6af7911db4aaa43f185ada3b239dd9f048a460a1099c2e3d3106537a77a56",
+    "data/taxi-bases/reports/larisa-settlement-coverage-audit.json": "2426cc3290695aa5f176bae160a7f8152df30be0afd372d08e5f71a04d562691",
+    "data/taxi-bases/reports/larisa-territorial-audit.json": "5ddcc947c17fb8b502247fe9728d15a2036d451f4d704a14ab8ae26e6457c475",
+    "data/taxi-bases/sources/thessaly/larisa-invitation-2024.pdf": "092782f5fa3bf9d3910b79a35f5e37ca26dbf3fb4eb489252e344acb05a318e9",
+    "data/taxi-bases/sources/thessaly/larisa-seat-table-2019.pdf": "f6e1f5cc9f16fb152f7a128d1675cfeb9978100b5a9829ee88b864336a35b8a9"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Current validity of every seat and the complete amendment chain have not been exhaustively certified.",
+      "Three ELSTAT communities are divided across historical taxi seats; individual settlements are used.",
+      "ELSTAT settlement 2206010104 Περαχώρα is excluded pending a direct equivalence to historical Περίχωρα."
+    ],
+    "missing_documents": [
+      "Full text of regional decision 330 and any later seat-composition amendments.",
+      "Administrative alias evidence linking Περίχωρα of the historical seat 39 to ELSTAT Περαχώρα 2206010104."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/larisa-territorial-audit.json",
+      "data/taxi-bases/reports/larisa-settlement-coverage-audit.json",
+      "data/taxi-bases/reports/larisa-review-summary.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

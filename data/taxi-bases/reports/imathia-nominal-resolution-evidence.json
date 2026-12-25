@@ -1,0 +1,47 @@
+{
+  "regional_unit": "08",
+  "resolutions": [
+    {
+      "taxi_base_sequence": 53,
+      "taxi_base_code": "taxi-base-0853",
+      "district_sequence": 1,
+      "source_name_el": "ΝΑΟΥΣΗΣ",
+      "source_page": 3,
+      "source_section": "individual",
+      "source_sequence": 53,
+      "community_elstat_code": "08030101",
+      "elstat_name_el": "Δημοτική Κοινότητα Νάουσας",
+      "resolution_type": "documented_nominal_variant",
+      "evidence": "FEK B 2506/2012, PDF page 3, Imathia individual seat 53, prints ΝΑΟΥΣΗΣ; ELSTAT 2026 08030101 is Δημοτική Κοινότητα Νάουσας. Nominal grammatical/orthographic variant in the same municipality. Historical territorial continuity remains unverified.",
+      "historical_identity_verified": false
+    },
+    {
+      "taxi_base_sequence": 59,
+      "taxi_base_code": "taxi-base-0859",
+      "district_sequence": 1,
+      "source_name_el": "ΑΓΙΑ ΒΑΡΒΑΡΑ",
+      "source_page": 4,
+      "source_section": "merged",
+      "source_sequence": 1,
+      "community_elstat_code": "08010102",
+      "elstat_name_el": "Δημοτική Κοινότητα Αγίας Βαρβάρας",
+      "resolution_type": "documented_nominal_variant",
+      "evidence": "FEK B 2506/2012, PDF page 4, Imathia merged seat 1, prints ΑΓΙΑ ΒΑΡΒΑΡΑ; ELSTAT 2026 08010102 is Δημοτική Κοινότητα Αγίας Βαρβάρας. Nominal grammatical/orthographic variant in the same municipality. Historical territorial continuity remains unverified.",
+      "historical_identity_verified": false
+    },
+    {
+      "taxi_base_sequence": 61,
+      "taxi_base_code": "taxi-base-0861",
+      "district_sequence": 4,
+      "source_name_el": "ΜΕΤΟΧΙΟΥ ΠΡΟΔΡΟΜΟΥ",
+      "source_page": 4,
+      "source_section": "merged",
+      "source_sequence": 3,
+      "community_elstat_code": "08010302",
+      "elstat_name_el": "Δημοτική Κοινότητα Μετόχιο Προδρόμου",
+      "resolution_type": "documented_nominal_variant",
+      "evidence": "FEK B 2506/2012, PDF page 4, Imathia merged seat 3, prints ΜΕΤΟΧΙΟΥ ΠΡΟΔΡΟΜΟΥ; ELSTAT 2026 08010302 is Δημοτική Κοινότητα Μετόχιο Προδρόμου. Nominal grammatical/orthographic variant in the same municipality. Historical territorial continuity remains unverified.",
+      "historical_identity_verified": false
+    }
+  ]
+}

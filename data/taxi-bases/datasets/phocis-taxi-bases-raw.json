@@ -1,0 +1,1531 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΑΜΦΙΣΣΑΣ",
+      "canonical_name_el": "ΑΜΦΙΣΣΑΣ",
+      "source_text_verbatim": "ΑΜΦΙΣΣΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΦΙΣΣΑΣ",
+          "page": 2,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΓΑΛΑΞΙΔΙΟΥ",
+      "canonical_name_el": "ΓΑΛΑΞΙΔΙΟΥ",
+      "source_text_verbatim": "ΓΑΛΑΞΙΔΙΟΥ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΑΛΑΞΙΔΙΟΥ",
+          "page": 2,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΒΟΥΝΙΧΩΡΑΣ",
+      "canonical_name_el": "ΒΟΥΝΙΧΩΡΑΣ",
+      "source_text_verbatim": "ΒΟΥΝΙΧΩΡΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΟΥΝΙΧΩΡΑΣ",
+          "page": 2,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΓΡΑΒΙΑΣ",
+      "canonical_name_el": "ΓΡΑΒΙΑΣ",
+      "source_text_verbatim": "ΓΡΑΒΙΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 2,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΡΑΒΙΑΣ",
+          "page": 2,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "ΚΑΣΤΕΛΛΙΩΝ",
+      "canonical_name_el": "ΚΑΣΤΕΛΛΙΩΝ",
+      "source_text_verbatim": "ΚΑΣΤΕΛΛΙΩΝ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΣΤΕΛΛΙΩΝ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "ΜΑΡΙΟΛΑΤΑΣ",
+      "canonical_name_el": "ΜΑΡΙΟΛΑΤΑΣ",
+      "source_text_verbatim": "ΜΑΡΙΟΛΑΤΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΡΙΟΛΑΤΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "ΔΕΛΦΩΝ",
+      "canonical_name_el": "ΔΕΛΦΩΝ",
+      "source_text_verbatim": "ΔΕΛΦΩΝ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΕΛΦΩΝ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "ΔΕΣΦΙΝΑΣ",
+      "canonical_name_el": "ΔΕΣΦΙΝΑΣ",
+      "source_text_verbatim": "ΔΕΣΦΙΝΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΕΣΦΙΝΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "ΙΤΕΑΣ",
+      "canonical_name_el": "ΙΤΕΑΣ",
+      "source_text_verbatim": "ΙΤΕΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΙΤΕΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "ΚΙΡΡΑΣ",
+      "canonical_name_el": "ΚΙΡΡΑΣ",
+      "source_text_verbatim": "ΚΙΡΡΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΙΡΡΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "ΑΘ.ΔΙΑΚΟΥ",
+      "canonical_name_el": "ΑΘ.ΔΙΑΚΟΥ",
+      "source_text_verbatim": "ΑΘ.ΔΙΑΚΟΥ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΘ.ΔΙΑΚΟΥ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "ΜΑΥΡΟΛΙΘΑΡΙΟΥ",
+      "canonical_name_el": "ΜΑΥΡΟΛΙΘΑΡΙΟΥ",
+      "source_text_verbatim": "ΜΑΥΡΟΛΙΘΑΡΙΟΥ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΥΡΟΛΙΘΑΡΙΟΥ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "ΕΠΤΑΛΟΦΟΥ",
+      "canonical_name_el": "ΕΠΤΑΛΟΦΟΥ",
+      "source_text_verbatim": "ΕΠΤΑΛΟΦΟΥ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΠΤΑΛΟΦΟΥ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "ΛΙΛΑΙΑΣ",
+      "canonical_name_el": "ΛΙΛΑΙΑΣ",
+      "source_text_verbatim": "ΛΙΛΑΙΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΙΛΑΙΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "ΠΟΛΥΔΡΟΣΟΥ",
+      "canonical_name_el": "ΠΟΛΥΔΡΟΣΟΥ",
+      "source_text_verbatim": "ΠΟΛΥΔΡΟΣΟΥ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΛΥΔΡΟΣΟΥ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "ΛΙΔΟΡΙΚΙΟΥ",
+      "canonical_name_el": "ΛΙΔΟΡΙΚΙΟΥ",
+      "source_text_verbatim": "ΛΙΔΟΡΙΚΙΟΥ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΙΔΟΡΙΚΙΟΥ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "Δημοτικής Ενότητας Ευπαλίου",
+      "canonical_name_el": "Δημοτικής Ενότητας Ευπαλίου",
+      "source_text_verbatim": "Δημοτικής   Ενότητας   Ευπαλίου",
+      "source_id": "phocis-efpalio-merger-110-2021",
+      "name_page": 4,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτικής Ενότητας Ευπαλίου",
+          "page": 4,
+          "source_id": "phocis-efpalio-merger-110-2021"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "ΑΜΥΓΔΑΛΙΑΣ",
+      "canonical_name_el": "ΑΜΥΓΔΑΛΙΑΣ",
+      "source_text_verbatim": "ΑΜΥΓΔΑΛΙΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΥΓΔΑΛΙΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "ΣΩΤΑΙΝΑΣ",
+      "canonical_name_el": "ΣΩΤΑΙΝΑΣ",
+      "source_text_verbatim": "ΣΩΤΑΙΝΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΩΤΑΙΝΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "ΓΛΥΦΑΔΑΣ",
+      "canonical_name_el": "ΓΛΥΦΑΔΑΣ",
+      "source_text_verbatim": "ΓΛΥΦΑΔΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΛΥΦΑΔΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "ΕΡΑΤΕΙΝΗΣ",
+      "canonical_name_el": "ΕΡΑΤΕΙΝΗΣ",
+      "source_text_verbatim": "ΕΡΑΤΕΙΝΗΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΡΑΤΕΙΝΗΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "canonical_name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "source_text_verbatim": "ΚΑΛΛΙΘΕΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΛΙΘΕΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "name_el": "ΤΟΛΟΦΩΝΑΣ",
+      "canonical_name_el": "ΤΟΛΟΦΩΝΑΣ",
+      "source_text_verbatim": "ΤΟΛΟΦΩΝΑΣ",
+      "source_id": "phocis-invitation-2022",
+      "name_page": 3,
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Source spelling retained; line breaks joined in the canonical name. The verbatim field retains exact PDF extraction whitespace.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΟΛΟΦΩΝΑΣ",
+          "page": 3,
+          "source_id": "phocis-invitation-2022"
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "name_el": "Αγίας Ευθυμίας",
+      "canonical_name_el": "Αγίας Ευθυμίας",
+      "source_text_verbatim": "Αγίας Ευθυμίας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αγίας Ευθυμίας",
+          "page": 210,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "name_el": "Αγίου Γεωργίου",
+      "canonical_name_el": "Αγίου Γεωργίου",
+      "source_text_verbatim": "Αγίου Γεωργίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αγίου Γεωργίου",
+          "page": 210,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "name_el": "Αγίου Κωνσταντίνου",
+      "canonical_name_el": "Αγίου Κωνσταντίνου",
+      "source_text_verbatim": "Αγίου Κωνσταντίνου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αγίου Κωνσταντίνου",
+          "page": 210,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "name_el": "Δροσοχωρίου",
+      "canonical_name_el": "Δροσοχωρίου",
+      "source_text_verbatim": "Δροσοχωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Δροσοχωρίου",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "name_el": "Ελαιώνος",
+      "canonical_name_el": "Ελαιώνος",
+      "source_text_verbatim": "Ελαιώνος",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Ελαιώνος",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "name_el": "Προσηλίου",
+      "canonical_name_el": "Προσηλίου",
+      "source_text_verbatim": "Προσηλίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Προσηλίου",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 40,
+      "name_el": "Σερνικακίου",
+      "canonical_name_el": "Σερνικακίου",
+      "source_text_verbatim": "Σερνικακίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Σερνικακίου",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "name_el": "Αγίων Πάντων",
+      "canonical_name_el": "Αγίων Πάντων",
+      "source_text_verbatim": "Αγίων Πάντων",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αγίων Πάντων",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "name_el": "Πεντεορίων",
+      "canonical_name_el": "Πεντεορίων",
+      "source_text_verbatim": "Πεντεορίων",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Πεντεορίων",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "name_el": "Αποστολιά",
+      "canonical_name_el": "Αποστολιά",
+      "source_text_verbatim": "Αποστολιά",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αποστολιά",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "name_el": "Βαργιάνης",
+      "canonical_name_el": "Βαργιάνης",
+      "source_text_verbatim": "Βαργιάνης",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Βαργιάνης",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "name_el": "Καλοσκοπής",
+      "canonical_name_el": "Καλοσκοπής",
+      "source_text_verbatim": "Καλοσκοπής",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Καλοσκοπής",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "name_el": "Οινοχωρίου",
+      "canonical_name_el": "Οινοχωρίου",
+      "source_text_verbatim": "Οινοχωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Οινοχωρίου",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "name_el": "Σκλήθρου",
+      "canonical_name_el": "Σκλήθρου",
+      "source_text_verbatim": "Σκλήθρου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Σκλήθρου",
+          "page": 211,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 48,
+      "name_el": "Χρισσού",
+      "canonical_name_el": "Χρισσού",
+      "source_text_verbatim": "Χρισσού",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Χρισσού",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 49,
+      "name_el": "Τριταίας",
+      "canonical_name_el": "Τριταίας",
+      "source_text_verbatim": "Τριταίας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Τριταίας",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 50,
+      "name_el": "Καστριωτίσσης",
+      "canonical_name_el": "Καστριωτίσσης",
+      "source_text_verbatim": "Καστριωτίσσης",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Καστριωτίσσης",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 51,
+      "name_el": "Μουσουνίτσης",
+      "canonical_name_el": "Μουσουνίτσης",
+      "source_text_verbatim": "Μουσουνίτσης",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Μουσουνίτσης",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 52,
+      "name_el": "Πανουργιά",
+      "canonical_name_el": "Πανουργιά",
+      "source_text_verbatim": "Πανουργιά",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Πανουργιά",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 53,
+      "name_el": "Πυράς",
+      "canonical_name_el": "Πυράς",
+      "source_text_verbatim": "Πυράς",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Πυράς",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 54,
+      "name_el": "Στρόμης",
+      "canonical_name_el": "Στρόμης",
+      "source_text_verbatim": "Στρόμης",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Στρόμης",
+          "page": 212,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 55,
+      "name_el": "Αβόρου",
+      "canonical_name_el": "Αβόρου",
+      "source_text_verbatim": "Αβόρου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αβόρου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 56,
+      "name_el": "Βραΐλας",
+      "canonical_name_el": "Βραΐλας",
+      "source_text_verbatim": "Βραϊλας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Βραΐλας",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 57,
+      "name_el": "Δάφνου",
+      "canonical_name_el": "Δάφνου",
+      "source_text_verbatim": "Δάφνου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Δάφνου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 58,
+      "name_el": "Διακοπίου",
+      "canonical_name_el": "Διακοπίου",
+      "source_text_verbatim": "Διακοπίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Διακοπίου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 59,
+      "name_el": "Δωρικού",
+      "canonical_name_el": "Δωρικού",
+      "source_text_verbatim": "Δωρικού",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Δωρικού",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 60,
+      "name_el": "Καλλίου",
+      "canonical_name_el": "Καλλίου",
+      "source_text_verbatim": "Καλλίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Καλλίου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 61,
+      "name_el": "Καρουτών",
+      "canonical_name_el": "Καρουτών",
+      "source_text_verbatim": "Καρουτών",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Καρουτών",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 62,
+      "name_el": "Κονιάκου",
+      "canonical_name_el": "Κονιάκου",
+      "source_text_verbatim": "Κονιάκου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Κονιάκου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 63,
+      "name_el": "Λευκαδιτίου",
+      "canonical_name_el": "Λευκαδιτίου",
+      "source_text_verbatim": "Λευκαδιτίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Λευκαδιτίου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 64,
+      "name_el": "Μαλανδρίνου",
+      "canonical_name_el": "Μαλανδρίνου",
+      "source_text_verbatim": "Μαλανδρίνου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Μαλανδρίνου",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 65,
+      "name_el": "Πενταπόλεως",
+      "canonical_name_el": "Πενταπόλεως",
+      "source_text_verbatim": "Πενταπόλεως",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Πενταπόλεως",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 66,
+      "name_el": "Περιθιωτίσσης",
+      "canonical_name_el": "Περιθιωτίσσης",
+      "source_text_verbatim": "Περιθιωτίσσης",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Περιθιωτίσσης",
+          "page": 213,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 67,
+      "name_el": "Στίλιας",
+      "canonical_name_el": "Στίλιας",
+      "source_text_verbatim": "Στίλιας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Στίλιας",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 68,
+      "name_el": "Συκέας",
+      "canonical_name_el": "Συκέας",
+      "source_text_verbatim": "Συκέας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Συκέας",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 69,
+      "name_el": "Κροκυλείου",
+      "canonical_name_el": "Κροκυλείου",
+      "source_text_verbatim": "Κροκυλείου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Κροκυλείου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 70,
+      "name_el": "Αλποχωρίου",
+      "canonical_name_el": "Αλποχωρίου",
+      "source_text_verbatim": "Αλποχωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αλποχωρίου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 71,
+      "name_el": "Αρτοτίνας",
+      "canonical_name_el": "Αρτοτίνας",
+      "source_text_verbatim": "Αρτοτίνας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Αρτοτίνας",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 72,
+      "name_el": "Διχωρίου",
+      "canonical_name_el": "Διχωρίου",
+      "source_text_verbatim": "Διχωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Διχωρίου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 73,
+      "name_el": "Ζωριάνου",
+      "canonical_name_el": "Ζωριάνου",
+      "source_text_verbatim": "Ζοριάνου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Ζωριάνου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 74,
+      "name_el": "Κερασεών",
+      "canonical_name_el": "Κερασεών",
+      "source_text_verbatim": "Κερασεών",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Κερασεών",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 75,
+      "name_el": "Κοκκίνου",
+      "canonical_name_el": "Κοκκίνου",
+      "source_text_verbatim": "Κοκκίνου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Κοκκίνου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 76,
+      "name_el": "Κουπακίου",
+      "canonical_name_el": "Κουπακίου",
+      "source_text_verbatim": "Κουπακίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Κουπακίου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 77,
+      "name_el": "Κριατσίου",
+      "canonical_name_el": "Κριατσίου",
+      "source_text_verbatim": "Κριατσίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Κριατσίου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 78,
+      "name_el": "Πενταγιών",
+      "canonical_name_el": "Πενταγιών",
+      "source_text_verbatim": "Πενταγιών",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Πενταγιών",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 79,
+      "name_el": "Περιβολίου",
+      "canonical_name_el": "Περιβολίου",
+      "source_text_verbatim": "Περιβολίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Περιβολίου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 80,
+      "name_el": "Τριστένου",
+      "canonical_name_el": "Τριστένου",
+      "source_text_verbatim": "Τριστένου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Τριστένου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 81,
+      "name_el": "Υψηλού Χωρίου",
+      "canonical_name_el": "Υψηλού Χωρίου",
+      "source_text_verbatim": "Υψηλού Χωρίου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 73,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Υψηλού Χωρίου",
+          "page": 214,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 82,
+      "name_el": "Ελαίας",
+      "canonical_name_el": "Ελαίας",
+      "source_text_verbatim": "Ελαίας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Ελαίας",
+          "page": 215,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 83,
+      "name_el": "Μακρινής",
+      "canonical_name_el": "Μακρινής",
+      "source_text_verbatim": "Μακρινής",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Μακρινής",
+          "page": 216,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 84,
+      "name_el": "Μηλέας",
+      "canonical_name_el": "Μηλέας",
+      "source_text_verbatim": "Μηλέας",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Μηλέας",
+          "page": 216,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 85,
+      "name_el": "Πανόρμου",
+      "canonical_name_el": "Πανόρμου",
+      "source_text_verbatim": "Πανόρμου",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Πανόρμου",
+          "page": 216,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    },
+    {
+      "sequence": 86,
+      "name_el": "Τριζονίων",
+      "canonical_name_el": "Τριζονίων",
+      "source_text_verbatim": "Τριζονίων",
+      "source_id": "law-2539-1997-institutional-text",
+      "name_page": 74,
+      "verification_method": "official_text_and_administrative_crosswalk",
+      "normalization_notes": "Canonical current ELSTAT community name; historical district spelling retained verbatim. Administrative mapping is an explicit inference.",
+      "seat_basis": "statutory_historical_district_reconstruction",
+      "license_status": "not_listed_in_acquired_license_table",
+      "registered_taxis": null,
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Δημοτική Κοινότητα Τριζονίων",
+          "page": 216,
+          "source_id": "elstat-fek-b-2090-2024"
+        }
+      ]
+    }
+  ]
+}

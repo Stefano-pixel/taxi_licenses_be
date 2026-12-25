@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "regional_unit": "32",
+  "scope": [
+    "32"
+  ],
+  "sources": [
+    {
+      "id": "ionian-fek-b-3564-2012",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2012/20120203564.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-fek-b-3564-2012.pdf",
+      "sha256": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "bytes": 2686929,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997-institutional-text",
+      "url": "https://www.peddm.gov.gr/wp-content/uploads/2013/04/2539.pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997-institutional-text.pdf",
+      "sha256": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "bytes": 753382,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-2539-1997",
+      "url": "https://api.et.gr/apiLAW/1/1997/2539/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-2539-1997.pdf",
+      "sha256": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "bytes": 6758582,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-3463-2006",
+      "url": "https://api.et.gr/apiLAW/1/2006/3463/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-3463-2006.pdf",
+      "sha256": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "bytes": 761834,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "law-4070-2012",
+      "url": "https://api.et.gr/apiLAW/1/2012/4070/pdf",
+      "path": "data/taxi-bases/sources/central-greece/law-4070-2012.pdf",
+      "sha256": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "bytes": 9819585,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ministerial-circular-24679-2012",
+      "url": "https://gdme.crete.gov.gr/wp-content/uploads/2021/01/EGYKLIOS_A_24679_2067_31_5_2012_DIEYKRINISEIS_EPI_THEMATON_TOY_N4070_12.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf",
+      "sha256": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "bytes": 95343,
+      "role": "Territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "elstat-fek-b-2090-2024",
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "role": "Official census community and settlement hierarchy; current code correspondence"
+    },
+    {
+      "id": "ministerial-community-structure-2023",
+      "url": "https://dimos-lokron.gov.gr/wp-content/uploads/2023/08/17645.pdf",
+      "path": "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf",
+      "sha256": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "bytes": 1737153,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-53863-6",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/01/Ψ26Α7ΛΕ-ΦΗΣ.pdf-ΟΡΘΗ-ΕΠΑΝΑΛΛΗΨΗ_3ης-Πρόσκλησης-εκδήλωσης-ενδιαφέροντος-για-7-θέσια-9-θέσια-ΕΔΧ-TAXI.pdf-signed.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-53863-6.pdf",
+      "sha256": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "bytes": 381656,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    },
+    {
+      "id": "ionian-invitation-59164-4",
+      "url": "https://pin.gov.gr/wp-content/uploads/2026/11/63097ΛΕ-89Λ.pdf",
+      "path": "data/taxi-bases/sources/ionian-islands/ionian-invitation-59164-4.pdf",
+      "sha256": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f",
+      "bytes": 486546,
+      "role": "Official territorial, administrative or regulatory evidence; see row-specific citations"
+    }
+  ],
+  "raw": "data/taxi-bases/datasets/corfu-taxi-bases-raw.json",
+  "bases": "data/taxi-bases/datasets/corfu-taxi-bases.json",
+  "associations": "data/taxi-bases/datasets/corfu-taxi-base-municipal-communities.json",
+  "settlement_associations": "data/taxi-bases/datasets/corfu-taxi-base-settlements.json",
+  "settlement_resolutions": [
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3201010101",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3201010101. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3201010102",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3201010102. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3201010103",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3201010103. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3201010104",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3201010104. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3201010107",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3201010107. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3201010109",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3201010109. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040201",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040201. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040202",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040202. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040203",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040203. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040204",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040204. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040205",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040205. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040207",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040207. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040208",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040208. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32001",
+      "settlement_elstat_code": "3202040209",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3202040209. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000101",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000101. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000103",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000103. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000104",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000104. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000105",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000105. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000106",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000106. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000107",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000107. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000108",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000108. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_code": "taxi-base-32002",
+      "settlement_elstat_code": "3204000109",
+      "source_id": "ionian-fek-b-3564-2012",
+      "source_page": 8,
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: 3204000109. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence. Settlement-level representation avoids including undocumented offshore or competing historical districts.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "base_registry": {
+    "1": {
+      "code": "taxi-base-32001",
+      "name_el": "Κέρκυρα",
+      "name_en": "Kerkyra",
+      "name_latin": "Kerkyra"
+    },
+    "2": {
+      "code": "taxi-base-32002",
+      "name_el": "Παξών",
+      "name_en": "Paxi",
+      "name_latin": "Paxi"
+    },
+    "3": {
+      "code": "taxi-base-32003",
+      "name_el": "Ερεικούσσης",
+      "name_en": "Erikoussa",
+      "name_latin": "Erikoussa"
+    },
+    "4": {
+      "code": "taxi-base-32004",
+      "name_el": "Μαθρακίου",
+      "name_en": "Mathraki",
+      "name_latin": "Mathraki"
+    },
+    "5": {
+      "code": "taxi-base-32005",
+      "name_el": "Οθωνών",
+      "name_en": "Othoni",
+      "name_latin": "Othoni"
+    }
+  },
+  "resolutions": [
+    {
+      "taxi_base_sequence": 1,
+      "district_sequence": 1,
+      "community_codes": [
+        "32010102",
+        "32010103",
+        "32010104",
+        "32010201",
+        "32010202",
+        "32010203",
+        "32010204",
+        "32010205",
+        "32010206",
+        "32010207",
+        "32010208",
+        "32010209",
+        "32010210",
+        "32010211",
+        "32010212",
+        "32010213",
+        "32010214",
+        "32010601",
+        "32010602",
+        "32010603",
+        "32010604",
+        "32010605",
+        "32010606",
+        "32010607",
+        "32010608",
+        "32010701",
+        "32010702",
+        "32010703",
+        "32010704",
+        "32010705",
+        "32010706",
+        "32010707",
+        "32010708",
+        "32010709",
+        "32010710",
+        "32010801",
+        "32010802",
+        "32010803",
+        "32010804",
+        "32010805",
+        "32010806",
+        "32010807",
+        "32020101",
+        "32020102",
+        "32020103",
+        "32020104",
+        "32020105",
+        "32020106",
+        "32020107",
+        "32020108",
+        "32020109",
+        "32020110",
+        "32020201",
+        "32020202",
+        "32020203",
+        "32020204",
+        "32020205",
+        "32020206",
+        "32020207",
+        "32020208",
+        "32020209",
+        "32020210",
+        "32020211",
+        "32020212",
+        "32020213",
+        "32020301",
+        "32020302",
+        "32020303",
+        "32020304",
+        "32020305",
+        "32020306",
+        "32020307",
+        "32020308",
+        "32020309",
+        "32020310",
+        "32020311",
+        "32020401",
+        "32020403",
+        "32020404",
+        "32030101",
+        "32030102",
+        "32030103",
+        "32030104",
+        "32030201",
+        "32030202",
+        "32030203",
+        "32030204",
+        "32030205",
+        "32030206",
+        "32030301",
+        "32030302",
+        "32030303",
+        "32030304",
+        "32030305",
+        "32030306",
+        "32030307",
+        "32030308",
+        "32030309"
+      ],
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: taxi-base-32001. Decision 225-17/2012, FEK B3564 PDF p8 right lower column: one seat for Corfu island. Historical municipalities are matched to current municipal units. Separate offshore settlements are excluded where the island-specific wording does not positively demonstrate their inclusion.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 2,
+      "district_sequence": 1,
+      "community_codes": [
+        "32040002",
+        "32040003",
+        "32040004"
+      ],
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: taxi-base-32002. Decision 225-17/2012 p8 right lower column: one seat for Paxoi island. Law 2539/1997 p39 identifies Gaios, Lakka, Longos and Magazia. Antipaxos and Panaghia remain excluded pending an explicit extension or historical taxi-district evidence.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 3,
+      "district_sequence": 1,
+      "community_codes": [
+        "32010301"
+      ],
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: taxi-base-32003. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), Law 2539/1997 article 1 and circular A24679/2067 paragraph 2 preserve a territorial seat for the historical community, independently of registered taxis. No acquired merger includes this historical district. Law 2539 p40 section 24C leaves this community unchanged. Decision 225-17/2012 names Corfu and Paxoi islands, not the Diapontia communities. Whole-community administrative correspondence includes its ELSTAT settlements; no competing assignment found.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 4,
+      "district_sequence": 1,
+      "community_codes": [
+        "32010401"
+      ],
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: taxi-base-32004. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), Law 2539/1997 article 1 and circular A24679/2067 paragraph 2 preserve a territorial seat for the historical community, independently of registered taxis. No acquired merger includes this historical district. Law 2539 p40 section 24C leaves this community unchanged. Decision 225-17/2012 names Corfu and Paxoi islands, not the Diapontia communities. Whole-community administrative correspondence includes its ELSTAT settlements; no competing assignment found.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    },
+    {
+      "taxi_base_sequence": 5,
+      "district_sequence": 1,
+      "community_codes": [
+        "32010501"
+      ],
+      "evidence": "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json: taxi-base-32005. Law 4070/2012 article 83(2), Law 3463/2006 article 2(4), Law 2539/1997 article 1 and circular A24679/2067 paragraph 2 preserve a territorial seat for the historical community, independently of registered taxis. No acquired merger includes this historical district. Law 2539 p40 section 24C leaves this community unchanged. Decision 225-17/2012 names Corfu and Paxoi islands, not the Diapontia communities. Whole-community administrative correspondence includes its ELSTAT settlements; no competing assignment found.",
+      "reviewed_by": "assisted documentary and administrative reconciliation; pending user review"
+    }
+  ],
+  "layout_review": {
+    "reviewed_by": "assisted documentary and administrative reconciliation; pending user review",
+    "notes": "Territorial FEK p8 inspected in two columns. Historical pages and adopted merger operative pages reviewed; see unit visual-review report. No claim that all ancillary pages were visually reviewed.",
+    "source_hashes": {
+      "ionian-fek-b-3564-2012": "7298bab7db32617c64f2096c741031e86dbe851c73304c8d4eb74f81d8c3116b",
+      "law-2539-1997-institutional-text": "646e03d90c16543c9dac0f96dd13cb3d94a1824e5225e7fbc87276b0639a2836",
+      "law-2539-1997": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+      "law-3463-2006": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+      "law-4070-2012": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+      "ministerial-circular-24679-2012": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+      "elstat-fek-b-2090-2024": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "ministerial-community-structure-2023": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+      "ionian-invitation-53863-6": "02649d1f54127b2996703d64d03109453888d24bcb342a19c9c5ff30c805c6ab",
+      "ionian-invitation-59164-4": "139891b5b5babf4fd8dd7acc4a4d390cfa6b0292a1a261b367eb9d18764f092f"
+    }
+  },
+  "documentary": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Administrative correspondence is supported by historical lists and the current ELSTAT hierarchy, cross-checked against every seat in the unit. This is an explicit administrative inference, not a geometric certification.",
+      "Current regulatory validity and completeness of the amendment chain through 2026-12-24 remain pending review. Failure to locate a later amendment does not prove that none exists.",
+      "License invitations are follow-up evidence only and are not an exhaustive territorial register. Registered taxi counts are not inferred to be zero for reconstructed statutory seats.",
+      "Approvals remain pending_user_review. Any trial authorization exists only in the isolated test copy; no project database access is authorized."
+    ],
+    "missing_documents": [
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement.",
+      "Official territorial annex or transport-authority clarification extending the named island seat to this settlement."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/corfu-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/corfu-documentary-verification.json",
+      "data/taxi-bases/reports/corfu-territorial-register.json"
+    ]
+  },
+  "accepted_anomalies": [],
+  "approval": {
+    "approval_status": "pending_user_review"
+  },
+  "dataset_hashes": {
+    "data/taxi-bases/datasets/corfu-taxi-bases.json": "c921a81d21d1b365915ff67b8f4872ebbdc7b25b428a81d2b0ef4f4c04212165",
+    "data/taxi-bases/datasets/corfu-taxi-base-municipal-communities.json": "f23933ca455ed6312cd05e5aa95d5f30787d8bef3d3abc5c7a30ce8de9396b78",
+    "data/taxi-bases/datasets/corfu-taxi-base-settlements.json": "76b8679e8262cd7bc3bfe93f9ab1d89632567fdfc2b262dd7d5c3a0653f4c049"
+  }
+}

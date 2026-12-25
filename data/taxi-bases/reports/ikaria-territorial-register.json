@@ -1,0 +1,919 @@
+{
+  "regional_unit": "54",
+  "seats": [
+    {
+      "code": "taxi-base-54001",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "name_en": "Municipal Unit of Aghios Kirykos",
+      "name_latin": "Municipal Unit of Aghios Kirykos",
+      "sequence": 1,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 7,
+      "source_text_verbatim": "ΑΓΙΟΥ ΚΗΡΥΚΟΥ",
+      "source_position": null,
+      "territorial_basis": "municipal_unit",
+      "community_codes": [
+        "54010101",
+        "54010102",
+        "54010103"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "540101"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 7
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-54002",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΕΥΔΗΛΟΥ",
+      "name_en": "Municipal Unit of Evdilos",
+      "name_latin": "Municipal Unit of Evdilos",
+      "sequence": 2,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 8,
+      "source_text_verbatim": "ΕΥΔΗΛΟΥ",
+      "source_position": null,
+      "territorial_basis": "municipal_unit",
+      "community_codes": [
+        "54010201",
+        "54010202",
+        "54010203",
+        "54010204",
+        "54010205",
+        "54010206"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "540102"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-54003",
+      "name_el": "ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΡΑΧΩΝ",
+      "name_en": "Municipal Unit of Raches",
+      "name_latin": "Municipal Unit of Raches",
+      "sequence": 3,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 8,
+      "source_text_verbatim": "ΡΑΧΩΝ",
+      "source_position": null,
+      "territorial_basis": "municipal_unit",
+      "community_codes": [
+        "54010301",
+        "54010302",
+        "54010303"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [
+        "540103"
+      ],
+      "municipality_codes": [],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "rationale": "Decision114/2012 explicitly merges seats within the complete former Kapodistrian municipality, corresponding to this named municipal unit. Current ELSTAT hierarchy supplies its communities. All seats compared; no competing settlement assignment identified.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    },
+    {
+      "code": "taxi-base-54004",
+      "name_el": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ",
+      "name_en": "Municipality of Fourni Korseon",
+      "name_latin": "Municipality of Fourni Korseon",
+      "sequence": 4,
+      "source_id": "north-aegean-fek-b-2753-2012",
+      "source_page": 8,
+      "source_text_verbatim": "ΝΩΝ ΚΟΡΣΕΩΝ",
+      "source_position": null,
+      "territorial_basis": "municipality",
+      "community_codes": [
+        "54020000"
+      ],
+      "settlement_codes": [],
+      "municipal_unit_codes": [],
+      "municipality_codes": [
+        "5402"
+      ],
+      "evidence": [
+        {
+          "source_id": "north-aegean-fek-b-2753-2012",
+          "page": 8
+        }
+      ],
+      "rationale": "The minor-island table in decision114/2012 expressly names the municipality as the seat; Limnos is additionally unified by87/2012 on the same page. Its ELSTAT communities and subordinate settlements are included by administrative scope, not island proximity.",
+      "licence_count": null,
+      "reconstructed_on_normative_administrative_basis": true
+    }
+  ],
+  "unresolved": [],
+  "all_seats_compared": true,
+  "competing_assignments": [],
+  "settlement_expansion": [
+    {
+      "settlement_elstat_code": "5401010101",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 1201,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010102",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 375,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010103",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 128,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010104",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 61,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010105",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010106",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 120,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010107",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010108",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 64,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010109",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 99,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010110",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 6,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010111",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 42,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010112",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 5,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010113",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 7,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010114",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 15,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010115",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 256,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010116",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 34,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010117",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 266,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010118",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010119",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 117,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010120",
+      "municipal_community_elstat_code": "54010101",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 133,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010201",
+      "municipal_community_elstat_code": "54010102",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 205,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010202",
+      "municipal_community_elstat_code": "54010102",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 1,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010203",
+      "municipal_community_elstat_code": "54010102",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010204",
+      "municipal_community_elstat_code": "54010102",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 19,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010205",
+      "municipal_community_elstat_code": "54010102",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 73,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010206",
+      "municipal_community_elstat_code": "54010102",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 33,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010301",
+      "municipal_community_elstat_code": "54010103",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 153,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010302",
+      "municipal_community_elstat_code": "54010103",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 11,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010303",
+      "municipal_community_elstat_code": "54010103",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 15,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010304",
+      "municipal_community_elstat_code": "54010103",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 6,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401010305",
+      "municipal_community_elstat_code": "54010103",
+      "taxi_base_code": "taxi-base-54001",
+      "population": 74,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020101",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 576,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020102",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 89,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020103",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 20,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020104",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 16,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020105",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 80,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020106",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 10,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020107",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 30,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020108",
+      "municipal_community_elstat_code": "54010201",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 26,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020201",
+      "municipal_community_elstat_code": "54010202",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 106,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020202",
+      "municipal_community_elstat_code": "54010202",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020203",
+      "municipal_community_elstat_code": "54010202",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 43,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020204",
+      "municipal_community_elstat_code": "54010202",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 26,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020301",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 152,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020302",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 187,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020303",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 65,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020304",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 42,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020305",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020306",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 30,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020307",
+      "municipal_community_elstat_code": "54010203",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 35,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020401",
+      "municipal_community_elstat_code": "54010204",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 503,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020501",
+      "municipal_community_elstat_code": "54010205",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 190,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020502",
+      "municipal_community_elstat_code": "54010205",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 13,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020601",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 155,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020602",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 124,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020603",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 17,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020604",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 253,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020605",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 6,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020606",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 87,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020607",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 73,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401020608",
+      "municipal_community_elstat_code": "54010206",
+      "taxi_base_code": "taxi-base-54002",
+      "population": 13,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030101",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 387,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030102",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 210,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030103",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 143,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030104",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 83,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030105",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 147,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030106",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 68,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030107",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 41,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030108",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 1,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030109",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 15,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030110",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 2,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030111",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 25,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030112",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 52,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030113",
+      "municipal_community_elstat_code": "54010301",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 20,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030201",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 217,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030202",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 76,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030203",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 196,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030204",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 153,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030205",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 25,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030206",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 21,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030207",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 40,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030208",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 73,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030209",
+      "municipal_community_elstat_code": "54010302",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 3,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030301",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 192,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030302",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 52,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030303",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 5,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030304",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 6,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030305",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 2,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030306",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 13,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5401030307",
+      "municipal_community_elstat_code": "54010303",
+      "taxi_base_code": "taxi-base-54003",
+      "population": 14,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000001",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 898,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000002",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000003",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 3,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000004",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000005",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000006",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 3,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000007",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 179,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000008",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000009",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 27,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000010",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 39,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000011",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 44,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000012",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000013",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000014",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000015",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000016",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 28,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000017",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000018",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 12,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000019",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000020",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000021",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 0,
+      "method": "whole_assigned_community_administrative_expansion"
+    },
+    {
+      "settlement_elstat_code": "5402000022",
+      "municipal_community_elstat_code": "54020000",
+      "taxi_base_code": "taxi-base-54004",
+      "population": 86,
+      "method": "whole_assigned_community_administrative_expansion"
+    }
+  ]
+}

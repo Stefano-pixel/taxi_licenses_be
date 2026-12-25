@@ -1,0 +1,84 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Νησί Νάξος",
+      "canonical_name_el": "Νησί Νάξος",
+      "source_text_verbatim": "Β12. Νησί Νάξος:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Β12. Νησί Νάξος:",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-2554-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "Νησί Κουφονήσι",
+      "canonical_name_el": "Νησί Κουφονήσι",
+      "source_text_verbatim": "Β14. Νησί Κουφονήσι:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 3,
+      "name_el": "Νησί Δονούσας",
+      "canonical_name_el": "Νησί Δονούσας",
+      "source_text_verbatim": "Β15. Νησί Δονούσας:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 4,
+      "name_el": "Νησί Ηρακλειάς",
+      "canonical_name_el": "Νησί Ηρακλειάς",
+      "source_text_verbatim": "Β16. Νησί Ηρακλειάς:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 5,
+      "name_el": "Νησί Σχοινούσα",
+      "canonical_name_el": "Νησί Σχοινούσα",
+      "source_text_verbatim": "Β17. Νησί Σχοινούσα:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": []
+    },
+    {
+      "sequence": 6,
+      "name_el": "Νησί Αμοργός",
+      "canonical_name_el": "Νησί Αμοργός",
+      "source_text_verbatim": "Β18. Νησί Αμοργός:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Β18. Νησί Αμοργός:",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-2554-2012"
+        }
+      ]
+    }
+  ]
+}

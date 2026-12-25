@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "regional_unit": "54",
+  "approved_by": "user",
+  "approved_at": "2026-12-24T18:28:32.301Z",
+  "purpose": "local_development",
+  "hashes": {
+    "data/elstat/municipal_communities.json": "441784476c247f7ff29376ecb9ec61166a536a12de5b96665a1c214b58ffbeb6",
+    "data/elstat/municipal_units.json": "8f3af95695e853a984d10dd5faea90f62de1bc9c691a34bb36f87d01efdbb1c8",
+    "data/elstat/municipalities.json": "3e9631b194a85cf54194ae57a7ccd7323befc2df2ca7d3ed3bad714af0b343b7",
+    "data/elstat/regional_units.json": "2a9e5482b76b65e0a1c66e28d8ea4dc57f4dbfb57188ab1e3a3e8da5b547a605",
+    "data/elstat/regions.json": "a9f4318fbaef80a32ab3c730e7f23b6e279bace8eaf77cc5f1207bfd390e7c38",
+    "data/elstat/settlements.json": "f01a5af6f7ca2a6c06aef0315653a05790d929c8c5c98b65f80a9040de18a091",
+    "data/taxi-bases/datasets/ikaria-taxi-base-municipal-communities.json": "3034f0abe405a53c324788ded8d7991abb570b18ee5e5a05ea7402fbc3ff0017",
+    "data/taxi-bases/datasets/ikaria-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/taxi-bases/datasets/ikaria-taxi-bases-raw.json": "20aac2e94352dfde86795671f7bd27d7508c8e6b336d0755cb0fae32020ba907",
+    "data/taxi-bases/datasets/ikaria-taxi-bases.json": "9cbb50ae337383b1ca89ff0dd40c61291c08ef66c45968bb5cb59fab62ccf20c",
+    "data/taxi-bases/manifests/54.json": "f785e219636b057c4985635a01f045ec1685eff3be70380198594f76fab83bdc",
+    "data/taxi-bases/reports/ikaria-documentary-verification.json": "c6be7bff77f062b73eae75689996c7b8cdf9bffb34735d7a755821f5324e13a8",
+    "data/taxi-bases/reports/ikaria-nominal-resolution-evidence.json": "65ed1570b0c822832414fc82fa55bfaa5b10f340bf979c974b522eea4df18261",
+    "data/taxi-bases/reports/ikaria-territorial-register.json": "05c509a14d6f472c2ccdc32a5aadf7ebd12430e859f92f747664f394d1715216",
+    "data/taxi-bases/sources/central-greece/law-2539-1997.pdf": "39d28e14c32eb0a4bf50da4dead6a42f72b840a474d95f10a9bfc1c898ede24a",
+    "data/taxi-bases/sources/central-greece/law-3463-2006.pdf": "4755c163322108f92c2910ab0a2250e3a6e14b6de3b0e583ffeb7a7f210daede",
+    "data/taxi-bases/sources/central-greece/law-4070-2012.pdf": "7172f0f7cd80071335517312b28a8c694ebc6061bca63c7c6a6faf421c07b9b6",
+    "data/taxi-bases/sources/central-greece/ministerial-circular-24679-2012.pdf": "0f9bea3767e7faabfe958b0fcb717a0029f8abc170804676c3ab574583341ab4",
+    "data/taxi-bases/sources/central-greece/ministerial-community-structure-2023.pdf": "26c7b42a9280de9b8c6e89172d731661bf98274e58255f5e3cbebf1bf5ab57c5",
+    "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+    "data/taxi-bases/sources/north-aegean/law-4600-2019.pdf": "0e73dc838b2d4de4f251d6451a9a180b0d6bded98dca3953c22517ab25fdc4e3",
+    "data/taxi-bases/sources/north-aegean/north-aegean-fek-b-2753-2012.pdf": "c179519cfe0e07c979ac23ee2e71b645a92ad29635f26a452b7495b9b883ccd2",
+    "data/taxi-bases/sources/north-aegean/north-aegean-fek-b-6226-2026.pdf": "2a1082f4f0e85213ebb00b818c88ea68e128f78a3ff811c3b2217551efe2f19f",
+    "data/taxi-bases/sources/north-aegean/north-aegean-fek-b-6582-2026.pdf": "d4e8c28c4d46cfc6c96e63a5648b736629a0d833c44766d4f1e919dbe08ed7d0",
+    "data/taxi-bases/sources/north-aegean/samos-ikaria-invitation-2026.pdf": "7d6e89fe623f33345526726d29be21716663e09bd00ee37fb4b14fb71c55363e",
+    "data/taxi-bases/sources/north-aegean/samos-parliament-question-2025.pdf": "d2da71e377aa815a33a4efdf759013c7e7e53bda5c1b451e8bcfdcf9f06e9871"
+  },
+  "limitations": {
+    "historical_continuity": "partial",
+    "current_validity": "not_verified",
+    "as_of": null,
+    "limitations": [
+      "Territorial assignments are supported for the application model. Complete legal currency through 2026-12-24 and historical geometric continuity are not conclusively certified.",
+      "Decision114/2012 defines whole former municipalities for Lesbos and Ikaria, three Chios groups, thirty-five Samos districts and separate minor-island municipalities. Decision87/2012 unifies Limnos. Licence numbers are unknown, not zero.",
+      "Law4600/2019 article154 pp72-73 reassigns unchanged municipal units between new Lesbos and Samos municipalities. This does not itself merge or split taxi seats.",
+      "ELSTAT whole-community expansion, including subordinate seasonal settlements and uninhabited islets, is an explicit administrative inference from the assigned territory, checked against every other seat. It does not assert road access, actual taxi service, vehicle registrations or maritime taxi rights.",
+      "The acquired 2026 vehicle-capacity measures and Samos/Ikaria invitation do not redefine territorial seats. A parliamentary question, a study or a request is not an adopted merger.",
+      "Original approvals remain pending_user_review. Any executable trial approval is confined to the disposable repository and temporary PostgreSQL."
+    ],
+    "missing_documents": [
+      "Confirmation of any territorial amendments after decision114/2012 not found in the bounded official-source search."
+    ],
+    "evidence": [
+      "data/taxi-bases/reports/ikaria-nominal-resolution-evidence.json",
+      "data/taxi-bases/reports/ikaria-documentary-verification.json",
+      "data/taxi-bases/reports/ikaria-territorial-register.json"
+    ]
+  },
+  "origin": "explicit_cli_approval"
+}

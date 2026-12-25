@@ -1,0 +1,34 @@
+[
+  {
+    "municipal_community_elstat_code": "18060201",
+    "municipal_community_name_el": "Δημοτική Κοινότητα Αετομηλίτσης",
+    "settlement_candidates": [
+      {
+        "elstat_code": "1806020101",
+        "name_el": "Αετομηλίτσα,η"
+      }
+    ],
+    "municipality_elstat_code": "1806",
+    "candidate_seat": "No seat named for this community in the 2012 Konitsa table",
+    "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+    "page": 6,
+    "uncertainty": "Aetomilitsa and Fourka are absent from the source table; no territorial assignment can be inferred",
+    "evidence_needed": "Subsequent official decision or seat register explicitly assigning Aetomilitsa and Fourka"
+  },
+  {
+    "municipal_community_elstat_code": "18060501",
+    "municipal_community_name_el": "Δημοτική Κοινότητα Φούρκας",
+    "settlement_candidates": [
+      {
+        "elstat_code": "1806050101",
+        "name_el": "Φούρκα,η"
+      }
+    ],
+    "municipality_elstat_code": "1806",
+    "candidate_seat": "No seat named for this community in the 2012 Konitsa table",
+    "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+    "page": 6,
+    "uncertainty": "Aetomilitsa and Fourka are absent from the source table; no territorial assignment can be inferred",
+    "evidence_needed": "Subsequent official decision or seat register explicitly assigning Aetomilitsa and Fourka"
+  }
+]

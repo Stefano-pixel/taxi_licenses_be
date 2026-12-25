@@ -1,0 +1,22 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "Νησί Άνδρος",
+      "canonical_name_el": "Νησί Άνδρος",
+      "source_text_verbatim": "Β2. Νησί Άνδρος:",
+      "name_page": 3,
+      "source_id": "south-aegean-fek-b-2554-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical island heading and exact extracted anchor retained separately. Names and scope checked against both columns and continuations.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "Β2. Νησί Άνδρος:",
+          "page": 3,
+          "source_id": "south-aegean-fek-b-2554-2012"
+        }
+      ]
+    }
+  ]
+}

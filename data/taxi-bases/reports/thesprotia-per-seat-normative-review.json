@@ -1,0 +1,580 @@
+{
+  "regional_unit": "20",
+  "name": "thesprotia",
+  "scope": "per-seat documentary audit; review-only territorial associations",
+  "sources": {
+    "decision_2012": {
+      "path": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+      "sha256": "2974c32db9bbf3bb691f3237bbca781ae4bdc846232232cc69df414ebd13fef4"
+    },
+    "institutional_followup": {
+      "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+      "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+      "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+      "date": "2013-04-02"
+    },
+    "elstat_fek_2024": {
+      "path": "data/taxi-bases/sources/epirus/elstat-fek-b-2090-2024.pdf",
+      "sha256": "7223e1e8f3c2f9eebbc0525cc7623cb5f783f5996ca19af62841fe3bb7714e20",
+      "url": "https://www.statistics.gr/documents/20181/17286366/FEK-2024-Tefxos-B-02090.pdf"
+    },
+    "elstat_local_datasets": [
+      "data/elstat/municipal_communities.json",
+      "data/elstat/settlements.json"
+    ],
+    "later_amendments": [
+      {
+        "decision": "6/20/2022, FEK B 2420/2022",
+        "effect": "Four Filiates seats consolidated into one seat covering the municipality",
+        "seat_delta": -3,
+        "source": {
+          "path": "data/taxi-bases/sources/epirus/filiates-seat-merger-fek-b-2420-2022.pdf",
+          "pages": [
+            5,
+            6
+          ],
+          "sha256": "ec9ebb5615dade096438647c761c94dcb20b55208da87255c0319813f74dbe0e"
+        },
+        "status": "documented"
+      }
+    ],
+    "administrative_history": "https://eetaa.gr/eetaa/metaboles/nommet_details.php?id=30"
+  },
+  "additional_sources": [],
+  "seats": [
+    {
+      "seat_name_el": "ΤΗΝ ΗΓΟΥΜΕΝΙΤΣΑ",
+      "historical_member_sequences": [
+        1
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 11,
+      "reconciled_community_codes": [
+        "20010101",
+        "20010102",
+        "20010103",
+        "20010104",
+        "20010105",
+        "20010106",
+        "20010107",
+        "20010108",
+        "20010109",
+        "20010301",
+        "20010304"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗ ΜΑΖΑΡΑΚΙΑ",
+      "historical_member_sequences": [
+        2
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "20010203",
+        "20010205",
+        "20010206"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΜΑΡΓΑΡΙΤΙ",
+      "historical_member_sequences": [
+        3
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "20010201",
+        "20010204"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Ελευθερίου",
+      "historical_member_sequences": [
+        4
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "20010202"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Σπαθαραίων",
+      "historical_member_sequences": [
+        5
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "20010207"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΠΛΑΤΑΡΙΑ",
+      "historical_member_sequences": [
+        6
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 5,
+      "reconciled_community_codes": [
+        "20010501",
+        "20010502",
+        "20010503",
+        "20010504"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "Πέρδικας",
+      "historical_member_sequences": [
+        7
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 9
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 1,
+      "reconciled_community_codes": [
+        "20010401"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΠΑΡΑΜΥΘΙΑ",
+      "historical_member_sequences": [
+        8
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "20020101",
+        "20020109",
+        "20020113"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟΝ ΞΗΡΟΛΟΦΟ",
+      "historical_member_sequences": [
+        9
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "20020108",
+        "20020112"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΓΑΡΔΙΚΙ",
+      "historical_member_sequences": [
+        10
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 5,
+      "reconciled_community_codes": [
+        "20020106",
+        "20020119",
+        "20020122",
+        "20020201",
+        "20020203"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗ ΓΛΥΚΗ",
+      "historical_member_sequences": [
+        11
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "20020202",
+        "20020204"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΝΕΟΧΩΡΙ",
+      "historical_member_sequences": [
+        12
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 3,
+      "reconciled_community_codes": [
+        "20010302",
+        "20010305",
+        "20020111"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΟ ΠΕΤΟΥΣΙ",
+      "historical_member_sequences": [
+        13
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 4,
+      "reconciled_community_codes": [
+        "20020102",
+        "20020105",
+        "20020115",
+        "20020120"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗ ΣΑΜΟΝΙΒΑ",
+      "historical_member_sequences": [
+        14
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 5,
+      "reconciled_community_codes": [
+        "20020301",
+        "20020302",
+        "20020303",
+        "20020304",
+        "20020305"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΠΛΑΚΩΤΗ",
+      "historical_member_sequences": [
+        15
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 4,
+      "reconciled_community_codes": [
+        "20020114",
+        "20020116",
+        "20020117",
+        "20020118"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΚΡΥΣΤΑΛΛΟΠΗΓΗ",
+      "historical_member_sequences": [
+        16
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "20020107",
+        "20020110"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΑΜΠΕΛΙΑ",
+      "historical_member_sequences": [
+        17
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "20020103",
+        "20020121"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΤΗΝ ΨΑΚΑ",
+      "historical_member_sequences": [
+        18
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": 10
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": null,
+      "territorial_rows": 2,
+      "reconciled_community_codes": [
+        "20020104",
+        "20020123"
+      ],
+      "post_2012_status": "no_later_territorial_change_identified_in_consulted_sources",
+      "current_regulatory_validity": "pending_review"
+    },
+    {
+      "seat_name_el": "ΦΙΛΙΑΤΕΣ",
+      "historical_member_sequences": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "decision_2012": {
+        "source": "data/taxi-bases/sources/epirus/epirus-decision-8-36-2012.pdf",
+        "page": [
+          11
+        ]
+      },
+      "corroborating_followup": {
+        "path": "data/taxi-bases/sources/epirus/thesprotia-invitation-2013.pdf",
+        "sha256": "6cd2424ac5d651d4fac448cad4a6d972233538ee713571e31dd84bbf4068d06d",
+        "url": "https://dimossouliou.gov.gr/wp-content/uploads/2013/04/edx.pdf",
+        "date": "2013-04-02"
+      },
+      "documented_amendment": "6/20/2022, FEK B 2420/2022",
+      "territorial_rows": 47,
+      "reconciled_community_codes": [
+        "20030101",
+        "20030102",
+        "20030103",
+        "20030104",
+        "20030105",
+        "20030106",
+        "20030107",
+        "20030108",
+        "20030109",
+        "20030110",
+        "20030111",
+        "20030112",
+        "20030113",
+        "20030114",
+        "20030115",
+        "20030116",
+        "20030117",
+        "20030118",
+        "20030119",
+        "20030120",
+        "20030121",
+        "20030122",
+        "20030123",
+        "20030124",
+        "20030125",
+        "20030126",
+        "20030127",
+        "20030128",
+        "20030129",
+        "20030130",
+        "20030131",
+        "20030133",
+        "20030134",
+        "20030135",
+        "20030136",
+        "20030137",
+        "20030138",
+        "20030139",
+        "20030140",
+        "20030141",
+        "20030142",
+        "20030201",
+        "20030202",
+        "20030203",
+        "20030204",
+        "20030205"
+      ],
+      "post_2012_status": "changed_by_documented_amendment",
+      "current_regulatory_validity": "pending_review"
+    }
+  ],
+  "seats_with_documented_changes": 1,
+  "seats_without_later_change_identified": 18,
+  "seats_with_current_validity_certified": 0,
+  "documentary_status": "pending_review",
+  "limitation": "The available decisions and invitations do not prove an exhaustive amendment chain through the present date. Absence of a discovered amendment is not proof that none exists.",
+  "approval_status": "pending_user_review",
+  "database_access": false,
+  "seed_executed": false
+}

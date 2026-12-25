@@ -9,7 +9,7 @@ import { LicensesModule } from './licenses/licenses.module';
 import authConfig from './config/auth.config';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
-import { CitiesModule } from './cities/cities.module';
+import { TaxiBasesModule } from './taxi-bases/taxi-bases.module';
 
 @Module({
   imports: [
@@ -24,7 +24,7 @@ import { CitiesModule } from './cities/cities.module';
       ],
     }),
     DatabaseModule,
-    CitiesModule,
+    TaxiBasesModule,
     LicensesModule,
     UsersModule,
     AuthModule,

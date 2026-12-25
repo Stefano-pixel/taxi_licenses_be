@@ -1,0 +1,21 @@
+{
+  "regional_unit": "08",
+  "documentary_status": "pending_review",
+  "data_status": "passed",
+  "check_exit_code": 1,
+  "source_text_verification": {
+    "status": "failed_pdf_extraction",
+    "reason": "The territorial tables of FEK B 2506/2012 on PDF pages 2-4 are scanned images and do not appear in the PDF text extraction layer. The pipeline's strict verifySourceText() therefore cannot verify the visually transcribed rows verbatim. It was not changed or bypassed.",
+    "first_error": "Text not found verbatim on declared PDF page: ΒΕΡΟΙΑΣ (fek-b-2506-2012, 2)",
+    "visual_review": "data/taxi-bases/reports/imathia-visual-review.json",
+    "rendered_pages": [
+      "data/taxi-bases/work/08/rendered/page-002.png",
+      "data/taxi-bases/work/08/rendered/page-003.png",
+      "data/taxi-bases/work/08/rendered/page-004.png"
+    ]
+  },
+  "historical_continuity": "not_conclusively_certified",
+  "current_validity": "not_verified_exhaustively",
+  "local_development_use": "requested_by_user_with_documentary_limitations",
+  "legal_certification": false
+}

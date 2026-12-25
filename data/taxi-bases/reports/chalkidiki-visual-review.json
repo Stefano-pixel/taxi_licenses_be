@@ -1,0 +1,474 @@
+{
+  "regional_unit": "13",
+  "sources": [
+    {
+      "path": "data/taxi-bases/sources/central-macedonia/fek-b-2506-2012.pdf",
+      "pages": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "path": "data/taxi-bases/sources/central-macedonia/chalkidiki-invitation-2026.pdf",
+      "pages": [
+        2
+      ]
+    }
+  ],
+  "method": "rendered_pdf_visual_review",
+  "confidence": "high_for_readable_rows",
+  "base": {
+    "code": "taxi-base-1301",
+    "name_el": "ΕΔΡΑ ΧΑΛΚΙΔΙΚΗΣ",
+    "name_en": "Taxi Base of Chalkidiki",
+    "name_latin": "Edra Chalkidikis"
+  },
+  "districts": [
+    {
+      "source_sequence": 1,
+      "name_el": "ΒΑΒΔΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010202"
+    },
+    {
+      "source_sequence": 2,
+      "name_el": "ΓΑΛΑΡΙΝΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010203"
+    },
+    {
+      "source_sequence": 3,
+      "name_el": "ΓΑΛΑΤΙΣΤΗΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010201"
+    },
+    {
+      "source_sequence": 4,
+      "name_el": "ΔΟΥΜΠΙΩΝ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010204"
+    },
+    {
+      "source_sequence": 5,
+      "name_el": "ΜΕΤΑΜΟΡΦΩΣΕΩΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010402"
+    },
+    {
+      "source_sequence": 6,
+      "name_el": "ΟΡΜΥΛΙΑΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010401"
+    },
+    {
+      "source_sequence": 7,
+      "name_el": "ΓΕΡΟΠΛΑΤΑΝΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010302"
+    },
+    {
+      "source_sequence": 8,
+      "name_el": "ΚΡΗΜΝΗΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010303"
+    },
+    {
+      "source_sequence": 9,
+      "name_el": "ΜΑΡΑΘΟΥΣΣΗΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010304"
+    },
+    {
+      "source_sequence": 10,
+      "name_el": "ΠΑΛΑΙΟΧΩΡΑΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010301"
+    },
+    {
+      "source_sequence": 11,
+      "name_el": "ΡΙΖΩΝ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010305"
+    },
+    {
+      "source_sequence": 12,
+      "name_el": "ΠΟΛΥΓΥΡΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010101"
+    },
+    {
+      "source_sequence": 13,
+      "name_el": "ΑΓΙΟΥ ΠΡΟΔΡΟΜΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010102"
+    },
+    {
+      "source_sequence": 14,
+      "name_el": "ΒΡΑΣΤΑΜΩΝ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010103"
+    },
+    {
+      "source_sequence": 15,
+      "name_el": "ΟΛΥΝΘΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010104"
+    },
+    {
+      "source_sequence": 16,
+      "name_el": "ΠΑΛΑΙΟΚΑΣΤΡΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010105"
+    },
+    {
+      "source_sequence": 17,
+      "name_el": "ΣΑΝΩΝ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010106"
+    },
+    {
+      "source_sequence": 18,
+      "name_el": "ΤΑΞΙΑΡΧΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13010107"
+    },
+    {
+      "source_sequence": 19,
+      "name_el": "ΝΕΑΣ ΚΑΛΛΙΚΡΑΤΕΙΑΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040201"
+    },
+    {
+      "source_sequence": 20,
+      "name_el": "ΛΑΚΚΩΜΑΤΟΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040203"
+    },
+    {
+      "source_sequence": 21,
+      "name_el": "ΝΕΑΣ ΓΩΝΙΑΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040204"
+    },
+    {
+      "source_sequence": 22,
+      "name_el": "ΝΕΩΝ ΣΙΛΑΤΩΝ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040205"
+    },
+    {
+      "source_sequence": 23,
+      "name_el": "ΑΓΙΟΥ ΠΑΥΛΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040202"
+    },
+    {
+      "source_sequence": 24,
+      "name_el": "ΝΕΩΝ ΜΟΥΔΑΝΙΩΝ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040101"
+    },
+    {
+      "source_sequence": 25,
+      "name_el": "ΑΓΙΟΥ ΜΑΜΑΝΤΟΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040102"
+    },
+    {
+      "source_sequence": 26,
+      "name_el": "ΑΓΙΟΥ ΠΑΝΤΕΛΕΗΜΟΝΟΣ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040103"
+    },
+    {
+      "source_sequence": 27,
+      "name_el": "ΔΙΟΝΥΣΙΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040104"
+    },
+    {
+      "source_sequence": 28,
+      "name_el": "ΖΩΓΡΑΦΟΥ",
+      "page": 20,
+      "municipal_community_elstat_code": "13040105"
+    },
+    {
+      "source_sequence": 29,
+      "name_el": "ΝΕΑΣ ΠΟΤΕΙΔΑΙΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040106"
+    },
+    {
+      "source_sequence": 30,
+      "name_el": "ΠΟΡΤΑΡΙΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040107"
+    },
+    {
+      "source_sequence": 31,
+      "name_el": "ΣΗΜΑΝΤΡΩΝ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040108"
+    },
+    {
+      "source_sequence": 32,
+      "name_el": "ΦΛΟΓΗΤΩΝ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040109"
+    },
+    {
+      "source_sequence": 33,
+      "name_el": "ΕΛΑΙΟΧΩΡΙΩΝ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040302"
+    },
+    {
+      "source_sequence": 34,
+      "name_el": "ΚΡΗΝΗΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040303"
+    },
+    {
+      "source_sequence": 35,
+      "name_el": "ΝΕΑΣ ΤΕΝΕΔΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040304"
+    },
+    {
+      "source_sequence": 36,
+      "name_el": "ΝΕΑΣ ΤΡΙΓΛΙΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040301"
+    },
+    {
+      "source_sequence": 37,
+      "name_el": "ΝΕΩΝ ΠΛΑΓΙΩΝ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040305"
+    },
+    {
+      "source_sequence": 38,
+      "name_el": "ΠΕΤΡΑΛΩΝΩΝ",
+      "page": 21,
+      "municipal_community_elstat_code": "13040306"
+    },
+    {
+      "source_sequence": 39,
+      "name_el": "ΚΑΣΣΑΝΔΡΕΙΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030101"
+    },
+    {
+      "source_sequence": 40,
+      "name_el": "ΑΦΥΤΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030102"
+    },
+    {
+      "source_sequence": 41,
+      "name_el": "ΚΑΛΑΝΔΡΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030103"
+    },
+    {
+      "source_sequence": 42,
+      "name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030104"
+    },
+    {
+      "source_sequence": 43,
+      "name_el": "ΚΑΣΣΑΝΔΡΗΝΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030105"
+    },
+    {
+      "source_sequence": 44,
+      "name_el": "ΚΡΥΟΠΗΓΗΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030106"
+    },
+    {
+      "source_sequence": 45,
+      "name_el": "ΝΕΑΣ ΦΩΚΑΙΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030107"
+    },
+    {
+      "source_sequence": 46,
+      "name_el": "ΦΟΥΡΚΑΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030108"
+    },
+    {
+      "source_sequence": 47,
+      "name_el": "ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030202"
+    },
+    {
+      "source_sequence": 48,
+      "name_el": "ΝΕΑΣ ΣΚΙΩΝΗΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030203"
+    },
+    {
+      "source_sequence": 49,
+      "name_el": "ΠΑΛΙΟΥΡΙΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030204"
+    },
+    {
+      "source_sequence": 50,
+      "name_el": "ΠΕΥΚΟΧΩΡΙΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030205"
+    },
+    {
+      "source_sequence": 51,
+      "name_el": "ΠΟΛΥΧΡΟΝΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030206"
+    },
+    {
+      "source_sequence": 52,
+      "name_el": "ΧΑΝΙΩΤΗ",
+      "page": 21,
+      "municipal_community_elstat_code": "13030201"
+    },
+    {
+      "source_sequence": 53,
+      "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13050102"
+    },
+    {
+      "source_sequence": 54,
+      "name_el": "ΜΕΤΑΓΚΙΤΣΙΟΥ",
+      "page": 21,
+      "municipal_community_elstat_code": "13050103"
+    },
+    {
+      "source_sequence": 55,
+      "name_el": "ΝΕΟΥ ΜΑΡΜΑΡΑ",
+      "page": 21,
+      "municipal_community_elstat_code": "13050104"
+    },
+    {
+      "source_sequence": 56,
+      "name_el": "ΝΙΚΗΤΗΣ",
+      "page": 21,
+      "municipal_community_elstat_code": "13050101"
+    },
+    {
+      "source_sequence": 57,
+      "name_el": "ΣΑΡΤΗΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13050202"
+    },
+    {
+      "source_sequence": 58,
+      "name_el": "ΣΥΚΕΑΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13050201"
+    },
+    {
+      "source_sequence": 59,
+      "name_el": "ΑΡΝΑΙΑΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020201"
+    },
+    {
+      "source_sequence": 60,
+      "name_el": "ΒΑΡΒΑΡΑΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020202"
+    },
+    {
+      "source_sequence": 61,
+      "name_el": "ΝΕΟΧΩΡΙΟΥ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020203"
+    },
+    {
+      "source_sequence": 62,
+      "name_el": "ΠΑΛΑΙΟΧΩΡΙΟΥ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020204"
+    },
+    {
+      "source_sequence": 63,
+      "name_el": "ΣΤΑΝΟΥ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020205"
+    },
+    {
+      "source_sequence": 64,
+      "name_el": "ΙΕΡΙΣΣΟΥ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020101"
+    },
+    {
+      "source_sequence": 65,
+      "name_el": "ΑΜΜΟΥΛΙΑΝΗΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020102"
+    },
+    {
+      "source_sequence": 66,
+      "name_el": "ΝΕΩΝ ΡΟΔΩΝ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020103"
+    },
+    {
+      "source_sequence": 67,
+      "name_el": "ΟΛΥΜΠΙΑΔΟΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020104"
+    },
+    {
+      "source_sequence": 68,
+      "name_el": "ΟΥΡΑΝΟΠΟΛΕΩΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020105"
+    },
+    {
+      "source_sequence": 69,
+      "name_el": "ΣΤΑΓΙΡΩΝ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020106"
+    },
+    {
+      "source_sequence": 70,
+      "name_el": "ΣΤΡΑΤΟΝΙΚΗΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020107"
+    },
+    {
+      "source_sequence": 71,
+      "name_el": "ΣΤΡΑΤΩΝΙΟΥ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020108"
+    },
+    {
+      "source_sequence": 72,
+      "name_el": "ΓΟΜΑΤΙΟΥ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020302"
+    },
+    {
+      "source_sequence": 73,
+      "name_el": "ΜΕΓΑΛΗΣ ΠΑΝΑΓΙΑΣ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020301"
+    },
+    {
+      "source_sequence": 74,
+      "name_el": "ΠΥΡΓΑΔΙΚΙΩΝ",
+      "page": 22,
+      "municipal_community_elstat_code": "13020303"
+    }
+  ]
+}

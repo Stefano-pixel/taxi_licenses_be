@@ -1,0 +1,4162 @@
+{
+  "taxi_bases": [
+    {
+      "sequence": 1,
+      "name_el": "ΜΕΣΟΛΟΓΓΙΟΥ",
+      "canonical_name_el": "ΜΕΣΟΛΟΓΓΙΟΥ",
+      "source_text_verbatim": "ΜΕΣΟΛΟΓΓΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΣΟΛΟΓΓΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "name_el": "ΑΓΙΟΥ ΘΩΜΑ",
+      "canonical_name_el": "ΑΓΙΟΥ ΘΩΜΑ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΘΩΜΑ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΘΩΜΑ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "name_el": "ΕΛΛΗΝΙΚΩΝ",
+      "canonical_name_el": "ΕΛΛΗΝΙΚΩΝ",
+      "source_text_verbatim": "ΕΛΛΗΝΙΚΩΝ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΛΛΗΝΙΚΩΝ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "name_el": "ΡΕΤΣΙΝΩΝ",
+      "canonical_name_el": "ΡΕΤΣΙΝΩΝ",
+      "source_text_verbatim": "ΡΕΤΣΙΝΩΝ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΡΕΤΣΙΝΩΝ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "name_el": "ΜΟΥΣΟΥΡΩΝ",
+      "canonical_name_el": "ΜΟΥΣΟΥΡΩΝ",
+      "source_text_verbatim": "ΜΟΥΣΟΥΡΩΝ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΟΥΣΟΥΡΩΝ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "name_el": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+      "canonical_name_el": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "name_el": "ΑΝΩ ΚΟΥΔΟΥΝΙΟΥ",
+      "canonical_name_el": "ΑΝΩ ΚΟΥΔΟΥΝΙΟΥ",
+      "source_text_verbatim": "ΑΝΩ ΚΟΥΔΟΥΝΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΩ ΚΟΥΔΟΥΝΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "name_el": "ΕΥΗΝΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΕΥΗΝΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΕΥΗΝΟΧΩΡΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΥΗΝΟΧΩΡΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "name_el": "ΑΙΤΩΛΙΚΟΥ",
+      "canonical_name_el": "ΑΙΤΩΛΙΚΟΥ",
+      "source_text_verbatim": "ΑΙΤΩΛΙΚΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΙΤΩΛΙΚΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "name_el": "ΣΤΑΜΝΑΣ",
+      "canonical_name_el": "ΣΤΑΜΝΑΣ",
+      "source_text_verbatim": "ΣΤΑΜΝΑΣ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΑΜΝΑΣ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "name_el": "ΧΡΥΣΟΒΕΡΓΙΟΥ",
+      "canonical_name_el": "ΧΡΥΣΟΒΕΡΓΙΟΥ",
+      "source_text_verbatim": "ΧΡΥΣΟΒΕΡΓΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΡΥΣΟΒΕΡΓΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "name_el": "ΑΣΤΑΚΟΥ",
+      "canonical_name_el": "ΑΣΤΑΚΟΥ",
+      "source_text_verbatim": "ΑΣΤΑΚΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΣΤΑΚΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "name_el": "ΒΑΣΙΛΟΠΟΥΛΟΥ",
+      "canonical_name_el": "ΒΑΣΙΛΟΠΟΥΛΟΥ",
+      "source_text_verbatim": "ΒΑΣΙΛΟΠΟΥΛΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΑΣΙΛΟΠΟΥΛΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "name_el": "ΒΛΙΖΙΑΝΩΝ",
+      "canonical_name_el": "ΒΛΙΖΙΑΝΩΝ",
+      "source_text_verbatim": "ΒΛΙΖΙΑΝΩΝ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΛΙΖΙΑΝΩΝ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "name_el": "ΚΑΡΑΪΣΚΑΚΗ",
+      "canonical_name_el": "ΚΑΡΑΪΣΚΑΚΗ",
+      "source_text_verbatim": "ΚΑΡΑΪΣΚΑΚΗ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΡΑΪΣΚΑΚΗ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "name_el": "ΠΑΛΑΙΟΜΑΝΙΝΑΣ",
+      "canonical_name_el": "ΠΑΛΑΙΟΜΑΝΙΝΑΣ",
+      "source_text_verbatim": "ΠΑΛΑΙΟΜΑΝΙΝΑΣ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΛΑΙΟΜΑΝΙΝΑΣ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "name_el": "ΠΡΟΔΡΟΜΟΥ",
+      "canonical_name_el": "ΠΡΟΔΡΟΜΟΥ",
+      "source_text_verbatim": "ΠΡΟΔΡΟΜΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΡΟΔΡΟΜΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "name_el": "ΣΤΡΟΓΓΥΛΟΒΟΥΝΙΟΥ",
+      "canonical_name_el": "ΣΤΡΟΓΓΥΛΟΒΟΥΝΙΟΥ",
+      "source_text_verbatim": "ΣΤΡΟΓΓΥΛΟΒΟΥΝΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΡΟΓΓΥΛΟΒΟΥΝΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "name_el": "ΧΡΥΣΟΒΙΤΣΗΣ (ΑΣΤΑΚΟΥ)",
+      "canonical_name_el": "ΧΡΥΣΟΒΙΤΣΗΣ (ΑΣΤΑΚΟΥ)",
+      "source_text_verbatim": "ΧΡΥΣΟΒΙΤΣΗΣ (ΑΣΤΑΚΟΥ)",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΡΥΣΟΒΙΤΣΗΣ (ΑΣΤΑΚΟΥ)",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "name_el": "ΝΕΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΝΕΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΝΕΟΧΩΡΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΟΧΩΡΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "name_el": "ΓΟΥΡΙΑΣ",
+      "canonical_name_el": "ΓΟΥΡΙΑΣ",
+      "source_text_verbatim": "ΓΟΥΡΙΑΣ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΟΥΡΙΑΣ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "name_el": "ΚΑΤΟΧΗΣ",
+      "canonical_name_el": "ΚΑΤΟΧΗΣ",
+      "source_text_verbatim": "ΚΑΤΟΧΗΣ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΟΧΗΣ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "name_el": "ΛΕΣΙΝΙΟΥ",
+      "canonical_name_el": "ΛΕΣΙΝΙΟΥ",
+      "source_text_verbatim": "ΛΕΣΙΝΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΕΣΙΝΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "name_el": "ΜΑΣΤΡΟΥ",
+      "canonical_name_el": "ΜΑΣΤΡΟΥ",
+      "source_text_verbatim": "ΜΑΣΤΡΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΣΤΡΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "name_el": "ΠΕΝΤΑΛΟΦΟΥ",
+      "canonical_name_el": "ΠΕΝΤΑΛΟΦΟΥ",
+      "source_text_verbatim": "ΠΕΝΤΑΛΟΦΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΝΤΑΛΟΦΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "name_el": "ΑΝΩ ΚΕΡΑΣΟΒΟΥ",
+      "canonical_name_el": "ΑΝΩ ΚΕΡΑΣΟΒΟΥ",
+      "source_text_verbatim": "ΑΝΩ ΚΕΡΑΣΟΒΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΩ ΚΕΡΑΣΟΒΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "name_el": "ΒΑΤΟΥ",
+      "canonical_name_el": "ΒΑΤΟΥ",
+      "source_text_verbatim": "ΒΑΤΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΑΤΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "name_el": "ΓΑΛΑΤΑ",
+      "canonical_name_el": "ΓΑΛΑΤΑ",
+      "source_text_verbatim": "ΓΑΛΑΤΑ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΑΛΑΤΑ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "name_el": "ΠΕΡΙΘΩΡΙΟΥ",
+      "canonical_name_el": "ΠΕΡΙΘΩΡΙΟΥ",
+      "source_text_verbatim": "ΠΕΡΙΘΩΡΙΟΥ",
+      "name_page": 4,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΙΘΩΡΙΟΥ",
+          "page": 4,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "name_el": "ΑΚΡΩΝ (Λιθοβουνίου)",
+      "canonical_name_el": "ΑΚΡΩΝ (Λιθοβουνίου)",
+      "source_text_verbatim": "ΑΚΡΩΝ (Λιθοβουνίου)",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΚΡΩΝ (Λιθοβουνίου)",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "name_el": "ΝΑΥΠΑΚΤΟΥ",
+      "canonical_name_el": "ΝΑΥΠΑΚΤΟΥ",
+      "source_text_verbatim": "ΝΑΥΠΑΚΤΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΑΥΠΑΚΤΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "name_el": "ΞΗΡΟΠΗΓΑΔΟΥ",
+      "canonical_name_el": "ΞΗΡΟΠΗΓΑΔΟΥ",
+      "source_text_verbatim": "ΞΗΡΟΠΗΓΑΔΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΞΗΡΟΠΗΓΑΔΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "name_el": "ΑΦΡΟΞΥΛΙΑΣ",
+      "canonical_name_el": "ΑΦΡΟΞΥΛΙΑΣ",
+      "source_text_verbatim": "ΑΦΡΟΞΥΛΙΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΦΡΟΞΥΛΙΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "name_el": "ΒΕΛΒΙΝΑΣ",
+      "canonical_name_el": "ΒΕΛΒΙΝΑΣ",
+      "source_text_verbatim": "ΒΕΛΒΙΝΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΕΛΒΙΝΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "name_el": "ΒΛΑΧΟΜΑΝΔΡΑΣ",
+      "canonical_name_el": "ΒΛΑΧΟΜΑΝΔΡΑΣ",
+      "source_text_verbatim": "ΒΛΑΧΟΜΑΝΔΡΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΛΑΧΟΜΑΝΔΡΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "name_el": "ΒΟΜΒΟΚΟΥΣ",
+      "canonical_name_el": "ΒΟΜΒΟΚΟΥΣ",
+      "source_text_verbatim": "ΒΟΜΒΟΚΟΥΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΟΜΒΟΚΟΥΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "name_el": "ΔΑΦΝΗΣ",
+      "canonical_name_el": "ΔΑΦΝΗΣ",
+      "source_text_verbatim": "ΔΑΦΝΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΑΦΝΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "name_el": "ΛΥΓΙΑ",
+      "canonical_name_el": "ΛΥΓΙΑ",
+      "source_text_verbatim": "ΛΥΓΙΑ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΥΓΙΑ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "name_el": "ΜΑΜΟΥΛΑΔΑΣ",
+      "canonical_name_el": "ΜΑΜΟΥΛΑΔΑΣ",
+      "source_text_verbatim": "ΜΑΜΟΥΛΑΔΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΜΟΥΛΑΔΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 40,
+      "name_el": "ΝΕΟΚΑΣΤΡΟΥ",
+      "canonical_name_el": "ΝΕΟΚΑΣΤΡΟΥ",
+      "source_text_verbatim": "ΝΕΟΚΑΣΤΡΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΟΚΑΣΤΡΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "name_el": "ΠΑΛΑΙΟΧΩΡΑΚΙΟΥ",
+      "canonical_name_el": "ΠΑΛΑΙΟΧΩΡΑΚΙΟΥ",
+      "source_text_verbatim": "ΠΑΛΑΙΟΧΩΡΑΚΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΛΑΙΟΧΩΡΑΚΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "name_el": "ΠΙΤΣΙΝΑΙΪΚΩΝ",
+      "canonical_name_el": "ΠΙΤΣΙΝΑΙΪΚΩΝ",
+      "source_text_verbatim": "ΠΙΤΣΙΝΑΙΪΚΩΝ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΙΤΣΙΝΑΙΪΚΩΝ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "name_el": "ΡΙΓΑΝΙΟΥ",
+      "canonical_name_el": "ΡΙΓΑΝΙΟΥ",
+      "source_text_verbatim": "ΡΙΓΑΝΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΡΙΓΑΝΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "name_el": "ΣΚΑΛΑΣ",
+      "canonical_name_el": "ΣΚΑΛΑΣ",
+      "source_text_verbatim": "ΣΚΑΛΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΚΑΛΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "name_el": "ΑΝΤΙΡΡΙΟΥ",
+      "canonical_name_el": "ΑΝΤΙΡΡΙΟΥ",
+      "source_text_verbatim": "ΑΝΤΙΡΡΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΤΙΡΡΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "name_el": "ΜΑΚΥΝΕΙΑΣ (ΜΑΜΜΑΚΩΣ)",
+      "canonical_name_el": "ΜΑΚΥΝΕΙΑΣ (ΜΑΜΜΑΚΩΣ)",
+      "source_text_verbatim": "ΜΑΚΥΝΕΙΑΣ (ΜΑΜΜΑΚΩΣ)",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΚΥΝΕΙΑΣ (ΜΑΜΜΑΚΩΣ)",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "name_el": "ΜΟΛΥΚΡΕΙΟΥ",
+      "canonical_name_el": "ΜΟΛΥΚΡΕΙΟΥ",
+      "source_text_verbatim": "ΜΟΛΥΚΡΕΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΟΛΥΚΡΕΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 48,
+      "name_el": "ΠΛΑΤΑΝΟΥ",
+      "canonical_name_el": "ΠΛΑΤΑΝΟΥ",
+      "source_text_verbatim": "ΠΛΑΤΑΝΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΛΑΤΑΝΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 49,
+      "name_el": "ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ",
+      "canonical_name_el": "ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 50,
+      "name_el": "ΑΡΑΧΟΒΗΣ",
+      "canonical_name_el": "ΑΡΑΧΟΒΗΣ",
+      "source_text_verbatim": "ΑΡΑΧΟΒΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΡΑΧΟΒΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 51,
+      "name_el": "ΑΧΛΑΔΟΚΑΣΤΡΟΥ",
+      "canonical_name_el": "ΑΧΛΑΔΟΚΑΣΤΡΟΥ",
+      "source_text_verbatim": "ΑΧΛΑΔΟΚΑΣΤΡΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΧΛΑΔΟΚΑΣΤΡΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 52,
+      "name_el": "ΔΕΝΔΡΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΔΕΝΔΡΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΔΕΝΔΡΟΧΩΡΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΕΝΔΡΟΧΩΡΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 53,
+      "name_el": "ΚΑΣΤΑΝΕΑΣ",
+      "canonical_name_el": "ΚΑΣΤΑΝΕΑΣ",
+      "source_text_verbatim": "ΚΑΣΤΑΝΕΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΣΤΑΝΕΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 54,
+      "name_el": "ΚΛΕΠΑΣ",
+      "canonical_name_el": "ΚΛΕΠΑΣ",
+      "source_text_verbatim": "ΚΛΕΠΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΛΕΠΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 55,
+      "name_el": "ΛΙΒΑΔΑΚΙΟΥ",
+      "canonical_name_el": "ΛΙΒΑΔΑΚΙΟΥ",
+      "source_text_verbatim": "ΛΙΒΑΔΑΚΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΙΒΑΔΑΚΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 56,
+      "name_el": "ΝΕΟΧΩΡΙΟΥ (ΝΑΥΠΑΚΤΙΑΣ)",
+      "canonical_name_el": "ΝΕΟΧΩΡΙΟΥ (ΝΑΥΠΑΚΤΙΑΣ)",
+      "source_text_verbatim": "ΝΕΟΧΩΡΙΟΥ (ΝΑΥΠΑΚΤΙΑΣ)",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΟΧΩΡΙΟΥ (ΝΑΥΠΑΚΤΙΑΣ)",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 57,
+      "name_el": "ΠΕΡΔΙΚΟΒΡΥΣΗΣ",
+      "canonical_name_el": "ΠΕΡΔΙΚΟΒΡΥΣΗΣ",
+      "source_text_verbatim": "ΠΕΡΔΙΚΟΒΡΥΣΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΔΙΚΟΒΡΥΣΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 58,
+      "name_el": "ΠΕΡΙΣΤΗΣ",
+      "canonical_name_el": "ΠΕΡΙΣΤΗΣ",
+      "source_text_verbatim": "ΠΕΡΙΣΤΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΙΣΤΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 59,
+      "name_el": "ΧΟΜΟΡΗΣ",
+      "canonical_name_el": "ΧΟΜΟΡΗΣ",
+      "source_text_verbatim": "ΧΟΜΟΡΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΟΜΟΡΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 60,
+      "name_el": "ΑΝΩ ΧΩΡΑΣ",
+      "canonical_name_el": "ΑΝΩ ΧΩΡΑΣ",
+      "source_text_verbatim": "ΑΝΩ ΧΩΡΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΩ ΧΩΡΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 61,
+      "name_el": "ΑΣΠΡΙΑΣ",
+      "canonical_name_el": "ΑΣΠΡΙΑΣ",
+      "source_text_verbatim": "ΑΣΠΡΙΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΣΠΡΙΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 62,
+      "name_el": "ΑΜΠΕΛΑΚΙΩΤΙΣΣΗΣ",
+      "canonical_name_el": "ΑΜΠΕΛΑΚΙΩΤΙΣΣΗΣ",
+      "source_text_verbatim": "ΑΜΠΕΛΑΚΙΩΤΙΣΣΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΠΕΛΑΚΙΩΤΙΣΣΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 63,
+      "name_el": "ΑΝΑΒΡΥΤΗΣ",
+      "canonical_name_el": "ΑΝΑΒΡΥΤΗΣ",
+      "source_text_verbatim": "ΑΝΑΒΡΥΤΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΑΒΡΥΤΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 64,
+      "name_el": "ΓΡΑΜΜΕΝΗΣ ΟΞΥΑΣ",
+      "canonical_name_el": "ΓΡΑΜΜΕΝΗΣ ΟΞΥΑΣ",
+      "source_text_verbatim": "ΓΡΑΜΜΕΝΗΣ ΟΞΥΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΡΑΜΜΕΝΗΣ ΟΞΥΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 65,
+      "name_el": "ΓΡΗΓΟΡΙΟΥ",
+      "canonical_name_el": "ΓΡΗΓΟΡΙΟΥ",
+      "source_text_verbatim": "ΓΡΗΓΟΡΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΡΗΓΟΡΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 66,
+      "name_el": "ΕΛΑΤΟΒΡΥΣΗΣ",
+      "canonical_name_el": "ΕΛΑΤΟΒΡΥΣΗΣ",
+      "source_text_verbatim": "ΕΛΑΤΟΒΡΥΣΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΛΑΤΟΒΡΥΣΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 67,
+      "name_el": "ΕΛΑΤΟΥΣ",
+      "canonical_name_el": "ΕΛΑΤΟΥΣ",
+      "source_text_verbatim": "ΕΛΑΤΟΥΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΛΑΤΟΥΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 68,
+      "name_el": "ΚΑΛΛΟΝΗΣ",
+      "canonical_name_el": "ΚΑΛΛΟΝΗΣ",
+      "source_text_verbatim": "ΚΑΛΛΟΝΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΛΟΝΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 69,
+      "name_el": "ΚΑΤΑΦΥΓΙΟΥ",
+      "canonical_name_el": "ΚΑΤΑΦΥΓΙΟΥ",
+      "source_text_verbatim": "ΚΑΤΑΦΥΓΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΑΦΥΓΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 70,
+      "name_el": "ΚΑΤΩ ΧΩΡΑΣ",
+      "canonical_name_el": "ΚΑΤΩ ΧΩΡΑΣ",
+      "source_text_verbatim": "ΚΑΤΩ ΧΩΡΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΩ ΧΩΡΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 71,
+      "name_el": "ΚΕΝΤΡΙΚΗΣ",
+      "canonical_name_el": "ΚΕΝΤΡΙΚΗΣ",
+      "source_text_verbatim": "ΚΕΝΤΡΙΚΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΕΝΤΡΙΚΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 72,
+      "name_el": "ΚΟΚΚΙΝΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΚΟΚΚΙΝΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΚΟΚΚΙΝΟΧΩΡΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΟΚΚΙΝΟΧΩΡΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 73,
+      "name_el": "ΚΡΥΟΝΕΡΙΩΝ",
+      "canonical_name_el": "ΚΡΥΟΝΕΡΙΩΝ",
+      "source_text_verbatim": "ΚΡΥΟΝΕΡΙΩΝ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΡΥΟΝΕΡΙΩΝ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 74,
+      "name_el": "ΚΥΔΩΜΕΑΣ",
+      "canonical_name_el": "ΚΥΔΩΜΕΑΣ",
+      "source_text_verbatim": "ΚΥΔΩΜΕΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΥΔΩΜΕΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 75,
+      "name_el": "ΛΕΥΚΑΣ",
+      "canonical_name_el": "ΛΕΥΚΑΣ",
+      "source_text_verbatim": "ΛΕΥΚΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΕΥΚΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 76,
+      "name_el": "ΛΙΜΝΙΤΣΗΣ",
+      "canonical_name_el": "ΛΙΜΝΙΤΣΗΣ",
+      "source_text_verbatim": "ΛΙΜΝΙΤΣΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΙΜΝΙΤΣΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 77,
+      "name_el": "ΜΑΝΔΡΙΝΗΣ",
+      "canonical_name_el": "ΜΑΝΔΡΙΝΗΣ",
+      "source_text_verbatim": "ΜΑΝΔΡΙΝΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΝΔΡΙΝΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 78,
+      "name_el": "ΠΟΔΟΥ",
+      "canonical_name_el": "ΠΟΔΟΥ",
+      "source_text_verbatim": "ΠΟΔΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΔΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 79,
+      "name_el": "ΤΕΡΨΙΘΕΑΣ",
+      "canonical_name_el": "ΤΕΡΨΙΘΕΑΣ",
+      "source_text_verbatim": "ΤΕΡΨΙΘΕΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΕΡΨΙΘΕΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 80,
+      "name_el": "ΣΙΜΟΥ",
+      "canonical_name_el": "ΣΙΜΟΥ",
+      "source_text_verbatim": "ΣΙΜΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΙΜΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 81,
+      "name_el": "ΑΝΘΟΦΥΤΟΥ",
+      "canonical_name_el": "ΑΝΘΟΦΥΤΟΥ",
+      "source_text_verbatim": "ΑΝΘΟΦΥΤΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΘΟΦΥΤΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 82,
+      "name_el": "ΓΑΒΡΟΥ",
+      "canonical_name_el": "ΓΑΒΡΟΥ",
+      "source_text_verbatim": "ΓΑΒΡΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΑΒΡΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 83,
+      "name_el": "ΔΟΡΒΙΤΣΙΑΣ",
+      "canonical_name_el": "ΔΟΡΒΙΤΣΙΑΣ",
+      "source_text_verbatim": "ΔΟΡΒΙΤΣΙΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΟΡΒΙΤΣΙΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 84,
+      "name_el": "ΕΛΕΥΘΕΡΙΑΝΗΣ",
+      "canonical_name_el": "ΕΛΕΥΘΕΡΙΑΝΗΣ",
+      "source_text_verbatim": "ΕΛΕΥΘΕΡΙΑΝΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΛΕΥΘΕΡΙΑΝΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 85,
+      "name_el": "ΜΗΛΕΑΣ",
+      "canonical_name_el": "ΜΗΛΕΑΣ",
+      "source_text_verbatim": "ΜΗΛΕΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΗΛΕΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 86,
+      "name_el": "ΣΤΥΛΙΑΣ",
+      "canonical_name_el": "ΣΤΥΛΙΑΣ",
+      "source_text_verbatim": "ΣΤΥΛΙΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΥΛΙΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 87,
+      "name_el": "ΠΑΛΑΙΟΠΥΡΓΟΥ",
+      "canonical_name_el": "ΠΑΛΑΙΟΠΥΡΓΟΥ",
+      "source_text_verbatim": "ΠΑΛΑΙΟΠΥΡΓΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΛΑΙΟΠΥΡΓΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 88,
+      "name_el": "ΠΟΚΙΣΤΗΣ",
+      "canonical_name_el": "ΠΟΚΙΣΤΗΣ",
+      "source_text_verbatim": "ΠΟΚΙΣΤΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΚΙΣΤΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 89,
+      "name_el": "ΣΤΡΑΝΩΜΗΣ",
+      "canonical_name_el": "ΣΤΡΑΝΩΜΗΣ",
+      "source_text_verbatim": "ΣΤΡΑΝΩΜΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΡΑΝΩΜΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 90,
+      "name_el": "ΦΑΜΙΛΑΣ",
+      "canonical_name_el": "ΦΑΜΙΛΑΣ",
+      "source_text_verbatim": "ΦΑΜΙΛΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΦΑΜΙΛΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 91,
+      "name_el": "ΤΡΙΚΟΡΦΟΥ",
+      "canonical_name_el": "ΤΡΙΚΟΡΦΟΥ",
+      "source_text_verbatim": "ΤΡΙΚΟΡΦΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΡΙΚΟΡΦΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 92,
+      "name_el": "ΑΝΩ ΒΑΣΙΛΙΚΗΣ",
+      "canonical_name_el": "ΑΝΩ ΒΑΣΙΛΙΚΗΣ",
+      "source_text_verbatim": "ΑΝΩ ΒΑΣΙΛΙΚΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΩ ΒΑΣΙΛΙΚΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 93,
+      "name_el": "ΒΑΣΙΛΙΚΗΣ",
+      "canonical_name_el": "ΒΑΣΙΛΙΚΗΣ",
+      "source_text_verbatim": "ΒΑΣΙΛΙΚΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΑΣΙΛΙΚΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 94,
+      "name_el": "ΓΑΒΡΟΛΙΜΝΗΣ",
+      "canonical_name_el": "ΓΑΒΡΟΛΙΜΝΗΣ",
+      "source_text_verbatim": "ΓΑΒΡΟΛΙΜΝΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΑΒΡΟΛΙΜΝΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 95,
+      "name_el": "ΚΑΛΑΒΡΟΥΖΗΣ",
+      "canonical_name_el": "ΚΑΛΑΒΡΟΥΖΗΣ",
+      "source_text_verbatim": "ΚΑΛΑΒΡΟΥΖΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΑΒΡΟΥΖΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 96,
+      "name_el": "ΔΙΑΣΕΛΑΚΙΟΥ",
+      "canonical_name_el": "ΔΙΑΣΕΛΑΚΙΟΥ",
+      "source_text_verbatim": "ΔΙΑΣΕΛΑΚΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΙΑΣΕΛΑΚΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 97,
+      "name_el": "ΠΕΡΚΟΥ",
+      "canonical_name_el": "ΠΕΡΚΟΥ",
+      "source_text_verbatim": "ΠΕΡΚΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΚΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 98,
+      "name_el": "ΑΓΡΙΝΙΟΥ",
+      "canonical_name_el": "ΑΓΡΙΝΙΟΥ",
+      "source_text_verbatim": "ΑΓΡΙΝΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΡΙΝΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 99,
+      "name_el": "ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+      "canonical_name_el": "ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 100,
+      "name_el": "ΔΟΚΙΜΙΟΥ",
+      "canonical_name_el": "ΔΟΚΙΜΙΟΥ",
+      "source_text_verbatim": "ΔΟΚΙΜΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΟΚΙΜΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 101,
+      "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "canonical_name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "source_text_verbatim": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΤΡΙΧΩΝΙΔΟΣ)",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 102,
+      "name_el": "ΚΑΛΥΒΙΩΝ",
+      "canonical_name_el": "ΚΑΛΥΒΙΩΝ",
+      "source_text_verbatim": "ΚΑΛΥΒΙΩΝ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΥΒΙΩΝ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 103,
+      "name_el": "ΚΑΜΑΡΟΥΛΑΣ",
+      "canonical_name_el": "ΚΑΜΑΡΟΥΛΑΣ",
+      "source_text_verbatim": "ΚΑΜΑΡΟΥΛΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΜΑΡΟΥΛΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 104,
+      "name_el": "ΣΚΟΥΤΕΣΙΑΔΑΣ",
+      "canonical_name_el": "ΣΚΟΥΤΕΣΙΑΔΑΣ",
+      "source_text_verbatim": "ΣΚΟΥΤΕΣΙΑΔΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΚΟΥΤΕΣΙΑΔΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 105,
+      "name_el": "ΑΓΓΕΛΟΚΑΣΤΡΟΥ",
+      "canonical_name_el": "ΑΓΓΕΛΟΚΑΣΤΡΟΥ",
+      "source_text_verbatim": "ΑΓΓΕΛΟΚΑΣΤΡΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΓΕΛΟΚΑΣΤΡΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 106,
+      "name_el": "ΚΛΕΙΣΟΡΡΕΥΜΑΤΩΝ",
+      "canonical_name_el": "ΚΛΕΙΣΟΡΡΕΥΜΑΤΩΝ",
+      "source_text_verbatim": "ΚΛΕΙΣΟΡΡΕΥΜΑΤΩΝ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΛΕΙΣΟΡΡΕΥΜΑΤΩΝ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 107,
+      "name_el": "ΛΥΣΙΜΑΧΕΙΑΣ",
+      "canonical_name_el": "ΛΥΣΙΜΑΧΕΙΑΣ",
+      "source_text_verbatim": "ΛΥΣΙΜΑΧΕΙΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΥΣΙΜΑΧΕΙΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 108,
+      "name_el": "ΠΑΠΠΑΔΑΤΩΝ",
+      "canonical_name_el": "ΠΑΠΠΑΔΑΤΩΝ",
+      "source_text_verbatim": "ΠΑΠΠΑΔΑΤΩΝ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΠΠΑΔΑΤΩΝ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 109,
+      "name_el": "ΜΑΤΑΡΑΓΚΑΣ",
+      "canonical_name_el": "ΜΑΤΑΡΑΓΚΑΣ",
+      "source_text_verbatim": "ΜΑΤΑΡΑΓΚΑΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΤΑΡΑΓΚΑΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 110,
+      "name_el": "ΓΡΑΜΜΑΤΙΚΟΥΣ",
+      "canonical_name_el": "ΓΡΑΜΜΑΤΙΚΟΥΣ",
+      "source_text_verbatim": "ΓΡΑΜΜΑΤΙΚΟΥΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΡΑΜΜΑΤΙΚΟΥΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 111,
+      "name_el": "ΖΕΥΓΑΡΑΚΙΟΥ",
+      "canonical_name_el": "ΖΕΥΓΑΡΑΚΙΟΥ",
+      "source_text_verbatim": "ΖΕΥΓΑΡΑΚΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΖΕΥΓΑΡΑΚΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 112,
+      "name_el": "ΚΑΤΩ ΚΕΡΑΣΟΒΟΥ",
+      "canonical_name_el": "ΚΑΤΩ ΚΕΡΑΣΟΒΟΥ",
+      "source_text_verbatim": "ΚΑΤΩ ΚΕΡΑΣΟΒΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΩ ΚΕΡΑΣΟΒΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 113,
+      "name_el": "ΚΑΙΝΟΥΡΓΙΟΥ",
+      "canonical_name_el": "ΚΑΙΝΟΥΡΓΙΟΥ",
+      "source_text_verbatim": "ΚΑΙΝΟΥΡΓΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΙΝΟΥΡΓΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 114,
+      "name_el": "ΠΑΝΑΙΤΩΛΙΟΥ",
+      "canonical_name_el": "ΠΑΝΑΙΤΩΛΙΟΥ",
+      "source_text_verbatim": "ΠΑΝΑΙΤΩΛΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΝΑΙΤΩΛΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 115,
+      "name_el": "ΝΕΑΣ ΑΒΟΡΑΝΗΣ",
+      "canonical_name_el": "ΝΕΑΣ ΑΒΟΡΑΝΗΣ",
+      "source_text_verbatim": "ΝΕΑΣ ΑΒΟΡΑΝΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΑΣ ΑΒΟΡΑΝΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 116,
+      "name_el": "ΠΡΟΣΗΛΙΩΝ",
+      "canonical_name_el": "ΠΡΟΣΗΛΙΩΝ",
+      "source_text_verbatim": "ΠΡΟΣΗΛΙΩΝ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΡΟΣΗΛΙΩΝ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 117,
+      "name_el": "ΓΑΒΑΛΟΥΣ",
+      "canonical_name_el": "ΓΑΒΑΛΟΥΣ",
+      "source_text_verbatim": "ΓΑΒΑΛΟΥΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΑΒΑΛΟΥΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 118,
+      "name_el": "ΑΓΙΟΥ ΑΝΔΡΕΑ",
+      "canonical_name_el": "ΑΓΙΟΥ ΑΝΔΡΕΑ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΑΝΔΡΕΑ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΑΝΔΡΕΑ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 119,
+      "name_el": "ΔΑΦΝΙΑ",
+      "canonical_name_el": "ΔΑΦΝΙΑ",
+      "source_text_verbatim": "ΔΑΦΝΙΑ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΑΦΝΙΑ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 120,
+      "name_el": "ΚΑΤΩ ΜΑΚΡΥΝΟΥΣ",
+      "canonical_name_el": "ΚΑΤΩ ΜΑΚΡΥΝΟΥΣ",
+      "source_text_verbatim": "ΚΑΤΩ ΜΑΚΡΥΝΟΥΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΩ ΜΑΚΡΥΝΟΥΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 121,
+      "name_el": "ΚΑΨΟΡΑΧΗΣ",
+      "canonical_name_el": "ΚΑΨΟΡΑΧΗΣ",
+      "source_text_verbatim": "ΚΑΨΟΡΑΧΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΨΟΡΑΧΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 122,
+      "name_el": "ΜΑΚΡΥΝΟΥΣ (ΑΝΩ)",
+      "canonical_name_el": "ΜΑΚΡΥΝΟΥΣ (ΑΝΩ)",
+      "source_text_verbatim": "ΜΑΚΡΥΝΟΥΣ (ΑΝΩ)",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΚΡΥΝΟΥΣ (ΑΝΩ)",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 123,
+      "name_el": "ΜΕΣΑΡΙΣΤΗΣ",
+      "canonical_name_el": "ΜΕΣΑΡΙΣΤΗΣ",
+      "source_text_verbatim": "ΜΕΣΑΡΙΣΤΗΣ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΣΑΡΙΣΤΗΣ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 124,
+      "name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΜΕΣΟΛΟΓΓΙΟΥ)",
+      "canonical_name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΜΕΣΟΛΟΓΓΙΟΥ)",
+      "source_text_verbatim": "ΠΟΤΑΜΟΥΛΑΣ (ΜΕΣΟΛΟΓΓΙΟΥ)",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΜΕΣΟΛΟΓΓΙΟΥ)",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 125,
+      "name_el": "ΤΡΙΧΩΝΙΟΥ",
+      "canonical_name_el": "ΤΡΙΧΩΝΙΟΥ",
+      "source_text_verbatim": "ΤΡΙΧΩΝΙΟΥ",
+      "name_page": 5,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΡΙΧΩΝΙΟΥ",
+          "page": 5,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 126,
+      "name_el": "ΝΕΑΠΟΛΗΣ",
+      "canonical_name_el": "ΝΕΑΠΟΛΗΣ",
+      "source_text_verbatim": "ΝΕΑΠΟΛΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΑΠΟΛΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 127,
+      "name_el": "ΕΛΑΙΟΦΥΤΟΥ",
+      "canonical_name_el": "ΕΛΑΙΟΦΥΤΟΥ",
+      "source_text_verbatim": "ΕΛΑΙΟΦΥΤΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΛΑΙΟΦΥΤΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 128,
+      "name_el": "ΜΕΓΑΛΗΣ ΧΩΡΑΣ",
+      "canonical_name_el": "ΜΕΓΑΛΗΣ ΧΩΡΑΣ",
+      "source_text_verbatim": "ΜΕΓΑΛΗΣ ΧΩΡΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΓΑΛΗΣ ΧΩΡΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 129,
+      "name_el": "ΣΚΟΥΤΕΡΑΣ",
+      "canonical_name_el": "ΣΚΟΥΤΕΡΑΣ",
+      "source_text_verbatim": "ΣΚΟΥΤΕΡΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΚΟΥΤΕΡΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 130,
+      "name_el": "ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ",
+      "canonical_name_el": "ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ",
+      "source_text_verbatim": "ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 131,
+      "name_el": "ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "canonical_name_el": "ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "source_text_verbatim": "ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 132,
+      "name_el": "ΚΑΣΤΑΝΟΥΛΑΣ",
+      "canonical_name_el": "ΚΑΣΤΑΝΟΥΛΑΣ",
+      "source_text_verbatim": "ΚΑΣΤΑΝΟΥΛΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΣΤΑΝΟΥΛΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 133,
+      "name_el": "ΚΕΡΑΣΕΑΣ",
+      "canonical_name_el": "ΚΕΡΑΣΕΑΣ",
+      "source_text_verbatim": "ΚΕΡΑΣΕΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΕΡΑΣΕΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 134,
+      "name_el": "ΣΙΤΟΜΕΝΩΝ",
+      "canonical_name_el": "ΣΙΤΟΜΕΝΩΝ",
+      "source_text_verbatim": "ΣΙΤΟΜΕΝΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΙΤΟΜΕΝΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 135,
+      "name_el": "ΠΑΡΑΒΟΛΑΣ",
+      "canonical_name_el": "ΠΑΡΑΒΟΛΑΣ",
+      "source_text_verbatim": "ΠΑΡΑΒΟΛΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΡΑΒΟΛΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 136,
+      "name_el": "ΑΦΡΑΤΟΥ",
+      "canonical_name_el": "ΑΦΡΑΤΟΥ",
+      "source_text_verbatim": "ΑΦΡΑΤΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΦΡΑΤΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 137,
+      "name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "canonical_name_el": "ΚΑΛΛΙΘΕΑΣ",
+      "source_text_verbatim": "ΚΑΛΛΙΘΕΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΛΙΘΕΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 138,
+      "name_el": "ΚΥΡΑ ΒΓΕΝΑΣ",
+      "canonical_name_el": "ΚΥΡΑ ΒΓΕΝΑΣ",
+      "source_text_verbatim": "ΚΥΡΑ ΒΓΕΝΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΥΡΑ ΒΓΕΝΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 139,
+      "name_el": "ΛΑΜΠΙΡΙΟΥ",
+      "canonical_name_el": "ΛΑΜΠΙΡΙΟΥ",
+      "source_text_verbatim": "ΛΑΜΠΙΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΑΜΠΙΡΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 140,
+      "name_el": "ΝΕΡΟΜΑΝΝΑΣ",
+      "canonical_name_el": "ΝΕΡΟΜΑΝΝΑΣ",
+      "source_text_verbatim": "ΝΕΡΟΜΑΝΝΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΡΟΜΑΝΝΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 141,
+      "name_el": "ΠΑΛΑΙΟΚΑΡΥΑΣ",
+      "canonical_name_el": "ΠΑΛΑΙΟΚΑΡΥΑΣ",
+      "source_text_verbatim": "ΠΑΛΑΙΟΚΑΡΥΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΛΑΙΟΚΑΡΥΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 142,
+      "name_el": "ΠΑΝΤΑΝΑΣΣΗΣ",
+      "canonical_name_el": "ΠΑΝΤΑΝΑΣΣΗΣ",
+      "source_text_verbatim": "ΠΑΝΤΑΝΑΣΣΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΝΤΑΝΑΣΣΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 143,
+      "name_el": "ΠΕΡΙΣΤΕΡΙΟΥ",
+      "canonical_name_el": "ΠΕΡΙΣΤΕΡΙΟΥ",
+      "source_text_verbatim": "ΠΕΡΙΣΤΕΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΙΣΤΕΡΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 144,
+      "name_el": "ΣΠΑΡΤΙΑ",
+      "canonical_name_el": "ΣΠΑΡΤΙΑ",
+      "source_text_verbatim": "ΣΠΑΡΤΙΑ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΠΑΡΤΙΑ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 145,
+      "name_el": "ΑΓΙΟΥ ΒΛΑΣΙΟΥ",
+      "canonical_name_el": "ΑΓΙΟΥ ΒΛΑΣΙΟΥ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΒΛΑΣΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΒΛΑΣΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 146,
+      "name_el": "ΑΓΑΛΙΑΝΟΥ",
+      "canonical_name_el": "ΑΓΑΛΙΑΝΟΥ",
+      "source_text_verbatim": "ΑΓΑΛΙΑΝΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΑΛΙΑΝΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 147,
+      "name_el": "ΑΜΠΕΛΙΩΝ",
+      "canonical_name_el": "ΑΜΠΕΛΙΩΝ",
+      "source_text_verbatim": "ΑΜΠΕΛΙΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΠΕΛΙΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 148,
+      "name_el": "ΚΥΠΑΡΙΣΣΟΥ",
+      "canonical_name_el": "ΚΥΠΑΡΙΣΣΟΥ",
+      "source_text_verbatim": "ΚΥΠΑΡΙΣΣΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΥΠΑΡΙΣΣΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 149,
+      "name_el": "ΠΕΝΤΑΚΟΡΦΟΥ",
+      "canonical_name_el": "ΠΕΝΤΑΚΟΡΦΟΥ",
+      "source_text_verbatim": "ΠΕΝΤΑΚΟΡΦΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΝΤΑΚΟΡΦΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 150,
+      "name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "canonical_name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "source_text_verbatim": "ΠΟΤΑΜΟΥΛΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΤΑΜΟΥΛΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 151,
+      "name_el": "ΣΑΡΓΙΑΔΑΣ",
+      "canonical_name_el": "ΣΑΡΓΙΑΔΑΣ",
+      "source_text_verbatim": "ΣΑΡΓΙΑΔΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΑΡΓΙΑΔΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 152,
+      "name_el": "ΣΙΔΗΡΩΝ",
+      "canonical_name_el": "ΣΙΔΗΡΩΝ",
+      "source_text_verbatim": "ΣΙΔΗΡΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΙΔΗΡΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 153,
+      "name_el": "ΧΟΥΝΗΣ",
+      "canonical_name_el": "ΧΟΥΝΗΣ",
+      "source_text_verbatim": "ΧΟΥΝΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΟΥΝΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 154,
+      "name_el": "ΨΗΛΟΒΡΑΧΟΥ",
+      "canonical_name_el": "ΨΗΛΟΒΡΑΧΟΥ",
+      "source_text_verbatim": "ΨΗΛΟΒΡΑΧΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΨΗΛΟΒΡΑΧΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 155,
+      "name_el": "ΣΤΡΑΤΟΥ",
+      "canonical_name_el": "ΣΤΡΑΤΟΥ",
+      "source_text_verbatim": "ΣΤΡΑΤΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΡΑΤΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 156,
+      "name_el": "ΒΟΝΙΤΣΑΣ",
+      "canonical_name_el": "ΒΟΝΙΤΣΑΣ",
+      "source_text_verbatim": "ΒΟΝΙΤΣΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΟΝΙΤΣΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 157,
+      "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΒΟΝΙΤΣΑΣ)",
+      "canonical_name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΒΟΝΙΤΣΑΣ)",
+      "source_text_verbatim": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΒΟΝΙΤΣΑΣ)",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (ΒΟΝΙΤΣΑΣ)",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 158,
+      "name_el": "ΔΡΥΜΟΥ",
+      "canonical_name_el": "ΔΡΥΜΟΥ",
+      "source_text_verbatim": "ΔΡΥΜΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΡΥΜΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 159,
+      "name_el": "ΟΥΡΙΟΥ",
+      "canonical_name_el": "ΟΥΡΙΟΥ",
+      "source_text_verbatim": "ΟΥΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΟΥΡΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 160,
+      "name_el": "ΜΟΝΑΣΤΗΡΑΚΙΟΥ",
+      "canonical_name_el": "ΜΟΝΑΣΤΗΡΑΚΙΟΥ",
+      "source_text_verbatim": "ΜΟΝΑΣΤΗΡΑΚΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΟΝΑΣΤΗΡΑΚΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 161,
+      "name_el": "ΠΑΛΙΑΜΠΕΛΩΝ",
+      "canonical_name_el": "ΠΑΛΙΑΜΠΕΛΩΝ",
+      "source_text_verbatim": "ΠΑΛΙΑΜΠΕΛΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΛΙΑΜΠΕΛΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 162,
+      "name_el": "ΚΑΤΟΥΝΑΣ",
+      "canonical_name_el": "ΚΑΤΟΥΝΑΣ",
+      "source_text_verbatim": "ΚΑΤΟΥΝΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΟΥΝΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 163,
+      "name_el": "ΑΕΤΟΥ",
+      "canonical_name_el": "ΑΕΤΟΥ",
+      "source_text_verbatim": "ΑΕΤΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΕΤΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 164,
+      "name_el": "ΑΧΥΡΩΝ",
+      "canonical_name_el": "ΑΧΥΡΩΝ",
+      "source_text_verbatim": "ΑΧΥΡΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΧΥΡΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 165,
+      "name_el": "ΚΟΜΠΩΤΗΣ",
+      "canonical_name_el": "ΚΟΜΠΩΤΗΣ",
+      "source_text_verbatim": "ΚΟΜΠΩΤΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΟΜΠΩΤΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 166,
+      "name_el": "ΚΟΝΟΠΙΝΑΣ",
+      "canonical_name_el": "ΚΟΝΟΠΙΝΑΣ",
+      "source_text_verbatim": "ΚΟΝΟΠΙΝΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΟΝΟΠΙΝΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 167,
+      "name_el": "ΤΡΥΦΟΥ",
+      "canonical_name_el": "ΤΡΥΦΟΥ",
+      "source_text_verbatim": "ΤΡΥΦΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΡΥΦΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 168,
+      "name_el": "ΠΑΛΑΙΡΟΥ",
+      "canonical_name_el": "ΠΑΛΑΙΡΟΥ",
+      "source_text_verbatim": "ΠΑΛΑΙΡΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΛΑΙΡΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 169,
+      "name_el": "ΠΕΡΑΤΙΑΣ",
+      "canonical_name_el": "ΠΕΡΑΤΙΑΣ",
+      "source_text_verbatim": "ΠΕΡΑΤΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΑΤΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 170,
+      "name_el": "ΠΛΑΓΙΑΣ",
+      "canonical_name_el": "ΠΛΑΓΙΑΣ",
+      "source_text_verbatim": "ΠΛΑΓΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΛΑΓΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 171,
+      "name_el": "ΠΟΓΩΝΙΑΣ",
+      "canonical_name_el": "ΠΟΓΩΝΙΑΣ",
+      "source_text_verbatim": "ΠΟΓΩΝΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΓΩΝΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 172,
+      "name_el": "ΑΜΦΙΛΟΧΙΑΣ",
+      "canonical_name_el": "ΑΜΦΙΛΟΧΙΑΣ",
+      "source_text_verbatim": "ΑΜΦΙΛΟΧΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΦΙΛΟΧΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 173,
+      "name_el": "ΑΜΠΕΛΑΚΙΟΥ",
+      "canonical_name_el": "ΑΜΠΕΛΑΚΙΟΥ",
+      "source_text_verbatim": "ΑΜΠΕΛΑΚΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΠΕΛΑΚΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 174,
+      "name_el": "ΑΝΟΙΞΙΑΤΙΚΟΥ",
+      "canonical_name_el": "ΑΝΟΙΞΙΑΤΙΚΟΥ",
+      "source_text_verbatim": "ΑΝΟΙΞΙΑΤΙΚΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΟΙΞΙΑΤΙΚΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 175,
+      "name_el": "ΒΑΡΕΤΑΔΑΣ",
+      "canonical_name_el": "ΒΑΡΕΤΑΔΑΣ",
+      "source_text_verbatim": "ΒΑΡΕΤΑΔΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΑΡΕΤΑΔΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 176,
+      "name_el": "ΚΕΧΡΙΝΙΑΣ",
+      "canonical_name_el": "ΚΕΧΡΙΝΙΑΣ",
+      "source_text_verbatim": "ΚΕΧΡΙΝΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΕΧΡΙΝΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 177,
+      "name_el": "ΛΟΥΤΡΟΥ",
+      "canonical_name_el": "ΛΟΥΤΡΟΥ",
+      "source_text_verbatim": "ΛΟΥΤΡΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΟΥΤΡΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 178,
+      "name_el": "ΜΕΓΑ ΚΑΜΠΟΥ",
+      "canonical_name_el": "ΜΕΓΑ ΚΑΜΠΟΥ",
+      "source_text_verbatim": "ΜΕΓΑ ΚΑΜΠΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΓΑ ΚΑΜΠΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 179,
+      "name_el": "ΣΑΡΔΙΝΙΩΝ",
+      "canonical_name_el": "ΣΑΡΔΙΝΙΩΝ",
+      "source_text_verbatim": "ΣΑΡΔΙΝΙΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΑΡΔΙΝΙΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 180,
+      "name_el": "ΣΠΑΡΤΟΥ",
+      "canonical_name_el": "ΣΠΑΡΤΟΥ",
+      "source_text_verbatim": "ΣΠΑΡΤΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΠΑΡΤΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 181,
+      "name_el": "ΣΤΑΝΟΥ",
+      "canonical_name_el": "ΣΤΑΝΟΥ",
+      "source_text_verbatim": "ΣΤΑΝΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΑΝΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 182,
+      "name_el": "ΧΑΛΚΙΟΠΟΥΛΩΝ",
+      "canonical_name_el": "ΧΑΛΚΙΟΠΟΥΛΩΝ",
+      "source_text_verbatim": "ΧΑΛΚΙΟΠΟΥΛΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΑΛΚΙΟΠΟΥΛΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 183,
+      "name_el": "ΑΓΡΙΔΙΟΥ",
+      "canonical_name_el": "ΑΓΡΙΔΙΟΥ",
+      "source_text_verbatim": "ΑΓΡΙΔΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΡΙΔΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 184,
+      "name_el": "ΑΛΕΥΡΑΔΑΣ",
+      "canonical_name_el": "ΑΛΕΥΡΑΔΑΣ",
+      "source_text_verbatim": "ΑΛΕΥΡΑΔΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΛΕΥΡΑΔΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 185,
+      "name_el": "ΑΜΟΡΓΙΑΝΩΝ",
+      "canonical_name_el": "ΑΜΟΡΓΙΑΝΩΝ",
+      "source_text_verbatim": "ΑΜΟΡΓΙΑΝΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΟΡΓΙΑΝΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 186,
+      "name_el": "ΒΡΟΥΒΙΑΝΩΝ",
+      "canonical_name_el": "ΒΡΟΥΒΙΑΝΩΝ",
+      "source_text_verbatim": "ΒΡΟΥΒΙΑΝΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΡΟΥΒΙΑΝΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 187,
+      "name_el": "ΓΙΑΝΝΟΠΟΥΛΩΝ",
+      "canonical_name_el": "ΓΙΑΝΝΟΠΟΥΛΩΝ",
+      "source_text_verbatim": "ΓΙΑΝΝΟΠΟΥΛΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΓΙΑΝΝΟΠΟΥΛΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 188,
+      "name_el": "ΕΜΠΕΣΟΥ",
+      "canonical_name_el": "ΕΜΠΕΣΟΥ",
+      "source_text_verbatim": "ΕΜΠΕΣΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΕΜΠΕΣΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 189,
+      "name_el": "ΜΑΛΕΣΙΑΔΑΣ",
+      "canonical_name_el": "ΜΑΛΕΣΙΑΔΑΣ",
+      "source_text_verbatim": "ΜΑΛΕΣΙΑΔΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΛΕΣΙΑΔΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 190,
+      "name_el": "ΜΠΑΜΠΑΛΙΟΥ",
+      "canonical_name_el": "ΜΠΑΜΠΑΛΙΟΥ",
+      "source_text_verbatim": "ΜΠΑΜΠΑΛΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΠΑΜΠΑΛΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 191,
+      "name_el": "ΠΑΤΙΟΠΟΥΛΟΥ",
+      "canonical_name_el": "ΠΑΤΙΟΠΟΥΛΟΥ",
+      "source_text_verbatim": "ΠΑΤΙΟΠΟΥΛΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΤΙΟΠΟΥΛΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 192,
+      "name_el": "ΠΕΡΔΙΚΑΚΙΟΥ",
+      "canonical_name_el": "ΠΕΡΔΙΚΑΚΙΟΥ",
+      "source_text_verbatim": "ΠΕΡΔΙΚΑΚΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΡΔΙΚΑΚΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 193,
+      "name_el": "ΠΕΤΡΩΝΑΣ",
+      "canonical_name_el": "ΠΕΤΡΩΝΑΣ",
+      "source_text_verbatim": "ΠΕΤΡΩΝΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΤΡΩΝΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 194,
+      "name_el": "ΠΟΔΟΓΟΡΑΣ",
+      "canonical_name_el": "ΠΟΔΟΓΟΡΑΣ",
+      "source_text_verbatim": "ΠΟΔΟΓΟΡΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΟΔΟΓΟΡΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 195,
+      "name_el": "ΣΤΑΘΑ",
+      "canonical_name_el": "ΣΤΑΘΑ",
+      "source_text_verbatim": "ΣΤΑΘΑ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΤΑΘΑ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 196,
+      "name_el": "ΤΡΙΚΛΙΝΟΥ",
+      "canonical_name_el": "ΤΡΙΚΛΙΝΟΥ",
+      "source_text_verbatim": "ΤΡΙΚΛΙΝΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΤΡΙΚΛΙΝΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 197,
+      "name_el": "ΜΕΝΙΔΙΟΥ",
+      "canonical_name_el": "ΜΕΝΙΔΙΟΥ",
+      "source_text_verbatim": "ΜΕΝΙΔΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΕΝΙΔΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 198,
+      "name_el": "ΘΕΡΜΟΥ",
+      "canonical_name_el": "ΘΕΡΜΟΥ",
+      "source_text_verbatim": "ΘΕΡΜΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΘΕΡΜΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 199,
+      "name_el": "ΑΒΑΡΙΚΟΥ",
+      "canonical_name_el": "ΑΒΑΡΙΚΟΥ",
+      "source_text_verbatim": "ΑΒΑΡΙΚΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΒΑΡΙΚΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 200,
+      "name_el": "ΑΓΙΑΣ ΣΟΦΙΑΣ",
+      "canonical_name_el": "ΑΓΙΑΣ ΣΟΦΙΑΣ",
+      "source_text_verbatim": "ΑΓΙΑΣ ΣΟΦΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΑΣ ΣΟΦΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 201,
+      "name_el": "ΑΕΤΟΠΕΤΡΑΣ",
+      "canonical_name_el": "ΑΕΤΟΠΕΤΡΑΣ",
+      "source_text_verbatim": "ΑΕΤΟΠΕΤΡΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΕΤΟΠΕΤΡΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 202,
+      "name_el": "ΑΜΒΡΑΚΙΑΣ",
+      "canonical_name_el": "ΑΜΒΡΑΚΙΑΣ",
+      "source_text_verbatim": "ΑΜΒΡΑΚΙΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΜΒΡΑΚΙΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 203,
+      "name_el": "ΑΝΑΛΗΨΕΩΣ",
+      "canonical_name_el": "ΑΝΑΛΗΨΕΩΣ",
+      "source_text_verbatim": "ΑΝΑΛΗΨΕΩΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΝΑΛΗΨΕΩΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 204,
+      "name_el": "ΑΡΓΥΡΟΥ ΠΗΓΑΔΙΟΥ",
+      "canonical_name_el": "ΑΡΓΥΡΟΥ ΠΗΓΑΔΙΟΥ",
+      "source_text_verbatim": "ΑΡΓΥΡΟΥ ΠΗΓΑΔΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΡΓΥΡΟΥ ΠΗΓΑΔΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 205,
+      "name_el": "ΔΙΠΛΑΤΑΝΟΥ",
+      "canonical_name_el": "ΔΙΠΛΑΤΑΝΟΥ",
+      "source_text_verbatim": "ΔΙΠΛΑΤΑΝΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΙΠΛΑΤΑΝΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 206,
+      "name_el": "ΔΡΥΜΩΝΟΣ",
+      "canonical_name_el": "ΔΡΥΜΩΝΟΣ",
+      "source_text_verbatim": "ΔΡΥΜΩΝΟΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΔΡΥΜΩΝΟΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 207,
+      "name_el": "ΚΑΛΟΥΔΙΟΥ",
+      "canonical_name_el": "ΚΑΛΟΥΔΙΟΥ",
+      "source_text_verbatim": "ΚΑΛΟΥΔΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΛΟΥΔΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 208,
+      "name_el": "ΚΑΤΩ ΧΡΥΣΟΒΙΤΣΗΣ",
+      "canonical_name_el": "ΚΑΤΩ ΧΡΥΣΟΒΙΤΣΗΣ",
+      "source_text_verbatim": "ΚΑΤΩ ΧΡΥΣΟΒΙΤΣΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΤΩ ΧΡΥΣΟΒΙΤΣΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 209,
+      "name_el": "ΚΟΚΚΙΝΟΒΡΥΣΗΣ",
+      "canonical_name_el": "ΚΟΚΚΙΝΟΒΡΥΣΗΣ",
+      "source_text_verbatim": "ΚΟΚΚΙΝΟΒΡΥΣΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΟΚΚΙΝΟΒΡΥΣΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 210,
+      "name_el": "ΚΟΝΙΣΚΗΣ",
+      "canonical_name_el": "ΚΟΝΙΣΚΗΣ",
+      "source_text_verbatim": "ΚΟΝΙΣΚΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΟΝΙΣΚΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 211,
+      "name_el": "ΛΕΥΚΟΥ",
+      "canonical_name_el": "ΛΕΥΚΟΥ",
+      "source_text_verbatim": "ΛΕΥΚΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΛΕΥΚΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 212,
+      "name_el": "ΜΥΡΤΕΑΣ",
+      "canonical_name_el": "ΜΥΡΤΕΑΣ",
+      "source_text_verbatim": "ΜΥΡΤΕΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΥΡΤΕΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 213,
+      "name_el": "ΝΕΡΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΝΕΡΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΝΕΡΟΧΩΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΝΕΡΟΧΩΡΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 214,
+      "name_el": "ΠΑΜΦΙΟΥ",
+      "canonical_name_el": "ΠΑΜΦΙΟΥ",
+      "source_text_verbatim": "ΠΑΜΦΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΜΦΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 215,
+      "name_el": "ΠΕΤΡΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΠΕΤΡΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΠΕΤΡΟΧΩΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΕΤΡΟΧΩΡΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 216,
+      "name_el": "ΣΙΤΑΡΑΛΩΝΩΝ",
+      "canonical_name_el": "ΣΙΤΑΡΑΛΩΝΩΝ",
+      "source_text_verbatim": "ΣΙΤΑΡΑΛΩΝΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΙΤΑΡΑΛΩΝΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 217,
+      "name_el": "ΧΑΛΙΚΙΟΥ",
+      "canonical_name_el": "ΧΑΛΙΚΙΟΥ",
+      "source_text_verbatim": "ΧΑΛΙΚΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΑΛΙΚΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 218,
+      "name_el": "ΧΡΥΣΟΒΙΤΣΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "canonical_name_el": "ΧΡΥΣΟΒΙΤΣΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "source_text_verbatim": "ΧΡΥΣΟΒΙΤΣΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΧΡΥΣΟΒΙΤΣΑΣ (ΤΡΙΧΩΝΙΔΟΣ)",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 219,
+      "name_el": "ΚΑΝΔΗΛΑΣ",
+      "canonical_name_el": "ΚΑΝΔΗΛΑΣ",
+      "source_text_verbatim": "ΚΑΝΔΗΛΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΚΑΝΔΗΛΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 220,
+      "name_el": "ΑΡΧΟΝΤΟΧΩΡΙΟΥ",
+      "canonical_name_el": "ΑΡΧΟΝΤΟΧΩΡΙΟΥ",
+      "source_text_verbatim": "ΑΡΧΟΝΤΟΧΩΡΙΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΡΧΟΝΤΟΧΩΡΙΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 221,
+      "name_el": "ΒΑΡΝΑΚΑ",
+      "canonical_name_el": "ΒΑΡΝΑΚΑ",
+      "source_text_verbatim": "ΒΑΡΝΑΚΑ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΒΑΡΝΑΚΑ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 222,
+      "name_el": "ΜΥΤΙΚΑ",
+      "canonical_name_el": "ΜΥΤΙΚΑ",
+      "source_text_verbatim": "ΜΥΤΙΚΑ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΥΤΙΚΑ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 223,
+      "name_el": "ΠΑΝΑΓΟΥΛΑΣ",
+      "canonical_name_el": "ΠΑΝΑΓΟΥΛΑΣ",
+      "source_text_verbatim": "ΠΑΝΑΓΟΥΛΑΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΝΑΓΟΥΛΑΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 224,
+      "name_el": "ΑΓΡΑΜΠΕΛΩΝ",
+      "canonical_name_el": "ΑΓΡΑΜΠΕΛΩΝ",
+      "source_text_verbatim": "ΑΓΡΑΜΠΕΛΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΡΑΜΠΕΛΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 225,
+      "name_el": "ΜΑΧΑΙΡΑ",
+      "canonical_name_el": "ΜΑΧΑΙΡΑ",
+      "source_text_verbatim": "ΜΑΧΑΙΡΑ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΑΧΑΙΡΑ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 226,
+      "name_el": "ΜΠΑΜΠΙΝΗΣ",
+      "canonical_name_el": "ΜΠΑΜΠΙΝΗΣ",
+      "source_text_verbatim": "ΜΠΑΜΠΙΝΗΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΜΠΑΜΠΙΝΗΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 227,
+      "name_el": "ΣΚΟΥΡΤΟΥΣ",
+      "canonical_name_el": "ΣΚΟΥΡΤΟΥΣ",
+      "source_text_verbatim": "ΣΚΟΥΡΤΟΥΣ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΣΚΟΥΡΤΟΥΣ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 228,
+      "name_el": "ΦΥΤΕΙΩΝ",
+      "canonical_name_el": "ΦΥΤΕΙΩΝ",
+      "source_text_verbatim": "ΦΥΤΕΙΩΝ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΦΥΤΕΙΩΝ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 229,
+      "name_el": "ΠΑΠΠΑΔΑΤΟΥ",
+      "canonical_name_el": "ΠΑΠΠΑΔΑΤΟΥ",
+      "source_text_verbatim": "ΠΑΠΠΑΔΑΤΟΥ",
+      "name_page": 6,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΠΑΠΠΑΔΑΤΟΥ",
+          "page": 6,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 230,
+      "name_el": "ΑΓΙΟΥ ΗΛΙΑ",
+      "canonical_name_el": "ΑΓΙΟΥ ΗΛΙΑ",
+      "source_text_verbatim": "ΑΓΙΟΥ ΗΛΙΑ",
+      "name_page": 7,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΑΓΙΟΥ ΗΛΙΑ",
+          "page": 7,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    },
+    {
+      "sequence": 231,
+      "name_el": "ΦΡΑΓΚΟΥΛΑΙΪΚΩΝ",
+      "canonical_name_el": "ΦΡΑΓΚΟΥΛΑΙΪΚΩΝ",
+      "source_text_verbatim": "ΦΡΑΓΚΟΥΛΑΙΪΚΩΝ",
+      "name_page": 7,
+      "source_id": "western-fek-b-2549-2012",
+      "verification_method": "pdf_text_extraction_and_visual_review",
+      "normalization_notes": "Canonical name preserves the source form; whitespace is normalized only for text comparison.",
+      "districts": [
+        {
+          "sequence": 1,
+          "name_el": "ΦΡΑΓΚΟΥΛΑΙΪΚΩΝ",
+          "page": 7,
+          "source_id": "western-fek-b-2549-2012"
+        }
+      ]
+    }
+  ]
+}
