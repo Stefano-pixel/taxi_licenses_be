@@ -1,0 +1,121 @@
+{
+  "source_file": "A1202_SKA01_TB_AN_00_2026_01_F_GR.xlsx",
+  "sha256": "291024E18FBCEB16AF603727E3AA65C196C300C31895F59707F5A7820111D61B",
+  "worksheet": "Περιφέρειες (NUTS 2)",
+  "source_updated_through": "2025-12-31",
+  "range": "A5:C17",
+  "elstat_code_column": "A (text cells)",
+  "name_el_column": "C",
+  "name_el_processing": "Removed the trailing parenthetical seat annotation; retained the official region designation and grammatical form.",
+  "name_en_status": "Proposed English translations, not supplied by this worksheet.",
+  "name_latin_status": "Official ELSTAT values copied verbatim from column F of the all-levels worksheet; contains the English prefix Region of and transliterated Greek place names.",
+  "code_status": "Application identifiers derived from proposed English names; not ELSTAT identifiers.",
+  "rows": [
+    {
+      "elstat_code": "11",
+      "code_cell": "A5",
+      "name_cell": "C5",
+      "source_name_el": "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης (Έδρα: Κομοτηνή,η)",
+      "latin_cell": "F6",
+      "source_name_latin": "Region of Anatoliki Makedonia, Thraki"
+    },
+    {
+      "elstat_code": "12",
+      "code_cell": "A6",
+      "name_cell": "C6",
+      "source_name_el": "Περιφέρεια Κεντρικής Μακεδονίας (Έδρα: Θεσσαλονίκη,η)",
+      "latin_cell": "F1257",
+      "source_name_latin": "Region of Kentriki Makedonia"
+    },
+    {
+      "elstat_code": "21",
+      "code_cell": "A7",
+      "name_cell": "C7",
+      "source_name_el": "Περιφέρεια Δυτικής Μακεδονίας (Έδρα: Κοζάνη,η)",
+      "latin_cell": "F3173",
+      "source_name_latin": "Region of Dytiki Makedonia"
+    },
+    {
+      "elstat_code": "22",
+      "code_cell": "A8",
+      "name_cell": "C8",
+      "source_name_el": "Περιφέρεια Ηπείρου (Έδρα: Ιωάννινα,τα)",
+      "latin_cell": "F4195",
+      "source_name_latin": "Region of Ipeiros"
+    },
+    {
+      "elstat_code": "31",
+      "code_cell": "A9",
+      "name_cell": "C9",
+      "source_name_el": "Περιφέρεια Θεσσαλίας (Έδρα: Λάρισα,η)",
+      "latin_cell": "F5971",
+      "source_name_latin": "Region of Thessalia"
+    },
+    {
+      "elstat_code": "32",
+      "code_cell": "A10",
+      "name_cell": "C10",
+      "source_name_el": "Περιφέρεια Στερεάς Ελλάδας (Έδρα: Λαμία,η)",
+      "latin_cell": "F7688",
+      "source_name_latin": "Region of Sterea Ellada"
+    },
+    {
+      "elstat_code": "41",
+      "code_cell": "A11",
+      "name_cell": "C11",
+      "source_name_el": "Περιφέρεια Ιονίων Νήσων (Έδρα: Κέρκυρα,η)",
+      "latin_cell": "F9607",
+      "source_name_latin": "Region of Ionia Nissia"
+    },
+    {
+      "elstat_code": "42",
+      "code_cell": "A12",
+      "name_cell": "C12",
+      "source_name_el": "Περιφέρεια Δυτικής Ελλάδας (Έδρα: Πάτραι,αι)",
+      "latin_cell": "F10618",
+      "source_name_latin": "Region of Dytiki Ellada"
+    },
+    {
+      "elstat_code": "43",
+      "code_cell": "A13",
+      "name_cell": "C13",
+      "source_name_el": "Περιφέρεια Πελοποννήσου (Έδρα: Τρίπολις,η)",
+      "latin_cell": "F12966",
+      "source_name_latin": "Region of Peloponnisos"
+    },
+    {
+      "elstat_code": "51",
+      "code_cell": "A14",
+      "name_cell": "C14",
+      "source_name_el": "Περιφέρεια Αττικής (Έδρα: Αθήναι,αι)",
+      "latin_cell": "F15874",
+      "source_name_latin": "Region of Attiki"
+    },
+    {
+      "elstat_code": "61",
+      "code_cell": "A15",
+      "name_cell": "C15",
+      "source_name_el": "Περιφέρεια Βορείου Αιγαίου (Έδρα: Μυτιλήνη,η)",
+      "latin_cell": "F16740",
+      "source_name_latin": "Region of Voreio Aigaio"
+    },
+    {
+      "elstat_code": "62",
+      "code_cell": "A16",
+      "name_cell": "C16",
+      "source_name_el": "Περιφέρεια Νοτίου Αιγαίου (Έδρα: Ερμούπολις,η)",
+      "latin_cell": "F17662",
+      "source_name_latin": "Region of Notio Aigaio"
+    },
+    {
+      "elstat_code": "71",
+      "code_cell": "A17",
+      "name_cell": "C17",
+      "source_name_el": "Περιφέρεια Κρήτης (Έδρα: Ηράκλειον,το)",
+      "latin_cell": "F18927",
+      "source_name_latin": "Region of Kriti"
+    }
+  ],
+  "latin_worksheet": "όλα τα επίπεδα",
+  "latin_matching": "Rows with column A = 3, matched by exact equality of column D to column B of the regions worksheet. Codes come only from column A of the regions worksheet, not from NUTS composite or EU codes."
+}

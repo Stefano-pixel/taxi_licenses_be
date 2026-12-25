@@ -1,0 +1,783 @@
+{
+  "latin_filter": "A = 4",
+  "count": 74,
+  "latin_code_column": "C",
+  "latin_name_column": "F",
+  "source_file": "A1202_SKA01_TB_AN_00_2026_01_F_GR.xlsx",
+  "excluded": [
+    {
+      "row": 79,
+      "name_el": "Άγιο Όρος (Αυτοδιοίκητο)",
+      "elstat_code": "99",
+      "reason": "Self-governed Mount Athos, excluded from ordinary regional units"
+    }
+  ],
+  "name_en_status": "All 74 English names are proposed translations, not sourced from an English-name column. Review name_en in regional_units.json before seeding. Official Latin names are preserved separately and verbatim.",
+  "worksheet": "Περιφερειακές Ενότητες",
+  "matching": "Exact ELSTAT code; uppercase Greek names also match after removing the capital-seat parenthetical annotation from the all-levels sheet",
+  "columns": {
+    "name_el": "C",
+    "elstat_code": "A",
+    "region_elstat_code": "D"
+  },
+  "latin_worksheet": "όλα τα επίπεδα",
+  "rows": [
+    {
+      "region_elstat_code": "11",
+      "name_latin": "Regional Unit of Rodopi",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΡΟΔΟΠΗΣ (Έδρα: Κομοτηνή,η)",
+      "name_el": "Περιφερειακή ενότητα Ροδόπης",
+      "latin_cell": "F7",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΡΟΔΟΠΗΣ",
+      "source_row": 5,
+      "elstat_code": "01"
+    },
+    {
+      "region_elstat_code": "11",
+      "name_latin": "Regional Unit of Drama",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΔΡΑΜΑΣ (Έδρα: Δράμα,η)",
+      "name_el": "Περιφερειακή ενότητα Δράμας",
+      "latin_cell": "F295",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΔΡΑΜΑΣ",
+      "source_row": 6,
+      "elstat_code": "02"
+    },
+    {
+      "region_elstat_code": "11",
+      "name_latin": "Regional Unit of Evros",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΕΒΡΟΥ (Έδρα: Αλεξανδρούπολις,η)",
+      "name_el": "Περιφερειακή ενότητα Έβρου",
+      "latin_cell": "F504",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΕΒΡΟΥ",
+      "source_row": 7,
+      "elstat_code": "03"
+    },
+    {
+      "region_elstat_code": "11",
+      "name_latin": "Regional Unit of Thassos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΑΣΟΥ",
+      "name_el": "Περιφερειακή ενότητα Θάσου",
+      "latin_cell": "F781",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΑΣΟΥ",
+      "source_row": 8,
+      "elstat_code": "04"
+    },
+    {
+      "region_elstat_code": "11",
+      "name_latin": "Regional Unit of Kavala",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΒΑΛΑΣ (Έδρα: Καβάλα,η)",
+      "name_el": "Περιφερειακή ενότητα Καβάλας",
+      "latin_cell": "F831",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΒΑΛΑΣ",
+      "source_row": 9,
+      "elstat_code": "05"
+    },
+    {
+      "region_elstat_code": "11",
+      "name_latin": "Regional Unit of Xanthi",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΞΑΝΘΗΣ (Έδρα: Ξάνθη,η)",
+      "name_el": "Περιφερειακή ενότητα Ξάνθης",
+      "latin_cell": "F1031",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΞΑΝΘΗΣ",
+      "source_row": 10,
+      "elstat_code": "06"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Thessaloniki",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΕΣΣΑΛΟΝΙΚΗΣ (Έδρα: Θεσσαλονίκη,η)",
+      "name_el": "Περιφερειακή ενότητα Θεσσαλονίκης",
+      "latin_cell": "F1258",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "source_row": 11,
+      "elstat_code": "07"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Imathia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΗΜΑΘΙΑΣ (Έδρα: Βέροια,η)",
+      "name_el": "Περιφερειακή ενότητα Ημαθίας",
+      "latin_cell": "F1623",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΗΜΑΘΙΑΣ",
+      "source_row": 12,
+      "elstat_code": "08"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Kilkis",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΙΛΚΙΣ (Έδρα: Κιλκίς,το)",
+      "name_el": "Περιφερειακή ενότητα Κιλκίς",
+      "latin_cell": "F1813",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΙΛΚΙΣ",
+      "source_row": 13,
+      "elstat_code": "09"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Pella",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΕΛΛΑΣ (Έδρα: Έδεσσα,η)",
+      "name_el": "Περιφερειακή ενότητα Πέλλας",
+      "latin_cell": "F2079",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΕΛΛΑΣ",
+      "source_row": 14,
+      "elstat_code": "10"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Pieria",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΙΕΡΙΑΣ (Έδρα: Κατερίνη,η)",
+      "name_el": "Περιφερειακή ενότητα Πιερίας",
+      "latin_cell": "F2316",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΙΕΡΙΑΣ",
+      "source_row": 15,
+      "elstat_code": "11"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Serres",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΕΡΡΩΝ (Έδρα: Σέρραι,αι)",
+      "name_el": "Περιφερειακή ενότητα Σερρών",
+      "latin_cell": "F2478",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΕΡΡΩΝ",
+      "source_row": 16,
+      "elstat_code": "12"
+    },
+    {
+      "region_elstat_code": "12",
+      "name_latin": "Regional Unit of Chalkidiki",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΧΑΛΚΙΔΙΚΗΣ (Έδρα: Πολύγυρος,ο)",
+      "name_el": "Περιφερειακή ενότητα Χαλκιδικής",
+      "latin_cell": "F2854",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΧΑΛΚΙΔΙΚΗΣ",
+      "source_row": 17,
+      "elstat_code": "13"
+    },
+    {
+      "region_elstat_code": "21",
+      "name_latin": "Regional Unit of Kozani",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΟΖΑΝΗΣ (Έδρα: Κοζάνη,η)",
+      "name_el": "Περιφερειακή ενότητα Κοζάνης",
+      "latin_cell": "F3174",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΟΖΑΝΗΣ",
+      "source_row": 18,
+      "elstat_code": "14"
+    },
+    {
+      "region_elstat_code": "21",
+      "name_latin": "Regional Unit of Grevena",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΓΡΕΒΕΝΩΝ (Έδρα: Γρεβενά,τα)",
+      "name_el": "Περιφερειακή ενότητα Γρεβενών",
+      "latin_cell": "F3585",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΓΡΕΒΕΝΩΝ",
+      "source_row": 19,
+      "elstat_code": "15"
+    },
+    {
+      "region_elstat_code": "21",
+      "name_latin": "Regional Unit of Kastoria",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΣΤΟΡΙΑΣ (Έδρα: Καστοριά,η)",
+      "name_el": "Περιφερειακή ενότητα Καστοριάς",
+      "latin_cell": "F3785",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΣΤΟΡΙΑΣ",
+      "source_row": 20,
+      "elstat_code": "16"
+    },
+    {
+      "region_elstat_code": "21",
+      "name_latin": "Regional Unit of Florina",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΦΛΩΡΙΝΑΣ (Έδρα: Φλώρινα,η)",
+      "name_el": "Περιφερειακή ενότητα Φλώρινας",
+      "latin_cell": "F3987",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΦΛΩΡΙΝΑΣ",
+      "source_row": 21,
+      "elstat_code": "17"
+    },
+    {
+      "region_elstat_code": "22",
+      "name_latin": "Regional Unit of Ioannina",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΙΩΑΝΝΙΝΩΝ (Έδρα: Ιωάννινα,τα)",
+      "name_el": "Περιφερειακή ενότητα Ιωαννίνων",
+      "latin_cell": "F4196",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΙΩΑΝΝΙΝΩΝ",
+      "source_row": 22,
+      "elstat_code": "18"
+    },
+    {
+      "region_elstat_code": "22",
+      "name_latin": "Regional Unit of Arta",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΡΤΑΣ (Έδρα: Άρτα,η)",
+      "name_el": "Περιφερειακή ενότητα Άρτας",
+      "latin_cell": "F5063",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΡΤΑΣ",
+      "source_row": 23,
+      "elstat_code": "19"
+    },
+    {
+      "region_elstat_code": "22",
+      "name_latin": "Regional Unit of Thesprotia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΕΣΠΡΩΤΙΑΣ (Έδρα: Ηγουμενίτσα,η)",
+      "name_el": "Περιφερειακή ενότητα Θεσπρωτίας",
+      "latin_cell": "F5451",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΕΣΠΡΩΤΙΑΣ",
+      "source_row": 24,
+      "elstat_code": "20"
+    },
+    {
+      "region_elstat_code": "22",
+      "name_latin": "Regional Unit of Preveza",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΡΕΒΕΖΑΣ (Έδρα: Πρέβεζα,η)",
+      "name_el": "Περιφερειακή ενότητα Πρέβεζας",
+      "latin_cell": "F5744",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΡΕΒΕΖΑΣ",
+      "source_row": 25,
+      "elstat_code": "21"
+    },
+    {
+      "region_elstat_code": "31",
+      "name_latin": "Regional Unit of Larissa",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΑΡΙΣΑΣ (Έδρα: Λάρισα,η)",
+      "name_el": "Περιφερειακή ενότητα Λάρισας",
+      "latin_cell": "F5972",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΑΡΙΣΑΣ",
+      "source_row": 26,
+      "elstat_code": "22"
+    },
+    {
+      "region_elstat_code": "31",
+      "name_latin": "Regional Unit of Karditsa",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΡΔΙΤΣΑΣ (Έδρα: Καρδίτσα,η)",
+      "name_el": "Περιφερειακή ενότητα Καρδίτσας",
+      "latin_cell": "F6456",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΡΔΙΤΣΑΣ",
+      "source_row": 27,
+      "elstat_code": "23"
+    },
+    {
+      "region_elstat_code": "31",
+      "name_latin": "Regional Unit of Magnissia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΑΓΝΗΣΙΑΣ (Έδρα: Βόλος,ο)",
+      "name_el": "Περιφερειακή ενότητα Μαγνησίας",
+      "latin_cell": "F6913",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΑΓΝΗΣΙΑΣ",
+      "source_row": 28,
+      "elstat_code": "24"
+    },
+    {
+      "region_elstat_code": "31",
+      "name_latin": "Regional Unit of Sporades",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΠΟΡΑΔΩΝ",
+      "name_el": "Περιφερειακή ενότητα Σποράδων",
+      "latin_cell": "F7219",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΠΟΡΑΔΩΝ",
+      "source_row": 29,
+      "elstat_code": "25"
+    },
+    {
+      "region_elstat_code": "31",
+      "name_latin": "Regional Unit of Trikala",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΤΡΙΚΑΛΩΝ (Έδρα: Τρίκαλα,τα)",
+      "name_el": "Περιφερειακή ενότητα Τρικάλων",
+      "latin_cell": "F7273",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΤΡΙΚΑΛΩΝ",
+      "source_row": 30,
+      "elstat_code": "26"
+    },
+    {
+      "region_elstat_code": "32",
+      "name_latin": "Regional Unit of Fthiotida",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΦΘΙΩΤΙΔΑΣ (Έδρα: Λαμία,η)",
+      "name_el": "Περιφερειακή ενότητα Φθιώτιδας",
+      "latin_cell": "F7689",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΦΘΙΩΤΙΔΑΣ",
+      "source_row": 31,
+      "elstat_code": "27"
+    },
+    {
+      "region_elstat_code": "32",
+      "name_latin": "Regional Unit of Viotia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΒΟΙΩΤΙΑΣ (Έδρα: Λεβάδεια,η)",
+      "name_el": "Περιφερειακή ενότητα Βοιωτίας",
+      "latin_cell": "F8203",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΒΟΙΩΤΙΑΣ",
+      "source_row": 32,
+      "elstat_code": "28"
+    },
+    {
+      "region_elstat_code": "32",
+      "name_latin": "Regional Unit of Evia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΕΥΒΟΙΑΣ (Έδρα: Χαλκίς,η)",
+      "name_el": "Περιφερειακή ενότητα Ευβοίας",
+      "latin_cell": "F8435",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΕΥΒΟΙΑΣ",
+      "source_row": 33,
+      "elstat_code": "29"
+    },
+    {
+      "region_elstat_code": "32",
+      "name_latin": "Regional Unit of Evrytania",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΕΥΡΥΤΑΝΙΑΣ (Έδρα: Καρπενήσιον,το)",
+      "name_el": "Περιφερειακή ενότητα Ευρυτανίας",
+      "latin_cell": "F9073",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΕΥΡΥΤΑΝΙΑΣ",
+      "source_row": 34,
+      "elstat_code": "30"
+    },
+    {
+      "region_elstat_code": "32",
+      "name_latin": "Regional Unit of Fokida",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΦΩΚΙΔΑΣ (Έδρα: Άμφισσα,η)",
+      "name_el": "Περιφερειακή ενότητα Φωκίδας",
+      "latin_cell": "F9349",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΦΩΚΙΔΑΣ",
+      "source_row": 35,
+      "elstat_code": "31"
+    },
+    {
+      "region_elstat_code": "41",
+      "name_latin": "Regional Unit of Kerkyra",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΡΚΥΡΑΣ (Έδρα: Κέρκυρα,η)",
+      "name_el": "Περιφερειακή ενότητα Κερκύρας",
+      "latin_cell": "F9608",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΡΚΥΡΑΣ",
+      "source_row": 36,
+      "elstat_code": "32"
+    },
+    {
+      "region_elstat_code": "41",
+      "name_latin": "Regional Unit of Zakynthos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΖΑΚΥΝΘΟΥ (Έδρα: Ζάκυνθος,η)",
+      "name_el": "Περιφερειακή ενότητα Ζακύνθου",
+      "latin_cell": "F10062",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΖΑΚΥΝΘΟΥ",
+      "source_row": 37,
+      "elstat_code": "33"
+    },
+    {
+      "region_elstat_code": "41",
+      "name_latin": "Regional Unit of Ithaki",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΙΘΑΚΗΣ",
+      "name_el": "Περιφερειακή ενότητα Ιθάκης",
+      "latin_cell": "F10205",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΙΘΑΚΗΣ",
+      "source_row": 38,
+      "elstat_code": "34"
+    },
+    {
+      "region_elstat_code": "41",
+      "name_latin": "Regional Unit of Kefallinia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΦΑΛΛΗΝΙΑΣ (Έδρα: Αργοστόλιον,το)",
+      "name_el": "Περιφερειακή ενότητα Κεφαλληνίας",
+      "latin_cell": "F10239",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΦΑΛΛΗΝΙΑΣ",
+      "source_row": 39,
+      "elstat_code": "35"
+    },
+    {
+      "region_elstat_code": "41",
+      "name_latin": "Regional Unit of Lefkada",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΕΥΚΑΔΑΣ (Έδρα: Λευκάς,η)",
+      "name_el": "Περιφερειακή ενότητα Λευκάδας",
+      "latin_cell": "F10482",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΕΥΚΑΔΑΣ",
+      "source_row": 40,
+      "elstat_code": "36"
+    },
+    {
+      "region_elstat_code": "42",
+      "name_latin": "Regional Unit of Achaia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΧΑΪΑΣ (Έδρα: Πάτραι,αι)",
+      "name_el": "Περιφερειακή ενότητα Αχαΐας",
+      "latin_cell": "F10619",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΧΑΪΑΣ",
+      "source_row": 41,
+      "elstat_code": "37"
+    },
+    {
+      "region_elstat_code": "42",
+      "name_latin": "Regional Unit of Etoloakarnania",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ (Έδρα: Μεσολόγγιον,το)",
+      "name_el": "Περιφερειακή ενότητα Αιτωλοακαρνανίας",
+      "latin_cell": "F11410",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+      "source_row": 42,
+      "elstat_code": "38"
+    },
+    {
+      "region_elstat_code": "42",
+      "name_latin": "Regional Unit of Ilia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΗΛΕΙΑΣ (Έδρα: Πύργος,ο)",
+      "name_el": "Περιφερειακή ενότητα Ηλείας",
+      "latin_cell": "F12278",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΗΛΕΙΑΣ",
+      "source_row": 43,
+      "elstat_code": "39"
+    },
+    {
+      "region_elstat_code": "43",
+      "name_latin": "Regional Unit of Arkadia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΡΚΑΔΙΑΣ (Έδρα: Τρίπολις,η)",
+      "name_el": "Περιφερειακή ενότητα Αρκαδίας",
+      "latin_cell": "F12967",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΡΚΑΔΙΑΣ",
+      "source_row": 44,
+      "elstat_code": "40"
+    },
+    {
+      "region_elstat_code": "43",
+      "name_latin": "Regional Unit of Argolida",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΡΓΟΛΙΔΑΣ (Έδρα: Ναύπλιον,το)",
+      "name_el": "Περιφερειακή ενότητα Αργολίδας",
+      "latin_cell": "F13658",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΡΓΟΛΙΔΑΣ",
+      "source_row": 45,
+      "elstat_code": "41"
+    },
+    {
+      "region_elstat_code": "43",
+      "name_latin": "Regional Unit of Korinthia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΟΡΙΝΘΙΑΣ (Έδρα: Κόρινθος,η)",
+      "name_el": "Περιφερειακή ενότητα Κορινθίας",
+      "latin_cell": "F13953",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΟΡΙΝΘΙΑΣ",
+      "source_row": 46,
+      "elstat_code": "42"
+    },
+    {
+      "region_elstat_code": "43",
+      "name_latin": "Regional Unit of Lakonia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΑΚΩΝΙΑΣ (Έδρα: Σπάρτη,η)",
+      "name_el": "Περιφερειακή ενότητα Λακωνίας",
+      "latin_cell": "F14323",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΑΚΩΝΙΑΣ",
+      "source_row": 47,
+      "elstat_code": "43"
+    },
+    {
+      "region_elstat_code": "43",
+      "name_latin": "Regional Unit of Messinia",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΕΣΣΗΝΙΑΣ (Έδρα: Καλαμάτα,η)",
+      "name_el": "Περιφερειακή ενότητα Μεσσηνίας",
+      "latin_cell": "F14961",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΕΣΣΗΝΙΑΣ",
+      "source_row": 48,
+      "elstat_code": "44"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Kentrikos Tomeas Athinon",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΝΤΡΙΚΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "name_el": "Περιφερειακή ενότητα Κεντρικού Τομέα Αθηνών",
+      "latin_cell": "F15875",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΝΤΡΙΚΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "source_row": 49,
+      "elstat_code": "45"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Vorios Tomeas Athinon",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΒΟΡΕΙΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "name_el": "Περιφερειακή ενότητα Βορείου Τομέα Αθηνών",
+      "latin_cell": "F15915",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΒΟΡΕΙΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "source_row": 50,
+      "elstat_code": "46"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Dytikos Tomeas Athinon",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΔΥΤΙΚΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "name_el": "Περιφερειακή ενότητα Δυτικού Τομέα Αθηνών",
+      "latin_cell": "F15989",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΔΥΤΙΚΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "source_row": 51,
+      "elstat_code": "47"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Notios Tomeas Athinon",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΝΟΤΙΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "name_el": "Περιφερειακή ενότητα Νοτίου Τομέα Αθηνών",
+      "latin_cell": "F16022",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΝΟΤΙΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+      "source_row": 52,
+      "elstat_code": "48"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Anatoliki Attiki",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΝΑΤΟΛΙΚΗΣ ΑΤΤΙΚΗΣ",
+      "name_el": "Περιφερειακή ενότητα Ανατολικής Αττικής",
+      "latin_cell": "F16061",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΝΑΤΟΛΙΚΗΣ ΑΤΤΙΚΗΣ",
+      "source_row": 53,
+      "elstat_code": "49"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Dytiki Attiki",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΔΥΤΙΚΗΣ ΑΤΤΙΚΗΣ",
+      "name_el": "Περιφερειακή ενότητα Δυτικής Αττικής",
+      "latin_cell": "F16364",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΔΥΤΙΚΗΣ ΑΤΤΙΚΗΣ",
+      "source_row": 54,
+      "elstat_code": "50"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Pireas",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΕΙΡΑΙΩΣ",
+      "name_el": "Περιφερειακή ενότητα Πειραιώς",
+      "latin_cell": "F16448",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΕΙΡΑΙΩΣ",
+      "source_row": 55,
+      "elstat_code": "51"
+    },
+    {
+      "region_elstat_code": "51",
+      "name_latin": "Regional Unit of Nissi",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΝΗΣΩΝ",
+      "name_el": "Περιφερειακή ενότητα Νήσων",
+      "latin_cell": "F16476",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΝΗΣΩΝ",
+      "source_row": 56,
+      "elstat_code": "52"
+    },
+    {
+      "region_elstat_code": "61",
+      "name_latin": "Regional Unit of Lesvos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΕΣΒΟΥ (Έδρα: Μυτιλήνη,η)",
+      "name_el": "Περιφερειακή ενότητα Λέσβου",
+      "latin_cell": "F16741",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΕΣΒΟΥ",
+      "source_row": 57,
+      "elstat_code": "53"
+    },
+    {
+      "region_elstat_code": "61",
+      "name_latin": "Regional Unit of Ikaria",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΙΚΑΡΙΑΣ",
+      "name_el": "Περιφερειακή ενότητα Ικαρίας",
+      "latin_cell": "F17031",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΙΚΑΡΙΑΣ",
+      "source_row": 58,
+      "elstat_code": "54"
+    },
+    {
+      "region_elstat_code": "61",
+      "name_latin": "Regional Unit of Limnos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΗΜΝΟΥ",
+      "name_el": "Περιφερειακή ενότητα Λήμνου",
+      "latin_cell": "F17163",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΗΜΝΟΥ",
+      "source_row": 59,
+      "elstat_code": "55"
+    },
+    {
+      "region_elstat_code": "61",
+      "name_latin": "Regional Unit of Samos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΑΜΟΥ (Έδρα: Σάμος,η)",
+      "name_el": "Περιφερειακή ενότητα Σάμου",
+      "latin_cell": "F17264",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΑΜΟΥ",
+      "source_row": 60,
+      "elstat_code": "56"
+    },
+    {
+      "region_elstat_code": "61",
+      "name_latin": "Regional Unit of Chios",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΧΙΟΥ (Έδρα: Χίος,η)",
+      "name_el": "Περιφερειακή ενότητα Χίου",
+      "latin_cell": "F17428",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΧΙΟΥ",
+      "source_row": 61,
+      "elstat_code": "57"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Syros",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΥΡΟΥ",
+      "name_el": "Περιφερειακή ενότητα Σύρου",
+      "latin_cell": "F17663",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΣΥΡΟΥ",
+      "source_row": 62,
+      "elstat_code": "58"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Andros",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΝΔΡΟΥ",
+      "name_el": "Περιφερειακή ενότητα Άνδρου",
+      "latin_cell": "F17716",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΑΝΔΡΟΥ",
+      "source_row": 63,
+      "elstat_code": "59"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Thira",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΗΡΑΣ",
+      "name_el": "Περιφερειακή ενότητα Θήρας",
+      "latin_cell": "F17837",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΘΗΡΑΣ",
+      "source_row": 64,
+      "elstat_code": "60"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Kalymnos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΛΥΜΝΟΥ",
+      "name_el": "Περιφερειακή ενότητα Καλύμνου",
+      "latin_cell": "F17944",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΛΥΜΝΟΥ",
+      "source_row": 65,
+      "elstat_code": "61"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Karpathos - Iroiki Nissos Kassou",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΡΠΑΘΟΥ - ΗΡΩΙΚΗΣ ΝΗΣΟΥ ΚΑΣΟΥ",
+      "name_el": "Περιφερειακή ενότητα Καρπάθου - Ηρωικής Νήσου Κάσου",
+      "latin_cell": "F18066",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΑΡΠΑΘΟΥ - ΗΡΩΙΚΗΣ ΝΗΣΟΥ ΚΑΣΟΥ",
+      "source_row": 66,
+      "elstat_code": "62"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Kea - Kythnos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΑΣ - ΚΥΘΝΟΥ",
+      "name_el": "Περιφερειακή ενότητα Κέας - Κύθνου",
+      "latin_cell": "F18146",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΕΑΣ - ΚΥΘΝΟΥ",
+      "source_row": 67,
+      "elstat_code": "63"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Kos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΩ",
+      "name_el": "Περιφερειακή ενότητα Κω",
+      "latin_cell": "F18210",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΚΩ",
+      "source_row": 68,
+      "elstat_code": "64"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Milos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΗΛΟΥ",
+      "name_el": "Περιφερειακή ενότητα Μήλου",
+      "latin_cell": "F18254",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΗΛΟΥ",
+      "source_row": 69,
+      "elstat_code": "65"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Mykonos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΥΚΟΝΟΥ",
+      "name_el": "Περιφερειακή ενότητα Μυκόνου",
+      "latin_cell": "F18351",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΜΥΚΟΝΟΥ",
+      "source_row": 70,
+      "elstat_code": "66"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Naxos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΝΑΞΟΥ",
+      "name_el": "Περιφερειακή ενότητα Νάξου",
+      "latin_cell": "F18377",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΝΑΞΟΥ",
+      "source_row": 71,
+      "elstat_code": "67"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Paros",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΑΡΟΥ",
+      "name_el": "Περιφερειακή ενότητα Πάρου",
+      "latin_cell": "F18556",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΠΑΡΟΥ",
+      "source_row": 72,
+      "elstat_code": "68"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Rodos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΡΟΔΟΥ",
+      "name_el": "Περιφερειακή ενότητα Ρόδου",
+      "latin_cell": "F18656",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΡΟΔΟΥ",
+      "source_row": 73,
+      "elstat_code": "69"
+    },
+    {
+      "region_elstat_code": "62",
+      "name_latin": "Regional Unit of Tinos",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΤΗΝΟΥ",
+      "name_el": "Περιφερειακή ενότητα Τήνου",
+      "latin_cell": "F18844",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΤΗΝΟΥ",
+      "source_row": 74,
+      "elstat_code": "70"
+    },
+    {
+      "region_elstat_code": "71",
+      "name_latin": "Regional Unit of Iraklio",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΗΡΑΚΛΕΙΟΥ (Έδρα: Ηράκλειον,το)",
+      "name_el": "Περιφερειακή ενότητα Ηρακλείου",
+      "latin_cell": "F18928",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΗΡΑΚΛΕΙΟΥ",
+      "source_row": 75,
+      "elstat_code": "71"
+    },
+    {
+      "region_elstat_code": "71",
+      "name_latin": "Regional Unit of Lassithi",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΑΣΙΘΙΟΥ (Έδρα: Άγιος Νικόλαος,ο)",
+      "name_el": "Περιφερειακή ενότητα Λασιθίου",
+      "latin_cell": "F19637",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΛΑΣΙΘΙΟΥ",
+      "source_row": 76,
+      "elstat_code": "72"
+    },
+    {
+      "region_elstat_code": "71",
+      "name_latin": "Regional Unit of Rethymno",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΡΕΘΥΜΝΟΥ (Έδρα: Ρέθυμνον,το)",
+      "name_el": "Περιφερειακή ενότητα Ρεθύμνου",
+      "latin_cell": "F20094",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΡΕΘΥΜΝΟΥ",
+      "source_row": 77,
+      "elstat_code": "73"
+    },
+    {
+      "region_elstat_code": "71",
+      "name_latin": "Regional Unit of Chania",
+      "all_levels_greek": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΧΑΝΙΩΝ (Έδρα: Χανία,τα)",
+      "name_el": "Περιφερειακή ενότητα Χανίων",
+      "latin_cell": "F20538",
+      "source_uppercase": "ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΝΟΤΗΤΑ ΧΑΝΙΩΝ",
+      "source_row": 78,
+      "elstat_code": "74"
+    }
+  ],
+  "code_status": "Application slugs derived from proposed English names",
+  "sha256": "291024E18FBCEB16AF603727E3AA65C196C300C31895F59707F5A7820111D61B",
+  "counts_by_region_elstat_code": {
+    "11": 6,
+    "12": 7,
+    "21": 4,
+    "22": 4,
+    "31": 5,
+    "32": 5,
+    "41": 5,
+    "42": 3,
+    "43": 5,
+    "51": 8,
+    "61": 5,
+    "62": 13,
+    "71": 4
+  }
+}

@@ -1,0 +1,4064 @@
+{
+  "count": 332,
+  "excluded": [
+    {
+      "source_uppercase": "ΑΓΙΟ ΟΡΟΣ (ΑΥΤΟΔΙΟΙΚΗΤΟ)",
+      "name_el": "Άγιο Όρος (Αυτοδιοίκητο)",
+      "elstat_code": "9901",
+      "regional_unit_elstat_code": "99",
+      "source_row": 337,
+      "reason": "Self-governed Mount Athos, parent regional unit 99 excluded from ordinary hierarchy"
+    }
+  ],
+  "latin_worksheet": "όλα τα επίπεδα",
+  "worksheet": "Δήμοι",
+  "latin_name_column": "F",
+  "parent_verification": "Preceding level 4 row in all-levels sheet agrees with column D of municipalities sheet",
+  "source_file": "A1202_SKA01_TB_AN_00_2026_01_F_GR.xlsx",
+  "latin_filter": "A = 5",
+  "sha256": "291024E18FBCEB16AF603727E3AA65C196C300C31895F59707F5A7820111D61B",
+  "rows": [
+    {
+      "source_row": 5,
+      "name_el": "Δήμος Κομοτηνής",
+      "source_uppercase": "ΔΗΜΟΣ ΚΟΜΟΤΗΝΗΣ",
+      "latin_cell": "F8",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΟΜΟΤΗΝΗΣ (Έδρα: Κομοτηνή,η)",
+      "name_latin": "Municipality of Komotini",
+      "all_levels_parent": "01",
+      "elstat_code": "0101",
+      "regional_unit_elstat_code": "01"
+    },
+    {
+      "source_row": 6,
+      "name_el": "Δήμος Αρριανών",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΡΙΑΝΩΝ",
+      "latin_cell": "F86",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΡΙΑΝΩΝ (Έδρα: Φιλλύρα,η)",
+      "name_latin": "Municipality of Arriana",
+      "all_levels_parent": "01",
+      "elstat_code": "0102",
+      "regional_unit_elstat_code": "01"
+    },
+    {
+      "source_row": 7,
+      "name_el": "Δήμος Ιάσμου",
+      "source_uppercase": "ΔΗΜΟΣ ΙΑΣΜΟΥ",
+      "latin_cell": "F183",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΑΣΜΟΥ (Έδρα: Ίασμος,ο)",
+      "name_latin": "Municipality of Iasmos",
+      "all_levels_parent": "01",
+      "elstat_code": "0103",
+      "regional_unit_elstat_code": "01"
+    },
+    {
+      "source_row": 8,
+      "name_el": "Δήμος Μαρωνείας - Σαπών",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΡΩΝΕΙΑΣ - ΣΑΠΩΝ",
+      "latin_cell": "F228",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΡΩΝΕΙΑΣ - ΣΑΠΩΝ (Έδρα: Σάπαι,οι)",
+      "name_latin": "Municipality of Maronia - Sapes",
+      "all_levels_parent": "01",
+      "elstat_code": "0104",
+      "regional_unit_elstat_code": "01"
+    },
+    {
+      "source_row": 9,
+      "name_el": "Δήμος Δράμας",
+      "source_uppercase": "ΔΗΜΟΣ ΔΡΑΜΑΣ",
+      "latin_cell": "F296",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΡΑΜΑΣ (Έδρα: Δράμα,η)",
+      "name_latin": "Municipality of Drama",
+      "all_levels_parent": "02",
+      "elstat_code": "0201",
+      "regional_unit_elstat_code": "02"
+    },
+    {
+      "source_row": 10,
+      "name_el": "Δήμος Δοξάτου",
+      "source_uppercase": "ΔΗΜΟΣ ΔΟΞΑΤΟΥ",
+      "latin_cell": "F342",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΟΞΑΤΟΥ (Έδρα: Καλαμπάκιον,το, Ιστορική έδρα: Δοξάτον,το)",
+      "name_latin": "Municipality of Doxato",
+      "all_levels_parent": "02",
+      "elstat_code": "0202",
+      "regional_unit_elstat_code": "02"
+    },
+    {
+      "source_row": 11,
+      "name_el": "Δήμος Κάτω Νευροκοπίου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΤΩ ΝΕΥΡΟΚΟΠΙΟΥ",
+      "latin_cell": "F374",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΤΩ ΝΕΥΡΟΚΟΠΙΟΥ (Έδρα: Κάτω Νευροκόπιον,το)",
+      "name_latin": "Municipality of Kato Nevrokopi",
+      "all_levels_parent": "02",
+      "elstat_code": "0203",
+      "regional_unit_elstat_code": "02"
+    },
+    {
+      "source_row": 12,
+      "name_el": "Δήμος Παρανεστίου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΡΑΝΕΣΤΙΟΥ",
+      "latin_cell": "F411",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΡΑΝΕΣΤΙΟΥ (Έδρα: Παρανέστιον,το)",
+      "name_latin": "Municipality of Paranesti",
+      "all_levels_parent": "02",
+      "elstat_code": "0204",
+      "regional_unit_elstat_code": "02"
+    },
+    {
+      "source_row": 13,
+      "name_el": "Δήμος Προσοτσάνης",
+      "source_uppercase": "ΔΗΜΟΣ ΠΡΟΣΟΤΣΑΝΗΣ",
+      "latin_cell": "F461",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΡΟΣΟΤΣΑΝΗΣ (Έδρα: Προσοτσάνη,η)",
+      "name_latin": "Municipality of Prossotsani",
+      "all_levels_parent": "02",
+      "elstat_code": "0205",
+      "regional_unit_elstat_code": "02"
+    },
+    {
+      "source_row": 14,
+      "name_el": "Δήμος Αλεξανδρούπολης",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ",
+      "latin_cell": "F505",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ (Έδρα: Αλεξανδρούπολις,η, Ιστορική έδρα: Βήρα,η)",
+      "name_latin": "Municipality of Alexandroupoli",
+      "all_levels_parent": "03",
+      "elstat_code": "0301",
+      "regional_unit_elstat_code": "03"
+    },
+    {
+      "source_row": 15,
+      "name_el": "Δήμος Διδυμοτείχου",
+      "source_uppercase": "ΔΗΜΟΣ ΔΙΔΥΜΟΤΕΙΧΟΥ",
+      "latin_cell": "F570",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΙΔΥΜΟΤΕΙΧΟΥ (Έδρα: Διδυμότειχον,το)",
+      "name_latin": "Municipality of Didymoticho",
+      "all_levels_parent": "03",
+      "elstat_code": "0302",
+      "regional_unit_elstat_code": "03"
+    },
+    {
+      "source_row": 16,
+      "name_el": "Δήμος Ορεστιάδας",
+      "source_uppercase": "ΔΗΜΟΣ ΟΡΕΣΤΙΑΔΑΣ",
+      "latin_cell": "F632",
+      "all_levels_greek": "ΔΗΜΟΣ ΟΡΕΣΤΙΑΔΑΣ (Έδρα: Ορεστιάς,η)",
+      "name_latin": "Municipality of Orestiada",
+      "all_levels_parent": "03",
+      "elstat_code": "0303",
+      "regional_unit_elstat_code": "03"
+    },
+    {
+      "source_row": 17,
+      "name_el": "Δήμος Σαμοθράκης",
+      "source_uppercase": "ΔΗΜΟΣ ΣΑΜΟΘΡΑΚΗΣ",
+      "latin_cell": "F710",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΑΜΟΘΡΑΚΗΣ (Έδρα: Σαμοθράκη,η)",
+      "name_latin": "Municipality of Samothraki",
+      "all_levels_parent": "03",
+      "elstat_code": "0304",
+      "regional_unit_elstat_code": "03"
+    },
+    {
+      "source_row": 18,
+      "name_el": "Δήμος Σουφλίου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΟΥΦΛΙΟΥ",
+      "latin_cell": "F728",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΟΥΦΛΙΟΥ (Έδρα: Σουφλίον,το)",
+      "name_latin": "Municipality of Soufli",
+      "all_levels_parent": "03",
+      "elstat_code": "0305",
+      "regional_unit_elstat_code": "03"
+    },
+    {
+      "source_row": 19,
+      "name_el": "Δήμος Θάσου",
+      "source_uppercase": "ΔΗΜΟΣ ΘΑΣΟΥ",
+      "latin_cell": "F782",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΑΣΟΥ (Έδρα: Θάσος,η)",
+      "name_latin": "Municipality of Thassos",
+      "all_levels_parent": "04",
+      "elstat_code": "0401",
+      "regional_unit_elstat_code": "04"
+    },
+    {
+      "source_row": 20,
+      "name_el": "Δήμος Καβάλας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΒΑΛΑΣ",
+      "latin_cell": "F832",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΒΑΛΑΣ (Έδρα: Καβάλα,η)",
+      "name_latin": "Municipality of Kavala",
+      "all_levels_parent": "05",
+      "elstat_code": "0501",
+      "regional_unit_elstat_code": "05"
+    },
+    {
+      "source_row": 21,
+      "name_el": "Δήμος Νέστου",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΣΤΟΥ",
+      "latin_cell": "F876",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΣΤΟΥ (Έδρα: Χρυσούπολις,η)",
+      "name_latin": "Municipality of Nestos",
+      "all_levels_parent": "05",
+      "elstat_code": "0502",
+      "regional_unit_elstat_code": "05"
+    },
+    {
+      "source_row": 22,
+      "name_el": "Δήμος Παγγαίου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΓΓΑΙΟΥ",
+      "latin_cell": "F944",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΓΓΑΙΟΥ (Έδρα: Ελευθερούπολις,η)",
+      "name_latin": "Municipality of Pagheo",
+      "all_levels_parent": "05",
+      "elstat_code": "0503",
+      "regional_unit_elstat_code": "05"
+    },
+    {
+      "source_row": 23,
+      "name_el": "Δήμος Ξάνθης",
+      "source_uppercase": "ΔΗΜΟΣ ΞΑΝΘΗΣ",
+      "latin_cell": "F1032",
+      "all_levels_greek": "ΔΗΜΟΣ ΞΑΝΘΗΣ (Έδρα: Ξάνθη,η)",
+      "name_latin": "Municipality of Xanthi",
+      "all_levels_parent": "06",
+      "elstat_code": "0601",
+      "regional_unit_elstat_code": "06"
+    },
+    {
+      "source_row": 24,
+      "name_el": "Δήμος Αβδήρων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΒΔΗΡΩΝ",
+      "latin_cell": "F1088",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΒΔΗΡΩΝ (Έδρα: Γενισέα,η, Ιστορική έδρα: Άβδηρα)",
+      "name_latin": "Municipality of Avdira",
+      "all_levels_parent": "06",
+      "elstat_code": "0602",
+      "regional_unit_elstat_code": "06"
+    },
+    {
+      "source_row": 25,
+      "name_el": "Δήμος Μύκης",
+      "source_uppercase": "ΔΗΜΟΣ ΜΥΚΗΣ",
+      "latin_cell": "F1144",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΥΚΗΣ (Έδρα: Σμίνθη,η)",
+      "name_latin": "Municipality of Myki",
+      "all_levels_parent": "06",
+      "elstat_code": "0603",
+      "regional_unit_elstat_code": "06"
+    },
+    {
+      "source_row": 26,
+      "name_el": "Δήμος Τοπείρου",
+      "source_uppercase": "ΔΗΜΟΣ ΤΟΠΕΙΡΟΥ",
+      "latin_cell": "F1215",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΟΠΕΙΡΟΥ (Έδρα: Εύλαλον,το)",
+      "name_latin": "Municipality of Topiros",
+      "all_levels_parent": "06",
+      "elstat_code": "0604",
+      "regional_unit_elstat_code": "06"
+    },
+    {
+      "source_row": 27,
+      "name_el": "Δήμος Θεσσαλονίκης",
+      "source_uppercase": "ΔΗΜΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "latin_cell": "F1259",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ (Έδρα: Θεσσαλονίκη,η)",
+      "name_latin": "Municipality of Thessaloniki",
+      "all_levels_parent": "07",
+      "elstat_code": "0701",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 28,
+      "name_el": "Δήμος Αμπελοκήπων - Μενεμένης",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΠΕΛΟΚΗΠΩΝ - ΜΕΝΕΜΕΝΗΣ",
+      "latin_cell": "F1266",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΠΕΛΟΚΗΠΩΝ - ΜΕΝΕΜΕΝΗΣ (Έδρα: Αμπελόκηποι,οι)",
+      "name_latin": "Municipality of Abelokipi - Menemeni",
+      "all_levels_parent": "07",
+      "elstat_code": "0702",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 29,
+      "name_el": "Δήμος Βόλβης",
+      "source_uppercase": "ΔΗΜΟΣ ΒΟΛΒΗΣ",
+      "latin_cell": "F1273",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΟΛΒΗΣ (Έδρα: Σταυρός,ο)",
+      "name_latin": "Municipality of Volvi",
+      "all_levels_parent": "07",
+      "elstat_code": "0703",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 30,
+      "name_el": "Δήμος Δέλτα",
+      "source_uppercase": "ΔΗΜΟΣ ΔΕΛΤΑ",
+      "latin_cell": "F1341",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΕΛΤΑ (Έδρα: Σίνδος,η)",
+      "name_latin": "Municipality of Delta",
+      "all_levels_parent": "07",
+      "elstat_code": "0704",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 31,
+      "name_el": "Δήμος Θερμαϊκού",
+      "source_uppercase": "ΔΗΜΟΣ ΘΕΡΜΑΪΚΟΥ",
+      "latin_cell": "F1364",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΕΡΜΑΪΚΟΥ (Έδρα: Περαία,η, Ιστορική έδρα: Επανομή,η)",
+      "name_latin": "Municipality of Thermaikos",
+      "all_levels_parent": "07",
+      "elstat_code": "0705",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 32,
+      "name_el": "Δήμος Θέρμης",
+      "source_uppercase": "ΔΗΜΟΣ ΘΕΡΜΗΣ",
+      "latin_cell": "F1385",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΕΡΜΗΣ (Έδρα: Θέρμη,η)",
+      "name_latin": "Municipality of Thermi",
+      "all_levels_parent": "07",
+      "elstat_code": "0706",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 33,
+      "name_el": "Δήμος Καλαμαριάς",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΛΑΜΑΡΙΑΣ",
+      "latin_cell": "F1421",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΛΑΜΑΡΙΑΣ (Έδρα: Καλαμαριά,η)",
+      "name_latin": "Municipality of Kalamaria",
+      "all_levels_parent": "07",
+      "elstat_code": "0707",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 34,
+      "name_el": "Δήμος Κορδελιού - Ευόσμου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΟΡΔΕΛΙΟΥ - ΕΥΟΣΜΟΥ",
+      "latin_cell": "F1425",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΟΡΔΕΛΙΟΥ - ΕΥΟΣΜΟΥ (Έδρα: Εύοσμον,το)",
+      "name_latin": "Municipality of Kordelio - Evosmos",
+      "all_levels_parent": "07",
+      "elstat_code": "0708",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 35,
+      "name_el": "Δήμος Λαγκαδά",
+      "source_uppercase": "ΔΗΜΟΣ ΛΑΓΚΑΔΑ",
+      "latin_cell": "F1432",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΑΓΚΑΔΑ (Έδρα: Λαγκαδάς,ο, Ιστορική έδρα: Λαχανάς,ο)",
+      "name_latin": "Municipality of Lagadas",
+      "all_levels_parent": "07",
+      "elstat_code": "0709",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 36,
+      "name_el": "Δήμος Νεάπολης - Συκεών",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΑΠΟΛΗΣ - ΣΥΚΕΩΝ",
+      "latin_cell": "F1518",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΑΠΟΛΗΣ - ΣΥΚΕΩΝ (Έδρα: Συκέαι,αι)",
+      "name_latin": "Municipality of Neapoli - Sykees",
+      "all_levels_parent": "07",
+      "elstat_code": "0710",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 37,
+      "name_el": "Δήμος Παύλου Μελά",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΥΛΟΥ ΜΕΛΑ",
+      "latin_cell": "F1531",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΥΛΟΥ ΜΕΛΑ (Έδρα: Σταυρούπολις,η)",
+      "name_latin": "Municipality of Pavlos Melas",
+      "all_levels_parent": "07",
+      "elstat_code": "0711",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 38,
+      "name_el": "Δήμος Πυλαίας - Χορτιάτη",
+      "source_uppercase": "ΔΗΜΟΣ ΠΥΛΑΙΑΣ - ΧΟΡΤΙΑΤΗ",
+      "latin_cell": "F1541",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΥΛΑΙΑΣ - ΧΟΡΤΙΑΤΗ (Έδρα: Πανόραμα,το, Ιστορική έδρα: Χορτιάτης,ο)",
+      "name_latin": "Municipality of Pylea - Chortiatis",
+      "all_levels_parent": "07",
+      "elstat_code": "0712",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 39,
+      "name_el": "Δήμος Χαλκηδόνος",
+      "source_uppercase": "ΔΗΜΟΣ ΧΑΛΚΗΔΟΝΟΣ",
+      "latin_cell": "F1558",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΑΛΚΗΔΟΝΟΣ (Έδρα: Κουφάλια,τα, Ιστορική έδρα: Γέφυρα,η)",
+      "name_latin": "Municipality of Chalkidona",
+      "all_levels_parent": "07",
+      "elstat_code": "0713",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 40,
+      "name_el": "Δήμος Ωραιοκάστρου",
+      "source_uppercase": "ΔΗΜΟΣ ΩΡΑΙΟΚΑΣΤΡΟΥ",
+      "latin_cell": "F1595",
+      "all_levels_greek": "ΔΗΜΟΣ ΩΡΑΙΟΚΑΣΤΡΟΥ (Έδρα: Ωραιόκαστρον,το)",
+      "name_latin": "Municipality of Oreokastro",
+      "all_levels_parent": "07",
+      "elstat_code": "0714",
+      "regional_unit_elstat_code": "07"
+    },
+    {
+      "source_row": 41,
+      "name_el": "Δήμος Βέροιας",
+      "source_uppercase": "ΔΗΜΟΣ ΒΕΡΟΙΑΣ",
+      "latin_cell": "F1624",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΕΡΟΙΑΣ (Έδρα: Βέροια,η, Ιστορική έδρα: Βεργίνα,η)",
+      "name_latin": "Municipality of Veria",
+      "all_levels_parent": "08",
+      "elstat_code": "0801",
+      "regional_unit_elstat_code": "08"
+    },
+    {
+      "source_row": 42,
+      "name_el": "Δήμος Αλεξάνδρειας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΕΞΑΝΔΡΕΙΑΣ",
+      "latin_cell": "F1706",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΕΞΑΝΔΡΕΙΑΣ (Έδρα: Αλεξάνδρεια,η)",
+      "name_latin": "Municipality of Alexandria",
+      "all_levels_parent": "08",
+      "elstat_code": "0802",
+      "regional_unit_elstat_code": "08"
+    },
+    {
+      "source_row": 43,
+      "name_el": "Δήμος Ηρωικής Πόλεως Νάουσας",
+      "source_uppercase": "ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΠΟΛΕΩΣ ΝΑΟΥΣΑΣ",
+      "latin_cell": "F1771",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΠΟΛΕΩΣ ΝΑΟΥΣΑΣ (Έδρα: Νάουσα,η)",
+      "name_latin": "Municipality of Iroiki Poli Naoussas",
+      "all_levels_parent": "08",
+      "elstat_code": "0803",
+      "regional_unit_elstat_code": "08"
+    },
+    {
+      "source_row": 44,
+      "name_el": "Δήμος Κιλκίς",
+      "source_uppercase": "ΔΗΜΟΣ ΚΙΛΚΙΣ",
+      "latin_cell": "F1814",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΙΛΚΙΣ (Έδρα: Κιλκίς,το, Ιστορική έδρα: Νέα Σάντα,η)",
+      "name_latin": "Municipality of Kilkis",
+      "all_levels_parent": "09",
+      "elstat_code": "0901",
+      "regional_unit_elstat_code": "09"
+    },
+    {
+      "source_row": 45,
+      "name_el": "Δήμος Παιονίας",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΙΟΝΙΑΣ",
+      "latin_cell": "F1989",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΙΟΝΙΑΣ (Έδρα: Πολύκαστρον,το, Ιστορική έδρα: Γουμένισσα,η)",
+      "name_latin": "Municipality of Peonia",
+      "all_levels_parent": "09",
+      "elstat_code": "0902",
+      "regional_unit_elstat_code": "09"
+    },
+    {
+      "source_row": 46,
+      "name_el": "Δήμος Έδεσσας",
+      "source_uppercase": "ΔΗΜΟΣ ΕΔΕΣΣΑΣ",
+      "latin_cell": "F2080",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΔΕΣΣΑΣ (Έδρα: Έδεσσα,η)",
+      "name_latin": "Municipality of Edessa",
+      "all_levels_parent": "10",
+      "elstat_code": "1001",
+      "regional_unit_elstat_code": "10"
+    },
+    {
+      "source_row": 47,
+      "name_el": "Δήμος Αλμωπίας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΜΩΠΙΑΣ",
+      "latin_cell": "F2129",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΜΩΠΙΑΣ (Έδρα: Αριδαία,η)",
+      "name_latin": "Municipality of Almopia",
+      "all_levels_parent": "10",
+      "elstat_code": "1002",
+      "regional_unit_elstat_code": "10"
+    },
+    {
+      "source_row": 48,
+      "name_el": "Δήμος Πέλλας",
+      "source_uppercase": "ΔΗΜΟΣ ΠΕΛΛΑΣ",
+      "latin_cell": "F2202",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΕΛΛΑΣ (Έδρα: Γιαννιτσά,τα, Ιστορική έδρα: Πέλλα,η)",
+      "name_latin": "Municipality of Pella",
+      "all_levels_parent": "10",
+      "elstat_code": "1003",
+      "regional_unit_elstat_code": "10"
+    },
+    {
+      "source_row": 49,
+      "name_el": "Δήμος Σκύδρας",
+      "source_uppercase": "ΔΗΜΟΣ ΣΚΥΔΡΑΣ",
+      "latin_cell": "F2274",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΚΥΔΡΑΣ (Έδρα: Σκύδρα,η)",
+      "name_latin": "Municipality of Skydra",
+      "all_levels_parent": "10",
+      "elstat_code": "1004",
+      "regional_unit_elstat_code": "10"
+    },
+    {
+      "source_row": 50,
+      "name_el": "Δήμος Κατερίνης",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΤΕΡΙΝΗΣ",
+      "latin_cell": "F2317",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΤΕΡΙΝΗΣ (Έδρα: Κατερίνη,η)",
+      "name_latin": "Municipality of Katerini",
+      "all_levels_parent": "11",
+      "elstat_code": "1101",
+      "regional_unit_elstat_code": "11"
+    },
+    {
+      "source_row": 51,
+      "name_el": "Δήμος Δίου - Ολύμπου",
+      "source_uppercase": "ΔΗΜΟΣ ΔΙΟΥ - ΟΛΥΜΠΟΥ",
+      "latin_cell": "F2400",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΙΟΥ - ΟΛΥΜΠΟΥ (Έδρα: Λιτόχωρον,το, Ιστορική έδρα: Δίον,το)",
+      "name_latin": "Municipality of Dion - Olympos",
+      "all_levels_parent": "11",
+      "elstat_code": "1102",
+      "regional_unit_elstat_code": "11"
+    },
+    {
+      "source_row": 52,
+      "name_el": "Δήμος Πύδνας - Κολινδρού",
+      "source_uppercase": "ΔΗΜΟΣ ΠΥΔΝΑΣ - ΚΟΛΙΝΔΡΟΥ",
+      "latin_cell": "F2439",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΥΔΝΑΣ - ΚΟΛΙΝΔΡΟΥ (Έδρα: Αιγίνιον,το, Ιστορική έδρα: Κολινδρός,ο)",
+      "name_latin": "Municipality of Pydna - Kolindros",
+      "all_levels_parent": "11",
+      "elstat_code": "1103",
+      "regional_unit_elstat_code": "11"
+    },
+    {
+      "source_row": 53,
+      "name_el": "Δήμος Σερρών",
+      "source_uppercase": "ΔΗΜΟΣ ΣΕΡΡΩΝ",
+      "latin_cell": "F2479",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΕΡΡΩΝ (Έδρα: Σέρραι,αι)",
+      "name_latin": "Municipality of Serres",
+      "all_levels_parent": "12",
+      "elstat_code": "1201",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 54,
+      "name_el": "Δήμος Αμφίπολης",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΦΙΠΟΛΗΣ",
+      "latin_cell": "F2543",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΦΙΠΟΛΗΣ (Έδρα: Ροδολίβος,το)",
+      "name_latin": "Municipality of Amfipoli",
+      "all_levels_parent": "12",
+      "elstat_code": "1202",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 55,
+      "name_el": "Δήμος Βισαλτίας",
+      "source_uppercase": "ΔΗΜΟΣ ΒΙΣΑΛΤΙΑΣ",
+      "latin_cell": "F2585",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΙΣΑΛΤΙΑΣ (Έδρα: Νιγρίτα,η)",
+      "name_latin": "Municipality of Vissaltia",
+      "all_levels_parent": "12",
+      "elstat_code": "1203",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 56,
+      "name_el": "Δήμος Εμμανουήλ Παππά",
+      "source_uppercase": "ΔΗΜΟΣ ΕΜΜΑΝΟΥΗΛ ΠΑΠΠΑ",
+      "latin_cell": "F2646",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΜΜΑΝΟΥΗΛ ΠΑΠΠΑ (Έδρα: Χρυσόν,το)",
+      "name_latin": "Municipality of Emmanuel Pappas",
+      "all_levels_parent": "12",
+      "elstat_code": "1204",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 57,
+      "name_el": "Δήμος Ηρακλείας",
+      "source_uppercase": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΑΣ",
+      "latin_cell": "F2682",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΑΣ (Έδρα: Ηράκλεια,η)",
+      "name_latin": "Municipality of Iraklia",
+      "all_levels_parent": "12",
+      "elstat_code": "1205",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 58,
+      "name_el": "Δήμος Νέας Ζίχνης",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΑΣ ΖΙΧΝΗΣ",
+      "latin_cell": "F2733",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΑΣ ΖΙΧΝΗΣ (Έδρα: Νέα Ζίχνη,η)",
+      "name_latin": "Municipality of Nea Zichni",
+      "all_levels_parent": "12",
+      "elstat_code": "1206",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 59,
+      "name_el": "Δήμος Σιντικής",
+      "source_uppercase": "ΔΗΜΟΣ ΣΙΝΤΙΚΗΣ",
+      "latin_cell": "F2777",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΙΝΤΙΚΗΣ (Έδρα: Σιδηρόκαστρον,το)",
+      "name_latin": "Municipality of Sintiki",
+      "all_levels_parent": "12",
+      "elstat_code": "1207",
+      "regional_unit_elstat_code": "12"
+    },
+    {
+      "source_row": 60,
+      "name_el": "Δήμος Πολυγύρου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΟΛΥΓΥΡΟΥ",
+      "latin_cell": "F2855",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΟΛΥΓΥΡΟΥ (Έδρα: Πολύγυρος,ο)",
+      "name_latin": "Municipality of Polygyros",
+      "all_levels_parent": "13",
+      "elstat_code": "1301",
+      "regional_unit_elstat_code": "13"
+    },
+    {
+      "source_row": 61,
+      "name_el": "Δήμος Αριστοτέλη",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΙΣΤΟΤΕΛΗ",
+      "latin_cell": "F2914",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΙΣΤΟΤΕΛΗ (Έδρα: Ιερισσός,η, Ιστορική έδρα: Αρναία,η)",
+      "name_latin": "Municipality of Aristotelis",
+      "all_levels_parent": "13",
+      "elstat_code": "1302",
+      "regional_unit_elstat_code": "13"
+    },
+    {
+      "source_row": 62,
+      "name_el": "Δήμος Κασσάνδρας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΣΣΑΝΔΡΑΣ",
+      "latin_cell": "F2970",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΣΣΑΝΔΡΑΣ (Έδρα: Κασσάνδρεια,η)",
+      "name_latin": "Municipality of Kassandra",
+      "all_levels_parent": "13",
+      "elstat_code": "1303",
+      "regional_unit_elstat_code": "13"
+    },
+    {
+      "source_row": 63,
+      "name_el": "Δήμος Νέας Προποντίδας",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΑΣ ΠΡΟΠΟΝΤΙΔΑΣ",
+      "latin_cell": "F3023",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΑΣ ΠΡΟΠΟΝΤΙΔΑΣ (Έδρα: Νέα Μουδανιά,τα)",
+      "name_latin": "Municipality of Nea Propontida",
+      "all_levels_parent": "13",
+      "elstat_code": "1304",
+      "regional_unit_elstat_code": "13"
+    },
+    {
+      "source_row": 64,
+      "name_el": "Δήμος Σιθωνίας",
+      "source_uppercase": "ΔΗΜΟΣ ΣΙΘΩΝΙΑΣ",
+      "latin_cell": "F3078",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΙΘΩΝΙΑΣ (Έδρα: Νικήτη,η)",
+      "name_latin": "Municipality of Sithonia",
+      "all_levels_parent": "13",
+      "elstat_code": "1305",
+      "regional_unit_elstat_code": "13"
+    },
+    {
+      "source_row": 65,
+      "name_el": "Δήμος Κοζάνης",
+      "source_uppercase": "ΔΗΜΟΣ ΚΟΖΑΝΗΣ",
+      "latin_cell": "F3175",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΟΖΑΝΗΣ (Έδρα: Κοζάνη,η, Ιστορική έδρα: Αιανή,η)",
+      "name_latin": "Municipality of Kozani",
+      "all_levels_parent": "14",
+      "elstat_code": "1401",
+      "regional_unit_elstat_code": "14"
+    },
+    {
+      "source_row": 66,
+      "name_el": "Δήμος Βελβεντού",
+      "source_uppercase": "ΔΗΜΟΣ ΒΕΛΒΕΝΤΟΥ",
+      "latin_cell": "F3315",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΕΛΒΕΝΤΟΥ (Έδρα: Βελβεντός,ο)",
+      "name_latin": "Municipality of Velvendos",
+      "all_levels_parent": "14",
+      "elstat_code": "1402",
+      "regional_unit_elstat_code": "14"
+    },
+    {
+      "source_row": 67,
+      "name_el": "Δήμος Βοΐου",
+      "source_uppercase": "ΔΗΜΟΣ ΒΟΪΟΥ",
+      "latin_cell": "F3326",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΟΪΟΥ (Έδρα: Σιάτιστα,η, Ιστορική έδρα: Νεάπολις,η)",
+      "name_latin": "Municipality of Voio",
+      "all_levels_parent": "14",
+      "elstat_code": "1403",
+      "regional_unit_elstat_code": "14"
+    },
+    {
+      "source_row": 68,
+      "name_el": "Δήμος Εορδαίας",
+      "source_uppercase": "ΔΗΜΟΣ ΕΟΡΔΑΙΑΣ",
+      "latin_cell": "F3470",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΟΡΔΑΙΑΣ (Έδρα: Πτολεμαΐς,η)",
+      "name_latin": "Municipality of Eordea",
+      "all_levels_parent": "14",
+      "elstat_code": "1404",
+      "regional_unit_elstat_code": "14"
+    },
+    {
+      "source_row": 69,
+      "name_el": "Δήμος Σερβίων",
+      "source_uppercase": "ΔΗΜΟΣ ΣΕΡΒΙΩΝ",
+      "latin_cell": "F3534",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΕΡΒΙΩΝ (Έδρα: Σέρβια,τα)",
+      "name_latin": "Municipality of Servia",
+      "all_levels_parent": "14",
+      "elstat_code": "1405",
+      "regional_unit_elstat_code": "14"
+    },
+    {
+      "source_row": 70,
+      "name_el": "Δήμος Γρεβενών",
+      "source_uppercase": "ΔΗΜΟΣ ΓΡΕΒΕΝΩΝ",
+      "latin_cell": "F3586",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΡΕΒΕΝΩΝ (Έδρα: Γρεβενά,τα)",
+      "name_latin": "Municipality of Grevena",
+      "all_levels_parent": "15",
+      "elstat_code": "1501",
+      "regional_unit_elstat_code": "15"
+    },
+    {
+      "source_row": 71,
+      "name_el": "Δήμος Δεσκάτης",
+      "source_uppercase": "ΔΗΜΟΣ ΔΕΣΚΑΤΗΣ",
+      "latin_cell": "F3759",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΕΣΚΑΤΗΣ (Έδρα: Δεσκάτη,η)",
+      "name_latin": "Municipality of Deskati",
+      "all_levels_parent": "15",
+      "elstat_code": "1502",
+      "regional_unit_elstat_code": "15"
+    },
+    {
+      "source_row": 72,
+      "name_el": "Δήμος Καστοριάς",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΣΤΟΡΙΑΣ",
+      "latin_cell": "F3786",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΣΤΟΡΙΑΣ (Έδρα: Καστοριά,η)",
+      "name_latin": "Municipality of Kastoria",
+      "all_levels_parent": "16",
+      "elstat_code": "1601",
+      "regional_unit_elstat_code": "16"
+    },
+    {
+      "source_row": 73,
+      "name_el": "Δήμος Άργους Ορεστικού",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΓΟΥΣ ΟΡΕΣΤΙΚΟΥ",
+      "latin_cell": "F3892",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΓΟΥΣ ΟΡΕΣΤΙΚΟΥ (Έδρα: Άργος Ορεστικόν,το)",
+      "name_latin": "Municipality of Arghos Orestiko",
+      "all_levels_parent": "16",
+      "elstat_code": "1602",
+      "regional_unit_elstat_code": "16"
+    },
+    {
+      "source_row": 74,
+      "name_el": "Δήμος Νεστορίου",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΣΤΟΡΙΟΥ",
+      "latin_cell": "F3946",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΣΤΟΡΙΟΥ (Έδρα: Νεστόριον,το)",
+      "name_latin": "Municipality of Nestorio",
+      "all_levels_parent": "16",
+      "elstat_code": "1603",
+      "regional_unit_elstat_code": "16"
+    },
+    {
+      "source_row": 75,
+      "name_el": "Δήμος Φλώρινας",
+      "source_uppercase": "ΔΗΜΟΣ ΦΛΩΡΙΝΑΣ",
+      "latin_cell": "F3988",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΛΩΡΙΝΑΣ (Έδρα: Φλώρινα,η)",
+      "name_latin": "Municipality of Florina",
+      "all_levels_parent": "17",
+      "elstat_code": "1701",
+      "regional_unit_elstat_code": "17"
+    },
+    {
+      "source_row": 76,
+      "name_el": "Δήμος Αμυνταίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΥΝΤΑΙΟΥ",
+      "latin_cell": "F4093",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΥΝΤΑΙΟΥ (Έδρα: Αμύνταιον,το, Ιστορική έδρα: Νυμφαίον,το)",
+      "name_latin": "Municipality of Amynteo",
+      "all_levels_parent": "17",
+      "elstat_code": "1702",
+      "regional_unit_elstat_code": "17"
+    },
+    {
+      "source_row": 77,
+      "name_el": "Δήμος Πρεσπών",
+      "source_uppercase": "ΔΗΜΟΣ ΠΡΕΣΠΩΝ",
+      "latin_cell": "F4155",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΡΕΣΠΩΝ (Έδρα: Λαιμός,ο)",
+      "name_latin": "Municipality of Prespes",
+      "all_levels_parent": "17",
+      "elstat_code": "1703",
+      "regional_unit_elstat_code": "17"
+    },
+    {
+      "source_row": 78,
+      "name_el": "Δήμος Ιωαννιτών",
+      "source_uppercase": "ΔΗΜΟΣ ΙΩΑΝΝΙΤΩΝ",
+      "latin_cell": "F4197",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΩΑΝΝΙΤΩΝ (Έδρα: Ιωάννινα,τα)",
+      "name_latin": "Municipality of Ioannina",
+      "all_levels_parent": "18",
+      "elstat_code": "1801",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 79,
+      "name_el": "Δήμος Βορείων Τζουμέρκων",
+      "source_uppercase": "ΔΗΜΟΣ ΒΟΡΕΙΩΝ ΤΖΟΥΜΕΡΚΩΝ",
+      "latin_cell": "F4308",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΟΡΕΙΩΝ ΤΖΟΥΜΕΡΚΩΝ (Έδρα: Πράμαντα,τα)",
+      "name_latin": "Municipality of Voria Tzoumerka",
+      "all_levels_parent": "18",
+      "elstat_code": "1802",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 80,
+      "name_el": "Δήμος Δωδώνης",
+      "source_uppercase": "ΔΗΜΟΣ ΔΩΔΩΝΗΣ",
+      "latin_cell": "F4384",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΩΔΩΝΗΣ (Έδρα: Αγία Κυριακή,η)",
+      "name_latin": "Municipality of Dodoni",
+      "all_levels_parent": "18",
+      "elstat_code": "1803",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 81,
+      "name_el": "Δήμος Ζαγορίου",
+      "source_uppercase": "ΔΗΜΟΣ ΖΑΓΟΡΙΟΥ",
+      "latin_cell": "F4554",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΑΓΟΡΙΟΥ (Έδρα: Ασπράγγελοι,οι)",
+      "name_latin": "Municipality of Zagori",
+      "all_levels_parent": "18",
+      "elstat_code": "1804",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 82,
+      "name_el": "Δήμος Ζίτσας",
+      "source_uppercase": "ΔΗΜΟΣ ΖΙΤΣΑΣ",
+      "latin_cell": "F4658",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΙΤΣΑΣ (Έδρα: Ελεούσα,η)",
+      "name_latin": "Municipality of Zitsa",
+      "all_levels_parent": "18",
+      "elstat_code": "1805",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 83,
+      "name_el": "Δήμος Κόνιτσας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΟΝΙΤΣΑΣ",
+      "latin_cell": "F4799",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΟΝΙΤΣΑΣ (Έδρα: Κόνιτσα,η)",
+      "name_latin": "Municipality of Konitsa",
+      "all_levels_parent": "18",
+      "elstat_code": "1806",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 84,
+      "name_el": "Δήμος Μετσόβου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΤΣΟΒΟΥ",
+      "latin_cell": "F4891",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΤΣΟΒΟΥ (Έδρα: Μέτσοβον,το)",
+      "name_latin": "Municipality of Metsovo",
+      "all_levels_parent": "18",
+      "elstat_code": "1807",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 85,
+      "name_el": "Δήμος Πωγωνίου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΩΓΩΝΙΟΥ",
+      "latin_cell": "F4938",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΩΓΩΝΙΟΥ (Έδρα: Καλπάκιον,το, Ιστορική έδρα: Δελβινάκιον,το)",
+      "name_latin": "Municipality of Pogonio",
+      "all_levels_parent": "18",
+      "elstat_code": "1808",
+      "regional_unit_elstat_code": "18"
+    },
+    {
+      "source_row": 86,
+      "name_el": "Δήμος Αρταίων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΤΑΙΩΝ",
+      "latin_cell": "F5064",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΤΑΙΩΝ (Έδρα: Άρτα,η)",
+      "name_latin": "Municipality of Arta",
+      "all_levels_parent": "19",
+      "elstat_code": "1901",
+      "regional_unit_elstat_code": "19"
+    },
+    {
+      "source_row": 87,
+      "name_el": "Δήμος Γεωργίου Καραϊσκάκη",
+      "source_uppercase": "ΔΗΜΟΣ ΓΕΩΡΓΙΟΥ ΚΑΡΑΪΣΚΑΚΗ",
+      "latin_cell": "F5172",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΕΩΡΓΙΟΥ ΚΑΡΑΪΣΚΑΚΗ (Έδρα: Άνω Καλεντίνη,η, Ιστορική έδρα: Πηγαί,αι)",
+      "name_latin": "Municipality of Georgios Karaiskakis",
+      "all_levels_parent": "19",
+      "elstat_code": "1902",
+      "regional_unit_elstat_code": "19"
+    },
+    {
+      "source_row": 88,
+      "name_el": "Δήμος Κεντρικών Τζουμέρκων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΕΝΤΡΙΚΩΝ ΤΖΟΥΜΕΡΚΩΝ",
+      "latin_cell": "F5278",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΕΝΤΡΙΚΩΝ ΤΖΟΥΜΕΡΚΩΝ (Έδρα: Βουργαρέλι,το)",
+      "name_latin": "Municipality of Kentrika Tzoumerka",
+      "all_levels_parent": "19",
+      "elstat_code": "1903",
+      "regional_unit_elstat_code": "19"
+    },
+    {
+      "source_row": 89,
+      "name_el": "Δήμος Νικολάου Σκουφά",
+      "source_uppercase": "ΔΗΜΟΣ ΝΙΚΟΛΑΟΥ ΣΚΟΥΦΑ",
+      "latin_cell": "F5402",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΙΚΟΛΑΟΥ ΣΚΟΥΦΑ (Έδρα: Πέτα,το, Ιστορική έδρα: Κομμένον,το)",
+      "name_latin": "Municipality of Nikolaos Skoufas",
+      "all_levels_parent": "19",
+      "elstat_code": "1904",
+      "regional_unit_elstat_code": "19"
+    },
+    {
+      "source_row": 90,
+      "name_el": "Δήμος Ηγουμενίτσας",
+      "source_uppercase": "ΔΗΜΟΣ ΗΓΟΥΜΕΝΙΤΣΑΣ",
+      "latin_cell": "F5452",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΓΟΥΜΕΝΙΤΣΑΣ (Έδρα: Ηγουμενίτσα,η)",
+      "name_latin": "Municipality of Igoumenitsa",
+      "all_levels_parent": "20",
+      "elstat_code": "2001",
+      "regional_unit_elstat_code": "20"
+    },
+    {
+      "source_row": 91,
+      "name_el": "Δήμος Σουλίου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΟΥΛΙΟΥ",
+      "latin_cell": "F5537",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΟΥΛΙΟΥ (Έδρα: Παραμυθιά,η, Ιστορική έδρα: Σαμονίδα,η)",
+      "name_latin": "Municipality of Souli",
+      "all_levels_parent": "20",
+      "elstat_code": "2002",
+      "regional_unit_elstat_code": "20"
+    },
+    {
+      "source_row": 92,
+      "name_el": "Δήμος Φιλιατών",
+      "source_uppercase": "ΔΗΜΟΣ ΦΙΛΙΑΤΩΝ",
+      "latin_cell": "F5622",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΙΛΙΑΤΩΝ (Έδρα: Φιλιάτες,οι)",
+      "name_latin": "Municipality of Filiates",
+      "all_levels_parent": "20",
+      "elstat_code": "2003",
+      "regional_unit_elstat_code": "20"
+    },
+    {
+      "source_row": 93,
+      "name_el": "Δήμος Πρέβεζας",
+      "source_uppercase": "ΔΗΜΟΣ ΠΡΕΒΕΖΑΣ",
+      "latin_cell": "F5745",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΡΕΒΕΖΑΣ (Έδρα: Πρέβεζα,η)",
+      "name_latin": "Municipality of Preveza",
+      "all_levels_parent": "21",
+      "elstat_code": "2101",
+      "regional_unit_elstat_code": "21"
+    },
+    {
+      "source_row": 94,
+      "name_el": "Δήμος Ζηρού",
+      "source_uppercase": "ΔΗΜΟΣ ΖΗΡΟΥ",
+      "latin_cell": "F5820",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΗΡΟΥ (Έδρα: Φιλιππιάς,η)",
+      "name_latin": "Municipality of Ziros",
+      "all_levels_parent": "21",
+      "elstat_code": "2102",
+      "regional_unit_elstat_code": "21"
+    },
+    {
+      "source_row": 95,
+      "name_el": "Δήμος Πάργας",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΡΓΑΣ",
+      "latin_cell": "F5896",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΡΓΑΣ (Έδρα: Καναλλάκιον,το, Ιστορική έδρα: Πάργα)",
+      "name_latin": "Municipality of Parga",
+      "all_levels_parent": "21",
+      "elstat_code": "2103",
+      "regional_unit_elstat_code": "21"
+    },
+    {
+      "source_row": 96,
+      "name_el": "Δήμος Λαρισαίων",
+      "source_uppercase": "ΔΗΜΟΣ ΛΑΡΙΣΑΙΩΝ",
+      "latin_cell": "F5973",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΑΡΙΣΑΙΩΝ (Έδρα: Λάρισα,η)",
+      "name_latin": "Municipality of Larissa",
+      "all_levels_parent": "22",
+      "elstat_code": "2201",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 97,
+      "name_el": "Δήμος Αγιάς",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΑΣ",
+      "latin_cell": "F6006",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΑΣ (Έδρα: Αγιά,η)",
+      "name_latin": "Municipality of Aghia",
+      "all_levels_parent": "22",
+      "elstat_code": "2202",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 98,
+      "name_el": "Δήμος Ελασσόνας",
+      "source_uppercase": "ΔΗΜΟΣ ΕΛΑΣΣΟΝΑΣ",
+      "latin_cell": "F6079",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΛΑΣΣΟΝΑΣ (Έδρα: Ελασσών,η)",
+      "name_latin": "Municipality of Elassona",
+      "all_levels_parent": "22",
+      "elstat_code": "2203",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 99,
+      "name_el": "Δήμος Κιλελέρ",
+      "source_uppercase": "ΔΗΜΟΣ ΚΙΛΕΛΕΡ",
+      "latin_cell": "F6187",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΙΛΕΛΕΡ (Έδρα: Νίκαια,η, Ιστορική έδρα: Κιλελέρ,το)",
+      "name_latin": "Municipality of Kileler",
+      "all_levels_parent": "22",
+      "elstat_code": "2204",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 100,
+      "name_el": "Δήμος Τεμπών",
+      "source_uppercase": "ΔΗΜΟΣ ΤΕΜΠΩΝ",
+      "latin_cell": "F6280",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΕΜΠΩΝ (Έδρα: Μακρυχώριον,το, Ιστορική έδρα: Αμπελάκια,τα)",
+      "name_latin": "Municipality of Tempi",
+      "all_levels_parent": "22",
+      "elstat_code": "2205",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 101,
+      "name_el": "Δήμος Τυρνάβου",
+      "source_uppercase": "ΔΗΜΟΣ ΤΥΡΝΑΒΟΥ",
+      "latin_cell": "F6339",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΥΡΝΑΒΟΥ (Έδρα: Τύρναβος,ο)",
+      "name_latin": "Municipality of Tyrnavos",
+      "all_levels_parent": "22",
+      "elstat_code": "2206",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 102,
+      "name_el": "Δήμος Φαρσάλων",
+      "source_uppercase": "ΔΗΜΟΣ ΦΑΡΣΑΛΩΝ",
+      "latin_cell": "F6367",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΑΡΣΑΛΩΝ (Έδρα: Φάρσαλα,τα)",
+      "name_latin": "Municipality of Farsala",
+      "all_levels_parent": "22",
+      "elstat_code": "2207",
+      "regional_unit_elstat_code": "22"
+    },
+    {
+      "source_row": 103,
+      "name_el": "Δήμος Καρδίτσας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΡΔΙΤΣΑΣ",
+      "latin_cell": "F6457",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΡΔΙΤΣΑΣ (Έδρα: Καρδίτσα,η)",
+      "name_latin": "Municipality of Karditsa",
+      "all_levels_parent": "23",
+      "elstat_code": "2301",
+      "regional_unit_elstat_code": "23"
+    },
+    {
+      "source_row": 104,
+      "name_el": "Δήμος Αργιθέας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΓΙΘΕΑΣ",
+      "latin_cell": "F6548",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΓΙΘΕΑΣ (Έδρα: Ανθηρόν,το)",
+      "name_latin": "Municipality of Argithea",
+      "all_levels_parent": "23",
+      "elstat_code": "2302",
+      "regional_unit_elstat_code": "23"
+    },
+    {
+      "source_row": 105,
+      "name_el": "Δήμος Λίμνης Πλαστήρα",
+      "source_uppercase": "ΔΗΜΟΣ ΛΙΜΝΗΣ ΠΛΑΣΤΗΡΑ",
+      "latin_cell": "F6645",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΙΜΝΗΣ ΠΛΑΣΤΗΡΑ (Έδρα: Μορφοβούνιον,το)",
+      "name_latin": "Municipality of Limni Plastira",
+      "all_levels_parent": "23",
+      "elstat_code": "2303",
+      "regional_unit_elstat_code": "23"
+    },
+    {
+      "source_row": 106,
+      "name_el": "Δήμος Μουζακίου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΟΥΖΑΚΙΟΥ",
+      "latin_cell": "F6691",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΟΥΖΑΚΙΟΥ (Έδρα: Μουζάκιον,το)",
+      "name_latin": "Municipality of Mouzaki",
+      "all_levels_parent": "23",
+      "elstat_code": "2304",
+      "regional_unit_elstat_code": "23"
+    },
+    {
+      "source_row": 107,
+      "name_el": "Δήμος Παλαμά",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΛΑΜΑ",
+      "latin_cell": "F6786",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΛΑΜΑ (Έδρα: Παλαμάς,ο)",
+      "name_latin": "Municipality of Palamas",
+      "all_levels_parent": "23",
+      "elstat_code": "2305",
+      "regional_unit_elstat_code": "23"
+    },
+    {
+      "source_row": 108,
+      "name_el": "Δήμος Σοφάδων",
+      "source_uppercase": "ΔΗΜΟΣ ΣΟΦΑΔΩΝ",
+      "latin_cell": "F6837",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΟΦΑΔΩΝ (Έδρα: Σοφάδες,οι, Ιστορική έδρα: Ρεντίνα,η)",
+      "name_latin": "Municipality of Sofades",
+      "all_levels_parent": "23",
+      "elstat_code": "2306",
+      "regional_unit_elstat_code": "23"
+    },
+    {
+      "source_row": 109,
+      "name_el": "Δήμος Βόλου",
+      "source_uppercase": "ΔΗΜΟΣ ΒΟΛΟΥ",
+      "latin_cell": "F6914",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΟΛΟΥ (Έδρα: Βόλος,ο)",
+      "name_latin": "Municipality of Volos",
+      "all_levels_parent": "24",
+      "elstat_code": "2401",
+      "regional_unit_elstat_code": "24"
+    },
+    {
+      "source_row": 110,
+      "name_el": "Δήμος Αλμυρού",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΜΥΡΟΥ",
+      "latin_cell": "F6994",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΜΥΡΟΥ (Έδρα: Αλμυρός,ο)",
+      "name_latin": "Municipality of Almyros",
+      "all_levels_parent": "24",
+      "elstat_code": "2402",
+      "regional_unit_elstat_code": "24"
+    },
+    {
+      "source_row": 111,
+      "name_el": "Δήμος Ζαγοράς - Μουρεσίου",
+      "source_uppercase": "ΔΗΜΟΣ ΖΑΓΟΡΑΣ - ΜΟΥΡΕΣΙΟΥ",
+      "latin_cell": "F7061",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΑΓΟΡΑΣ - ΜΟΥΡΕΣΙΟΥ (Έδρα: Ζαγορά,η)",
+      "name_latin": "Municipality of Zagora - Mouressio",
+      "all_levels_parent": "24",
+      "elstat_code": "2403",
+      "regional_unit_elstat_code": "24"
+    },
+    {
+      "source_row": 112,
+      "name_el": "Δήμος Νοτίου Πηλίου",
+      "source_uppercase": "ΔΗΜΟΣ ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+      "latin_cell": "F7095",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΟΤΙΟΥ ΠΗΛΙΟΥ (Έδρα: Αργαλαστή,η, Ιστορική έδρα: Τρικέριον,το)",
+      "name_latin": "Municipality of Notio Pelio",
+      "all_levels_parent": "24",
+      "elstat_code": "2404",
+      "regional_unit_elstat_code": "24"
+    },
+    {
+      "source_row": 113,
+      "name_el": "Δήμος Ρήγα Φεραίου",
+      "source_uppercase": "ΔΗΜΟΣ ΡΗΓΑ ΦΕΡΑΙΟΥ",
+      "latin_cell": "F7185",
+      "all_levels_greek": "ΔΗΜΟΣ ΡΗΓΑ ΦΕΡΑΙΟΥ (Έδρα: Βελεστίνον,το)",
+      "name_latin": "Municipality of Rigas Fereos",
+      "all_levels_parent": "24",
+      "elstat_code": "2405",
+      "regional_unit_elstat_code": "24"
+    },
+    {
+      "source_row": 114,
+      "name_el": "Δήμος Σκιάθου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΚΙΑΘΟΥ",
+      "latin_cell": "F7220",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΚΙΑΘΟΥ (Έδρα: Σκίαθος,η)",
+      "name_latin": "Municipality of Skiathos",
+      "all_levels_parent": "25",
+      "elstat_code": "2501",
+      "regional_unit_elstat_code": "25"
+    },
+    {
+      "source_row": 115,
+      "name_el": "Δήμος Αλοννήσου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΟΝΝΗΣΟΥ",
+      "latin_cell": "F7237",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΟΝΝΗΣΟΥ (Έδρα: Πατητήριον,το)",
+      "name_latin": "Municipality of Alonnissos",
+      "all_levels_parent": "25",
+      "elstat_code": "2502",
+      "regional_unit_elstat_code": "25"
+    },
+    {
+      "source_row": 116,
+      "name_el": "Δήμος Σκοπέλου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΚΟΠΕΛΟΥ",
+      "latin_cell": "F7257",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΚΟΠΕΛΟΥ (Έδρα: Σκόπελος,η)",
+      "name_latin": "Municipality of Skopelos",
+      "all_levels_parent": "25",
+      "elstat_code": "2503",
+      "regional_unit_elstat_code": "25"
+    },
+    {
+      "source_row": 117,
+      "name_el": "Δήμος Τρικκαίων",
+      "source_uppercase": "ΔΗΜΟΣ ΤΡΙΚΚΑΙΩΝ",
+      "latin_cell": "F7274",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΡΙΚΚΑΙΩΝ (Έδρα: Τρίκαλα,τα)",
+      "name_latin": "Municipality of Trikala",
+      "all_levels_parent": "26",
+      "elstat_code": "2601",
+      "regional_unit_elstat_code": "26"
+    },
+    {
+      "source_row": 118,
+      "name_el": "Δήμος Μετεώρων",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΤΕΩΡΩΝ",
+      "latin_cell": "F7366",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΤΕΩΡΩΝ (Έδρα: Καλαμπάκα,η)",
+      "name_latin": "Municipality of Meteora",
+      "all_levels_parent": "26",
+      "elstat_code": "2602",
+      "regional_unit_elstat_code": "26"
+    },
+    {
+      "source_row": 119,
+      "name_el": "Δήμος Πύλης",
+      "source_uppercase": "ΔΗΜΟΣ ΠΥΛΗΣ",
+      "latin_cell": "F7508",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΥΛΗΣ (Έδρα: Πύλη,η)",
+      "name_latin": "Municipality of Pyli",
+      "all_levels_parent": "26",
+      "elstat_code": "2603",
+      "regional_unit_elstat_code": "26"
+    },
+    {
+      "source_row": 120,
+      "name_el": "Δήμος Φαρκαδόνας",
+      "source_uppercase": "ΔΗΜΟΣ ΦΑΡΚΑΔΟΝΑΣ",
+      "latin_cell": "F7648",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΑΡΚΑΔΟΝΑΣ (Έδρα: Φαρκαδών,η)",
+      "name_latin": "Municipality of Farkadona",
+      "all_levels_parent": "26",
+      "elstat_code": "2604",
+      "regional_unit_elstat_code": "26"
+    },
+    {
+      "source_row": 121,
+      "name_el": "Δήμος Λαμιέων",
+      "source_uppercase": "ΔΗΜΟΣ ΛΑΜΙΕΩΝ",
+      "latin_cell": "F7690",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΑΜΙΕΩΝ (Έδρα: Λαμία,η)",
+      "name_latin": "Municipality of Lamia",
+      "all_levels_parent": "27",
+      "elstat_code": "2701",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 122,
+      "name_el": "Δήμος Αμφίκλειας - Ελάτειας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΦΙΚΛΕΙΑΣ - ΕΛΑΤΕΙΑΣ",
+      "latin_cell": "F7808",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΦΙΚΛΕΙΑΣ - ΕΛΑΤΕΙΑΣ (Έδρα: Κάτω Τιθορέα,η)",
+      "name_latin": "Municipality of Amfiklia - Elatia",
+      "all_levels_parent": "27",
+      "elstat_code": "2702",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 123,
+      "name_el": "Δήμος Δομοκού",
+      "source_uppercase": "ΔΗΜΟΣ ΔΟΜΟΚΟΥ",
+      "latin_cell": "F7853",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΟΜΟΚΟΥ (Έδρα: Δομοκός,ο)",
+      "name_latin": "Municipality of Domokos",
+      "all_levels_parent": "27",
+      "elstat_code": "2703",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 124,
+      "name_el": "Δήμος Καμένων Βούρλων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΜΕΝΩΝ ΒΟΥΡΛΩΝ",
+      "latin_cell": "F7926",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΜΕΝΩΝ ΒΟΥΡΛΩΝ (Έδρα: Καμένα Βούρλα,τα)",
+      "name_latin": "Municipality of Kamena Vourla",
+      "all_levels_parent": "27",
+      "elstat_code": "2704",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 125,
+      "name_el": "Δήμος Λοκρών",
+      "source_uppercase": "ΔΗΜΟΣ ΛΟΚΡΩΝ",
+      "latin_cell": "F7971",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΟΚΡΩΝ (Έδρα: Αταλάντη,η)",
+      "name_latin": "Municipality of Lokri",
+      "all_levels_parent": "27",
+      "elstat_code": "2705",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 126,
+      "name_el": "Δήμος Μακρακώμης",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΚΡΑΚΩΜΗΣ",
+      "latin_cell": "F8022",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΚΡΑΚΩΜΗΣ (Έδρα: Σπερχειάς,η)",
+      "name_latin": "Municipality of Makrakomi",
+      "all_levels_parent": "27",
+      "elstat_code": "2706",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 127,
+      "name_el": "Δήμος Στυλίδος",
+      "source_uppercase": "ΔΗΜΟΣ ΣΤΥΛΙΔΟΣ",
+      "latin_cell": "F8144",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΤΥΛΙΔΟΣ (Έδρα: Στυλίς,η)",
+      "name_latin": "Municipality of Stylida",
+      "all_levels_parent": "27",
+      "elstat_code": "2707",
+      "regional_unit_elstat_code": "27"
+    },
+    {
+      "source_row": 128,
+      "name_el": "Δήμος Λεβαδέων",
+      "source_uppercase": "ΔΗΜΟΣ ΛΕΒΑΔΕΩΝ",
+      "latin_cell": "F8204",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΕΒΑΔΕΩΝ (Έδρα: Λεβάδεια,η)",
+      "name_latin": "Municipality of Levadia",
+      "all_levels_parent": "28",
+      "elstat_code": "2801",
+      "regional_unit_elstat_code": "28"
+    },
+    {
+      "source_row": 129,
+      "name_el": "Δήμος Αλιάρτου - Θεσπιέων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΙΑΡΤΟΥ - ΘΕΣΠΙΕΩΝ",
+      "latin_cell": "F8268",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΙΑΡΤΟΥ - ΘΕΣΠΙΕΩΝ (Έδρα: Αλίαρτος,η, Ιστορική έδρα: Άσκρη,η)",
+      "name_latin": "Municipality of Aliartos - Thespies",
+      "all_levels_parent": "28",
+      "elstat_code": "2802",
+      "regional_unit_elstat_code": "28"
+    },
+    {
+      "source_row": 130,
+      "name_el": "Δήμος Διστόμου - Αράχοβας - Αντίκυρας",
+      "source_uppercase": "ΔΗΜΟΣ ΔΙΣΤΟΜΟΥ - ΑΡΑΧΟΒΑΣ - ΑΝΤΙΚΥΡΑΣ",
+      "latin_cell": "F8293",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΙΣΤΟΜΟΥ - ΑΡΑΧΟΒΑΣ - ΑΝΤΙΚΥΡΑΣ (Έδρα: Δίστομον,το)",
+      "name_latin": "Municipality of Distomo - Arachova - Antikyra",
+      "all_levels_parent": "28",
+      "elstat_code": "2803",
+      "regional_unit_elstat_code": "28"
+    },
+    {
+      "source_row": 131,
+      "name_el": "Δήμος Θηβαίων",
+      "source_uppercase": "ΔΗΜΟΣ ΘΗΒΑΙΩΝ",
+      "latin_cell": "F8312",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΗΒΑΙΩΝ (Έδρα: Θήβαι,αι)",
+      "name_latin": "Municipality of Thiva",
+      "all_levels_parent": "28",
+      "elstat_code": "2804",
+      "regional_unit_elstat_code": "28"
+    },
+    {
+      "source_row": 132,
+      "name_el": "Δήμος Ορχομενού",
+      "source_uppercase": "ΔΗΜΟΣ ΟΡΧΟΜΕΝΟΥ",
+      "latin_cell": "F8363",
+      "all_levels_greek": "ΔΗΜΟΣ ΟΡΧΟΜΕΝΟΥ (Έδρα: Ορχομενός,ο)",
+      "name_latin": "Municipality of Orchomenos",
+      "all_levels_parent": "28",
+      "elstat_code": "2805",
+      "regional_unit_elstat_code": "28"
+    },
+    {
+      "source_row": 133,
+      "name_el": "Δήμος Τανάγρας",
+      "source_uppercase": "ΔΗΜΟΣ ΤΑΝΑΓΡΑΣ",
+      "latin_cell": "F8394",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΑΝΑΓΡΑΣ (Έδρα: Σχηματάριον,το)",
+      "name_latin": "Municipality of Tanagra",
+      "all_levels_parent": "28",
+      "elstat_code": "2806",
+      "regional_unit_elstat_code": "28"
+    },
+    {
+      "source_row": 134,
+      "name_el": "Δήμος Χαλκιδέων",
+      "source_uppercase": "ΔΗΜΟΣ ΧΑΛΚΙΔΕΩΝ",
+      "latin_cell": "F8436",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΑΛΚΙΔΕΩΝ (Έδρα: Χαλκίς,η)",
+      "name_latin": "Municipality of Chalkida",
+      "all_levels_parent": "29",
+      "elstat_code": "2901",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 135,
+      "name_el": "Δήμος Διρφύων - Μεσσαπίων",
+      "source_uppercase": "ΔΗΜΟΣ ΔΙΡΦΥΩΝ - ΜΕΣΣΑΠΙΩΝ",
+      "latin_cell": "F8487",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΙΡΦΥΩΝ - ΜΕΣΣΑΠΙΩΝ (Έδρα: Ψαχνά,τα)",
+      "name_latin": "Municipality of Dirfys - Messapia",
+      "all_levels_parent": "29",
+      "elstat_code": "2902",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 136,
+      "name_el": "Δήμος Ερέτριας",
+      "source_uppercase": "ΔΗΜΟΣ ΕΡΕΤΡΙΑΣ",
+      "latin_cell": "F8578",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΡΕΤΡΙΑΣ (Έδρα: Ερέτρια,η)",
+      "name_latin": "Municipality of Eretria",
+      "all_levels_parent": "29",
+      "elstat_code": "2903",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 137,
+      "name_el": "Δήμος Ιστιαίας - Αιδηψού",
+      "source_uppercase": "ΔΗΜΟΣ ΙΣΤΙΑΙΑΣ - ΑΙΔΗΨΟΥ",
+      "latin_cell": "F8603",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΣΤΙΑΙΑΣ - ΑΙΔΗΨΟΥ (Έδρα: Ιστιαία,η)",
+      "name_latin": "Municipality of Istiea - Aedipsos",
+      "all_levels_parent": "29",
+      "elstat_code": "2904",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 138,
+      "name_el": "Δήμος Καρύστου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΡΥΣΤΟΥ",
+      "latin_cell": "F8699",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΡΥΣΤΟΥ (Έδρα: Κάρυστος,η)",
+      "name_latin": "Municipality of Karystos",
+      "all_levels_parent": "29",
+      "elstat_code": "2905",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 139,
+      "name_el": "Δήμος Κύμης - Αλιβερίου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΥΜΗΣ - ΑΛΙΒΕΡΙΟΥ",
+      "latin_cell": "F8812",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΥΜΗΣ - ΑΛΙΒΕΡΙΟΥ (Έδρα: Αλιβέριον,το, Ιστορική έδρα: Κύμη,η)",
+      "name_latin": "Municipality of Kymi - Aliveri",
+      "all_levels_parent": "29",
+      "elstat_code": "2906",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 140,
+      "name_el": "Δήμος Μαντουδίου - Λίμνης - Αγίας Άννας",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΝΤΟΥΔΙΟΥ - ΛΙΜΝΗΣ - ΑΓΙΑΣ ΑΝΝΑΣ",
+      "latin_cell": "F8976",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΝΤΟΥΔΙΟΥ - ΛΙΜΝΗΣ - ΑΓΙΑΣ ΑΝΝΑΣ (Έδρα: Λίμνη,η)",
+      "name_latin": "Municipality of Mantoudi - Limni - Aghia Anna",
+      "all_levels_parent": "29",
+      "elstat_code": "2907",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 141,
+      "name_el": "Δήμος Σκύρου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΚΥΡΟΥ",
+      "latin_cell": "F9051",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΚΥΡΟΥ (Έδρα: Σκύρος,η)",
+      "name_latin": "Municipality of Skyros",
+      "all_levels_parent": "29",
+      "elstat_code": "2908",
+      "regional_unit_elstat_code": "29"
+    },
+    {
+      "source_row": 142,
+      "name_el": "Δήμος Καρπενησίου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΡΠΕΝΗΣΙΟΥ",
+      "latin_cell": "F9074",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΡΠΕΝΗΣΙΟΥ (Έδρα: Καρπενήσιον,το)",
+      "name_latin": "Municipality of Karpenissi",
+      "all_levels_parent": "30",
+      "elstat_code": "3001",
+      "regional_unit_elstat_code": "30"
+    },
+    {
+      "source_row": 143,
+      "name_el": "Δήμος Αγράφων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΡΑΦΩΝ",
+      "latin_cell": "F9222",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΡΑΦΩΝ (Έδρα: Κερασοχώριον,το)",
+      "name_latin": "Municipality of Agrafa",
+      "all_levels_parent": "30",
+      "elstat_code": "3002",
+      "regional_unit_elstat_code": "30"
+    },
+    {
+      "source_row": 144,
+      "name_el": "Δήμος Δελφών",
+      "source_uppercase": "ΔΗΜΟΣ ΔΕΛΦΩΝ",
+      "latin_cell": "F9350",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΕΛΦΩΝ (Έδρα: Άμφισσα,η, Ιστορική έδρα: Δελφοί,οι)",
+      "name_latin": "Municipality of Delfi",
+      "all_levels_parent": "31",
+      "elstat_code": "3101",
+      "regional_unit_elstat_code": "31"
+    },
+    {
+      "source_row": 145,
+      "name_el": "Δήμος Δωρίδος",
+      "source_uppercase": "ΔΗΜΟΣ ΔΩΡΙΔΟΣ",
+      "latin_cell": "F9460",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΩΡΙΔΟΣ (Έδρα: Λιδωρίκιον,το)",
+      "name_latin": "Municipality of Doris",
+      "all_levels_parent": "31",
+      "elstat_code": "3102",
+      "regional_unit_elstat_code": "31"
+    },
+    {
+      "source_row": 146,
+      "name_el": "Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΕΝΤΡΙΚΗΣ ΚΕΡΚΥΡΑΣ ΚΑΙ ΔΙΑΠΟΝΤΙΩΝ ΝΗΣΩΝ",
+      "latin_cell": "F9609",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΕΝΤΡΙΚΗΣ ΚΕΡΚΥΡΑΣ ΚΑΙ ΔΙΑΠΟΝΤΙΩΝ ΝΗΣΩΝ (Έδρα: Κέρκυρα,η)",
+      "name_latin": "Municipality of Kerkyra and Diapontii Nissi",
+      "all_levels_parent": "32",
+      "elstat_code": "3201",
+      "regional_unit_elstat_code": "32"
+    },
+    {
+      "source_row": 147,
+      "name_el": "Δήμος Βόρειας Κέρκυρας",
+      "source_uppercase": "ΔΗΜΟΣ ΒΟΡΕΙΑΣ ΚΕΡΚΥΡΑΣ",
+      "latin_cell": "F9780",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΟΡΕΙΑΣ ΚΕΡΚΥΡΑΣ (Έδρα: Αχαράβη,η)",
+      "name_latin": "Municipality of Voria Kerkyra",
+      "all_levels_parent": "32",
+      "elstat_code": "3202",
+      "regional_unit_elstat_code": "32"
+    },
+    {
+      "source_row": 148,
+      "name_el": "Δήμος Νότιας Κέρκυρας",
+      "source_uppercase": "ΔΗΜΟΣ ΝΟΤΙΑΣ ΚΕΡΚΥΡΑΣ",
+      "latin_cell": "F9959",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΟΤΙΑΣ ΚΕΡΚΥΡΑΣ (Έδρα: Λευκίμμη,η)",
+      "name_latin": "Municipality of Notia Kerkyra",
+      "all_levels_parent": "32",
+      "elstat_code": "3203",
+      "regional_unit_elstat_code": "32"
+    },
+    {
+      "source_row": 149,
+      "name_el": "Δήμος Παξών",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΞΩΝ",
+      "latin_cell": "F10026",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΞΩΝ (Έδρα: Γάιος,ο)",
+      "name_latin": "Municipality of Paxi",
+      "all_levels_parent": "32",
+      "elstat_code": "3204",
+      "regional_unit_elstat_code": "32"
+    },
+    {
+      "source_row": 150,
+      "name_el": "Δήμος Ζακύνθου",
+      "source_uppercase": "ΔΗΜΟΣ ΖΑΚΥΝΘΟΥ",
+      "latin_cell": "F10063",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΑΚΥΝΘΟΥ (Έδρα: Ζάκυνθος,η, Ιστορική έδρα: Μποχάλη,η)",
+      "name_latin": "Municipality of Zakynthos",
+      "all_levels_parent": "33",
+      "elstat_code": "3301",
+      "regional_unit_elstat_code": "33"
+    },
+    {
+      "source_row": 151,
+      "name_el": "Δήμος Ιθάκης",
+      "source_uppercase": "ΔΗΜΟΣ ΙΘΑΚΗΣ",
+      "latin_cell": "F10206",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΘΑΚΗΣ (Έδρα: Ιθάκη,η)",
+      "name_latin": "Municipality of Ithaki",
+      "all_levels_parent": "34",
+      "elstat_code": "3401",
+      "regional_unit_elstat_code": "34"
+    },
+    {
+      "source_row": 152,
+      "name_el": "Δήμος Αργοστολίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΓΟΣΤΟΛΙΟΥ",
+      "latin_cell": "F10240",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΓΟΣΤΟΛΙΟΥ (Έδρα: Αργοστόλιον,το)",
+      "name_latin": "Municipality of Argostoli",
+      "all_levels_parent": "35",
+      "elstat_code": "3501",
+      "regional_unit_elstat_code": "35"
+    },
+    {
+      "source_row": 153,
+      "name_el": "Δήμος Ληξουρίου",
+      "source_uppercase": "ΔΗΜΟΣ ΛΗΞΟΥΡΙΟΥ",
+      "latin_cell": "F10351",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΗΞΟΥΡΙΟΥ (Έδρα: Ληξούριον,το)",
+      "name_latin": "Municipality of Lixouri",
+      "all_levels_parent": "35",
+      "elstat_code": "3502",
+      "regional_unit_elstat_code": "35"
+    },
+    {
+      "source_row": 154,
+      "name_el": "Δήμος Σάμης",
+      "source_uppercase": "ΔΗΜΟΣ ΣΑΜΗΣ",
+      "latin_cell": "F10397",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΑΜΗΣ (Έδρα: Σάμη,η)",
+      "name_latin": "Municipality of Sami",
+      "all_levels_parent": "35",
+      "elstat_code": "3503",
+      "regional_unit_elstat_code": "35"
+    },
+    {
+      "source_row": 155,
+      "name_el": "Δήμος Λευκάδας",
+      "source_uppercase": "ΔΗΜΟΣ ΛΕΥΚΑΔΑΣ",
+      "latin_cell": "F10483",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΕΥΚΑΔΑΣ (Έδρα: Λευκάς,η)",
+      "name_latin": "Municipality of Lefkada",
+      "all_levels_parent": "36",
+      "elstat_code": "3601",
+      "regional_unit_elstat_code": "36"
+    },
+    {
+      "source_row": 156,
+      "name_el": "Δήμος Μεγανησίου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΓΑΝΗΣΙΟΥ",
+      "latin_cell": "F10602",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΓΑΝΗΣΙΟΥ (Έδρα: Κατωμέριον,το)",
+      "name_latin": "Municipality of Meganissi",
+      "all_levels_parent": "36",
+      "elstat_code": "3602",
+      "regional_unit_elstat_code": "36"
+    },
+    {
+      "source_row": 157,
+      "name_el": "Δήμος Πατρέων",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΤΡΕΩΝ",
+      "latin_cell": "F10620",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΤΡΕΩΝ (Έδρα: Πάτραι,αι)",
+      "name_latin": "Municipality of Patra",
+      "all_levels_parent": "37",
+      "elstat_code": "3701",
+      "regional_unit_elstat_code": "37"
+    },
+    {
+      "source_row": 158,
+      "name_el": "Δήμος Αιγιαλείας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΙΓΙΑΛΕΙΑΣ",
+      "latin_cell": "F10718",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΙΓΙΑΛΕΙΑΣ (Έδρα: Αίγιον,το)",
+      "name_latin": "Municipality of Aegialia",
+      "all_levels_parent": "37",
+      "elstat_code": "3702",
+      "regional_unit_elstat_code": "37"
+    },
+    {
+      "source_row": 159,
+      "name_el": "Δήμος Δυτικής Αχαΐας",
+      "source_uppercase": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΑΧΑΪΑΣ",
+      "latin_cell": "F10934",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΑΧΑΪΑΣ (Έδρα: Κάτω Αχαΐα,η)",
+      "name_latin": "Municipality of Dytiki Achaia",
+      "all_levels_parent": "37",
+      "elstat_code": "3703",
+      "regional_unit_elstat_code": "37"
+    },
+    {
+      "source_row": 160,
+      "name_el": "Δήμος Ερυμάνθου",
+      "source_uppercase": "ΔΗΜΟΣ ΕΡΥΜΑΝΘΟΥ",
+      "latin_cell": "F11086",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΡΥΜΑΝΘΟΥ (Έδρα: Χαλανδρίτσα,η)",
+      "name_latin": "Municipality of Erymanthos",
+      "all_levels_parent": "37",
+      "elstat_code": "3704",
+      "regional_unit_elstat_code": "37"
+    },
+    {
+      "source_row": 161,
+      "name_el": "Δήμος Καλαβρύτων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΛΑΒΡΥΤΩΝ",
+      "latin_cell": "F11213",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΛΑΒΡΥΤΩΝ (Έδρα: Καλάβρυτα,τα)",
+      "name_latin": "Municipality of Kalavryta",
+      "all_levels_parent": "37",
+      "elstat_code": "3705",
+      "regional_unit_elstat_code": "37"
+    },
+    {
+      "source_row": 162,
+      "name_el": "Δήμος Ιεράς Πόλης Μεσολογγίου",
+      "source_uppercase": "ΔΗΜΟΣ ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ",
+      "latin_cell": "F11411",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ (Έδρα: Μεσολόγγιον,το)",
+      "name_latin": "Municipality of Iera Poli Messologhiou",
+      "all_levels_parent": "38",
+      "elstat_code": "3801",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 163,
+      "name_el": "Δήμος Αγρινίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΡΙΝΙΟΥ",
+      "latin_cell": "F11500",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΡΙΝΙΟΥ (Έδρα: Αγρίνιον,το)",
+      "name_latin": "Municipality of Agrinio",
+      "all_levels_parent": "38",
+      "elstat_code": "3802",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 164,
+      "name_el": "Δήμος Ακτίου - Βόνιτσας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΚΤΙΟΥ - ΒΟΝΙΤΣΑΣ",
+      "latin_cell": "F11757",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΚΤΙΟΥ - ΒΟΝΙΤΣΑΣ (Έδρα: Βόνιτσα,η)",
+      "name_latin": "Municipality of Aktio - Vonitsa",
+      "all_levels_parent": "38",
+      "elstat_code": "3803",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 165,
+      "name_el": "Δήμος Αμφιλοχίας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΦΙΛΟΧΙΑΣ",
+      "latin_cell": "F11817",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΦΙΛΟΧΙΑΣ (Έδρα: Αμφιλοχία,η)",
+      "name_latin": "Municipality of Amfilochia",
+      "all_levels_parent": "38",
+      "elstat_code": "3804",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 166,
+      "name_el": "Δήμος Θέρμου",
+      "source_uppercase": "ΔΗΜΟΣ ΘΕΡΜΟΥ",
+      "latin_cell": "F11949",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΕΡΜΟΥ (Έδρα: Θέρμον,το)",
+      "name_latin": "Municipality of Thermo",
+      "all_levels_parent": "38",
+      "elstat_code": "3805",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 167,
+      "name_el": "Δήμος Ναυπακτίας",
+      "source_uppercase": "ΔΗΜΟΣ ΝΑΥΠΑΚΤΙΑΣ",
+      "latin_cell": "F12037",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΑΥΠΑΚΤΙΑΣ (Έδρα: Ναύπακτος,η)",
+      "name_latin": "Municipality of Nafpaktia",
+      "all_levels_parent": "38",
+      "elstat_code": "3806",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 168,
+      "name_el": "Δήμος Ξηρομέρου",
+      "source_uppercase": "ΔΗΜΟΣ ΞΗΡΟΜΕΡΟΥ",
+      "latin_cell": "F12229",
+      "all_levels_greek": "ΔΗΜΟΣ ΞΗΡΟΜΕΡΟΥ (Έδρα: Αστακός,ο)",
+      "name_latin": "Municipality of Xiromero",
+      "all_levels_parent": "38",
+      "elstat_code": "3807",
+      "regional_unit_elstat_code": "38"
+    },
+    {
+      "source_row": 169,
+      "name_el": "Δήμος Πύργου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΥΡΓΟΥ",
+      "latin_cell": "F12279",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΥΡΓΟΥ (Έδρα: Πύργος,ο)",
+      "name_latin": "Municipality of Pyrgos",
+      "all_levels_parent": "39",
+      "elstat_code": "3901",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 170,
+      "name_el": "Δήμος Ανδραβίδας - Κυλλήνης",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΔΡΑΒΙΔΑΣ - ΚΥΛΛΗΝΗΣ",
+      "latin_cell": "F12422",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΔΡΑΒΙΔΑΣ - ΚΥΛΛΗΝΗΣ (Έδρα: Λεχαινά,τα, Ιστορική έδρα: Βάρδα,η)",
+      "name_latin": "Municipality of Andravida - Kyllini",
+      "all_levels_parent": "39",
+      "elstat_code": "3902",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 171,
+      "name_el": "Δήμος Ανδρίτσαινας - Κρεστένων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΔΡΙΤΣΑΙΝΑΣ - ΚΡΕΣΤΕΝΩΝ",
+      "latin_cell": "F12503",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΔΡΙΤΣΑΙΝΑΣ - ΚΡΕΣΤΕΝΩΝ (Έδρα: Κρέστενα,τα, Ιστορική έδρα: Ανδρίτσαινα,η)",
+      "name_latin": "Municipality of Andritsena - Krestena",
+      "all_levels_parent": "39",
+      "elstat_code": "3903",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 172,
+      "name_el": "Δήμος Αρχαίας Ολυμπίας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΧΑΙΑΣ ΟΛΥΜΠΙΑΣ",
+      "latin_cell": "F12607",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΧΑΙΑΣ ΟΛΥΜΠΙΑΣ (Έδρα: Αρχαία Ολυμπία,η)",
+      "name_latin": "Municipality of Archea Olympia",
+      "all_levels_parent": "39",
+      "elstat_code": "3904",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 173,
+      "name_el": "Δήμος Ζαχάρως",
+      "source_uppercase": "ΔΗΜΟΣ ΖΑΧΑΡΩΣ",
+      "latin_cell": "F12723",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΑΧΑΡΩΣ (Έδρα: Ζαχάρω,η)",
+      "name_latin": "Municipality of Zacharo",
+      "all_levels_parent": "39",
+      "elstat_code": "3905",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 174,
+      "name_el": "Δήμος Ήλιδας",
+      "source_uppercase": "ΔΗΜΟΣ ΗΛΙΔΑΣ",
+      "latin_cell": "F12806",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΛΙΔΑΣ (Έδρα: Αμαλιάς,η)",
+      "name_latin": "Municipality of Ilida",
+      "all_levels_parent": "39",
+      "elstat_code": "3906",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 175,
+      "name_el": "Δήμος Πηνειού",
+      "source_uppercase": "ΔΗΜΟΣ ΠΗΝΕΙΟΥ",
+      "latin_cell": "F12916",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΗΝΕΙΟΥ (Έδρα: Γαστούνη,η)",
+      "name_latin": "Municipality of Pinios",
+      "all_levels_parent": "39",
+      "elstat_code": "3907",
+      "regional_unit_elstat_code": "39"
+    },
+    {
+      "source_row": 176,
+      "name_el": "Δήμος Τρίπολης",
+      "source_uppercase": "ΔΗΜΟΣ ΤΡΙΠΟΛΗΣ",
+      "latin_cell": "F12968",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΡΙΠΟΛΗΣ (Έδρα: Τρίπολις,η)",
+      "name_latin": "Municipality of Tripoli",
+      "all_levels_parent": "40",
+      "elstat_code": "4001",
+      "regional_unit_elstat_code": "40"
+    },
+    {
+      "source_row": 177,
+      "name_el": "Δήμος Βόρειας Κυνουρίας",
+      "source_uppercase": "ΔΗΜΟΣ ΒΟΡΕΙΑΣ ΚΥΝΟΥΡΙΑΣ",
+      "latin_cell": "F13163",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΟΡΕΙΑΣ ΚΥΝΟΥΡΙΑΣ (Έδρα: Άστρος,το)",
+      "name_latin": "Municipality of Voria Kynouria",
+      "all_levels_parent": "40",
+      "elstat_code": "4002",
+      "regional_unit_elstat_code": "40"
+    },
+    {
+      "source_row": 178,
+      "name_el": "Δήμος Γορτυνίας",
+      "source_uppercase": "ΔΗΜΟΣ ΓΟΡΤΥΝΙΑΣ",
+      "latin_cell": "F13250",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΟΡΤΥΝΙΑΣ (Έδρα: Δημητσάνα,η)",
+      "name_latin": "Municipality of Gortynia",
+      "all_levels_parent": "40",
+      "elstat_code": "4003",
+      "regional_unit_elstat_code": "40"
+    },
+    {
+      "source_row": 179,
+      "name_el": "Δήμος Μεγαλόπολης",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΓΑΛΟΠΟΛΗΣ",
+      "latin_cell": "F13452",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΓΑΛΟΠΟΛΗΣ (Έδρα: Μεγαλόπολις,η)",
+      "name_latin": "Municipality of Megalopoli",
+      "all_levels_parent": "40",
+      "elstat_code": "4004",
+      "regional_unit_elstat_code": "40"
+    },
+    {
+      "source_row": 180,
+      "name_el": "Δήμος Νότιας Κυνουρίας",
+      "source_uppercase": "ΔΗΜΟΣ ΝΟΤΙΑΣ ΚΥΝΟΥΡΙΑΣ",
+      "latin_cell": "F13603",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΟΤΙΑΣ ΚΥΝΟΥΡΙΑΣ (Έδρα: Λεωνίδιον,το)",
+      "name_latin": "Municipality of Notia Kynouria",
+      "all_levels_parent": "40",
+      "elstat_code": "4005",
+      "regional_unit_elstat_code": "40"
+    },
+    {
+      "source_row": 181,
+      "name_el": "Δήμος Ναυπλιέων",
+      "source_uppercase": "ΔΗΜΟΣ ΝΑΥΠΛΙΕΩΝ",
+      "latin_cell": "F13659",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΑΥΠΛΙΕΩΝ (Έδρα: Ναύπλιον,το)",
+      "name_latin": "Municipality of Nafplio",
+      "all_levels_parent": "41",
+      "elstat_code": "4101",
+      "regional_unit_elstat_code": "41"
+    },
+    {
+      "source_row": 182,
+      "name_el": "Δήμος Άργους - Μυκηνών",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΓΟΥΣ - ΜΥΚΗΝΩΝ",
+      "latin_cell": "F13734",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΓΟΥΣ - ΜΥΚΗΝΩΝ (Έδρα: Άργος,το, Ιστορική έδρα: Μυκήναι,αι)",
+      "name_latin": "Municipality of Argos - Mykines",
+      "all_levels_parent": "41",
+      "elstat_code": "4102",
+      "regional_unit_elstat_code": "41"
+    },
+    {
+      "source_row": 183,
+      "name_el": "Δήμος Επιδαύρου",
+      "source_uppercase": "ΔΗΜΟΣ ΕΠΙΔΑΥΡΟΥ",
+      "latin_cell": "F13854",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΠΙΔΑΥΡΟΥ (Έδρα: Λυγούριον,το, Ιστορική έδρα: Αρχαία Επίδαυρος,η)",
+      "name_latin": "Municipality of Epidavros",
+      "all_levels_parent": "41",
+      "elstat_code": "4103",
+      "regional_unit_elstat_code": "41"
+    },
+    {
+      "source_row": 184,
+      "name_el": "Δήμος Ερμιονίδας",
+      "source_uppercase": "ΔΗΜΟΣ ΕΡΜΙΟΝΙΔΑΣ",
+      "latin_cell": "F13900",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΡΜΙΟΝΙΔΑΣ (Έδρα: Κρανίδιον,το)",
+      "name_latin": "Municipality of Ermionida",
+      "all_levels_parent": "41",
+      "elstat_code": "4104",
+      "regional_unit_elstat_code": "41"
+    },
+    {
+      "source_row": 185,
+      "name_el": "Δήμος Κορινθίων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΟΡΙΝΘΙΩΝ",
+      "latin_cell": "F13954",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΟΡΙΝΘΙΩΝ (Έδρα: Κόρινθος,η, Ιστορική έδρα: Αρχαία Κόρινθος,η)",
+      "name_latin": "Municipality of Korinthos",
+      "all_levels_parent": "42",
+      "elstat_code": "4201",
+      "regional_unit_elstat_code": "42"
+    },
+    {
+      "source_row": 186,
+      "name_el": "Δήμος Βέλου - Βόχας",
+      "source_uppercase": "ΔΗΜΟΣ ΒΕΛΟΥ - ΒΟΧΑΣ",
+      "latin_cell": "F14039",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΕΛΟΥ - ΒΟΧΑΣ (Έδρα: Ζευγολατείον,το)",
+      "name_latin": "Municipality of Velo - Vocha",
+      "all_levels_parent": "42",
+      "elstat_code": "4202",
+      "regional_unit_elstat_code": "42"
+    },
+    {
+      "source_row": 187,
+      "name_el": "Δήμος Λουτρακίου - Περαχώρας - Αγίων Θεοδώρων",
+      "source_uppercase": "ΔΗΜΟΣ ΛΟΥΤΡΑΚΙΟΥ - ΠΕΡΑΧΩΡΑΣ - ΑΓΙΩΝ ΘΕΟΔΩΡΩΝ",
+      "latin_cell": "F14074",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΟΥΤΡΑΚΙΟΥ - ΠΕΡΑΧΩΡΑΣ - ΑΓΙΩΝ ΘΕΟΔΩΡΩΝ (Έδρα: Λουτράκιον,το, Ιστορική έδρα: Περαχώρα,η)",
+      "name_latin": "Municipality of Loutraki - Perachora - Aghii Theodori",
+      "all_levels_parent": "42",
+      "elstat_code": "4203",
+      "regional_unit_elstat_code": "42"
+    },
+    {
+      "source_row": 188,
+      "name_el": "Δήμος Νεμέας",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΜΕΑΣ",
+      "latin_cell": "F14115",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΜΕΑΣ (Έδρα: Νεμέα,η)",
+      "name_latin": "Municipality of Nemea",
+      "all_levels_parent": "42",
+      "elstat_code": "4204",
+      "regional_unit_elstat_code": "42"
+    },
+    {
+      "source_row": 189,
+      "name_el": "Δήμος Ξυλοκάστρου - Ευρωστίνης",
+      "source_uppercase": "ΔΗΜΟΣ ΞΥΛΟΚΑΣΤΡΟΥ - ΕΥΡΩΣΤΙΝΗΣ",
+      "latin_cell": "F14139",
+      "all_levels_greek": "ΔΗΜΟΣ ΞΥΛΟΚΑΣΤΡΟΥ - ΕΥΡΩΣΤΙΝΗΣ (Έδρα: Ξυλόκαστρον,το)",
+      "name_latin": "Municipality of Xylokastro - Evrostina",
+      "all_levels_parent": "42",
+      "elstat_code": "4205",
+      "regional_unit_elstat_code": "42"
+    },
+    {
+      "source_row": 190,
+      "name_el": "Δήμος Σικυωνίων",
+      "source_uppercase": "ΔΗΜΟΣ ΣΙΚΥΩΝΙΩΝ",
+      "latin_cell": "F14235",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΙΚΥΩΝΙΩΝ (Έδρα: Κιάτο,το)",
+      "name_latin": "Municipality of Sikyon",
+      "all_levels_parent": "42",
+      "elstat_code": "4206",
+      "regional_unit_elstat_code": "42"
+    },
+    {
+      "source_row": 191,
+      "name_el": "Δήμος Σπάρτης",
+      "source_uppercase": "ΔΗΜΟΣ ΣΠΑΡΤΗΣ",
+      "latin_cell": "F14324",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΠΑΡΤΗΣ (Έδρα: Σπάρτη,η, Ιστορική έδρα: Μυστράς,ο)",
+      "name_latin": "Municipality of Sparti",
+      "all_levels_parent": "43",
+      "elstat_code": "4301",
+      "regional_unit_elstat_code": "43"
+    },
+    {
+      "source_row": 192,
+      "name_el": "Δήμος Ανατολικής Μάνης",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΑΤΟΛΙΚΗΣ ΜΑΝΗΣ",
+      "latin_cell": "F14494",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΑΤΟΛΙΚΗΣ ΜΑΝΗΣ (Έδρα: Γύθειον,το, Ιστορική έδρα: Αρεόπολις,η)",
+      "name_latin": "Municipality of Anatoliki Mani",
+      "all_levels_parent": "43",
+      "elstat_code": "4302",
+      "regional_unit_elstat_code": "43"
+    },
+    {
+      "source_row": 193,
+      "name_el": "Δήμος Ελαφονήσου",
+      "source_uppercase": "ΔΗΜΟΣ ΕΛΑΦΟΝΗΣΟΥ",
+      "latin_cell": "F14744",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΛΑΦΟΝΗΣΟΥ (Έδρα: Ελαφόνησος,η)",
+      "name_latin": "Municipality of Elafonissos",
+      "all_levels_parent": "43",
+      "elstat_code": "4303",
+      "regional_unit_elstat_code": "43"
+    },
+    {
+      "source_row": 194,
+      "name_el": "Δήμος Ευρώτα",
+      "source_uppercase": "ΔΗΜΟΣ ΕΥΡΩΤΑ",
+      "latin_cell": "F14752",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΥΡΩΤΑ (Έδρα: Σκάλα,η)",
+      "name_latin": "Municipality of Evrotas",
+      "all_levels_parent": "43",
+      "elstat_code": "4304",
+      "regional_unit_elstat_code": "43"
+    },
+    {
+      "source_row": 195,
+      "name_el": "Δήμος Μονεμβασίας",
+      "source_uppercase": "ΔΗΜΟΣ ΜΟΝΕΜΒΑΣΙΑΣ",
+      "latin_cell": "F14823",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΟΝΕΜΒΑΣΙΑΣ (Έδρα: Μολάοι,οι)",
+      "name_latin": "Municipality of Monemvassia",
+      "all_levels_parent": "43",
+      "elstat_code": "4305",
+      "regional_unit_elstat_code": "43"
+    },
+    {
+      "source_row": 196,
+      "name_el": "Δήμος Καλαμάτας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΛΑΜΑΤΑΣ",
+      "latin_cell": "F14962",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΛΑΜΑΤΑΣ (Έδρα: Καλαμάτα,η)",
+      "name_latin": "Municipality of Kalamata",
+      "all_levels_parent": "44",
+      "elstat_code": "4401",
+      "regional_unit_elstat_code": "44"
+    },
+    {
+      "source_row": 197,
+      "name_el": "Δήμος Δυτικής Μάνης",
+      "source_uppercase": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΜΑΝΗΣ",
+      "latin_cell": "F15087",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΜΑΝΗΣ (Έδρα: Καρδαμύλη,η)",
+      "name_latin": "Municipality of Dytiki Mani",
+      "all_levels_parent": "44",
+      "elstat_code": "4402",
+      "regional_unit_elstat_code": "44"
+    },
+    {
+      "source_row": 198,
+      "name_el": "Δήμος Μεσσήνης",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΣΣΗΝΗΣ",
+      "latin_cell": "F15198",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΣΣΗΝΗΣ (Έδρα: Μεσσήνη,η)",
+      "name_latin": "Municipality of Messini",
+      "all_levels_parent": "44",
+      "elstat_code": "4403",
+      "regional_unit_elstat_code": "44"
+    },
+    {
+      "source_row": 199,
+      "name_el": "Δήμος Οιχαλίας",
+      "source_uppercase": "ΔΗΜΟΣ ΟΙΧΑΛΙΑΣ",
+      "latin_cell": "F15404",
+      "all_levels_greek": "ΔΗΜΟΣ ΟΙΧΑΛΙΑΣ (Έδρα: Μελιγαλάς,ο)",
+      "name_latin": "Municipality of Ichalia",
+      "all_levels_parent": "44",
+      "elstat_code": "4404",
+      "regional_unit_elstat_code": "44"
+    },
+    {
+      "source_row": 200,
+      "name_el": "Δήμος Πύλου - Νέστορος",
+      "source_uppercase": "ΔΗΜΟΣ ΠΥΛΟΥ - ΝΕΣΤΟΡΟΣ",
+      "latin_cell": "F15539",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΥΛΟΥ - ΝΕΣΤΟΡΟΣ (Έδρα: Πύλος,η)",
+      "name_latin": "Municipality of Pylos - Nestor",
+      "all_levels_parent": "44",
+      "elstat_code": "4405",
+      "regional_unit_elstat_code": "44"
+    },
+    {
+      "source_row": 201,
+      "name_el": "Δήμος Τριφυλίας",
+      "source_uppercase": "ΔΗΜΟΣ ΤΡΙΦΥΛΙΑΣ",
+      "latin_cell": "F15696",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΡΙΦΥΛΙΑΣ (Έδρα: Κυπαρισσία,η)",
+      "name_latin": "Municipality of Trifylia",
+      "all_levels_parent": "44",
+      "elstat_code": "4406",
+      "regional_unit_elstat_code": "44"
+    },
+    {
+      "source_row": 202,
+      "name_el": "Δήμος Αθηναίων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΘΗΝΑΙΩΝ",
+      "latin_cell": "F15876",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΘΗΝΑΙΩΝ (Έδρα: Αθήναι,αι)",
+      "name_latin": "Municipality of Athens",
+      "all_levels_parent": "45",
+      "elstat_code": "4501",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 203,
+      "name_el": "Δήμος Βύρωνος",
+      "source_uppercase": "ΔΗΜΟΣ ΒΥΡΩΝΟΣ",
+      "latin_cell": "F15880",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΥΡΩΝΟΣ (Έδρα: Βύρων,ο)",
+      "name_latin": "Municipality of Vyron",
+      "all_levels_parent": "45",
+      "elstat_code": "4502",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 204,
+      "name_el": "Δήμος Γαλατσίου",
+      "source_uppercase": "ΔΗΜΟΣ ΓΑΛΑΤΣΙΟΥ",
+      "latin_cell": "F15884",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΑΛΑΤΣΙΟΥ (Έδρα: Γαλάτσιον,το)",
+      "name_latin": "Municipality of Galatsi",
+      "all_levels_parent": "45",
+      "elstat_code": "4503",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 205,
+      "name_el": "Δήμος Δάφνης - Υμηττού",
+      "source_uppercase": "ΔΗΜΟΣ ΔΑΦΝΗΣ - ΥΜΗΤΤΟΥ",
+      "latin_cell": "F15888",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΑΦΝΗΣ - ΥΜΗΤΤΟΥ (Έδρα: Δάφνη,η)",
+      "name_latin": "Municipality of Dafni - Ymittos",
+      "all_levels_parent": "45",
+      "elstat_code": "4504",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 206,
+      "name_el": "Δήμος Ζωγράφου",
+      "source_uppercase": "ΔΗΜΟΣ ΖΩΓΡΑΦΟΥ",
+      "latin_cell": "F15895",
+      "all_levels_greek": "ΔΗΜΟΣ ΖΩΓΡΑΦΟΥ (Έδρα: Ζωγράφος,ο)",
+      "name_latin": "Municipality of Zografos",
+      "all_levels_parent": "45",
+      "elstat_code": "4505",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 207,
+      "name_el": "Δήμος Ηλιουπόλεως",
+      "source_uppercase": "ΔΗΜΟΣ ΗΛΙΟΥΠΟΛΕΩΣ",
+      "latin_cell": "F15899",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΛΙΟΥΠΟΛΕΩΣ (Έδρα: Ηλιούπολις,η)",
+      "name_latin": "Municipality of Ilioupoli",
+      "all_levels_parent": "45",
+      "elstat_code": "4506",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 208,
+      "name_el": "Δήμος Καισαριανής",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΙΣΑΡΙΑΝΗΣ",
+      "latin_cell": "F15903",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΙΣΑΡΙΑΝΗΣ (Έδρα: Καισαριανή,η)",
+      "name_latin": "Municipality of Kessariani",
+      "all_levels_parent": "45",
+      "elstat_code": "4507",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 209,
+      "name_el": "Δήμος Νέας Φιλαδελφείας - Νέας Χαλκηδόνος",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΑΣ ΦΙΛΑΔΕΛΦΕΙΑΣ - ΝΕΑΣ ΧΑΛΚΗΔΟΝΟΣ",
+      "latin_cell": "F15908",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΑΣ ΦΙΛΑΔΕΛΦΕΙΑΣ - ΝΕΑΣ ΧΑΛΚΗΔΟΝΟΣ (Έδρα: Νέα Φιλαδέλφεια,η)",
+      "name_latin": "Municipality of Nea Philadelfia - Nea Chalkidona",
+      "all_levels_parent": "45",
+      "elstat_code": "4508",
+      "regional_unit_elstat_code": "45"
+    },
+    {
+      "source_row": 210,
+      "name_el": "Δήμος Αμαρουσίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΑΡΟΥΣΙΟΥ",
+      "latin_cell": "F15916",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΑΡΟΥΣΙΟΥ (Έδρα: Αμαρούσιον,το)",
+      "name_latin": "Municipality of Amaroussio",
+      "all_levels_parent": "46",
+      "elstat_code": "4601",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 211,
+      "name_el": "Δήμος Αγίας Παρασκευής",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
+      "latin_cell": "F15920",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ (Έδρα: Αγία Παρασκευή,η)",
+      "name_latin": "Municipality of Aghia Paraskevi",
+      "all_levels_parent": "46",
+      "elstat_code": "4602",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 212,
+      "name_el": "Δήμος Βριλησσίων",
+      "source_uppercase": "ΔΗΜΟΣ ΒΡΙΛΗΣΣΙΩΝ",
+      "latin_cell": "F15924",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΡΙΛΗΣΣΙΩΝ (Έδρα: Βριλήσσια,τα)",
+      "name_latin": "Municipality of Vrilissia",
+      "all_levels_parent": "46",
+      "elstat_code": "4603",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 213,
+      "name_el": "Δήμος Ηρακλείου",
+      "source_uppercase": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΟΥ",
+      "latin_cell": "F15928",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΟΥ (Έδρα: Ηράκλειον,το)",
+      "name_latin": "Municipality of Iraklio",
+      "all_levels_parent": "46",
+      "elstat_code": "4604",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 214,
+      "name_el": "Δήμος Κηφισιάς",
+      "source_uppercase": "ΔΗΜΟΣ ΚΗΦΙΣΙΑΣ",
+      "latin_cell": "F15932",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΗΦΙΣΙΑΣ (Έδρα: Κηφισιά,η)",
+      "name_latin": "Municipality of Kifissia",
+      "all_levels_parent": "46",
+      "elstat_code": "4605",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 215,
+      "name_el": "Δήμος Λυκόβρυσης - Πεύκης",
+      "source_uppercase": "ΔΗΜΟΣ ΛΥΚΟΒΡΥΣΗΣ - ΠΕΥΚΗΣ",
+      "latin_cell": "F15942",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΥΚΟΒΡΥΣΗΣ - ΠΕΥΚΗΣ (Έδρα: Πεύκη,η)",
+      "name_latin": "Municipality of Lykovryssi - Pefki",
+      "all_levels_parent": "46",
+      "elstat_code": "4606",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 216,
+      "name_el": "Δήμος Μεταμορφώσεως",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΤΑΜΟΡΦΩΣΕΩΣ",
+      "latin_cell": "F15949",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΤΑΜΟΡΦΩΣΕΩΣ (Έδρα: Μεταμόρφωσις,η)",
+      "name_latin": "Municipality of Metamorfossi",
+      "all_levels_parent": "46",
+      "elstat_code": "4607",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 217,
+      "name_el": "Δήμος Νέας Ιωνίας",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΑΣ ΙΩΝΙΑΣ",
+      "latin_cell": "F15953",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΑΣ ΙΩΝΙΑΣ (Έδρα: Νέα Ιωνία,η)",
+      "name_latin": "Municipality of Nea Ionia",
+      "all_levels_parent": "46",
+      "elstat_code": "4608",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 218,
+      "name_el": "Δήμος Παπάγου - Χολαργού",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΠΑΓΟΥ - ΧΟΛΑΡΓΟΥ",
+      "latin_cell": "F15957",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΠΑΓΟΥ - ΧΟΛΑΡΓΟΥ (Έδρα: Χολαργός,ο)",
+      "name_latin": "Municipality of Papagos - Cholargos",
+      "all_levels_parent": "46",
+      "elstat_code": "4609",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 219,
+      "name_el": "Δήμος Πεντέλης",
+      "source_uppercase": "ΔΗΜΟΣ ΠΕΝΤΕΛΗΣ",
+      "latin_cell": "F15964",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΕΝΤΕΛΗΣ (Έδρα: Μελίσσια,τα)",
+      "name_latin": "Municipality of Penteli",
+      "all_levels_parent": "46",
+      "elstat_code": "4610",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 220,
+      "name_el": "Δήμος Φιλοθέης - Ψυχικού",
+      "source_uppercase": "ΔΗΜΟΣ ΦΙΛΟΘΕΗΣ - ΨΥΧΙΚΟΥ",
+      "latin_cell": "F15975",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΙΛΟΘΕΗΣ - ΨΥΧΙΚΟΥ (Έδρα: Ψυχικόν,το)",
+      "name_latin": "Municipality of Filothei - Psychiko",
+      "all_levels_parent": "46",
+      "elstat_code": "4611",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 221,
+      "name_el": "Δήμος Χαλανδρίου",
+      "source_uppercase": "ΔΗΜΟΣ ΧΑΛΑΝΔΡΙΟΥ",
+      "latin_cell": "F15985",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΑΛΑΝΔΡΙΟΥ (Έδρα: Χαλάνδριον,το)",
+      "name_latin": "Municipality of Chalandri",
+      "all_levels_parent": "46",
+      "elstat_code": "4612",
+      "regional_unit_elstat_code": "46"
+    },
+    {
+      "source_row": 222,
+      "name_el": "Δήμος Περιστερίου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΕΡΙΣΤΕΡΙΟΥ",
+      "latin_cell": "F15990",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΕΡΙΣΤΕΡΙΟΥ (Έδρα: Περιστέριον,το)",
+      "name_latin": "Municipality of Peristeri",
+      "all_levels_parent": "47",
+      "elstat_code": "4701",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 223,
+      "name_el": "Δήμος Αγίας Βαρβάρας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ",
+      "latin_cell": "F15994",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΑΣ ΒΑΡΒΑΡΑΣ (Έδρα: Αγία Βαρβάρα,η)",
+      "name_latin": "Municipality of Aghia Varvara",
+      "all_levels_parent": "47",
+      "elstat_code": "4702",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 224,
+      "name_el": "Δήμος Αγίων Αναργύρων - Καματερού",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΩΝ ΑΝΑΡΓΥΡΩΝ - ΚΑΜΑΤΕΡΟΥ",
+      "latin_cell": "F15998",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΩΝ ΑΝΑΡΓΥΡΩΝ - ΚΑΜΑΤΕΡΟΥ (Έδρα: Άγιοι Ανάργυροι,οι)",
+      "name_latin": "Municipality of Aghii Anargyri - Kamatero",
+      "all_levels_parent": "47",
+      "elstat_code": "4703",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 225,
+      "name_el": "Δήμος Αιγάλεω",
+      "source_uppercase": "ΔΗΜΟΣ ΑΙΓΑΛΕΩ",
+      "latin_cell": "F16005",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΙΓΑΛΕΩ (Έδρα: Αιγάλεω,το)",
+      "name_latin": "Municipality of Aegaleo",
+      "all_levels_parent": "47",
+      "elstat_code": "4704",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 226,
+      "name_el": "Δήμος Ιλίου",
+      "source_uppercase": "ΔΗΜΟΣ ΙΛΙΟΥ",
+      "latin_cell": "F16009",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΛΙΟΥ (Έδρα: Ίλιον,το)",
+      "name_latin": "Municipality of Ilio",
+      "all_levels_parent": "47",
+      "elstat_code": "4705",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 227,
+      "name_el": "Δήμος Πετρουπόλεως",
+      "source_uppercase": "ΔΗΜΟΣ ΠΕΤΡΟΥΠΟΛΕΩΣ",
+      "latin_cell": "F16013",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΕΤΡΟΥΠΟΛΕΩΣ (Έδρα: Πετρούπολις,η)",
+      "name_latin": "Municipality of Petroupoli",
+      "all_levels_parent": "47",
+      "elstat_code": "4706",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 228,
+      "name_el": "Δήμος Χαϊδαρίου",
+      "source_uppercase": "ΔΗΜΟΣ ΧΑΪΔΑΡΙΟΥ",
+      "latin_cell": "F16017",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΑΪΔΑΡΙΟΥ (Έδρα: Χαϊδάριον,το)",
+      "name_latin": "Municipality of Chaidari",
+      "all_levels_parent": "47",
+      "elstat_code": "4707",
+      "regional_unit_elstat_code": "47"
+    },
+    {
+      "source_row": 229,
+      "name_el": "Δήμος Καλλιθέας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΛΛΙΘΕΑΣ",
+      "latin_cell": "F16023",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΛΛΙΘΕΑΣ (Έδρα: Καλλιθέα,η)",
+      "name_latin": "Municipality of Kallithea",
+      "all_levels_parent": "48",
+      "elstat_code": "4801",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 230,
+      "name_el": "Δήμος Αγίου Δημητρίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ",
+      "latin_cell": "F16027",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ (Έδρα: Άγιος Δημήτριος,ο)",
+      "name_latin": "Municipality of Aghios Dimitrios",
+      "all_levels_parent": "48",
+      "elstat_code": "4802",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 231,
+      "name_el": "Δήμος Αλίμου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΛΙΜΟΥ",
+      "latin_cell": "F16031",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΛΙΜΟΥ (Έδρα: Καλαμάκιον,το)",
+      "name_latin": "Municipality of Alimos",
+      "all_levels_parent": "48",
+      "elstat_code": "4803",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 232,
+      "name_el": "Δήμος Γλυφάδας",
+      "source_uppercase": "ΔΗΜΟΣ ΓΛΥΦΑΔΑΣ",
+      "latin_cell": "F16035",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΛΥΦΑΔΑΣ (Έδρα: Γλυφάδα,η)",
+      "name_latin": "Municipality of Glyfada",
+      "all_levels_parent": "48",
+      "elstat_code": "4804",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 233,
+      "name_el": "Δήμος Ελληνικού - Αργυρούπολης",
+      "source_uppercase": "ΔΗΜΟΣ ΕΛΛΗΝΙΚΟΥ - ΑΡΓΥΡΟΥΠΟΛΗΣ",
+      "latin_cell": "F16039",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΛΛΗΝΙΚΟΥ - ΑΡΓΥΡΟΥΠΟΛΗΣ (Έδρα: Αργυρούπολις,η)",
+      "name_latin": "Municipality of Elliniko - Argyroupoli",
+      "all_levels_parent": "48",
+      "elstat_code": "4805",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 234,
+      "name_el": "Δήμος Μοσχάτου - Ταύρου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΟΣΧΑΤΟΥ - ΤΑΥΡΟΥ",
+      "latin_cell": "F16046",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΟΣΧΑΤΟΥ - ΤΑΥΡΟΥ (Έδρα: Μοσχάτον,το)",
+      "name_latin": "Municipality of Moschato - Tavros",
+      "all_levels_parent": "48",
+      "elstat_code": "4806",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 235,
+      "name_el": "Δήμος Νέας Σμύρνης",
+      "source_uppercase": "ΔΗΜΟΣ ΝΕΑΣ ΣΜΥΡΝΗΣ",
+      "latin_cell": "F16053",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΕΑΣ ΣΜΥΡΝΗΣ (Έδρα: Νέα Σμύρνη,η)",
+      "name_latin": "Municipality of Nea Smyrni",
+      "all_levels_parent": "48",
+      "elstat_code": "4807",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 236,
+      "name_el": "Δήμος Παλαιού Φαλήρου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΛΑΙΟΥ ΦΑΛΗΡΟΥ",
+      "latin_cell": "F16057",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΛΑΙΟΥ ΦΑΛΗΡΟΥ (Έδρα: Παλαιόν Φάληρον,το)",
+      "name_latin": "Municipality of Paleo Faliro",
+      "all_levels_parent": "48",
+      "elstat_code": "4808",
+      "regional_unit_elstat_code": "48"
+    },
+    {
+      "source_row": 237,
+      "name_el": "Δήμος Αχαρνών",
+      "source_uppercase": "ΔΗΜΟΣ ΑΧΑΡΝΩΝ",
+      "latin_cell": "F16062",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΧΑΡΝΩΝ (Έδρα: Αχαρναί,αι)",
+      "name_latin": "Municipality of Acharnes",
+      "all_levels_parent": "49",
+      "elstat_code": "4901",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 238,
+      "name_el": "Δήμος Βάρης - Βούλας - Βουλιαγμένης",
+      "source_uppercase": "ΔΗΜΟΣ ΒΑΡΗΣ - ΒΟΥΛΑΣ - ΒΟΥΛΙΑΓΜΕΝΗΣ",
+      "latin_cell": "F16071",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΑΡΗΣ - ΒΟΥΛΑΣ - ΒΟΥΛΙΑΓΜΕΝΗΣ (Έδρα: Βούλα,η)",
+      "name_latin": "Municipality of Vari - Voula - Vouliagmeni",
+      "all_levels_parent": "49",
+      "elstat_code": "4902",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 239,
+      "name_el": "Δήμος Διονύσου",
+      "source_uppercase": "ΔΗΜΟΣ ΔΙΟΝΥΣΟΥ",
+      "latin_cell": "F16081",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΙΟΝΥΣΟΥ (Έδρα: Άγιος Στέφανος,ο)",
+      "name_latin": "Municipality of Dionyssos",
+      "all_levels_parent": "49",
+      "elstat_code": "4903",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 240,
+      "name_el": "Δήμος Κρωπίας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΡΩΠΙΑΣ",
+      "latin_cell": "F16106",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΡΩΠΙΑΣ (Έδρα: Κορωπίον,το)",
+      "name_latin": "Municipality of Koropi",
+      "all_levels_parent": "49",
+      "elstat_code": "4904",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 241,
+      "name_el": "Δήμος Λαυρεωτικής",
+      "source_uppercase": "ΔΗΜΟΣ ΛΑΥΡΕΩΤΙΚΗΣ",
+      "latin_cell": "F16114",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΑΥΡΕΩΤΙΚΗΣ (Έδρα: Λαύριον,το)",
+      "name_latin": "Municipality of Lavrio",
+      "all_levels_parent": "49",
+      "elstat_code": "4905",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 242,
+      "name_el": "Δήμος Μαραθώνος",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΡΑΘΩΝΟΣ",
+      "latin_cell": "F16198",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΡΑΘΩΝΟΣ (Έδρα: Μαραθών,ο)",
+      "name_latin": "Municipality of Marathon",
+      "all_levels_parent": "49",
+      "elstat_code": "4906",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 243,
+      "name_el": "Δήμος Μαρκοπούλου Μεσογαίας",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΡΚΟΠΟΥΛΟΥ ΜΕΣΟΓΑΙΑΣ",
+      "latin_cell": "F16228",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΡΚΟΠΟΥΛΟΥ ΜΕΣΟΓΑΙΑΣ (Έδρα: Μαρκόπουλον,το)",
+      "name_latin": "Municipality of Markopoulo Messogheas",
+      "all_levels_parent": "49",
+      "elstat_code": "4907",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 244,
+      "name_el": "Δήμος Παιανίας",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΙΑΝΙΑΣ",
+      "latin_cell": "F16238",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΙΑΝΙΑΣ (Έδρα: Παιανία,η)",
+      "name_latin": "Municipality of Peania",
+      "all_levels_parent": "49",
+      "elstat_code": "4908",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 245,
+      "name_el": "Δήμος Παλλήνης",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΛΛΗΝΗΣ",
+      "latin_cell": "F16246",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΛΛΗΝΗΣ (Έδρα: Γέρακας,ο)",
+      "name_latin": "Municipality of Pallini",
+      "all_levels_parent": "49",
+      "elstat_code": "4909",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 246,
+      "name_el": "Δήμος Ραφήνας - Πικερμίου",
+      "source_uppercase": "ΔΗΜΟΣ ΡΑΦΗΝΑΣ - ΠΙΚΕΡΜΙΟΥ",
+      "latin_cell": "F16257",
+      "all_levels_greek": "ΔΗΜΟΣ ΡΑΦΗΝΑΣ - ΠΙΚΕΡΜΙΟΥ (Έδρα: Ραφήνα,η)",
+      "name_latin": "Municipality of Rafina - Pikermi",
+      "all_levels_parent": "49",
+      "elstat_code": "4910",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 247,
+      "name_el": "Δήμος Σαρωνικού",
+      "source_uppercase": "ΔΗΜΟΣ ΣΑΡΩΝΙΚΟΥ",
+      "latin_cell": "F16267",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΑΡΩΝΙΚΟΥ (Έδρα: Καλύβια Θορικού,τα)",
+      "name_latin": "Municipality of Saronikos",
+      "all_levels_parent": "49",
+      "elstat_code": "4911",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 248,
+      "name_el": "Δήμος Σπάτων - Αρτέμιδος",
+      "source_uppercase": "ΔΗΜΟΣ ΣΠΑΤΩΝ - ΑΡΤΕΜΙΔΟΣ",
+      "latin_cell": "F16286",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΠΑΤΩΝ - ΑΡΤΕΜΙΔΟΣ (Έδρα: Σπάτα,τα)",
+      "name_latin": "Municipality of Spata - Artemis",
+      "all_levels_parent": "49",
+      "elstat_code": "4912",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 249,
+      "name_el": "Δήμος Ωρωπού",
+      "source_uppercase": "ΔΗΜΟΣ ΩΡΩΠΟΥ",
+      "latin_cell": "F16302",
+      "all_levels_greek": "ΔΗΜΟΣ ΩΡΩΠΟΥ (Έδρα: Ωρωπός,ο)",
+      "name_latin": "Municipality of Oropos",
+      "all_levels_parent": "49",
+      "elstat_code": "4913",
+      "regional_unit_elstat_code": "49"
+    },
+    {
+      "source_row": 250,
+      "name_el": "Δήμος Ελευσίνας",
+      "source_uppercase": "ΔΗΜΟΣ ΕΛΕΥΣΙΝΑΣ",
+      "latin_cell": "F16365",
+      "all_levels_greek": "ΔΗΜΟΣ ΕΛΕΥΣΙΝΑΣ (Έδρα: Ελευσίς,η)",
+      "name_latin": "Municipality of Elefsina",
+      "all_levels_parent": "50",
+      "elstat_code": "5001",
+      "regional_unit_elstat_code": "50"
+    },
+    {
+      "source_row": 251,
+      "name_el": "Δήμος Ασπροπύργου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ",
+      "latin_cell": "F16373",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ (Έδρα: Ασπρόπυργος,ο)",
+      "name_latin": "Municipality of Aspropyrgos",
+      "all_levels_parent": "50",
+      "elstat_code": "5002",
+      "regional_unit_elstat_code": "50"
+    },
+    {
+      "source_row": 252,
+      "name_el": "Δήμος Μάνδρας - Ειδυλλίας",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΝΔΡΑΣ - ΕΙΔΥΛΛΙΑΣ",
+      "latin_cell": "F16377",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΝΔΡΑΣ - ΕΙΔΥΛΛΙΑΣ (Έδρα: Μάνδρα,η)",
+      "name_latin": "Municipality of Mandra - Idyllia",
+      "all_levels_parent": "50",
+      "elstat_code": "5003",
+      "regional_unit_elstat_code": "50"
+    },
+    {
+      "source_row": 253,
+      "name_el": "Δήμος Μεγαρέων",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΓΑΡΕΩΝ",
+      "latin_cell": "F16413",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΓΑΡΕΩΝ (Έδρα: Μέγαρα,τα)",
+      "name_latin": "Municipality of Megara",
+      "all_levels_parent": "50",
+      "elstat_code": "5004",
+      "regional_unit_elstat_code": "50"
+    },
+    {
+      "source_row": 254,
+      "name_el": "Δήμος Φυλής",
+      "source_uppercase": "ΔΗΜΟΣ ΦΥΛΗΣ",
+      "latin_cell": "F16437",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΥΛΗΣ (Έδρα: Άνω Λιόσια,τα)",
+      "name_latin": "Municipality of Fyli",
+      "all_levels_parent": "50",
+      "elstat_code": "5005",
+      "regional_unit_elstat_code": "50"
+    },
+    {
+      "source_row": 255,
+      "name_el": "Δήμος Πειραιώς",
+      "source_uppercase": "ΔΗΜΟΣ ΠΕΙΡΑΙΩΣ",
+      "latin_cell": "F16449",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΕΙΡΑΙΩΣ (Έδρα: Πειραιεύς,ο)",
+      "name_latin": "Municipality of Pireas",
+      "all_levels_parent": "51",
+      "elstat_code": "5101",
+      "regional_unit_elstat_code": "51"
+    },
+    {
+      "source_row": 256,
+      "name_el": "Δήμος Κερατσινίου - Δραπετσώνας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΕΡΑΤΣΙΝΙΟΥ - ΔΡΑΠΕΤΣΩΝΑΣ",
+      "latin_cell": "F16454",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΕΡΑΤΣΙΝΙΟΥ - ΔΡΑΠΕΤΣΩΝΑΣ (Έδρα: Κερατσίνιον,το)",
+      "name_latin": "Municipality of Keratsini - Drapetsona",
+      "all_levels_parent": "51",
+      "elstat_code": "5102",
+      "regional_unit_elstat_code": "51"
+    },
+    {
+      "source_row": 257,
+      "name_el": "Δήμος Κορυδαλλού",
+      "source_uppercase": "ΔΗΜΟΣ ΚΟΡΥΔΑΛΛΟΥ",
+      "latin_cell": "F16461",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΟΡΥΔΑΛΛΟΥ (Έδρα: Κορυδαλλός,ο)",
+      "name_latin": "Municipality of Korydallos",
+      "all_levels_parent": "51",
+      "elstat_code": "5103",
+      "regional_unit_elstat_code": "51"
+    },
+    {
+      "source_row": 258,
+      "name_el": "Δήμος Νίκαιας - Αγίου Ιωάννη Ρέντη",
+      "source_uppercase": "ΔΗΜΟΣ ΝΙΚΑΙΑΣ - ΑΓΙΟΥ ΙΩΑΝΝΗ ΡΕΝΤΗ",
+      "latin_cell": "F16465",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΙΚΑΙΑΣ - ΑΓΙΟΥ ΙΩΑΝΝΗ ΡΕΝΤΗ (Έδρα: Νίκαια,η)",
+      "name_latin": "Municipality of Nikea - Aghios Ioannis Rentis",
+      "all_levels_parent": "51",
+      "elstat_code": "5104",
+      "regional_unit_elstat_code": "51"
+    },
+    {
+      "source_row": 259,
+      "name_el": "Δήμος Περάματος",
+      "source_uppercase": "ΔΗΜΟΣ ΠΕΡΑΜΑΤΟΣ",
+      "latin_cell": "F16472",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΕΡΑΜΑΤΟΣ (Έδρα: Πέραμα,το)",
+      "name_latin": "Municipality of Perama",
+      "all_levels_parent": "51",
+      "elstat_code": "5105",
+      "regional_unit_elstat_code": "51"
+    },
+    {
+      "source_row": 260,
+      "name_el": "Δήμος Σαλαμίνος",
+      "source_uppercase": "ΔΗΜΟΣ ΣΑΛΑΜΙΝΟΣ",
+      "latin_cell": "F16477",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΑΛΑΜΙΝΟΣ (Έδρα: Σαλαμίς,η)",
+      "name_latin": "Municipality of Salamina",
+      "all_levels_parent": "52",
+      "elstat_code": "5201",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 261,
+      "name_el": "Δήμος Αγκιστρίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΚΙΣΤΡΙΟΥ",
+      "latin_cell": "F16513",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΚΙΣΤΡΙΟΥ (Έδρα: Μεγαλοχώρι,το)",
+      "name_latin": "Municipality of Agistri",
+      "all_levels_parent": "52",
+      "elstat_code": "5202",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 262,
+      "name_el": "Δήμος Αίγινας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΙΓΙΝΑΣ",
+      "latin_cell": "F16521",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΙΓΙΝΑΣ (Έδρα: Αίγινα,η)",
+      "name_latin": "Municipality of Aegina",
+      "all_levels_parent": "52",
+      "elstat_code": "5203",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 263,
+      "name_el": "Δήμος Κυθήρων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΥΘΗΡΩΝ",
+      "latin_cell": "F16554",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΥΘΗΡΩΝ (Έδρα: Κύθηρα,τα)",
+      "name_latin": "Municipality of Kythira",
+      "all_levels_parent": "52",
+      "elstat_code": "5204",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 264,
+      "name_el": "Δήμος Πόρου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΟΡΟΥ",
+      "latin_cell": "F16635",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΟΡΟΥ (Έδρα: Πόρος,ο)",
+      "name_latin": "Municipality of Poros",
+      "all_levels_parent": "52",
+      "elstat_code": "5205",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 265,
+      "name_el": "Δήμος Σπετσών",
+      "source_uppercase": "ΔΗΜΟΣ ΣΠΕΤΣΩΝ",
+      "latin_cell": "F16648",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΠΕΤΣΩΝ (Έδρα: Σπέτσαι,αι)",
+      "name_latin": "Municipality of Spetses",
+      "all_levels_parent": "52",
+      "elstat_code": "5206",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 266,
+      "name_el": "Δήμος Τροιζηνίας - Μεθάνων",
+      "source_uppercase": "ΔΗΜΟΣ ΤΡΟΙΖΗΝΙΑΣ - ΜΕΘΑΝΩΝ",
+      "latin_cell": "F16658",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΡΟΙΖΗΝΙΑΣ - ΜΕΘΑΝΩΝ (Έδρα: Γαλατάς,ο)",
+      "name_latin": "Municipality of Trizina - Methana",
+      "all_levels_parent": "52",
+      "elstat_code": "5207",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 267,
+      "name_el": "Δήμος Ύδρας",
+      "source_uppercase": "ΔΗΜΟΣ ΥΔΡΑΣ",
+      "latin_cell": "F16709",
+      "all_levels_greek": "ΔΗΜΟΣ ΥΔΡΑΣ (Έδρα: Ύδρα,η)",
+      "name_latin": "Municipality of Ydra",
+      "all_levels_parent": "52",
+      "elstat_code": "5208",
+      "regional_unit_elstat_code": "52"
+    },
+    {
+      "source_row": 268,
+      "name_el": "Δήμος Μυτιλήνης",
+      "source_uppercase": "ΔΗΜΟΣ ΜΥΤΙΛΗΝΗΣ",
+      "latin_cell": "F16742",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΥΤΙΛΗΝΗΣ (Έδρα: Μυτιλήνη,η)",
+      "name_latin": "Municipality of Mytilini",
+      "all_levels_parent": "53",
+      "elstat_code": "5301",
+      "regional_unit_elstat_code": "53"
+    },
+    {
+      "source_row": 269,
+      "name_el": "Δήμος Δυτικής Λέσβου",
+      "source_uppercase": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΛΕΣΒΟΥ",
+      "latin_cell": "F16888",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΛΕΣΒΟΥ (Έδρα: Καλλονή,η)",
+      "name_latin": "Municipality of Dytiki Lesvos",
+      "all_levels_parent": "53",
+      "elstat_code": "5302",
+      "regional_unit_elstat_code": "53"
+    },
+    {
+      "source_row": 270,
+      "name_el": "Δήμος Ικαρίας",
+      "source_uppercase": "ΔΗΜΟΣ ΙΚΑΡΙΑΣ",
+      "latin_cell": "F17032",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΚΑΡΙΑΣ (Έδρα: Άγιος Κήρυκος,ο)",
+      "name_latin": "Municipality of Ikaria",
+      "all_levels_parent": "54",
+      "elstat_code": "5401",
+      "regional_unit_elstat_code": "54"
+    },
+    {
+      "source_row": 271,
+      "name_el": "Δήμος Φούρνων Κορσεών",
+      "source_uppercase": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ",
+      "latin_cell": "F17138",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ (Έδρα: Φούρνοι,οι)",
+      "name_latin": "Municipality of Fourni Korseon",
+      "all_levels_parent": "54",
+      "elstat_code": "5402",
+      "regional_unit_elstat_code": "54"
+    },
+    {
+      "source_row": 272,
+      "name_el": "Δήμος Λήμνου",
+      "source_uppercase": "ΔΗΜΟΣ ΛΗΜΝΟΥ",
+      "latin_cell": "F17164",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΗΜΝΟΥ (Έδρα: Μύρινα,η)",
+      "name_latin": "Municipality of Limnos",
+      "all_levels_parent": "55",
+      "elstat_code": "5501",
+      "regional_unit_elstat_code": "55"
+    },
+    {
+      "source_row": 273,
+      "name_el": "Δήμος Αγίου Ευστρατίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΟΥ ΕΥΣΤΡΑΤΙΟΥ",
+      "latin_cell": "F17258",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΟΥ ΕΥΣΤΡΑΤΙΟΥ (Έδρα: Άγιος Ευστράτιος,ο)",
+      "name_latin": "Municipality of Aghios Efstratios",
+      "all_levels_parent": "55",
+      "elstat_code": "5502",
+      "regional_unit_elstat_code": "55"
+    },
+    {
+      "source_row": 274,
+      "name_el": "Δήμος Ανατολικής Σάμου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΑΤΟΛΙΚΗΣ ΣΑΜΟΥ",
+      "latin_cell": "F17265",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΑΤΟΛΙΚΗΣ ΣΑΜΟΥ (Έδρα: Σάμος,η, Ιστορική έδρα: Πυθαγόρειο,το)",
+      "name_latin": "Municipality of Anatoliki Samos",
+      "all_levels_parent": "56",
+      "elstat_code": "5601",
+      "regional_unit_elstat_code": "56"
+    },
+    {
+      "source_row": 275,
+      "name_el": "Δήμος Δυτικής Σάμου",
+      "source_uppercase": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΣΑΜΟΥ",
+      "latin_cell": "F17370",
+      "all_levels_greek": "ΔΗΜΟΣ ΔΥΤΙΚΗΣ ΣΑΜΟΥ (Έδρα: Νέον Καρλοβάσιον,το)",
+      "name_latin": "Municipality of Dytiki Samos",
+      "all_levels_parent": "56",
+      "elstat_code": "5602",
+      "regional_unit_elstat_code": "56"
+    },
+    {
+      "source_row": 276,
+      "name_el": "Δήμος Χίου",
+      "source_uppercase": "ΔΗΜΟΣ ΧΙΟΥ",
+      "latin_cell": "F17429",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΙΟΥ (Έδρα: Χίος,η)",
+      "name_latin": "Municipality of Chios",
+      "all_levels_parent": "57",
+      "elstat_code": "5701",
+      "regional_unit_elstat_code": "57"
+    },
+    {
+      "source_row": 277,
+      "name_el": "Δήμος Ηρωικής Νήσου Ψαρών",
+      "source_uppercase": "ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΝΗΣΟΥ ΨΑΡΩΝ",
+      "latin_cell": "F17630",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΝΗΣΟΥ ΨΑΡΩΝ (Έδρα: Ψαρά,τα)",
+      "name_latin": "Municipality of Iroiki Nissos Psaron",
+      "all_levels_parent": "57",
+      "elstat_code": "5702",
+      "regional_unit_elstat_code": "57"
+    },
+    {
+      "source_row": 278,
+      "name_el": "Δήμος Οινουσσών",
+      "source_uppercase": "ΔΗΜΟΣ ΟΙΝΟΥΣΣΩΝ",
+      "latin_cell": "F17642",
+      "all_levels_greek": "ΔΗΜΟΣ ΟΙΝΟΥΣΣΩΝ (Έδρα: Οινούσσαι,αι)",
+      "name_latin": "Municipality of Inousses",
+      "all_levels_parent": "57",
+      "elstat_code": "5703",
+      "regional_unit_elstat_code": "57"
+    },
+    {
+      "source_row": 279,
+      "name_el": "Δήμος Σύρου - Ερμούπολης",
+      "source_uppercase": "ΔΗΜΟΣ ΣΥΡΟΥ - ΕΡΜΟΥΠΟΛΗΣ",
+      "latin_cell": "F17664",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΥΡΟΥ - ΕΡΜΟΥΠΟΛΗΣ (Έδρα: Ερμούπολις,η, Ιστορική έδρα: Άνω Σύρος,η)",
+      "name_latin": "Municipality of Syros - Ermoupoli",
+      "all_levels_parent": "58",
+      "elstat_code": "5801",
+      "regional_unit_elstat_code": "58"
+    },
+    {
+      "source_row": 280,
+      "name_el": "Δήμος Άνδρου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΔΡΟΥ",
+      "latin_cell": "F17717",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΔΡΟΥ (Έδρα: Άνδρος,η)",
+      "name_latin": "Municipality of Andros",
+      "all_levels_parent": "59",
+      "elstat_code": "5901",
+      "regional_unit_elstat_code": "59"
+    },
+    {
+      "source_row": 281,
+      "name_el": "Δήμος Θήρας",
+      "source_uppercase": "ΔΗΜΟΣ ΘΗΡΑΣ",
+      "latin_cell": "F17838",
+      "all_levels_greek": "ΔΗΜΟΣ ΘΗΡΑΣ (Έδρα: Θήρα,η)",
+      "name_latin": "Municipality of Thira",
+      "all_levels_parent": "60",
+      "elstat_code": "6001",
+      "regional_unit_elstat_code": "60"
+    },
+    {
+      "source_row": 282,
+      "name_el": "Δήμος Ανάφης",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΑΦΗΣ",
+      "latin_cell": "F17902",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΑΦΗΣ (Έδρα: Ανάφη,η)",
+      "name_latin": "Municipality of Anafi",
+      "all_levels_parent": "60",
+      "elstat_code": "6002",
+      "regional_unit_elstat_code": "60"
+    },
+    {
+      "source_row": 283,
+      "name_el": "Δήμος Ιητών",
+      "source_uppercase": "ΔΗΜΟΣ ΙΗΤΩΝ",
+      "latin_cell": "F17911",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΗΤΩΝ (Έδρα: Ίος,η)",
+      "name_latin": "Municipality of Ios",
+      "all_levels_parent": "60",
+      "elstat_code": "6003",
+      "regional_unit_elstat_code": "60"
+    },
+    {
+      "source_row": 284,
+      "name_el": "Δήμος Σικίνου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΙΚΙΝΟΥ",
+      "latin_cell": "F17923",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΙΚΙΝΟΥ (Έδρα: Σίκινος,η)",
+      "name_latin": "Municipality of Sikinos",
+      "all_levels_parent": "60",
+      "elstat_code": "6004",
+      "regional_unit_elstat_code": "60"
+    },
+    {
+      "source_row": 285,
+      "name_el": "Δήμος Φολεγάνδρου",
+      "source_uppercase": "ΔΗΜΟΣ ΦΟΛΕΓΑΝΔΡΟΥ",
+      "latin_cell": "F17932",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΟΛΕΓΑΝΔΡΟΥ (Έδρα: Φολέγανδρος,η)",
+      "name_latin": "Municipality of Folegandros",
+      "all_levels_parent": "60",
+      "elstat_code": "6005",
+      "regional_unit_elstat_code": "60"
+    },
+    {
+      "source_row": 286,
+      "name_el": "Δήμος Καλυμνίων",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΛΥΜΝΙΩΝ",
+      "latin_cell": "F17945",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΛΥΜΝΙΩΝ (Έδρα: Κάλυμνος,η)",
+      "name_latin": "Municipality of Kalymnos",
+      "all_levels_parent": "61",
+      "elstat_code": "6101",
+      "regional_unit_elstat_code": "61"
+    },
+    {
+      "source_row": 287,
+      "name_el": "Δήμος Αγαθονησίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΑΘΟΝΗΣΙΟΥ",
+      "latin_cell": "F17969",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΑΘΟΝΗΣΙΟΥ (Έδρα: Μεγάλο Χωριό,το)",
+      "name_latin": "Municipality of Agathonissi",
+      "all_levels_parent": "61",
+      "elstat_code": "6102",
+      "regional_unit_elstat_code": "61"
+    },
+    {
+      "source_row": 288,
+      "name_el": "Δήμος Αστυπαλαίας",
+      "source_uppercase": "ΔΗΜΟΣ ΑΣΤΥΠΑΛΑΙΑΣ",
+      "latin_cell": "F17978",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΣΤΥΠΑΛΑΙΑΣ (Έδρα: Αστυπάλαια,η)",
+      "name_latin": "Municipality of Astypalea",
+      "all_levels_parent": "61",
+      "elstat_code": "6103",
+      "regional_unit_elstat_code": "61"
+    },
+    {
+      "source_row": 289,
+      "name_el": "Δήμος Λειψών",
+      "source_uppercase": "ΔΗΜΟΣ ΛΕΙΨΩΝ",
+      "latin_cell": "F18007",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΕΙΨΩΝ (Έδρα: Λειψοί,οι)",
+      "name_latin": "Municipality of Lipsi",
+      "all_levels_parent": "61",
+      "elstat_code": "6104",
+      "regional_unit_elstat_code": "61"
+    },
+    {
+      "source_row": 290,
+      "name_el": "Δήμος Λέρου",
+      "source_uppercase": "ΔΗΜΟΣ ΛΕΡΟΥ",
+      "latin_cell": "F18012",
+      "all_levels_greek": "ΔΗΜΟΣ ΛΕΡΟΥ (Έδρα: Αγία Μαρίνα,η)",
+      "name_latin": "Municipality of Leros",
+      "all_levels_parent": "61",
+      "elstat_code": "6105",
+      "regional_unit_elstat_code": "61"
+    },
+    {
+      "source_row": 291,
+      "name_el": "Δήμος Πάτμου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΤΜΟΥ",
+      "latin_cell": "F18037",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΤΜΟΥ (Έδρα: Πάτμος,η)",
+      "name_latin": "Municipality of Patmos",
+      "all_levels_parent": "61",
+      "elstat_code": "6106",
+      "regional_unit_elstat_code": "61"
+    },
+    {
+      "source_row": 292,
+      "name_el": "Δήμος Καρπάθου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΡΠΑΘΟΥ",
+      "latin_cell": "F18067",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΡΠΑΘΟΥ (Έδρα: Κάρπαθος,η, Ιστορική έδρα: Όλυμπος,ο)",
+      "name_latin": "Municipality of Karpathos",
+      "all_levels_parent": "62",
+      "elstat_code": "6201",
+      "regional_unit_elstat_code": "62"
+    },
+    {
+      "source_row": 293,
+      "name_el": "Δήμος Ηρωικής Νήσου Κάσου",
+      "source_uppercase": "ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΝΗΣΟΥ ΚΑΣΟΥ",
+      "latin_cell": "F18118",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΝΗΣΟΥ ΚΑΣΟΥ (Έδρα: Φρύ,το)",
+      "name_latin": "Municipality of Iroiki Nissos Kassou",
+      "all_levels_parent": "62",
+      "elstat_code": "6202",
+      "regional_unit_elstat_code": "62"
+    },
+    {
+      "source_row": 294,
+      "name_el": "Δήμος Κέας",
+      "source_uppercase": "ΔΗΜΟΣ ΚΕΑΣ",
+      "latin_cell": "F18147",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΕΑΣ (Έδρα: Ιουλίδα,η)",
+      "name_latin": "Municipality of Kea",
+      "all_levels_parent": "63",
+      "elstat_code": "6301",
+      "regional_unit_elstat_code": "63"
+    },
+    {
+      "source_row": 295,
+      "name_el": "Δήμος Κύθνου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΥΘΝΟΥ",
+      "latin_cell": "F18188",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΥΘΝΟΥ (Έδρα: Κύθνος,η)",
+      "name_latin": "Municipality of Kythnos",
+      "all_levels_parent": "63",
+      "elstat_code": "6302",
+      "regional_unit_elstat_code": "63"
+    },
+    {
+      "source_row": 296,
+      "name_el": "Δήμος Κω",
+      "source_uppercase": "ΔΗΜΟΣ ΚΩ",
+      "latin_cell": "F18211",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΩ (Έδρα: Κως,η)",
+      "name_latin": "Municipality of Kos",
+      "all_levels_parent": "64",
+      "elstat_code": "6401",
+      "regional_unit_elstat_code": "64"
+    },
+    {
+      "source_row": 297,
+      "name_el": "Δήμος Νισύρου",
+      "source_uppercase": "ΔΗΜΟΣ ΝΙΣΥΡΟΥ",
+      "latin_cell": "F18237",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΙΣΥΡΟΥ (Έδρα: Μανδράκιον,το)",
+      "name_latin": "Municipality of Nissyros",
+      "all_levels_parent": "64",
+      "elstat_code": "6402",
+      "regional_unit_elstat_code": "64"
+    },
+    {
+      "source_row": 298,
+      "name_el": "Δήμος Μήλου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΗΛΟΥ",
+      "latin_cell": "F18255",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΗΛΟΥ (Έδρα: Μήλος,η)",
+      "name_latin": "Municipality of Milos",
+      "all_levels_parent": "65",
+      "elstat_code": "6501",
+      "regional_unit_elstat_code": "65"
+    },
+    {
+      "source_row": 299,
+      "name_el": "Δήμος Κιμώλου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΙΜΩΛΟΥ",
+      "latin_cell": "F18298",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΙΜΩΛΟΥ (Έδρα: Κίμωλος,η)",
+      "name_latin": "Municipality of Kimolos",
+      "all_levels_parent": "65",
+      "elstat_code": "6502",
+      "regional_unit_elstat_code": "65"
+    },
+    {
+      "source_row": 300,
+      "name_el": "Δήμος Σερίφου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΕΡΙΦΟΥ",
+      "latin_cell": "F18312",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΕΡΙΦΟΥ (Έδρα: Σέριφος,η)",
+      "name_latin": "Municipality of Serifos",
+      "all_levels_parent": "65",
+      "elstat_code": "6503",
+      "regional_unit_elstat_code": "65"
+    },
+    {
+      "source_row": 301,
+      "name_el": "Δήμος Σίφνου",
+      "source_uppercase": "ΔΗΜΟΣ ΣΙΦΝΟΥ",
+      "latin_cell": "F18334",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΙΦΝΟΥ (Έδρα: Απολλωνία,η)",
+      "name_latin": "Municipality of Sifnos",
+      "all_levels_parent": "65",
+      "elstat_code": "6504",
+      "regional_unit_elstat_code": "65"
+    },
+    {
+      "source_row": 302,
+      "name_el": "Δήμος Μυκόνου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΥΚΟΝΟΥ",
+      "latin_cell": "F18352",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΥΚΟΝΟΥ (Έδρα: Μύκονος,η)",
+      "name_latin": "Municipality of Mykonos",
+      "all_levels_parent": "66",
+      "elstat_code": "6601",
+      "regional_unit_elstat_code": "66"
+    },
+    {
+      "source_row": 303,
+      "name_el": "Δήμος Αμοργού",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΟΡΓΟΥ",
+      "latin_cell": "F18378",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΟΡΓΟΥ (Έδρα: Αμοργός,η)",
+      "name_latin": "Municipality of Amorgos",
+      "all_levels_parent": "67",
+      "elstat_code": "6701",
+      "regional_unit_elstat_code": "67"
+    },
+    {
+      "source_row": 304,
+      "name_el": "Δήμος Νάξου και Μικρών Κυκλάδων",
+      "source_uppercase": "ΔΗΜΟΣ ΝΑΞΟΥ ΚΑΙ ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ",
+      "latin_cell": "F18423",
+      "all_levels_greek": "ΔΗΜΟΣ ΝΑΞΟΥ ΚΑΙ ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ (Έδρα: Νάξος,η)",
+      "name_latin": "Municipality of Naxos - Mikres Kyklades",
+      "all_levels_parent": "67",
+      "elstat_code": "6702",
+      "regional_unit_elstat_code": "67"
+    },
+    {
+      "source_row": 305,
+      "name_el": "Δήμος Πάρου",
+      "source_uppercase": "ΔΗΜΟΣ ΠΑΡΟΥ",
+      "latin_cell": "F18557",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΑΡΟΥ (Έδρα: Πάρος,η)",
+      "name_latin": "Municipality of Paros",
+      "all_levels_parent": "68",
+      "elstat_code": "6801",
+      "regional_unit_elstat_code": "68"
+    },
+    {
+      "source_row": 306,
+      "name_el": "Δήμος Αντιπάρου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΤΙΠΑΡΟΥ",
+      "latin_cell": "F18642",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΤΙΠΑΡΟΥ (Έδρα: Αντίπαρος,η)",
+      "name_latin": "Municipality of Antiparos",
+      "all_levels_parent": "68",
+      "elstat_code": "6802",
+      "regional_unit_elstat_code": "68"
+    },
+    {
+      "source_row": 307,
+      "name_el": "Δήμος Ρόδου",
+      "source_uppercase": "ΔΗΜΟΣ ΡΟΔΟΥ",
+      "latin_cell": "F18657",
+      "all_levels_greek": "ΔΗΜΟΣ ΡΟΔΟΥ (Έδρα: Ρόδος,η)",
+      "name_latin": "Municipality of Rodos",
+      "all_levels_parent": "69",
+      "elstat_code": "6901",
+      "regional_unit_elstat_code": "69"
+    },
+    {
+      "source_row": 308,
+      "name_el": "Δήμος Μεγίστης",
+      "source_uppercase": "ΔΗΜΟΣ ΜΕΓΙΣΤΗΣ",
+      "latin_cell": "F18782",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΕΓΙΣΤΗΣ (Έδρα: Μεγίστη,η)",
+      "name_latin": "Municipality of Megisti",
+      "all_levels_parent": "69",
+      "elstat_code": "6902",
+      "regional_unit_elstat_code": "69"
+    },
+    {
+      "source_row": 309,
+      "name_el": "Δήμος Σύμης",
+      "source_uppercase": "ΔΗΜΟΣ ΣΥΜΗΣ",
+      "latin_cell": "F18797",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΥΜΗΣ (Έδρα: Σύμη,η)",
+      "name_latin": "Municipality of Symi",
+      "all_levels_parent": "69",
+      "elstat_code": "6903",
+      "regional_unit_elstat_code": "69"
+    },
+    {
+      "source_row": 310,
+      "name_el": "Δήμος Τήλου",
+      "source_uppercase": "ΔΗΜΟΣ ΤΗΛΟΥ",
+      "latin_cell": "F18816",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΗΛΟΥ (Έδρα: Μεγάλον Χωρίον,το)",
+      "name_latin": "Municipality of Tilos",
+      "all_levels_parent": "69",
+      "elstat_code": "6904",
+      "regional_unit_elstat_code": "69"
+    },
+    {
+      "source_row": 311,
+      "name_el": "Δήμος Χάλκης",
+      "source_uppercase": "ΔΗΜΟΣ ΧΑΛΚΗΣ",
+      "latin_cell": "F18826",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΑΛΚΗΣ (Έδρα: Χάλκη,η)",
+      "name_latin": "Municipality of Chalki",
+      "all_levels_parent": "69",
+      "elstat_code": "6905",
+      "regional_unit_elstat_code": "69"
+    },
+    {
+      "source_row": 312,
+      "name_el": "Δήμος Τήνου",
+      "source_uppercase": "ΔΗΜΟΣ ΤΗΝΟΥ",
+      "latin_cell": "F18845",
+      "all_levels_greek": "ΔΗΜΟΣ ΤΗΝΟΥ (Έδρα: Τήνος,η, Ιστορική έδρα: Πάνορμος,ο)",
+      "name_latin": "Municipality of Tinos",
+      "all_levels_parent": "70",
+      "elstat_code": "7001",
+      "regional_unit_elstat_code": "70"
+    },
+    {
+      "source_row": 313,
+      "name_el": "Δήμος Ηρακλείου",
+      "source_uppercase": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΟΥ",
+      "latin_cell": "F18929",
+      "all_levels_greek": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΟΥ (Έδρα: Ηράκλειον,το, Ιστορική έδρα: Νέα Αλικαρνασσός,η)",
+      "name_latin": "Municipality of Iraklio",
+      "all_levels_parent": "71",
+      "elstat_code": "7101",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 314,
+      "name_el": "Δήμος Αρχανών - Αστερουσίων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΡΧΑΝΩΝ - ΑΣΤΕΡΟΥΣΙΩΝ",
+      "latin_cell": "F19011",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΡΧΑΝΩΝ - ΑΣΤΕΡΟΥΣΙΩΝ (Έδρα: Πεζά,τα, Ιστορική έδρα: Επάνω Αρχάναι,αι & Πύργος,ο)",
+      "name_latin": "Municipality of Archanes - Asteroussii",
+      "all_levels_parent": "71",
+      "elstat_code": "7102",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 315,
+      "name_el": "Δήμος Βιάννου",
+      "source_uppercase": "ΔΗΜΟΣ ΒΙΑΝΝΟΥ",
+      "latin_cell": "F19102",
+      "all_levels_greek": "ΔΗΜΟΣ ΒΙΑΝΝΟΥ (Έδρα: Άνω Βιάννος,η)",
+      "name_latin": "Municipality of Viannos",
+      "all_levels_parent": "71",
+      "elstat_code": "7103",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 316,
+      "name_el": "Δήμος Γόρτυνας",
+      "source_uppercase": "ΔΗΜΟΣ ΓΟΡΤΥΝΑΣ",
+      "latin_cell": "F19172",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΟΡΤΥΝΑΣ (Έδρα: Άγιοι Δέκα,οι)",
+      "name_latin": "Municipality of Gortyna",
+      "all_levels_parent": "71",
+      "elstat_code": "7104",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 317,
+      "name_el": "Δήμος Μαλεβιζίου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΑΛΕΒΙΖΙΟΥ",
+      "latin_cell": "F19281",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΑΛΕΒΙΖΙΟΥ (Έδρα: Γάζιον,το)",
+      "name_latin": "Municipality of Malevizi",
+      "all_levels_parent": "71",
+      "elstat_code": "7105",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 318,
+      "name_el": "Δήμος Μινώα Πεδιάδας",
+      "source_uppercase": "ΔΗΜΟΣ ΜΙΝΩΑ ΠΕΔΙΑΔΑΣ",
+      "latin_cell": "F19351",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΙΝΩΑ ΠΕΔΙΑΔΑΣ (Έδρα: Ευαγγελισμός,ο, Ιστορική έδρα: Καστέλλιον,το & Αρκαλοχώριον,το)",
+      "name_latin": "Municipality of Minoa Pediadas",
+      "all_levels_parent": "71",
+      "elstat_code": "7106",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 319,
+      "name_el": "Δήμος Φαιστού",
+      "source_uppercase": "ΔΗΜΟΣ ΦΑΙΣΤΟΥ",
+      "latin_cell": "F19458",
+      "all_levels_greek": "ΔΗΜΟΣ ΦΑΙΣΤΟΥ (Έδρα: Μοίραι,αι, Ιστορική έδρα: Τυμπάκιον,το)",
+      "name_latin": "Municipality of Faistos",
+      "all_levels_parent": "71",
+      "elstat_code": "7107",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 320,
+      "name_el": "Δήμος Χερσονήσου",
+      "source_uppercase": "ΔΗΜΟΣ ΧΕΡΣΟΝΗΣΟΥ",
+      "latin_cell": "F19553",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΕΡΣΟΝΗΣΟΥ (Έδρα: Γούρναι,αι)",
+      "name_latin": "Municipality of Chersonissos",
+      "all_levels_parent": "71",
+      "elstat_code": "7108",
+      "regional_unit_elstat_code": "71"
+    },
+    {
+      "source_row": 321,
+      "name_el": "Δήμος Αγίου Νικολάου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ",
+      "latin_cell": "F19638",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ (Έδρα: Άγιος Νικόλαος,ο, Ιστορική έδρα: Νεάπολις,η)",
+      "name_latin": "Municipality of Aghios Nikolaos",
+      "all_levels_parent": "72",
+      "elstat_code": "7201",
+      "regional_unit_elstat_code": "72"
+    },
+    {
+      "source_row": 322,
+      "name_el": "Δήμος Ιεράπετρας",
+      "source_uppercase": "ΔΗΜΟΣ ΙΕΡΑΠΕΤΡΑΣ",
+      "latin_cell": "F19792",
+      "all_levels_greek": "ΔΗΜΟΣ ΙΕΡΑΠΕΤΡΑΣ (Έδρα: Ιεράπετρα,η)",
+      "name_latin": "Municipality of Ierapetra",
+      "all_levels_parent": "72",
+      "elstat_code": "7202",
+      "regional_unit_elstat_code": "72"
+    },
+    {
+      "source_row": 323,
+      "name_el": "Δήμος Οροπεδίου Λασιθίου",
+      "source_uppercase": "ΔΗΜΟΣ ΟΡΟΠΕΔΙΟΥ ΛΑΣΙΘΙΟΥ",
+      "latin_cell": "F19895",
+      "all_levels_greek": "ΔΗΜΟΣ ΟΡΟΠΕΔΙΟΥ ΛΑΣΙΘΙΟΥ (Έδρα: Τζερμιάδον,το)",
+      "name_latin": "Municipality of Oropedio Lassithiou",
+      "all_levels_parent": "72",
+      "elstat_code": "7203",
+      "regional_unit_elstat_code": "72"
+    },
+    {
+      "source_row": 324,
+      "name_el": "Δήμος Σητείας",
+      "source_uppercase": "ΔΗΜΟΣ ΣΗΤΕΙΑΣ",
+      "latin_cell": "F19929",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΗΤΕΙΑΣ (Έδρα: Σητεία,η)",
+      "name_latin": "Municipality of Sitia",
+      "all_levels_parent": "72",
+      "elstat_code": "7204",
+      "regional_unit_elstat_code": "72"
+    },
+    {
+      "source_row": 325,
+      "name_el": "Δήμος Ρεθύμνης",
+      "source_uppercase": "ΔΗΜΟΣ ΡΕΘΥΜΝΗΣ",
+      "latin_cell": "F20095",
+      "all_levels_greek": "ΔΗΜΟΣ ΡΕΘΥΜΝΗΣ (Έδρα: Ρέθυμνον,το)",
+      "name_latin": "Municipality of Rethymno",
+      "all_levels_parent": "73",
+      "elstat_code": "7301",
+      "regional_unit_elstat_code": "73"
+    },
+    {
+      "source_row": 326,
+      "name_el": "Δήμος Αγίου Βασιλείου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΓΙΟΥ ΒΑΣΙΛΕΙΟΥ",
+      "latin_cell": "F20246",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΓΙΟΥ ΒΑΣΙΛΕΙΟΥ (Έδρα: Σπήλιον,το)",
+      "name_latin": "Municipality of Aghios Vassilios",
+      "all_levels_parent": "73",
+      "elstat_code": "7302",
+      "regional_unit_elstat_code": "73"
+    },
+    {
+      "source_row": 327,
+      "name_el": "Δήμος Αμαρίου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΜΑΡΙΟΥ",
+      "latin_cell": "F20344",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΜΑΡΙΟΥ (Έδρα: Αγία Φωτεινή,η, Ιστορική έδρα: Φουρφουράς,ο)",
+      "name_latin": "Municipality of Amari",
+      "all_levels_parent": "73",
+      "elstat_code": "7303",
+      "regional_unit_elstat_code": "73"
+    },
+    {
+      "source_row": 328,
+      "name_el": "Δήμος Ανωγείων",
+      "source_uppercase": "ΔΗΜΟΣ ΑΝΩΓΕΙΩΝ",
+      "latin_cell": "F20414",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΝΩΓΕΙΩΝ (Έδρα: Ανώγεια,τα)",
+      "name_latin": "Municipality of Anogia",
+      "all_levels_parent": "73",
+      "elstat_code": "7304",
+      "regional_unit_elstat_code": "73"
+    },
+    {
+      "source_row": 329,
+      "name_el": "Δήμος Μυλοποτάμου",
+      "source_uppercase": "ΔΗΜΟΣ ΜΥΛΟΠΟΤΑΜΟΥ",
+      "latin_cell": "F20419",
+      "all_levels_greek": "ΔΗΜΟΣ ΜΥΛΟΠΟΤΑΜΟΥ (Έδρα: Πέραμα,το)",
+      "name_latin": "Municipality of Mylopotamos",
+      "all_levels_parent": "73",
+      "elstat_code": "7305",
+      "regional_unit_elstat_code": "73"
+    },
+    {
+      "source_row": 330,
+      "name_el": "Δήμος Χανίων",
+      "source_uppercase": "ΔΗΜΟΣ ΧΑΝΙΩΝ",
+      "latin_cell": "F20539",
+      "all_levels_greek": "ΔΗΜΟΣ ΧΑΝΙΩΝ (Έδρα: Χανία,τα)",
+      "name_latin": "Municipality of Chania",
+      "all_levels_parent": "74",
+      "elstat_code": "7401",
+      "regional_unit_elstat_code": "74"
+    },
+    {
+      "source_row": 331,
+      "name_el": "Δήμος Αποκορώνου",
+      "source_uppercase": "ΔΗΜΟΣ ΑΠΟΚΟΡΩΝΟΥ",
+      "latin_cell": "F20626",
+      "all_levels_greek": "ΔΗΜΟΣ ΑΠΟΚΟΡΩΝΟΥ (Έδρα: Βρύσες,οι, Ιστορική έδρα: Βάμος,ο)",
+      "name_latin": "Municipality of Apokoronas",
+      "all_levels_parent": "74",
+      "elstat_code": "7402",
+      "regional_unit_elstat_code": "74"
+    },
+    {
+      "source_row": 332,
+      "name_el": "Δήμος Γαύδου",
+      "source_uppercase": "ΔΗΜΟΣ ΓΑΥΔΟΥ",
+      "latin_cell": "F20732",
+      "all_levels_greek": "ΔΗΜΟΣ ΓΑΥΔΟΥ (Έδρα: Καστρίον,το)",
+      "name_latin": "Municipality of Gavdos",
+      "all_levels_parent": "74",
+      "elstat_code": "7403",
+      "regional_unit_elstat_code": "74"
+    },
+    {
+      "source_row": 333,
+      "name_el": "Δήμος Καντάνου - Σελίνου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΑΝΤΑΝΟΥ - ΣΕΛΙΝΟΥ",
+      "latin_cell": "F20741",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΑΝΤΑΝΟΥ - ΣΕΛΙΝΟΥ (Έδρα: Παλαιοχώρα,η, Ιστορική έδρα: Κάντανος,ο)",
+      "name_latin": "Municipality of Kandanos - Selinos",
+      "all_levels_parent": "74",
+      "elstat_code": "7404",
+      "regional_unit_elstat_code": "74"
+    },
+    {
+      "source_row": 334,
+      "name_el": "Δήμος Κισσάμου",
+      "source_uppercase": "ΔΗΜΟΣ ΚΙΣΣΑΜΟΥ",
+      "latin_cell": "F20843",
+      "all_levels_greek": "ΔΗΜΟΣ ΚΙΣΣΑΜΟΥ (Έδρα: Κίσσαμος,ο)",
+      "name_latin": "Municipality of Kissamos",
+      "all_levels_parent": "74",
+      "elstat_code": "7405",
+      "regional_unit_elstat_code": "74"
+    },
+    {
+      "source_row": 335,
+      "name_el": "Δήμος Πλατανιά",
+      "source_uppercase": "ΔΗΜΟΣ ΠΛΑΤΑΝΙΑ",
+      "latin_cell": "F20979",
+      "all_levels_greek": "ΔΗΜΟΣ ΠΛΑΤΑΝΙΑ (Έδρα: Γεράνι,το)",
+      "name_latin": "Municipality of Platanias",
+      "all_levels_parent": "74",
+      "elstat_code": "7406",
+      "regional_unit_elstat_code": "74"
+    },
+    {
+      "source_row": 336,
+      "name_el": "Δήμος Σφακίων",
+      "source_uppercase": "ΔΗΜΟΣ ΣΦΑΚΙΩΝ",
+      "latin_cell": "F21159",
+      "all_levels_greek": "ΔΗΜΟΣ ΣΦΑΚΙΩΝ (Έδρα: Χώρα Σφακίων,η)",
+      "name_latin": "Municipality of Sfakia",
+      "all_levels_parent": "74",
+      "elstat_code": "7407",
+      "regional_unit_elstat_code": "74"
+    }
+  ],
+  "latin_code_column": "C",
+  "columns": {
+    "name_el": "C",
+    "elstat_code": "A",
+    "regional_unit_elstat_code": "D"
+  },
+  "homonyms": [
+    {
+      "elstat_code": "4604",
+      "code": "iraklio-north-athens"
+    },
+    {
+      "elstat_code": "7101",
+      "code": "iraklio-heraklion"
+    }
+  ],
+  "name_en_status": "No separate English translation column exists. All name_en values reuse the official Latin description as a fallback, not an independently verified English translation.",
+  "code_status": "Lowercase kebab-case derived from official Latin place names; homonyms qualified by the regional-unit application code.",
+  "counts_by_regional_unit": [
+    {
+      "elstat_code": "01",
+      "name_en": "Regional Unit of Rhodope",
+      "count": 4
+    },
+    {
+      "elstat_code": "02",
+      "name_en": "Regional Unit of Drama",
+      "count": 5
+    },
+    {
+      "elstat_code": "03",
+      "name_en": "Regional Unit of Evros",
+      "count": 5
+    },
+    {
+      "elstat_code": "04",
+      "name_en": "Regional Unit of Thasos",
+      "count": 1
+    },
+    {
+      "elstat_code": "05",
+      "name_en": "Regional Unit of Kavala",
+      "count": 3
+    },
+    {
+      "elstat_code": "06",
+      "name_en": "Regional Unit of Xanthi",
+      "count": 4
+    },
+    {
+      "elstat_code": "07",
+      "name_en": "Regional Unit of Thessaloniki",
+      "count": 14
+    },
+    {
+      "elstat_code": "08",
+      "name_en": "Regional Unit of Imathia",
+      "count": 3
+    },
+    {
+      "elstat_code": "09",
+      "name_en": "Regional Unit of Kilkis",
+      "count": 2
+    },
+    {
+      "elstat_code": "10",
+      "name_en": "Regional Unit of Pella",
+      "count": 4
+    },
+    {
+      "elstat_code": "11",
+      "name_en": "Regional Unit of Pieria",
+      "count": 3
+    },
+    {
+      "elstat_code": "12",
+      "name_en": "Regional Unit of Serres",
+      "count": 7
+    },
+    {
+      "elstat_code": "13",
+      "name_en": "Regional Unit of Chalkidiki",
+      "count": 5
+    },
+    {
+      "elstat_code": "14",
+      "name_en": "Regional Unit of Kozani",
+      "count": 5
+    },
+    {
+      "elstat_code": "15",
+      "name_en": "Regional Unit of Grevena",
+      "count": 2
+    },
+    {
+      "elstat_code": "16",
+      "name_en": "Regional Unit of Kastoria",
+      "count": 3
+    },
+    {
+      "elstat_code": "17",
+      "name_en": "Regional Unit of Florina",
+      "count": 3
+    },
+    {
+      "elstat_code": "18",
+      "name_en": "Regional Unit of Ioannina",
+      "count": 8
+    },
+    {
+      "elstat_code": "19",
+      "name_en": "Regional Unit of Arta",
+      "count": 4
+    },
+    {
+      "elstat_code": "20",
+      "name_en": "Regional Unit of Thesprotia",
+      "count": 3
+    },
+    {
+      "elstat_code": "21",
+      "name_en": "Regional Unit of Preveza",
+      "count": 3
+    },
+    {
+      "elstat_code": "22",
+      "name_en": "Regional Unit of Larissa",
+      "count": 7
+    },
+    {
+      "elstat_code": "23",
+      "name_en": "Regional Unit of Karditsa",
+      "count": 6
+    },
+    {
+      "elstat_code": "24",
+      "name_en": "Regional Unit of Magnesia",
+      "count": 5
+    },
+    {
+      "elstat_code": "25",
+      "name_en": "Regional Unit of Sporades",
+      "count": 3
+    },
+    {
+      "elstat_code": "26",
+      "name_en": "Regional Unit of Trikala",
+      "count": 4
+    },
+    {
+      "elstat_code": "27",
+      "name_en": "Regional Unit of Phthiotis",
+      "count": 7
+    },
+    {
+      "elstat_code": "28",
+      "name_en": "Regional Unit of Boeotia",
+      "count": 6
+    },
+    {
+      "elstat_code": "29",
+      "name_en": "Regional Unit of Euboea",
+      "count": 8
+    },
+    {
+      "elstat_code": "30",
+      "name_en": "Regional Unit of Evrytania",
+      "count": 2
+    },
+    {
+      "elstat_code": "31",
+      "name_en": "Regional Unit of Phocis",
+      "count": 2
+    },
+    {
+      "elstat_code": "32",
+      "name_en": "Regional Unit of Corfu",
+      "count": 4
+    },
+    {
+      "elstat_code": "33",
+      "name_en": "Regional Unit of Zakynthos",
+      "count": 1
+    },
+    {
+      "elstat_code": "34",
+      "name_en": "Regional Unit of Ithaca",
+      "count": 1
+    },
+    {
+      "elstat_code": "35",
+      "name_en": "Regional Unit of Cephalonia",
+      "count": 3
+    },
+    {
+      "elstat_code": "36",
+      "name_en": "Regional Unit of Lefkada",
+      "count": 2
+    },
+    {
+      "elstat_code": "37",
+      "name_en": "Regional Unit of Achaia",
+      "count": 5
+    },
+    {
+      "elstat_code": "38",
+      "name_en": "Regional Unit of Aetolia-Acarnania",
+      "count": 7
+    },
+    {
+      "elstat_code": "39",
+      "name_en": "Regional Unit of Elis",
+      "count": 7
+    },
+    {
+      "elstat_code": "40",
+      "name_en": "Regional Unit of Arcadia",
+      "count": 5
+    },
+    {
+      "elstat_code": "41",
+      "name_en": "Regional Unit of Argolis",
+      "count": 4
+    },
+    {
+      "elstat_code": "42",
+      "name_en": "Regional Unit of Corinthia",
+      "count": 6
+    },
+    {
+      "elstat_code": "43",
+      "name_en": "Regional Unit of Laconia",
+      "count": 5
+    },
+    {
+      "elstat_code": "44",
+      "name_en": "Regional Unit of Messenia",
+      "count": 6
+    },
+    {
+      "elstat_code": "45",
+      "name_en": "Regional Unit of Central Athens",
+      "count": 8
+    },
+    {
+      "elstat_code": "46",
+      "name_en": "Regional Unit of North Athens",
+      "count": 12
+    },
+    {
+      "elstat_code": "47",
+      "name_en": "Regional Unit of West Athens",
+      "count": 7
+    },
+    {
+      "elstat_code": "48",
+      "name_en": "Regional Unit of South Athens",
+      "count": 8
+    },
+    {
+      "elstat_code": "49",
+      "name_en": "Regional Unit of East Attica",
+      "count": 13
+    },
+    {
+      "elstat_code": "50",
+      "name_en": "Regional Unit of West Attica",
+      "count": 5
+    },
+    {
+      "elstat_code": "51",
+      "name_en": "Regional Unit of Piraeus",
+      "count": 5
+    },
+    {
+      "elstat_code": "52",
+      "name_en": "Regional Unit of Islands",
+      "count": 8
+    },
+    {
+      "elstat_code": "53",
+      "name_en": "Regional Unit of Lesbos",
+      "count": 2
+    },
+    {
+      "elstat_code": "54",
+      "name_en": "Regional Unit of Ikaria",
+      "count": 2
+    },
+    {
+      "elstat_code": "55",
+      "name_en": "Regional Unit of Lemnos",
+      "count": 2
+    },
+    {
+      "elstat_code": "56",
+      "name_en": "Regional Unit of Samos",
+      "count": 2
+    },
+    {
+      "elstat_code": "57",
+      "name_en": "Regional Unit of Chios",
+      "count": 3
+    },
+    {
+      "elstat_code": "58",
+      "name_en": "Regional Unit of Syros",
+      "count": 1
+    },
+    {
+      "elstat_code": "59",
+      "name_en": "Regional Unit of Andros",
+      "count": 1
+    },
+    {
+      "elstat_code": "60",
+      "name_en": "Regional Unit of Thira",
+      "count": 5
+    },
+    {
+      "elstat_code": "61",
+      "name_en": "Regional Unit of Kalymnos",
+      "count": 6
+    },
+    {
+      "elstat_code": "62",
+      "name_en": "Regional Unit of Karpathos - Heroic Island of Kasos",
+      "count": 2
+    },
+    {
+      "elstat_code": "63",
+      "name_en": "Regional Unit of Kea - Kythnos",
+      "count": 2
+    },
+    {
+      "elstat_code": "64",
+      "name_en": "Regional Unit of Kos",
+      "count": 2
+    },
+    {
+      "elstat_code": "65",
+      "name_en": "Regional Unit of Milos",
+      "count": 4
+    },
+    {
+      "elstat_code": "66",
+      "name_en": "Regional Unit of Mykonos",
+      "count": 1
+    },
+    {
+      "elstat_code": "67",
+      "name_en": "Regional Unit of Naxos",
+      "count": 2
+    },
+    {
+      "elstat_code": "68",
+      "name_en": "Regional Unit of Paros",
+      "count": 2
+    },
+    {
+      "elstat_code": "69",
+      "name_en": "Regional Unit of Rhodes",
+      "count": 5
+    },
+    {
+      "elstat_code": "70",
+      "name_en": "Regional Unit of Tinos",
+      "count": 1
+    },
+    {
+      "elstat_code": "71",
+      "name_en": "Regional Unit of Heraklion",
+      "count": 8
+    },
+    {
+      "elstat_code": "72",
+      "name_en": "Regional Unit of Lasithi",
+      "count": 4
+    },
+    {
+      "elstat_code": "73",
+      "name_en": "Regional Unit of Rethymno",
+      "count": 5
+    },
+    {
+      "elstat_code": "74",
+      "name_en": "Regional Unit of Chania",
+      "count": 7
+    }
+  ]
+}
