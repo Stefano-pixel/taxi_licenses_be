@@ -7,7 +7,7 @@ Greek transliteration. This is name discovery, not fuzzy territorial inference.
 Users explicitly select a suggestion and submit the search.
 
 Autocomplete resolves matched places to documented taxi seats, even when the
-seat has a different name. Each seat appears once, before the default seven-result limit,
+seat has a different name. Each seat appears once, without a numerical suggestion limit,
 with matching places and geographic context. Selecting it submits `seat:<code>`.
 Homonyms linked to different seats remain distinct. Split communities can produce
 multiple seats and are labeled explicitly. Places with missing coverage remain
@@ -16,7 +16,7 @@ supports selecting an entire region, regional unit or municipality.
 
 ## API
 
-- `GET /locations/search?q=perni&lang=el`: normally at most seven typed suggestions, with
+- `GET /locations/search?q=perni&lang=el`: all matching typed suggestions, with
   names, hierarchy context and parents. Queries shorter than two normalized
   characters return an empty array. No text changes trigger licence searches.
 - `GET /locations/areas?lang=el`: regions. Add `parent=region:11` for regional
@@ -72,7 +72,12 @@ Public search defaults to purpose=search. Locality suggestions include
 suggestionLabel, otherPlaces (deduplicated associated settlements excluding the
 matched locality), and labeled province/region context. Split localities say
 associated seat instead of claiming an exclusive assignment. Homonyms are grouped
-by province. All links come from database records, never name similarity.
+by province. Public search and license creation return all matching suggestions, including
+prefix matches, without a numerical cap. Deduplication and area aggregation still
+apply; the frontend list scrolls through the full result set. When
+several places match one seat, the explanation prefers the highest-scoring place
+with a stable ID tie-break, independently of database row order. All links come
+from database records, never name similarity.
 
 The ten Xanthi display names now abbreviate their original numbered headings:
 Xanthi · Taxi unit 4 / Ξάνθη · 4η μονάδα Ε.Δ.Χ. / Xanthi · Monada E.D.CH. 4.

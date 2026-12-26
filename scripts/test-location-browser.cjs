@@ -67,6 +67,16 @@ exports.testLocationBrowser = async function(baseUrl) {
     await until("document.querySelectorAll('.license-card').length > 1");
     checks.push('Kavala outside the pilot is one province suggestion and searches listings across multiple seats');
     await navigate('/');
+    await type('kyparissi');
+    await until("document.querySelectorAll('.location-search [role=option]').length > 7");
+    const evdilosOption = await evaluate("[...document.querySelectorAll('.location-search [role=option]')].findIndex(e => e.querySelector('strong')?.innerText.includes('Εύδηλος'))");
+    assert(evdilosOption >= 7);
+    await evaluate(`(()=>{const e=document.querySelectorAll('.location-search [role=option]')[${evdilosOption}];e.scrollIntoView({block:'nearest'});e.click();})()`);
+    await submit();
+    await until("new URLSearchParams(location.search).get('location') === 'seat:taxi-base-54002'");
+    await until("document.querySelectorAll('.license-card').length === 1");
+    checks.push('Kyparissi retains Evdilos beyond seven results and selects its seat');
+    await navigate('/');
     await type('perni'); await until("document.querySelectorAll('[role=option]').length > 0");
     const chosen=await evaluate("[...document.querySelectorAll('[role=option]')].findIndex(e=>e.innerText.includes('Έδρα ταξί'))");assert(chosen>=0);
     for(let i=0;i<=chosen;i++){await send('Input.dispatchKeyEvent',{type:'keyDown',key:'ArrowDown',code:'ArrowDown'});await send('Input.dispatchKeyEvent',{type:'keyUp',key:'ArrowDown',code:'ArrowDown'});}

@@ -296,6 +296,9 @@ export class LocationIndex {
         return { node, score };
       })
       .filter((row) => row.score > 0);
+    const matchScores = new Map(
+      matches.map(({ node, score }) => [node.id, score]),
+    );
     const groups = new Map<
       string,
       { node: Node; score: number; places: Map<string, Node> }
@@ -372,12 +375,12 @@ export class LocationIndex {
       purpose === 'seat' && areas.length
         ? [
             ...ordered.filter(({ node }) => covered(node)),
-            ...ordered.filter(({ node }) => !covered(node)).slice(0, 7),
-          ].slice(0, 50)
+            ...ordered.filter(({ node }) => !covered(node)),
+          ]
         : [
             ...ordered.filter(({ node }) => isArea(node)),
             ...ordered.filter(({ node }) => !isArea(node)),
-          ].slice(0, 7);
+          ];
     // Keep homonyms grouped geographically, without interleaving provinces.
     const groupKeys = new Map<string, number>();
     const geographyKey = (node: Node) => {
@@ -417,6 +420,13 @@ export class LocationIndex {
           !matchedPlaces.some((other) =>
             other.parents.some((p) => p.id === place.id),
           ),
+      );
+      // A seat can match several villages. Explain the closest match, not whichever
+      // settlement happened to be loaded first from the database.
+      specificPlaces.sort(
+        (a, b) =>
+          (matchScores.get(b.id) ?? 0) - (matchScores.get(a.id) ?? 0) ||
+          a.id.localeCompare(b.id),
       );
       const labels = specificPlaces
         .slice(0, 3)

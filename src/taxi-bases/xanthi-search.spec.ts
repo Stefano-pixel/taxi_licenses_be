@@ -151,7 +151,8 @@ describe('Xanthi pilot discovery', () => {
     expect(
       index.search('Perni', 'en').some((r) => r.id === 'seat:taxi-base-0526'),
     ).toBe(true);
-    expect(index.search('Athens', 'en').length).toBeLessThanOrEqual(7);
+    const athens = index.search('Athens', 'en');
+    expect(new Set(athens.map((r) => r.id)).size).toBe(athens.length);
     expect(JSON.stringify(rows)).toBe(original);
     const altered = structuredClone(rows);
     altered.seats.find((s) => s.code === 'taxi-base-0604')!.displayNameEn =
@@ -199,6 +200,34 @@ describe('National area and locality discovery', () => {
       }
     },
     60000,
+  );
+  it.each(['Kyparissi', 'Κυπαρίσσι', 'ΚΥΠΑΡΙΣΣΙ', 'κυπαρισσι'])(
+    'retains the Ikaria homonym beyond seven suggestions for %s',
+    (q) => {
+      for (const purpose of ['search', 'seat'] as const) {
+        const results = index.search(q, 'en', purpose);
+        expect(results.length).toBeGreaterThan(7);
+        const evdilos = results.find((r) => r.id === 'seat:taxi-base-54002')!;
+        expect(evdilos).toBeDefined();
+        expect(evdilos.suggestionLabel).toBe(
+          'Kyparissi — belongs to taxi seat Evdilos',
+        );
+        expect(
+          evdilos.matchedPlaces.some((p) => p.id === 'settlement:5401020106'),
+        ).toBe(true);
+        expect(evdilos.context).toBe(
+          'Regional unit: Ikaria · Region: North Aegean',
+        );
+        if (purpose === 'search') {
+          expect(evdilos.otherPlaces).not.toContain('Kyparissi');
+          expect(evdilos.otherPlaces).toContain('Kyparissi Arethoussis');
+        }
+        expect(
+          index.resolve(evdilos.id, 'en')?.seats.map((s) => s.code),
+        ).toEqual(['taxi-base-54002']);
+        expect(new Set(results.map((r) => r.id)).size).toBe(results.length);
+      }
+    },
   );
   it('uses the same locality-to-seat explanation outside the pilot', () => {
     const result = index

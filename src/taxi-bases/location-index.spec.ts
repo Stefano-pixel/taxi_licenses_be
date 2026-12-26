@@ -120,6 +120,34 @@ describe('Location discovery and documented territory resolution', () => {
       { id: 'settlement:0502011103', kind: 'settlement', matchedPlaces: [] },
     ]);
   });
+  it('returns all exact and prefix matches for public search and seat selection', () => {
+    const rows = fixture();
+    rows.seats = Array.from({ length: 60 }, (_, i) => ({
+      ...rows.seats[0],
+      id: i + 1,
+      code: 'homonym-' + i,
+      nameEl: 'Seat ' + i,
+      nameEn: 'Seat ' + i,
+      nameLatin: 'Seat ' + i,
+      displayNameEl: null,
+      displayNameEn: null,
+      displayNameLatin: null,
+    }));
+    rows.communityLinks = [];
+    rows.settlements = rows.seats.map((s) =>
+      place(s.id, 'village-' + s.id, 'Sameville', 'Sameville', 8),
+    );
+    rows.settlementLinks = rows.seats.map((s) => ({
+      taxiBaseId: s.id,
+      settlementId: s.id,
+    }));
+    const discovery = new LocationIndex(rows);
+    for (const purpose of ['search', 'seat'] as const) {
+      expect(discovery.search('Sameville', 'en', purpose)).toHaveLength(60);
+      expect(discovery.search('Same', 'en', purpose)).toHaveLength(60);
+    }
+    expect(discovery.search('Kavala', 'en', 'seat')).toHaveLength(60);
+  });
   it('resolves entire communities and exact split settlements without inference', () => {
     expect(
       index.resolve('settlement:0502011001', 'en')?.seats.map((s) => s.code),
