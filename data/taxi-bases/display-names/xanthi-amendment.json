@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "scope": "local_development",
+  "approved_by": "user",
+  "approved_at": "2026-12-26T09:53:27.308Z",
+  "authorization": "User requested abbreviated original numbered headings for Xanthi and local database population on 2026-12-26. No production operation authorized by this amendment.",
+  "previous_dataset_sha256": "ac0f7fc2a24fc35eded39246d9003d6cc7ecf2f31a31ddeb0bdb64db9ae4ea40",
+  "sources": [
+    "data/taxi-bases/datasets/xanthi-taxi-bases-raw.json",
+    "data/taxi-bases/datasets/xanthi-taxi-base-municipal-communities.json",
+    "data/elstat/municipal_units.json",
+    "data/elstat/municipal_communities.json"
+  ],
+  "rationale": "Retain the original numbered administrative taxi unit identity; geographic names remain associated places, not replacement seat names.",
+  "changes": [
+    {
+      "code": "taxi-base-0601",
+      "municipal_unit_elstat_code": "060101",
+      "before": {
+        "display_name_el": "Ξάνθη – Έδρα 1",
+        "display_name_en": "Xanthi – Seat 1",
+        "display_name_latin": "Xanthi – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 1",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-0602",
+      "municipal_unit_elstat_code": "060102",
+      "before": {
+        "display_name_el": "Ξάνθη – Έδρα 2",
+        "display_name_en": "Xanthi – Seat 2",
+        "display_name_latin": "Xanthi – Edra 2"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 2η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 2",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 2"
+      }
+    },
+    {
+      "code": "taxi-base-0603",
+      "municipal_unit_elstat_code": "060202",
+      "before": {
+        "display_name_el": "Ξάνθη – Έδρα 3",
+        "display_name_en": "Xanthi – Seat 3",
+        "display_name_latin": "Xanthi – Edra 3"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 3η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 3",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 3"
+      }
+    },
+    {
+      "code": "taxi-base-0604",
+      "municipal_unit_elstat_code": "060201",
+      "before": {
+        "display_name_el": "Ξάνθη – Έδρα 4",
+        "display_name_en": "Xanthi – Seat 4",
+        "display_name_latin": "Xanthi – Edra 4"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 4η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 4",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 4"
+      }
+    },
+    {
+      "code": "taxi-base-0605",
+      "municipal_unit_elstat_code": "060203",
+      "before": {
+        "display_name_el": "Σέλερο",
+        "display_name_en": "Selero",
+        "display_name_latin": "Selero"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 5",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-0606",
+      "municipal_unit_elstat_code": "060301",
+      "before": {
+        "display_name_el": "Ξάνθη – Έδρα 6",
+        "display_name_en": "Xanthi – Seat 6",
+        "display_name_latin": "Xanthi – Edra 6"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 6η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 6",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 6"
+      }
+    },
+    {
+      "code": "taxi-base-0607",
+      "municipal_unit_elstat_code": "060302",
+      "before": {
+        "display_name_el": "Θέρμαι",
+        "display_name_en": "Thermes",
+        "display_name_latin": "Thermes"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 7η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 7",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 7"
+      }
+    },
+    {
+      "code": "taxi-base-0608",
+      "municipal_unit_elstat_code": "060303",
+      "before": {
+        "display_name_el": "Κοτύλη (Ξάνθη)",
+        "display_name_en": "Kotyli (Xanthi)",
+        "display_name_latin": "Kotyli (Xanthi)"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 8η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 8",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 8"
+      }
+    },
+    {
+      "code": "taxi-base-0609",
+      "municipal_unit_elstat_code": "060304",
+      "before": {
+        "display_name_el": "Σάτραι",
+        "display_name_en": "Satres",
+        "display_name_latin": "Satres"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 9η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 9",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 9"
+      }
+    },
+    {
+      "code": "taxi-base-0610",
+      "municipal_unit_elstat_code": "060400",
+      "before": {
+        "display_name_el": "Ξάνθη – Έδρα 10",
+        "display_name_en": "Xanthi – Seat 10",
+        "display_name_latin": "Xanthi – Edra 10"
+      },
+      "after": {
+        "display_name_el": "Ξάνθη · 10η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Xanthi · Taxi unit 10",
+        "display_name_latin": "Xanthi · Monada E.D.CH. 10"
+      }
+    }
+  ],
+  "previous_revision": {
+    "approved_at": "2026-12-25T22:26:37.528Z",
+    "rationale": "Each numbered seat matches one complete municipal unit. Vistonida and Topiros represent the entire territories, not just Genissea and Toxotes. These are display labels, not replacement legal headings.",
+    "changes": [
+      {
+        "code": "taxi-base-0601",
+        "after": {
+          "display_name_el": "Ξάνθη",
+          "display_name_en": "Xanthi",
+          "display_name_latin": "Xanthi"
+        }
+      },
+      {
+        "code": "taxi-base-0602",
+        "after": {
+          "display_name_el": "Σταυρούπολη",
+          "display_name_en": "Stavroupoli",
+          "display_name_latin": "Stavroupoli"
+        }
+      },
+      {
+        "code": "taxi-base-0603",
+        "after": {
+          "display_name_el": "Άβδηρα",
+          "display_name_en": "Avdira",
+          "display_name_latin": "Avdira"
+        }
+      },
+      {
+        "code": "taxi-base-0604",
+        "after": {
+          "display_name_el": "Βιστωνίδα",
+          "display_name_en": "Vistonida",
+          "display_name_latin": "Vistonida"
+        }
+      },
+      {
+        "code": "taxi-base-0605",
+        "after": {
+          "display_name_el": "Σέλερο",
+          "display_name_en": "Selero",
+          "display_name_latin": "Selero"
+        }
+      },
+      {
+        "code": "taxi-base-0606",
+        "after": {
+          "display_name_el": "Μύκη",
+          "display_name_en": "Myki",
+          "display_name_latin": "Myki"
+        }
+      },
+      {
+        "code": "taxi-base-0607",
+        "after": {
+          "display_name_el": "Θέρμες",
+          "display_name_en": "Thermes",
+          "display_name_latin": "Thermes"
+        }
+      },
+      {
+        "code": "taxi-base-0608",
+        "after": {
+          "display_name_el": "Κοτύλη",
+          "display_name_en": "Kotyli",
+          "display_name_latin": "Kotyli"
+        }
+      },
+      {
+        "code": "taxi-base-0609",
+        "after": {
+          "display_name_el": "Σάτρες",
+          "display_name_en": "Satres",
+          "display_name_latin": "Satres"
+        }
+      },
+      {
+        "code": "taxi-base-0610",
+        "after": {
+          "display_name_el": "Τόπειρος",
+          "display_name_en": "Topiros",
+          "display_name_latin": "Topiros"
+        }
+      }
+    ]
+  }
+}

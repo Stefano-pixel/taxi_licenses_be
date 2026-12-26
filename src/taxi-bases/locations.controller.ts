@@ -16,6 +16,7 @@ export class LanguageQuery {
 }
 class SearchQuery extends LanguageQuery {
   @IsString() @MaxLength(100) q: string;
+  @IsOptional() @IsIn(['search', 'seat']) purpose: 'search' | 'seat' = 'search';
 }
 class AreasQuery extends LanguageQuery {
   @IsOptional() @Matches(/^(region|regional_unit):\d{2}$/) parent?: string;
@@ -30,7 +31,7 @@ class SeatParam {
 export class LocationsController {
   constructor(private readonly locations: LocationsService) {}
   @Get('search') search(@Query() q: SearchQuery) {
-    return this.locations.search(q.q, q.lang);
+    return this.locations.search(q.q, q.lang, q.purpose);
   }
   @Get('areas') areas(@Query() q: AreasQuery) {
     return this.locations.areas(q.parent, q.lang);

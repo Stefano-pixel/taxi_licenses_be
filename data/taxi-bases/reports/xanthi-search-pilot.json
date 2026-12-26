@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "completed_at": "2026-12-26T10:03:45.257Z",
+  "scope": "local_development",
+  "production_access": false,
+  "behavior": {
+    "province": "regional_unit:06 once; no separate city or ten seat suggestions",
+    "homonym": "settlement:5401020107 maps to seat:taxi-base-54002 (Evdilos), separate from province",
+    "locality": "Magiko maps to seat:taxi-base-0604 with associated settlement list",
+    "regions": [
+      "region:11",
+      "region:61"
+    ],
+    "license_creation": "purpose=seat; a concrete catalog seat is mandatory"
+  },
+  "names": [
+    {
+      "code": "taxi-base-0601",
+      "display_name_el": "Ξάνθη · 1η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 1",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 1"
+    },
+    {
+      "code": "taxi-base-0602",
+      "display_name_el": "Ξάνθη · 2η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 2",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 2"
+    },
+    {
+      "code": "taxi-base-0603",
+      "display_name_el": "Ξάνθη · 3η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 3",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 3"
+    },
+    {
+      "code": "taxi-base-0604",
+      "display_name_el": "Ξάνθη · 4η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 4",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 4"
+    },
+    {
+      "code": "taxi-base-0605",
+      "display_name_el": "Ξάνθη · 5η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 5",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 5"
+    },
+    {
+      "code": "taxi-base-0606",
+      "display_name_el": "Ξάνθη · 6η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 6",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 6"
+    },
+    {
+      "code": "taxi-base-0607",
+      "display_name_el": "Ξάνθη · 7η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 7",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 7"
+    },
+    {
+      "code": "taxi-base-0608",
+      "display_name_el": "Ξάνθη · 8η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 8",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 8"
+    },
+    {
+      "code": "taxi-base-0609",
+      "display_name_el": "Ξάνθη · 9η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 9",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 9"
+    },
+    {
+      "code": "taxi-base-0610",
+      "display_name_el": "Ξάνθη · 10η μονάδα Ε.Δ.Χ.",
+      "display_name_en": "Xanthi · Taxi unit 10",
+      "display_name_latin": "Xanthi · Monada E.D.CH. 10"
+    }
+  ],
+  "database": {
+    "target": {
+      "host": "127.0.0.1",
+      "port": 5433,
+      "database": "taxi_licenses",
+      "container": "taxi_licenses-postgres-1",
+      "image": "postgres:17.6-alpine"
+    },
+    "updated": 10,
+    "second_updated": 0,
+    "protected_unchanged": true,
+    "counts": {
+      "bases": 3180,
+      "community_links": 6019,
+      "settlement_links": 416
+    },
+    "api": {
+      "status": "passed",
+      "checks": 18697,
+      "groups": {
+        "default_en": 1,
+        "all_en": 1,
+        "region_en": 13,
+        "regional_unit_en": 74,
+        "community_en": 6141,
+        "all_el": 1,
+        "region_el": 13,
+        "regional_unit_el": 74,
+        "community_el": 6141,
+        "all_latin": 1,
+        "region_latin": 13,
+        "regional_unit_latin": 74,
+        "community_latin": 6141,
+        "combined_perni": 3,
+        "incompatible": 1,
+        "unknown_valid_code": 1,
+        "invalid": 4
+      },
+      "all_communities": true,
+      "runtime_catalog": false,
+      "response_contract": "{ code: string, name: string }[]",
+      "transport": "Real repository controller, ValidationPipe, service, Drizzle and PostgreSQL via Fastify.inject; does not assert a separately deployed backend image has been rebuilt.",
+      "perni": {
+        "display_name_el": "Πέρνη",
+        "display_name_en": "Perni",
+        "display_name_latin": "Perni"
+      }
+    }
+  },
+  "validation": {
+    "backend": [
+      {
+        "command": "npm run build",
+        "exit_code": 0,
+        "tests_passed": 0
+      },
+      {
+        "command": "npm run lint",
+        "exit_code": 0,
+        "tests_passed": 0
+      },
+      {
+        "command": "npm test -- --runInBand",
+        "exit_code": 0,
+        "tests_passed": 184
+      },
+      {
+        "command": "npm run test:taxi-pipeline -- --runInBand",
+        "exit_code": 0,
+        "tests_passed": 29
+      },
+      {
+        "command": "npm run test:e2e -- --runInBand",
+        "exit_code": 0,
+        "tests_passed": 74
+      },
+      {
+        "command": "node --test scripts/taxi-pipeline/display-names.test.cjs",
+        "exit_code": 0,
+        "tests_passed": 6
+      }
+    ],
+    "frontend": {
+      "build": "passed",
+      "lint": "passed",
+      "tests": 27
+    },
+    "browser": [
+      "Xanthi is one province suggestion; Ikaria homonym is separate; selecting province submits regional_unit:06",
+      "Magiko selects the numbered taxi seat and discloses associated places",
+      "Greek/Latin autocomplete, keyboard selection, explicit submit, Perni listing and territory disclosure",
+      "Unrecognized name is distinct from empty listings",
+      "Desktop sidebar collapses and preserves the unfinished search",
+      "Geographic browsing and unified Athens without duplicate listings",
+      "390px mobile layout has no horizontal overflow",
+      "Mobile drawer traps focus, closes with Escape, restores focus and closes on search",
+      "Unresolved Dramesi is not silently assigned",
+      "Split-community explanation is visible",
+      "Known seat with no matching ads has its own empty state",
+      "Wider area opens and focuses geographic choices, including national searches, without clearing filters",
+      "New listing requires a catalog seat: text rejected, keyboard selection, edits invalidate selection, payload uses database code"
+    ],
+    "sql_integration": "passed"
+  },
+  "runtime_version": "05dfe88ce45087b5122dceeeeb692fb3666f835188c0b9d8d0f7ed1f7ac3872e",
+  "production_approval_matches": false,
+  "production_note": "Current approval retained unchanged from preceding work. New local package requires explicit production approval before deployment."
+}

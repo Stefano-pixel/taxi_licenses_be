@@ -7,7 +7,7 @@ Greek transliteration. This is name discovery, not fuzzy territorial inference.
 Users explicitly select a suggestion and submit the search.
 
 Autocomplete resolves matched places to documented taxi seats, even when the
-seat has a different name. Each seat appears once, before the seven-result limit,
+seat has a different name. Each seat appears once, before the default seven-result limit,
 with matching places and geographic context. Selecting it submits `seat:<code>`.
 Homonyms linked to different seats remain distinct. Split communities can produce
 multiple seats and are labeled explicitly. Places with missing coverage remain
@@ -16,7 +16,7 @@ supports selecting an entire region, regional unit or municipality.
 
 ## API
 
-- `GET /locations/search?q=perni&lang=el`: at most seven typed suggestions, with
+- `GET /locations/search?q=perni&lang=el`: normally at most seven typed suggestions, with
   names, hierarchy context and parents. Queries shorter than two normalized
   characters return an empty array. No text changes trigger licence searches.
 - `GET /locations/areas?lang=el`: regions. Add `parent=region:11` for regional
@@ -56,6 +56,39 @@ preserves pagination, back navigation and shared links. Greek and English copy
 distinguishes an unknown name, unresolved territorial assignment and no ads.
 Price/order controls are expandable, and territory disclosures load on demand.
 Territorial associations do not claim comprehensive legal operating rights.
+
+## National discovery
+
+Public search returns one aggregate item per matching region or regional unit,
+without expanding its seats. A matching parent area subsumes descendant matches;
+homonyms outside that area remain separate. This applies to all 13 regions and
+74 regional units. A municipality is an aggregate only when there is no matching
+community or settlement in it; city/village matches otherwise resolve to seats.
+Selecting an area filters all documented associated seats through EXISTS, without
+duplicate listings. Missing territorial assignments remain explicit.
+
+The license creation picker sends purpose=seat and offers concrete seats.
+Public search defaults to purpose=search. Locality suggestions include
+suggestionLabel, otherPlaces (deduplicated associated settlements excluding the
+matched locality), and labeled province/region context. Split localities say
+associated seat instead of claiming an exclusive assignment. Homonyms are grouped
+by province. All links come from database records, never name similarity.
+
+The ten Xanthi display names now abbreviate their original numbered headings:
+Xanthi · Taxi unit 4 / Ξάνθη · 4η μονάδα Ε.Δ.Χ. / Xanthi · Monada E.D.CH. 4.
+Vistonida is not asserted as an official seat heading. Evdilos has no numbered
+heading and retains its existing display name. Original names and territorial
+manifests remain unchanged. The amendment preserves its earlier revision.
+
+The national abbreviation amendment replaces 121 remaining generic Seat N labels
+with Taxi unit N, retaining source ordinals and existing geographical qualifiers.
+Existing reviewed named-seat abbreviations remain unchanged. The amendment is
+hashed and validated against the original names and preceding approved labels.
+
+The user verified this revision locally and authorized deployment preparation.
+The production approval now covers the exact national package and manifest hashes.
+This authorization does not change the existing documentary reservations.
+Production-mode tests use disposable synthetic approvals, never the real approval.
 
 ## Verification
 

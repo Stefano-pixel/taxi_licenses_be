@@ -7,6 +7,26 @@ when its display column is null, empty or whitespace. English remains the defaul
 `lang=el`, `lang=en` and `lang=latin` are supported. The response remains
 `{ code: string, name: string }[]` and selection/filter values remain base codes.
 
+## Xanthi amendment
+
+`xanthi-amendment.json` records the user-approved update of the ten numbered
+Xanthi seats to municipal-unit display labels, with exact previous/new values.
+Nine rows require changes; one already matches in all three languages. The
+historic proposal file is not rewritten. `loadApproved` verifies both the
+original proposals and the separately hashed amendment, restricting it to the
+ten Xanthi codes. National normalized uniqueness still applies in all languages.
+
+After the standard offline and isolated test gates, the local-only command
+`node scripts/taxi-pipeline/run-display-names-local.cjs --xanthi` updates only
+these approved display values. It rejects any naming drift outside Xanthi and
+checks full protected-table hashes, including IDs and timestamps, before and
+after. Its report is `reports/xanthi-display-names-local.json`.
+
+The runtime package has been rebuilt with the approved names, so subsequent
+backend starts retain them rather than restoring the old values. Production
+receives the new package only on a separate deployment; no production database
+connection is made by this local workflow.
+
 The user explicitly approved all 3,180 proposals in the national naming review,
 including `39105`, `40105` and `42081`. The new naming manifest records that
 authorization separately from every original territorial manifest and approval.
@@ -62,3 +82,7 @@ The frontend already uses `/taxi-bases?lang=...` and selects values by `code`.
 License pages also resolve labels through this list. No frontend or license
 payload/data migration is needed. A running backend must use the updated source;
 the test reports distinguish Fastify injection from a separately deployed image.
+
+## National extension (2026-12-26)
+
+`national-abbreviation-amendment.json` records 121 generic numbered labels changed to the same administrative-unit abbreviation as Xanthi. Original ordinals and geographical qualifiers are retained; reviewed named seats are unchanged. The loader verifies the source ordinal, exact transformation, baseline and hashes. Local authorization does not renew production approval.

@@ -1,0 +1,109 @@
+{
+  "scope": "local_development",
+  "production_access": false,
+  "status": "passed",
+  "date": "2026-12-26",
+  "catalog": {
+    "regions": 13,
+    "regional_units": 74,
+    "municipalities": 332,
+    "municipal_units": 1036,
+    "municipal_communities": 6141,
+    "settlements": 13544,
+    "taxi_bases": 3180,
+    "taxi_base_municipal_communities": 6019,
+    "taxi_base_settlements": 416
+  },
+  "behavior": {
+    "aggregate_regions": 13,
+    "aggregate_regional_units": 74,
+    "localities_resolve_documented_seats": true,
+    "homonyms_grouped_by_province": true,
+    "split_and_unresolved_assignments_preserved": true,
+    "license_creation_requires_concrete_seat": true,
+    "seat_picker_max_suggestions": 50
+  },
+  "naming": {
+    "changed": 121,
+    "amendment": "data/taxi-bases/display-names/national-abbreviation-amendment.json",
+    "source_names_and_territorial_links_unchanged": true
+  },
+  "validation": {
+    "offline": "passed",
+    "suites": [
+      {
+        "command": "npm run build",
+        "exit_code": 0,
+        "tests_passed": 0
+      },
+      {
+        "command": "npm run lint",
+        "exit_code": 0,
+        "tests_passed": 0
+      },
+      {
+        "command": "npm test -- --runInBand",
+        "exit_code": 0,
+        "tests_passed": 188
+      },
+      {
+        "command": "npm run test:taxi-pipeline -- --runInBand",
+        "exit_code": 0,
+        "tests_passed": 29
+      },
+      {
+        "command": "npm run test:e2e -- --runInBand",
+        "exit_code": 0,
+        "tests_passed": 74
+      },
+      {
+        "command": "node --test scripts/taxi-pipeline/display-names.test.cjs",
+        "exit_code": 0,
+        "tests_passed": 7
+      }
+    ],
+    "browser": "passed",
+    "browser_checks": [
+      "Xanthi is one province suggestion; Ikaria homonym is separate; selecting province submits regional_unit:06",
+      "Magiko selects the numbered taxi seat and discloses associated places",
+      "Kavala outside the pilot is one province suggestion and searches listings across multiple seats",
+      "Greek/Latin autocomplete, keyboard selection, explicit submit, Perni listing and territory disclosure",
+      "Unrecognized name is distinct from empty listings",
+      "Desktop sidebar collapses and preserves the unfinished search",
+      "Geographic browsing and unified Athens without duplicate listings",
+      "390px mobile layout has no horizontal overflow",
+      "Mobile drawer traps focus, closes with Escape, restores focus and closes on search",
+      "Unresolved Dramesi is not silently assigned",
+      "Split-community explanation is visible",
+      "Known seat with no matching ads has its own empty state",
+      "Wider area opens and focuses geographic choices, including national searches, without clearing filters",
+      "New listing requires a catalog seat: text rejected, keyboard selection, edits invalidate selection, payload uses database code"
+    ],
+    "national_area_tests": "All 13 regions and 74 regional units in Greek, English and Latin; focused tests passed again after final performance change",
+    "final_build": "passed",
+    "final_lint": "passed",
+    "data_check": "passed"
+  },
+  "production_approval": "Renewed after user verification and explicit deployment request; no production database access.",
+  "database": {
+    "target": {
+      "host": "127.0.0.1",
+      "port": 5433,
+      "database": "taxi_licenses",
+      "container": "taxi_licenses-postgres-1",
+      "image": "postgres:17.6-alpine"
+    },
+    "updated_rows": 121,
+    "second_run_updated_rows": 0,
+    "protected_unchanged": true,
+    "counts": {
+      "bases": 3180,
+      "community_links": 6019,
+      "settlement_links": 416
+    },
+    "api_checks": 18697,
+    "api_status": "passed"
+  },
+  "finished_at": "2026-12-26T10:39:35.814Z",
+  "production_dataset_sha256": "9b13fcb691ddcf8114b3375a0f5977bf48275c0fbe79589bdee78dc27ede1d2b"
+}

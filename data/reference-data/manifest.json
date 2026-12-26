@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "fe10c9fdfcd44362f1106b5fa71eebd8a421d4bfc271bb080f0edb42490679b0",
-  "sha256": "fe10c9fdfcd44362f1106b5fa71eebd8a421d4bfc271bb080f0edb42490679b0",
+  "version": "9b13fcb691ddcf8114b3375a0f5977bf48275c0fbe79589bdee78dc27ede1d2b",
+  "sha256": "9b13fcb691ddcf8114b3375a0f5977bf48275c0fbe79589bdee78dc27ede1d2b",
   "approval_scope": "local_development",
   "documentary_status": "pending_review",
   "counts": {
@@ -336,8 +336,10 @@
     "data/taxi-bases/datasets/chania-taxi-bases.json": "4fa0d7f719d001e8c739cca839b1f6bd325d4b5fb68f088c657fe4c5320b8ed8",
     "data/taxi-bases/datasets/chania-taxi-base-municipal-communities.json": "e6e7f29821c05220438f57997712dce5e01fd5cdab04b8e4226443564e8c449e",
     "data/taxi-bases/datasets/chania-taxi-base-settlements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "data/taxi-bases/display-names/manifest.json": "3787984b8407dc1d3b0ca1edc4e7ea36a153685f195b4545b2f6be9f9125861b",
-    "data/taxi-bases/display-names/national.json": "ac0f7fc2a24fc35eded39246d9003d6cc7ecf2f31a31ddeb0bdb64db9ae4ea40",
+    "data/taxi-bases/display-names/xanthi-amendment.json": "eb48658862e4be68cba3e2c27276ac19da311d41b63f4badaf99050b6f6c4f78",
+    "data/taxi-bases/display-names/national-abbreviation-amendment.json": "8ca5a2426ef217c669a9e541b11d049a70bcd867ba8cb786eada97af34122649",
+    "data/taxi-bases/display-names/manifest.json": "afcaad5fcd55d46025cbe59b6ec0f0febbff3a018a1bc696d1113e51a6272fae",
+    "data/taxi-bases/display-names/national.json": "b6d6e566f8d25e9773471c3a8c1ed5528553ba9755df1402e52938cb7429980f",
     "data/taxi-bases/reports/national-taxi-base-naming-proposals.json": "d930305d933aa5991a58bf56bdf6926be2656f597f2cbcb32c47dc47824547cb"
   },
   "owners": [

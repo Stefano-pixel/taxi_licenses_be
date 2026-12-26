@@ -1,16 +1,22 @@
-import { readFileSync } from 'node:fs';
+import { drizzle } from 'drizzle-orm/node-postgres';
+import { taxiBases } from '../src/database/schema';
+import { locationFilter } from '../src/taxi-bases/location-filter';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Pool } from 'pg';
 import { ConfigService } from '@nestjs/config';
 import { DatabaseService } from '../src/database/database.service';
 import {
+  digest,
   ensureReferenceData,
   referenceTables,
 } from '../src/database/reference-data';
 
 describe('Automatic reference data on isolated PostgreSQL', () => {
   let pool: Pool;
-  const directory = join(__dirname, '../data/reference-data');
+  const sourceDirectory = join(__dirname, '../data/reference-data');
+  let directory: string;
   const ensure = () => ensureReferenceData(pool, directory, 'test');
   const snapshot = async () => {
     const rows: Record<string, unknown> = {};
@@ -22,6 +28,36 @@ describe('Automatic reference data on isolated PostgreSQL', () => {
       ).rows;
     return rows;
   };
+
+  // Synthetic approval confined to a disposable test fixture; never renew the real production approval.
+  beforeAll(() => {
+    directory = mkdtempSync(join(tmpdir(), 'reference-approval-fixture-'));
+    for (const file of ['national.json', 'manifest.json'])
+      writeFileSync(
+        join(directory, file),
+        readFileSync(join(sourceDirectory, file)),
+      );
+    const manifestBytes = readFileSync(join(directory, 'manifest.json'));
+    const manifest = JSON.parse(manifestBytes.toString()) as { sha256: string };
+    writeFileSync(
+      join(directory, 'production-approval.json'),
+      JSON.stringify({
+        format: 1,
+        scope: 'production',
+        approved_by: 'user',
+        approved_at: '2026-12-26T00:00:00Z',
+        dataset_sha256: manifest.sha256,
+        manifest_sha256: digest(manifestBytes),
+        documentary_status: 'pending_review',
+        limitations_accepted: true,
+        exclusions_preserved: true,
+        notes: 'Synthetic test fixture only',
+      }),
+    );
+  });
+  afterAll(() => {
+    if (directory) rmSync(directory, { recursive: true });
+  });
   beforeAll(async () => {
     const url = new URL(process.env.TEST_DATABASE_URL ?? 'http://invalid');
     if (
@@ -103,6 +139,41 @@ describe('Automatic reference data on isolated PostgreSQL', () => {
     }
     expect(await snapshot()).toEqual(before);
   });
+  it('filters Xanthi as all ten seats and its region as the complete territorial union without duplicates', async () => {
+    const db = drizzle(pool);
+    const seats = async (location: string) =>
+      (
+        await db
+          .select({ code: taxiBases.code })
+          .from(taxiBases)
+          .where(locationFilter(location))
+      )
+        .map((r) => r.code)
+        .sort();
+    const province = await seats('regional_unit:06');
+    expect(province).toEqual(
+      Array.from(
+        { length: 10 },
+        (_, i) => 'taxi-base-06' + String(i + 1).padStart(2, '0'),
+      ),
+    );
+    expect(province).not.toContain('taxi-base-54002');
+    expect(await seats('seat:taxi-base-0604')).toEqual(['taxi-base-0604']);
+    expect(await seats('settlement:5401020107')).toEqual(['taxi-base-54002']);
+    const region = await seats('region:11');
+    const expected = [
+      ...new Set(
+        (
+          await Promise.all(
+            ['01', '02', '03', '04', '05', '06'].map((c) =>
+              seats('regional_unit:' + c),
+            ),
+          )
+        ).flat(),
+      ),
+    ].sort();
+    expect(region).toEqual(expected);
+  });
   it('restores a missing association and an altered display name', async () => {
     await pool.query(
       "UPDATE taxi_bases SET display_name_en='damaged' WHERE code='taxi-base-0526'",
@@ -120,6 +191,58 @@ describe('Automatic reference data on isolated PostgreSQL', () => {
         )
       ).rows,
     ).toEqual([{ display_name_en: 'Perni' }]);
+  });
+  it('upgrades the prior Xanthi labels on startup without changing other data', async () => {
+    const amendment = JSON.parse(
+      readFileSync(
+        join(
+          __dirname,
+          '../data/taxi-bases/display-names/xanthi-amendment.json',
+        ),
+        'utf8',
+      ),
+    ) as {
+      changes: {
+        code: string;
+        before: Record<string, string>;
+        after: Record<string, string>;
+      }[];
+    };
+    for (const change of amendment.changes) {
+      await pool.query(
+        'UPDATE taxi_bases SET display_name_el=$1, display_name_en=$2, display_name_latin=$3 WHERE code=$4',
+        [
+          change.before.display_name_el,
+          change.before.display_name_en,
+          change.before.display_name_latin,
+          change.code,
+        ],
+      );
+    }
+    const before = await snapshot();
+    const protectedBases = async () =>
+      (
+        await pool.query(
+          "SELECT (to_jsonb(t)-'display_name_el'-'display_name_en'-'display_name_latin'-'updated_at')::text AS row FROM taxi_bases t ORDER BY code",
+        )
+      ).rows as unknown;
+    const protectedBefore = await protectedBases();
+    const result = await ensureReferenceData(pool, directory, 'production');
+    expect(result.changes.taxi_bases).toEqual({ inserted: 0, updated: 10 });
+    expect(await protectedBases()).toEqual(protectedBefore);
+    const after = await snapshot();
+    for (const table of Object.keys(before).filter((t) => t !== 'taxi_bases'))
+      expect(after[table]).toEqual(before[table]);
+    for (const change of amendment.changes) {
+      const actual = await pool.query(
+        'SELECT display_name_el,display_name_en,display_name_latin FROM taxi_bases WHERE code=$1',
+        [change.code],
+      );
+      expect(actual.rows).toEqual([change.after]);
+    }
+    const repeat = await ensureReferenceData(pool, directory, 'production');
+    expect(repeat.changes.taxi_bases).toEqual({ inserted: 0, updated: 0 });
+    expect(await snapshot()).toEqual(after);
   });
   it('refuses incompatible assignments without deleting or committing changes', async () => {
     const r = await pool.query<{

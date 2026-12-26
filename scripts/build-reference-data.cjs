@@ -49,7 +49,9 @@ for (const file of fs.readdirSync(path.join(root, 'data/taxi-bases/manifests')).
   owners.push({regional_unit:m.regional_unit, scope:m.scope, approval:ap, limitations:a.limitations});
 }
 assert.deepEqual([...covered].sort(), data.regional_units.map(r=>r.elstat_code).sort(), 'Missing regional ownership');
-const { names } = naming.loadApproved(root);
+const { names, manifest: namingManifest } = naming.loadApproved(root);
+if (namingManifest.amendment) provenance[namingManifest.amendment]=hash(namingManifest.amendment);
+if (namingManifest.national_amendment) provenance[namingManifest.national_amendment]=hash(namingManifest.national_amendment);
 for (const row of data.taxi_bases) { assert(names[row.code]); Object.assign(row, names[row.code]); }
 assert.equal(data.taxi_bases.length, Object.keys(names).length);
 for (const p of ['data/taxi-bases/display-names/manifest.json','data/taxi-bases/display-names/national.json','data/taxi-bases/reports/national-taxi-base-naming-proposals.json']) provenance[p]=hash(p);

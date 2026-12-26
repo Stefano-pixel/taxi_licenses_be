@@ -2,13 +2,27 @@
   "format": 1,
   "scope": "production",
   "approved_by": "user",
-  "approved_at": "2026-12-25T19:31:06.620Z",
+  "approved_at": "2026-12-26T10:54:52.185Z",
   "target": "taxiagora.gr",
-  "dataset_sha256": "fe10c9fdfcd44362f1106b5fa71eebd8a421d4bfc271bb080f0edb42490679b0",
-  "manifest_sha256": "04b18461e6cf8af34347a478ba989718870c76e0d12d605d63440601f89543fd",
+  "dataset_sha256": "9b13fcb691ddcf8114b3375a0f5977bf48275c0fbe79589bdee78dc27ede1d2b",
+  "manifest_sha256": "6907104de1c48ab1fba7ba062646b1cc8aafe3f236777eb050b7a3316ce43efe",
   "documentary_status": "pending_review",
   "limitations_accepted": true,
   "exclusions_preserved": true,
-  "authorization": "User authorized proceeding after review of the exact package hash, 3180 taxi bases, 6019 community associations and 416 settlement associations, including recorded documentary reservations and excluded territories.",
-  "notes": "Deployment authorization only; not a legal certification. Existing local-development approvals and the original manifest are unchanged. Any change to package or manifest requires renewed production approval."
+  "authorization": "User verified the national search and naming changes and explicitly requested deployment preparation and commits. Renewal covers the reviewed Xanthi amendment and 121 national numbered-name abbreviations. Original names, territorial associations, counts, exclusions and documentary reservations remain unchanged. No remote database operation performed.",
+  "notes": "Deployment authorization only; not a legal certification. Existing local-development approvals and the original manifest are unchanged. Any change to package or manifest requires renewed production approval.",
+  "previous_approval": {
+    "approved_at": "2026-12-25T22:27:02.918Z",
+    "dataset_sha256": "784813b97a52f4867acd6fccdff489362f970e263996175c131d7595ea63955f",
+    "manifest_sha256": "3bf563ae37b6740511ef7e357fd609261d3eb8451a6e9638e0dd6c0225edfc32",
+    "previous_approval": {
+      "approved_at": "2026-12-25T19:31:06.620Z",
+      "dataset_sha256": "fe10c9fdfcd44362f1106b5fa71eebd8a421d4bfc271bb080f0edb42490679b0",
+      "manifest_sha256": "04b18461e6cf8af34347a478ba989718870c76e0d12d605d63440601f89543fd"
+    }
+  },
+  "naming_amendments": [
+    "data/taxi-bases/display-names/xanthi-amendment.json",
+    "data/taxi-bases/display-names/national-abbreviation-amendment.json"
+  ]
 }

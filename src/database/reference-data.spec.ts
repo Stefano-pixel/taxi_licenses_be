@@ -1,10 +1,44 @@
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { loadReferenceData, validateReferenceData } from './reference-data';
+import {
+  digest,
+  loadReferenceData,
+  validateReferenceData,
+} from './reference-data';
 
-const directory = join(__dirname, '../../data/reference-data');
+const sourceDirectory = join(__dirname, '../../data/reference-data');
+let directory: string;
 describe('Reference package validation', () => {
+  // Synthetic approval confined to a disposable test fixture; never renew the real production approval.
+  beforeAll(() => {
+    directory = mkdtempSync(join(tmpdir(), 'reference-approval-fixture-'));
+    for (const file of ['national.json', 'manifest.json'])
+      writeFileSync(
+        join(directory, file),
+        readFileSync(join(sourceDirectory, file)),
+      );
+    const manifestBytes = readFileSync(join(directory, 'manifest.json'));
+    const manifest = JSON.parse(manifestBytes.toString()) as { sha256: string };
+    writeFileSync(
+      join(directory, 'production-approval.json'),
+      JSON.stringify({
+        format: 1,
+        scope: 'production',
+        approved_by: 'user',
+        approved_at: '2026-12-26T00:00:00Z',
+        dataset_sha256: manifest.sha256,
+        manifest_sha256: digest(manifestBytes),
+        documentary_status: 'pending_review',
+        limitations_accepted: true,
+        exclusions_preserved: true,
+        notes: 'Synthetic test fixture only',
+      }),
+    );
+  });
+  afterAll(() => {
+    if (directory) rmSync(directory, { recursive: true });
+  });
   it('loads the approved national package without PDF or audit dependencies', () => {
     const { data } = loadReferenceData(directory, 'development');
     expect(data.taxi_bases).toHaveLength(3180);

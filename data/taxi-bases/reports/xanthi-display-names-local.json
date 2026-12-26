@@ -1,0 +1,474 @@
+{
+  "started_at": "2026-12-26T10:01:00.511Z",
+  "scope": "local_development",
+  "production_access": false,
+  "target": {
+    "host": "127.0.0.1",
+    "port": 5433,
+    "database": "taxi_licenses",
+    "container": "taxi_licenses-postgres-1",
+    "image": "postgres:17.6-alpine"
+  },
+  "implementation_hashes": {
+    "data/taxi-bases/display-names/manifest.json": "6436882b592a612c04e22ef6db8a8e689f6cdb71d1da47ab9633e523507c5eec",
+    "data/taxi-bases/display-names/national.json": "0d074ad2fd2d953cfcccd5985900cf59c077651904f84ba34899b335223ade12",
+    "data/taxi-bases/display-names/xanthi-amendment.json": "eb48658862e4be68cba3e2c27276ac19da311d41b63f4badaf99050b6f6c4f78",
+    "data/taxi-bases/reports/national-taxi-base-naming-proposals.json": "d930305d933aa5991a58bf56bdf6926be2656f597f2cbcb32c47dc47824547cb",
+    "database-schema.sql": "1c0d9293b59d96794743d4f87ebeaca6a1408a1037b1198d78277b7f94783c5d",
+    "scripts/taxi-pipeline/display-names-api.cjs": "476fb8cc9d9c15d68b3a3dd75a8113cb225e5e90298621327f2d0464c97a0347",
+    "scripts/taxi-pipeline/display-names.cjs": "57b804e9c39f84f86b7696746aba3d3234288a4eefffd9dc73b16a2aa678d616",
+    "scripts/taxi-pipeline/display-names.test.cjs": "fe62b768bd41c2cd074c1dd8084d7ef483ec3e2dc8e9218ab9ca288e5e7e7c3c",
+    "scripts/taxi-pipeline/run-display-names-isolated.cjs": "1adfcd5f723ba80c8a8a44911bbbd4b8661b1667d4b478557c48475989f39c54",
+    "scripts/taxi-pipeline/run-display-names-local.cjs": "3de940b1eb9fd7fc6577ccfa0f06c9a2668b3db5b8be7fe1af1d68c08a69cbee",
+    "scripts/taxi-pipeline/test-display-names.cjs": "a1eecdcfa107d569aa7981b4112b3f2651ef5475ca2701d738a6bc0d420eb503",
+    "src/database/schema/taxi-bases.schema.ts": "e0eaa7b486ff167ea053fa7334774788afbe2a9bbd47b27a29d6f5bfd2b03b82",
+    "src/taxi-bases/taxi-bases.controller.ts": "c4ee180f0ebe8f94b1af02d8693fde1571a4277ba407f2a2e53ad3a3b54333a9",
+    "src/taxi-bases/taxi-bases.service.spec.ts": "8081eb06be4eadb64f6f13041e0c4f003fa2eb7665fff63230894f4fe5774519",
+    "src/taxi-bases/taxi-bases.service.ts": "1812dc6a5b28a0cc76349b563892364a10fca285332fccae64785e933cb679c5"
+  },
+  "manifest": "data/taxi-bases/display-names/manifest.json",
+  "dataset_sha256": "0d074ad2fd2d953cfcccd5985900cf59c077651904f84ba34899b335223ade12",
+  "protected_files": {
+    "count": 433,
+    "changed": []
+  },
+  "identity": {
+    "db": "taxi_licenses",
+    "port": 5432,
+    "version": "17.6"
+  },
+  "territorial_integrity_before": {
+    "duplicate_base_codes": 0,
+    "duplicate_community_assignments": 0,
+    "duplicate_settlement_assignments": 0,
+    "community_settlement_overlap": 0,
+    "invalid_community_links": 0,
+    "invalid_settlement_links": 0,
+    "unassociated_bases": 0
+  },
+  "first": {
+    "status": "passed",
+    "transaction_committed": true,
+    "updated_rows": 10,
+    "bases": 3180,
+    "protected_before": {
+      "account_deletions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "bff_sessions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "license_vehicles": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "municipal_communities": {
+        "count": 6141,
+        "sha256": "21b96a7e0ad988ae902ae46887d80af59291f44620b9ed7e9d42a32276fe9910"
+      },
+      "municipal_units": {
+        "count": 1036,
+        "sha256": "2d3b3ae998727c4ebed8c543fd15fda7d54eb3e215955170110b2eedae73ddcf"
+      },
+      "municipalities": {
+        "count": 332,
+        "sha256": "6a953de083e7c7b01c1690a5215ba36791410bb3c1e3bb5bd01742fcc4245507"
+      },
+      "regional_units": {
+        "count": 74,
+        "sha256": "68e2e85f70225877e952f6cdcc73f64872f1e27dd8436e6fa874e9fb292c538d"
+      },
+      "regions": {
+        "count": 13,
+        "sha256": "3dbd5f78d81720ceef5658c6f64ffc3058bb81bc0b96d15b2bd671dad31314ae"
+      },
+      "settlements": {
+        "count": 13544,
+        "sha256": "9ce9ea432ebac6d648c98b9a0294635ac5ceb86302e855941d4fbf4c5ee43160"
+      },
+      "taxi_base_municipal_communities": {
+        "count": 6019,
+        "sha256": "e0505b5e3042b11d0c6bd60b8e637fe76796623ab35b0abd8cba6287e358b75a"
+      },
+      "taxi_base_settlements": {
+        "count": 416,
+        "sha256": "c83edce7d14dbd0b768eaa52a2f39b6777e0c2d8de053b10b816730639448ed3"
+      },
+      "taxi_bases": {
+        "count": 3180,
+        "sha256": "f52815725b873a1748cdfbb27fd6bbd8b7731beaec629f80b2819e6ef12ad158"
+      },
+      "taxi_licenses": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "users": {
+        "count": 1,
+        "sha256": "326a7435ebd6da07d465ff3f7b58b069d33eed3bfae79c323f100e44cabd6ede"
+      },
+      "vehicle_photos": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "protected_after": {
+      "account_deletions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "bff_sessions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "license_vehicles": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "municipal_communities": {
+        "count": 6141,
+        "sha256": "21b96a7e0ad988ae902ae46887d80af59291f44620b9ed7e9d42a32276fe9910"
+      },
+      "municipal_units": {
+        "count": 1036,
+        "sha256": "2d3b3ae998727c4ebed8c543fd15fda7d54eb3e215955170110b2eedae73ddcf"
+      },
+      "municipalities": {
+        "count": 332,
+        "sha256": "6a953de083e7c7b01c1690a5215ba36791410bb3c1e3bb5bd01742fcc4245507"
+      },
+      "regional_units": {
+        "count": 74,
+        "sha256": "68e2e85f70225877e952f6cdcc73f64872f1e27dd8436e6fa874e9fb292c538d"
+      },
+      "regions": {
+        "count": 13,
+        "sha256": "3dbd5f78d81720ceef5658c6f64ffc3058bb81bc0b96d15b2bd671dad31314ae"
+      },
+      "settlements": {
+        "count": 13544,
+        "sha256": "9ce9ea432ebac6d648c98b9a0294635ac5ceb86302e855941d4fbf4c5ee43160"
+      },
+      "taxi_base_municipal_communities": {
+        "count": 6019,
+        "sha256": "e0505b5e3042b11d0c6bd60b8e637fe76796623ab35b0abd8cba6287e358b75a"
+      },
+      "taxi_base_settlements": {
+        "count": 416,
+        "sha256": "c83edce7d14dbd0b768eaa52a2f39b6777e0c2d8de053b10b816730639448ed3"
+      },
+      "taxi_bases": {
+        "count": 3180,
+        "sha256": "f52815725b873a1748cdfbb27fd6bbd8b7731beaec629f80b2819e6ef12ad158"
+      },
+      "taxi_licenses": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "users": {
+        "count": 1,
+        "sha256": "326a7435ebd6da07d465ff3f7b58b069d33eed3bfae79c323f100e44cabd6ede"
+      },
+      "vehicle_photos": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "protected_unchanged": true,
+    "display": {
+      "count": 3180,
+      "sha256": "028413ba15d504997f46514aae6168dfaa579b408ca845e18c7edbcfa9f15ad8"
+    },
+    "columns": [
+      {
+        "column_name": "display_name_el",
+        "data_type": "character varying",
+        "character_maximum_length": 255,
+        "is_nullable": "YES"
+      },
+      {
+        "column_name": "display_name_en",
+        "data_type": "character varying",
+        "character_maximum_length": 255,
+        "is_nullable": "YES"
+      },
+      {
+        "column_name": "display_name_latin",
+        "data_type": "character varying",
+        "character_maximum_length": 255,
+        "is_nullable": "YES"
+      }
+    ]
+  },
+  "second": {
+    "status": "passed",
+    "transaction_committed": true,
+    "updated_rows": 0,
+    "bases": 3180,
+    "protected_before": {
+      "account_deletions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "bff_sessions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "license_vehicles": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "municipal_communities": {
+        "count": 6141,
+        "sha256": "21b96a7e0ad988ae902ae46887d80af59291f44620b9ed7e9d42a32276fe9910"
+      },
+      "municipal_units": {
+        "count": 1036,
+        "sha256": "2d3b3ae998727c4ebed8c543fd15fda7d54eb3e215955170110b2eedae73ddcf"
+      },
+      "municipalities": {
+        "count": 332,
+        "sha256": "6a953de083e7c7b01c1690a5215ba36791410bb3c1e3bb5bd01742fcc4245507"
+      },
+      "regional_units": {
+        "count": 74,
+        "sha256": "68e2e85f70225877e952f6cdcc73f64872f1e27dd8436e6fa874e9fb292c538d"
+      },
+      "regions": {
+        "count": 13,
+        "sha256": "3dbd5f78d81720ceef5658c6f64ffc3058bb81bc0b96d15b2bd671dad31314ae"
+      },
+      "settlements": {
+        "count": 13544,
+        "sha256": "9ce9ea432ebac6d648c98b9a0294635ac5ceb86302e855941d4fbf4c5ee43160"
+      },
+      "taxi_base_municipal_communities": {
+        "count": 6019,
+        "sha256": "e0505b5e3042b11d0c6bd60b8e637fe76796623ab35b0abd8cba6287e358b75a"
+      },
+      "taxi_base_settlements": {
+        "count": 416,
+        "sha256": "c83edce7d14dbd0b768eaa52a2f39b6777e0c2d8de053b10b816730639448ed3"
+      },
+      "taxi_bases": {
+        "count": 3180,
+        "sha256": "f52815725b873a1748cdfbb27fd6bbd8b7731beaec629f80b2819e6ef12ad158"
+      },
+      "taxi_licenses": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "users": {
+        "count": 1,
+        "sha256": "326a7435ebd6da07d465ff3f7b58b069d33eed3bfae79c323f100e44cabd6ede"
+      },
+      "vehicle_photos": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "protected_after": {
+      "account_deletions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "bff_sessions": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "license_vehicles": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "municipal_communities": {
+        "count": 6141,
+        "sha256": "21b96a7e0ad988ae902ae46887d80af59291f44620b9ed7e9d42a32276fe9910"
+      },
+      "municipal_units": {
+        "count": 1036,
+        "sha256": "2d3b3ae998727c4ebed8c543fd15fda7d54eb3e215955170110b2eedae73ddcf"
+      },
+      "municipalities": {
+        "count": 332,
+        "sha256": "6a953de083e7c7b01c1690a5215ba36791410bb3c1e3bb5bd01742fcc4245507"
+      },
+      "regional_units": {
+        "count": 74,
+        "sha256": "68e2e85f70225877e952f6cdcc73f64872f1e27dd8436e6fa874e9fb292c538d"
+      },
+      "regions": {
+        "count": 13,
+        "sha256": "3dbd5f78d81720ceef5658c6f64ffc3058bb81bc0b96d15b2bd671dad31314ae"
+      },
+      "settlements": {
+        "count": 13544,
+        "sha256": "9ce9ea432ebac6d648c98b9a0294635ac5ceb86302e855941d4fbf4c5ee43160"
+      },
+      "taxi_base_municipal_communities": {
+        "count": 6019,
+        "sha256": "e0505b5e3042b11d0c6bd60b8e637fe76796623ab35b0abd8cba6287e358b75a"
+      },
+      "taxi_base_settlements": {
+        "count": 416,
+        "sha256": "c83edce7d14dbd0b768eaa52a2f39b6777e0c2d8de053b10b816730639448ed3"
+      },
+      "taxi_bases": {
+        "count": 3180,
+        "sha256": "f52815725b873a1748cdfbb27fd6bbd8b7731beaec629f80b2819e6ef12ad158"
+      },
+      "taxi_licenses": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "users": {
+        "count": 1,
+        "sha256": "326a7435ebd6da07d465ff3f7b58b069d33eed3bfae79c323f100e44cabd6ede"
+      },
+      "vehicle_photos": {
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "protected_unchanged": true,
+    "display": {
+      "count": 3180,
+      "sha256": "028413ba15d504997f46514aae6168dfaa579b408ca845e18c7edbcfa9f15ad8"
+    },
+    "columns": [
+      {
+        "column_name": "display_name_el",
+        "data_type": "character varying",
+        "character_maximum_length": 255,
+        "is_nullable": "YES"
+      },
+      {
+        "column_name": "display_name_en",
+        "data_type": "character varying",
+        "character_maximum_length": 255,
+        "is_nullable": "YES"
+      },
+      {
+        "column_name": "display_name_latin",
+        "data_type": "character varying",
+        "character_maximum_length": 255,
+        "is_nullable": "YES"
+      }
+    ]
+  },
+  "idempotent": true,
+  "territorial_integrity_after": {
+    "duplicate_base_codes": 0,
+    "duplicate_community_assignments": 0,
+    "duplicate_settlement_assignments": 0,
+    "community_settlement_overlap": 0,
+    "invalid_community_links": 0,
+    "invalid_settlement_links": 0,
+    "unassociated_bases": 0
+  },
+  "api": {
+    "status": "passed",
+    "checks": 18697,
+    "groups": {
+      "default_en": 1,
+      "all_en": 1,
+      "region_en": 13,
+      "regional_unit_en": 74,
+      "community_en": 6141,
+      "all_el": 1,
+      "region_el": 13,
+      "regional_unit_el": 74,
+      "community_el": 6141,
+      "all_latin": 1,
+      "region_latin": 13,
+      "regional_unit_latin": 74,
+      "community_latin": 6141,
+      "combined_perni": 3,
+      "incompatible": 1,
+      "unknown_valid_code": 1,
+      "invalid": 4
+    },
+    "all_communities": true,
+    "runtime_catalog": false,
+    "response_contract": "{ code: string, name: string }[]",
+    "transport": "Real repository controller, ValidationPipe, service, Drizzle and PostgreSQL via Fastify.inject; does not assert a separately deployed backend image has been rebuilt.",
+    "perni": {
+      "display_name_el": "Πέρνη",
+      "display_name_en": "Perni",
+      "display_name_latin": "Perni"
+    }
+  },
+  "final_protected": {
+    "account_deletions": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "bff_sessions": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "license_vehicles": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "municipal_communities": {
+      "count": 6141,
+      "sha256": "21b96a7e0ad988ae902ae46887d80af59291f44620b9ed7e9d42a32276fe9910"
+    },
+    "municipal_units": {
+      "count": 1036,
+      "sha256": "2d3b3ae998727c4ebed8c543fd15fda7d54eb3e215955170110b2eedae73ddcf"
+    },
+    "municipalities": {
+      "count": 332,
+      "sha256": "6a953de083e7c7b01c1690a5215ba36791410bb3c1e3bb5bd01742fcc4245507"
+    },
+    "regional_units": {
+      "count": 74,
+      "sha256": "68e2e85f70225877e952f6cdcc73f64872f1e27dd8436e6fa874e9fb292c538d"
+    },
+    "regions": {
+      "count": 13,
+      "sha256": "3dbd5f78d81720ceef5658c6f64ffc3058bb81bc0b96d15b2bd671dad31314ae"
+    },
+    "settlements": {
+      "count": 13544,
+      "sha256": "9ce9ea432ebac6d648c98b9a0294635ac5ceb86302e855941d4fbf4c5ee43160"
+    },
+    "taxi_base_municipal_communities": {
+      "count": 6019,
+      "sha256": "e0505b5e3042b11d0c6bd60b8e637fe76796623ab35b0abd8cba6287e358b75a"
+    },
+    "taxi_base_settlements": {
+      "count": 416,
+      "sha256": "c83edce7d14dbd0b768eaa52a2f39b6777e0c2d8de053b10b816730639448ed3"
+    },
+    "taxi_bases": {
+      "count": 3180,
+      "sha256": "f52815725b873a1748cdfbb27fd6bbd8b7731beaec629f80b2819e6ef12ad158"
+    },
+    "taxi_licenses": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "users": {
+      "count": 1,
+      "sha256": "326a7435ebd6da07d465ff3f7b58b069d33eed3bfae79c323f100e44cabd6ede"
+    },
+    "vehicle_photos": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "counts": {
+    "bases": 3180,
+    "community_links": 6019,
+    "settlement_links": 416
+  },
+  "documentary_reservations": [
+    "taxi-base-39105: the original official heading is truncated. The approved display name does not repair or replace that source heading.",
+    "All existing territorial and regulatory reservations remain unchanged."
+  ],
+  "status": "passed",
+  "finished_at": "2026-12-26T10:03:22.488Z"
+}

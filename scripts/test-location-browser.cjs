@@ -33,6 +33,40 @@ exports.testLocationBrowser = async function(baseUrl) {
     const screenshot=async name=>{const result=await send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.resolve('artifacts/'+name),Buffer.from(result.data,'base64'));};
     await navigate('/');
     assert((await evaluate('document.body.innerText')).includes('Πού αναζητάτε άδεια ταξί;'));
+    await type('xanthi');
+    await until("document.querySelectorAll('.location-search [role=option]').length === 2");
+    const suggestions = await evaluate("[...document.querySelectorAll('.location-search [role=option]')].map(e=>e.innerText)");
+    assert(!suggestions[0].includes('μονάδα'));
+    assert(suggestions[1].includes('Εύδηλος'));
+    assert(suggestions[1].includes('Στην ίδια έδρα ανήκουν επίσης'));
+    const box = await evaluate("(()=>{const e=document.querySelector('[role=listbox]'); const r=e.getBoundingClientRect();return {x:r.right-5,y:r.top+20,scroll:e.scrollHeight>e.clientHeight};})()");
+    if(box.scroll){
+      await send('Input.dispatchMouseEvent',{type:'mousePressed',x:box.x,y:box.y,button:'left',clickCount:1});
+      await send('Input.dispatchMouseEvent',{type:'mouseMoved',x:box.x,y:box.y+100,button:'left',buttons:1});
+      await send('Input.dispatchMouseEvent',{type:'mouseReleased',x:box.x,y:box.y+100,button:'left',clickCount:1});
+      assert.equal(await evaluate("document.querySelectorAll('.location-search [role=option]').length"),2);
+    }
+    await evaluate("document.querySelector('.location-search [role=option]').click()");
+    await submit();
+    await until("new URLSearchParams(location.search).get('location') === 'regional_unit:06'");
+    await screenshot('location-search-xanthi-province.png');
+    checks.push('Xanthi is one province suggestion; Ikaria homonym is separate; selecting province submits regional_unit:06');
+    await until("!!document.querySelector('.search-scope') && !!document.querySelector('[role=combobox]')");
+    await type('magiko');
+    await until("document.querySelector('.location-search [role=option]')?.innerText.includes('4η μονάδα')");
+    assert((await evaluate("document.querySelector('.location-search [role=option]').innerText")).includes('Στην ίδια έδρα ανήκουν επίσης'));
+    await evaluate("document.querySelector('.location-search [role=option]').click()");await submit();
+    await until("new URLSearchParams(location.search).get('location') === 'seat:taxi-base-0604'");
+    checks.push('Magiko selects the numbered taxi seat and discloses associated places');
+    await navigate('/');
+    await type('kavala');
+    await until("document.querySelector('.location-search [role=option]')?.innerText.includes('Καβάλα')");
+    assert(!(await evaluate("document.querySelector('.location-search [role=option]').innerText")).includes('μονάδα'));
+    await evaluate("document.querySelector('.location-search [role=option]').click()"); await submit();
+    await until("new URLSearchParams(location.search).get('location') === 'regional_unit:05'");
+    await until("document.querySelectorAll('.license-card').length > 1");
+    checks.push('Kavala outside the pilot is one province suggestion and searches listings across multiple seats');
+    await navigate('/');
     await type('perni'); await until("document.querySelectorAll('[role=option]').length > 0");
     const chosen=await evaluate("[...document.querySelectorAll('[role=option]')].findIndex(e=>e.innerText.includes('Έδρα ταξί'))");assert(chosen>=0);
     for(let i=0;i<=chosen;i++){await send('Input.dispatchKeyEvent',{type:'keyDown',key:'ArrowDown',code:'ArrowDown'});await send('Input.dispatchKeyEvent',{type:'keyUp',key:'ArrowDown',code:'ArrowDown'});}

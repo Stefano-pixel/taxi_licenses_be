@@ -37,7 +37,7 @@ test('hash tampering and an unapproved but unique label are rejected', () => {
   const temp = fs.mkdtempSync(path.join(parent, 'display-names-validation-'));
   try {
     const { manifest } = loadApproved();
-    for (const p of ['data/taxi-bases/display-names/manifest.json', manifest.dataset, manifest.approved_proposals]) {
+    for (const p of ['data/taxi-bases/display-names/manifest.json', manifest.dataset, manifest.approved_proposals, ...(manifest.amendment ? [manifest.amendment] : []), ...(manifest.national_amendment ? [manifest.national_amendment] : [])]) {
       const dest = path.join(temp, p); fs.mkdirSync(path.dirname(dest), { recursive: true }); fs.copyFileSync(p, dest);
     }
     const file = path.join(temp, manifest.dataset), names = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -50,5 +50,16 @@ test('hash tampering and an unapproved but unique label are rejected', () => {
   } finally {
     assert.equal(path.dirname(temp), parent); assert(path.basename(temp).startsWith('display-names-validation-'));
     fs.rmSync(temp, { recursive: true, force: true });
+  }
+});
+
+test('national abbreviations preserve each source ordinal', () => {
+  const { names, manifest } = loadApproved();
+  const amendment = JSON.parse(fs.readFileSync(manifest.national_amendment, 'utf8'));
+  assert.equal(amendment.changes.length, 121);
+  for (const c of amendment.changes) {
+    const ordinal = c.source_name_el.match(/^(\d+)/)[1];
+    assert(names[c.code].display_name_en.endsWith('Taxi unit ' + ordinal));
+    assert.deepEqual(names[c.code], c.after);
   }
 });

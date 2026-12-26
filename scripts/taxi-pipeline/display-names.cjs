@@ -44,6 +44,53 @@ function loadApproved(root = process.cwd()) {
   validateNames(names);
   assert.equal(proposals.length, 3180);
   assert.equal(new Set(proposals.map(p => p.code)).size, 3180);
+  if (manifest.amendment) {
+    assert.equal(manifest.amendment, H + 'display-names/xanthi-amendment.json');
+    const amendmentBytes = fs.readFileSync(path.join(root, manifest.amendment));
+    assert.equal(hash(amendmentBytes), manifest.amendment_sha256, 'Amendment hash mismatch');
+    const amendment = JSON.parse(amendmentBytes);
+    assert.equal(amendment.scope, 'local_development');
+    assert.equal(amendment.approved_by, 'user');
+    assert.equal(amendment.changes.length, 10);
+    const codes = amendment.changes.map(c => c.code);
+    assert.equal(new Set(codes).size, 10);
+    assert(codes.every(code => /^taxi-base-06(0[1-9]|10)$/.test(code)), 'Only Xanthi naming changes are approved');
+    for (const change of amendment.changes) {
+      const proposal = proposals.find(p => p.code === change.code);
+      assert(proposal, 'Missing amended code');
+      for (const lang of languages) {
+        assert.equal(change.before['display_name_' + lang], proposal.proposed[lang], 'Amendment baseline mismatch');
+        proposal.proposed[lang] = change.after['display_name_' + lang];
+      }
+    }
+  }
+  if (manifest.national_amendment) {
+    assert.equal(manifest.national_amendment, H + 'display-names/national-abbreviation-amendment.json');
+    const bytes = fs.readFileSync(path.join(root, manifest.national_amendment));
+    assert.equal(hash(bytes), manifest.national_amendment_sha256, 'National amendment hash mismatch');
+    const amendment = JSON.parse(bytes);
+    assert.equal(amendment.scope, 'local_development');
+    assert.equal(amendment.approved_by, 'user');
+    assert.equal(new Set(amendment.changes.map(c => c.code)).size, amendment.changes.length);
+    for (const change of amendment.changes) {
+      const p = proposals.find(p => p.code === change.code);
+      assert(p, 'Missing amended code');
+      assert.equal(change.source_name_el, p.original.el);
+      const ordinal = p.original.el.match(/^(\d+)[Ηη] /)?.[1];
+      assert(ordinal && p.original.el.includes('ΜΟΝΑΔΑ'), 'Expected source administrative unit');
+      const expected = {
+        el: p.proposed.el.replace(/ – Έδρα \d+$/, ' · ' + ordinal + 'η μονάδα Ε.Δ.Χ.'),
+        en: p.proposed.en.replace(/ – Seat \d+$/, ' · Taxi unit ' + ordinal),
+        latin: p.proposed.latin.replace(/ – Edra \d+$/, ' · Monada E.D.CH. ' + ordinal),
+      };
+      for (const lang of languages) {
+        assert.equal(change.before['display_name_' + lang], p.proposed[lang], 'National amendment baseline mismatch');
+        assert.notEqual(expected[lang], p.proposed[lang], 'Expected generic numbered label');
+        assert.equal(change.after['display_name_' + lang], expected[lang], 'Invalid source-derived abbreviation');
+        p.proposed[lang] = expected[lang];
+      }
+    }
+  }
   for (const p of proposals) {
     assert(names[p.code], 'Unknown/missing approved code');
     for (const lang of languages) assert.equal(names[p.code]['display_name_' + lang], p.proposed[lang], 'Unapproved name');
@@ -57,6 +104,9 @@ function protectedFiles() {
 }
 function implementationHashes() {
   const paths = [schemaFile, 'src/database/schema/taxi-bases.schema.ts', 'src/taxi-bases/taxi-bases.service.ts', 'src/taxi-bases/taxi-bases.controller.ts', 'src/taxi-bases/taxi-bases.service.spec.ts', H + 'display-names/national.json', H + 'display-names/manifest.json', H + 'reports/national-taxi-base-naming-proposals.json', ...fs.readdirSync('scripts/taxi-pipeline').filter(p => /^(display-names|run-display-names|test-display-names)/.test(p)).map(p => 'scripts/taxi-pipeline/' + p)];
+  const manifest = read(H + 'display-names/manifest.json');
+  if (manifest.amendment) paths.push(manifest.amendment);
+  if (manifest.national_amendment) paths.push(manifest.national_amendment);
   return Object.fromEntries(paths.sort().map(p => [p, hash(fs.readFileSync(p))]));
 }
 const quote = name => '"' + name.replace(/"/g, '""') + '"';
@@ -92,7 +142,7 @@ async function territorialIntegrity(client) {
   for (const [k, q] of Object.entries(queries)) { checks[k] = (await client.query(q)).rowCount; assert.equal(checks[k], 0, k); }
   return checks;
 }
-async function populate(client, approved) {
+async function populate(client, approved, { allowedCodes } = {}) {
   // The caller must verify the container/destination before opening this connection.
   const { names, proposals, root } = approved;
   validateNames(names);
@@ -105,6 +155,11 @@ async function populate(client, approved) {
     const tables = await tableNames(client);
     await client.query('LOCK TABLE ' + tables.map(t => 'public.' + quote(t)).join(',') + ' IN SHARE ROW EXCLUSIVE MODE');
     const before = await protectedSnapshot(client);
+    if (allowedCodes) {
+      const current = (await client.query('SELECT code,display_name_el,display_name_en,display_name_latin FROM public.taxi_bases')).rows;
+      for (const { code, ...value } of current)
+        if (!allowedCodes.includes(code)) assert.deepEqual(value, names[code], 'Display-name drift outside authorized scope: ' + code);
+    }
     const db = (await client.query('SELECT id,code,name_el,name_en,name_latin FROM public.taxi_bases ORDER BY code')).rows;
     assert.equal(db.length, 3180, 'Database base count mismatch');
     const expected = new Map(proposals.map(p => [p.code, p]));

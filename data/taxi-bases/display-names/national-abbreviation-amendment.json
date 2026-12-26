@@ -1,0 +1,1703 @@
+{
+  "scope": "local_development",
+  "approved_by": "user",
+  "approval": "Extend the verified search and abbreviation system nationally",
+  "date": "2026-12-26",
+  "rule": "Replace generic Seat N labels with Taxi unit N; preserve source ordinal and existing geographical qualifier. Named seats retain their existing reviewed abbreviations.",
+  "changes": [
+    {
+      "code": "taxi-base-0101",
+      "source_name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 1",
+        "display_name_en": "Rhodope – Seat 1",
+        "display_name_latin": "Rodopi – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 1",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-0102",
+      "source_name_el": "2Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 2",
+        "display_name_en": "Rhodope – Seat 2",
+        "display_name_latin": "Rodopi – Edra 2"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 2η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 2",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 2"
+      }
+    },
+    {
+      "code": "taxi-base-0103",
+      "source_name_el": "3Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 3",
+        "display_name_en": "Rhodope – Seat 3",
+        "display_name_latin": "Rodopi – Edra 3"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 3η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 3",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 3"
+      }
+    },
+    {
+      "code": "taxi-base-0104",
+      "source_name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 4",
+        "display_name_en": "Rhodope – Seat 4",
+        "display_name_latin": "Rodopi – Edra 4"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 4η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 4",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 4"
+      }
+    },
+    {
+      "code": "taxi-base-0105",
+      "source_name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 5",
+        "display_name_en": "Rhodope – Seat 5",
+        "display_name_latin": "Rodopi – Edra 5"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 5",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-0106",
+      "source_name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 6",
+        "display_name_en": "Rhodope – Seat 6",
+        "display_name_latin": "Rodopi – Edra 6"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 6η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 6",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 6"
+      }
+    },
+    {
+      "code": "taxi-base-0107",
+      "source_name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 7",
+        "display_name_en": "Rhodope – Seat 7",
+        "display_name_latin": "Rodopi – Edra 7"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 7η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 7",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 7"
+      }
+    },
+    {
+      "code": "taxi-base-0108",
+      "source_name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 8",
+        "display_name_en": "Rhodope – Seat 8",
+        "display_name_latin": "Rodopi – Edra 8"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 8η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 8",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 8"
+      }
+    },
+    {
+      "code": "taxi-base-0109",
+      "source_name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 9",
+        "display_name_en": "Rhodope – Seat 9",
+        "display_name_latin": "Rodopi – Edra 9"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 9η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 9",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 9"
+      }
+    },
+    {
+      "code": "taxi-base-0110",
+      "source_name_el": "10Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 10",
+        "display_name_en": "Rhodope – Seat 10",
+        "display_name_latin": "Rodopi – Edra 10"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 10η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 10",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 10"
+      }
+    },
+    {
+      "code": "taxi-base-0111",
+      "source_name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 11",
+        "display_name_en": "Rhodope – Seat 11",
+        "display_name_latin": "Rodopi – Edra 11"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 11η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 11",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 11"
+      }
+    },
+    {
+      "code": "taxi-base-0112",
+      "source_name_el": "12Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 12",
+        "display_name_en": "Rhodope – Seat 12",
+        "display_name_latin": "Rodopi – Edra 12"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 12η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 12",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 12"
+      }
+    },
+    {
+      "code": "taxi-base-0113",
+      "source_name_el": "13Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΡΟΔΟΠΗΣ",
+      "before": {
+        "display_name_el": "Ροδόπη – Έδρα 13",
+        "display_name_en": "Rhodope – Seat 13",
+        "display_name_latin": "Rodopi – Edra 13"
+      },
+      "after": {
+        "display_name_el": "Ροδόπη · 13η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Rhodope · Taxi unit 13",
+        "display_name_latin": "Rodopi · Monada E.D.CH. 13"
+      }
+    },
+    {
+      "code": "taxi-base-0402",
+      "source_name_el": "4Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Θάσος – Έδρα 4",
+        "display_name_en": "Thasos – Seat 4",
+        "display_name_latin": "Thassos – Edra 4"
+      },
+      "after": {
+        "display_name_el": "Θάσος · 4η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Thasos · Taxi unit 4",
+        "display_name_latin": "Thassos · Monada E.D.CH. 4"
+      }
+    },
+    {
+      "code": "taxi-base-0403",
+      "source_name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Θάσος – Έδρα 5",
+        "display_name_en": "Thasos – Seat 5",
+        "display_name_latin": "Thassos – Edra 5"
+      },
+      "after": {
+        "display_name_el": "Θάσος · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Thasos · Taxi unit 5",
+        "display_name_latin": "Thassos · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-0501",
+      "source_name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 1",
+        "display_name_en": "Kavala – Seat 1",
+        "display_name_latin": "Kavala – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 1",
+        "display_name_latin": "Kavala · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-0502",
+      "source_name_el": "2Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 2",
+        "display_name_en": "Kavala – Seat 2",
+        "display_name_latin": "Kavala – Edra 2"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 2η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 2",
+        "display_name_latin": "Kavala · Monada E.D.CH. 2"
+      }
+    },
+    {
+      "code": "taxi-base-0503",
+      "source_name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 11",
+        "display_name_en": "Kavala – Seat 11",
+        "display_name_latin": "Kavala – Edra 11"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 11η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 11",
+        "display_name_latin": "Kavala · Monada E.D.CH. 11"
+      }
+    },
+    {
+      "code": "taxi-base-0508",
+      "source_name_el": "16Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 16",
+        "display_name_en": "Kavala – Seat 16",
+        "display_name_latin": "Kavala – Edra 16"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 16η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 16",
+        "display_name_latin": "Kavala · Monada E.D.CH. 16"
+      }
+    },
+    {
+      "code": "taxi-base-0515",
+      "source_name_el": "23Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 23",
+        "display_name_en": "Kavala – Seat 23",
+        "display_name_latin": "Kavala – Edra 23"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 23η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 23",
+        "display_name_latin": "Kavala · Monada E.D.CH. 23"
+      }
+    },
+    {
+      "code": "taxi-base-0516",
+      "source_name_el": "24Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 24",
+        "display_name_en": "Kavala – Seat 24",
+        "display_name_latin": "Kavala – Edra 24"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 24η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 24",
+        "display_name_latin": "Kavala · Monada E.D.CH. 24"
+      }
+    },
+    {
+      "code": "taxi-base-0517",
+      "source_name_el": "25Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 25",
+        "display_name_en": "Kavala – Seat 25",
+        "display_name_latin": "Kavala – Edra 25"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 25η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 25",
+        "display_name_latin": "Kavala · Monada E.D.CH. 25"
+      }
+    },
+    {
+      "code": "taxi-base-0527",
+      "source_name_el": "35Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ. Π.Ε. ΚΑΒΑΛΑΣ",
+      "before": {
+        "display_name_el": "Καβάλα – Έδρα 35",
+        "display_name_en": "Kavala – Seat 35",
+        "display_name_latin": "Kavala – Edra 35"
+      },
+      "after": {
+        "display_name_el": "Καβάλα · 35η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Kavala · Taxi unit 35",
+        "display_name_latin": "Kavala · Monada E.D.CH. 35"
+      }
+    },
+    {
+      "code": "taxi-base-22001",
+      "source_name_el": "1Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 1",
+        "display_name_en": "Larissa – Seat 1",
+        "display_name_latin": "Larissa – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 1",
+        "display_name_latin": "Larissa · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-22005",
+      "source_name_el": "5Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 5",
+        "display_name_en": "Larissa – Seat 5",
+        "display_name_latin": "Larissa – Edra 5"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 5",
+        "display_name_latin": "Larissa · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-22006",
+      "source_name_el": "6Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 6",
+        "display_name_en": "Larissa – Seat 6",
+        "display_name_latin": "Larissa – Edra 6"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 6η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 6",
+        "display_name_latin": "Larissa · Monada E.D.CH. 6"
+      }
+    },
+    {
+      "code": "taxi-base-22007",
+      "source_name_el": "7Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 7",
+        "display_name_en": "Larissa – Seat 7",
+        "display_name_latin": "Larissa – Edra 7"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 7η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 7",
+        "display_name_latin": "Larissa · Monada E.D.CH. 7"
+      }
+    },
+    {
+      "code": "taxi-base-22008",
+      "source_name_el": "8Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 8",
+        "display_name_en": "Larissa – Seat 8",
+        "display_name_latin": "Larissa – Edra 8"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 8η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 8",
+        "display_name_latin": "Larissa · Monada E.D.CH. 8"
+      }
+    },
+    {
+      "code": "taxi-base-22009",
+      "source_name_el": "9Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 9",
+        "display_name_en": "Larissa – Seat 9",
+        "display_name_latin": "Larissa – Edra 9"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 9η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 9",
+        "display_name_latin": "Larissa · Monada E.D.CH. 9"
+      }
+    },
+    {
+      "code": "taxi-base-22011",
+      "source_name_el": "11Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 11",
+        "display_name_en": "Larissa – Seat 11",
+        "display_name_latin": "Larissa – Edra 11"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 11η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 11",
+        "display_name_latin": "Larissa · Monada E.D.CH. 11"
+      }
+    },
+    {
+      "code": "taxi-base-22012",
+      "source_name_el": "12Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 12",
+        "display_name_en": "Larissa – Seat 12",
+        "display_name_latin": "Larissa – Edra 12"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 12η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 12",
+        "display_name_latin": "Larissa · Monada E.D.CH. 12"
+      }
+    },
+    {
+      "code": "taxi-base-22013",
+      "source_name_el": "13Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 13",
+        "display_name_en": "Larissa – Seat 13",
+        "display_name_latin": "Larissa – Edra 13"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 13η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 13",
+        "display_name_latin": "Larissa · Monada E.D.CH. 13"
+      }
+    },
+    {
+      "code": "taxi-base-22014",
+      "source_name_el": "14Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 14",
+        "display_name_en": "Larissa – Seat 14",
+        "display_name_latin": "Larissa – Edra 14"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 14η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 14",
+        "display_name_latin": "Larissa · Monada E.D.CH. 14"
+      }
+    },
+    {
+      "code": "taxi-base-22016",
+      "source_name_el": "16Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 16",
+        "display_name_en": "Larissa – Seat 16",
+        "display_name_latin": "Larissa – Edra 16"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 16η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 16",
+        "display_name_latin": "Larissa · Monada E.D.CH. 16"
+      }
+    },
+    {
+      "code": "taxi-base-22017",
+      "source_name_el": "17Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 17",
+        "display_name_en": "Larissa – Seat 17",
+        "display_name_latin": "Larissa – Edra 17"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 17η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 17",
+        "display_name_latin": "Larissa · Monada E.D.CH. 17"
+      }
+    },
+    {
+      "code": "taxi-base-22019",
+      "source_name_el": "19Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 19",
+        "display_name_en": "Larissa – Seat 19",
+        "display_name_latin": "Larissa – Edra 19"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 19η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 19",
+        "display_name_latin": "Larissa · Monada E.D.CH. 19"
+      }
+    },
+    {
+      "code": "taxi-base-22020",
+      "source_name_el": "20Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 20",
+        "display_name_en": "Larissa – Seat 20",
+        "display_name_latin": "Larissa – Edra 20"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 20η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 20",
+        "display_name_latin": "Larissa · Monada E.D.CH. 20"
+      }
+    },
+    {
+      "code": "taxi-base-22021",
+      "source_name_el": "21Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 21",
+        "display_name_en": "Larissa – Seat 21",
+        "display_name_latin": "Larissa – Edra 21"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 21η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 21",
+        "display_name_latin": "Larissa · Monada E.D.CH. 21"
+      }
+    },
+    {
+      "code": "taxi-base-22022",
+      "source_name_el": "22Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 22",
+        "display_name_en": "Larissa – Seat 22",
+        "display_name_latin": "Larissa – Edra 22"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 22η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 22",
+        "display_name_latin": "Larissa · Monada E.D.CH. 22"
+      }
+    },
+    {
+      "code": "taxi-base-22023",
+      "source_name_el": "23Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 23",
+        "display_name_en": "Larissa – Seat 23",
+        "display_name_latin": "Larissa – Edra 23"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 23η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 23",
+        "display_name_latin": "Larissa · Monada E.D.CH. 23"
+      }
+    },
+    {
+      "code": "taxi-base-22025",
+      "source_name_el": "25Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 25",
+        "display_name_en": "Larissa – Seat 25",
+        "display_name_latin": "Larissa – Edra 25"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 25η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 25",
+        "display_name_latin": "Larissa · Monada E.D.CH. 25"
+      }
+    },
+    {
+      "code": "taxi-base-22027",
+      "source_name_el": "27Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 27",
+        "display_name_en": "Larissa – Seat 27",
+        "display_name_latin": "Larissa – Edra 27"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 27η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 27",
+        "display_name_latin": "Larissa · Monada E.D.CH. 27"
+      }
+    },
+    {
+      "code": "taxi-base-22028",
+      "source_name_el": "28Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 28",
+        "display_name_en": "Larissa – Seat 28",
+        "display_name_latin": "Larissa – Edra 28"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 28η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 28",
+        "display_name_latin": "Larissa · Monada E.D.CH. 28"
+      }
+    },
+    {
+      "code": "taxi-base-22030",
+      "source_name_el": "30Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 30",
+        "display_name_en": "Larissa – Seat 30",
+        "display_name_latin": "Larissa – Edra 30"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 30η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 30",
+        "display_name_latin": "Larissa · Monada E.D.CH. 30"
+      }
+    },
+    {
+      "code": "taxi-base-22031",
+      "source_name_el": "31Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 31",
+        "display_name_en": "Larissa – Seat 31",
+        "display_name_latin": "Larissa – Edra 31"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 31η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 31",
+        "display_name_latin": "Larissa · Monada E.D.CH. 31"
+      }
+    },
+    {
+      "code": "taxi-base-22032",
+      "source_name_el": "32Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 32",
+        "display_name_en": "Larissa – Seat 32",
+        "display_name_latin": "Larissa – Edra 32"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 32η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 32",
+        "display_name_latin": "Larissa · Monada E.D.CH. 32"
+      }
+    },
+    {
+      "code": "taxi-base-22034",
+      "source_name_el": "34Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 34",
+        "display_name_en": "Larissa – Seat 34",
+        "display_name_latin": "Larissa – Edra 34"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 34η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 34",
+        "display_name_latin": "Larissa · Monada E.D.CH. 34"
+      }
+    },
+    {
+      "code": "taxi-base-22035",
+      "source_name_el": "35Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 35",
+        "display_name_en": "Larissa – Seat 35",
+        "display_name_latin": "Larissa – Edra 35"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 35η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 35",
+        "display_name_latin": "Larissa · Monada E.D.CH. 35"
+      }
+    },
+    {
+      "code": "taxi-base-22036",
+      "source_name_el": "36Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 36",
+        "display_name_en": "Larissa – Seat 36",
+        "display_name_latin": "Larissa – Edra 36"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 36η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 36",
+        "display_name_latin": "Larissa · Monada E.D.CH. 36"
+      }
+    },
+    {
+      "code": "taxi-base-22037",
+      "source_name_el": "37Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 37",
+        "display_name_en": "Larissa – Seat 37",
+        "display_name_latin": "Larissa – Edra 37"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 37η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 37",
+        "display_name_latin": "Larissa · Monada E.D.CH. 37"
+      }
+    },
+    {
+      "code": "taxi-base-22038",
+      "source_name_el": "38Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 38",
+        "display_name_en": "Larissa – Seat 38",
+        "display_name_latin": "Larissa – Edra 38"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 38η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 38",
+        "display_name_latin": "Larissa · Monada E.D.CH. 38"
+      }
+    },
+    {
+      "code": "taxi-base-22039",
+      "source_name_el": "39Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 39",
+        "display_name_en": "Larissa – Seat 39",
+        "display_name_latin": "Larissa – Edra 39"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 39η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 39",
+        "display_name_latin": "Larissa · Monada E.D.CH. 39"
+      }
+    },
+    {
+      "code": "taxi-base-22040",
+      "source_name_el": "40Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 40",
+        "display_name_en": "Larissa – Seat 40",
+        "display_name_latin": "Larissa – Edra 40"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 40η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 40",
+        "display_name_latin": "Larissa · Monada E.D.CH. 40"
+      }
+    },
+    {
+      "code": "taxi-base-22043",
+      "source_name_el": "43Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 43",
+        "display_name_en": "Larissa – Seat 43",
+        "display_name_latin": "Larissa – Edra 43"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 43η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 43",
+        "display_name_latin": "Larissa · Monada E.D.CH. 43"
+      }
+    },
+    {
+      "code": "taxi-base-22046",
+      "source_name_el": "46Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 46",
+        "display_name_en": "Larissa – Seat 46",
+        "display_name_latin": "Larissa – Edra 46"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 46η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 46",
+        "display_name_latin": "Larissa · Monada E.D.CH. 46"
+      }
+    },
+    {
+      "code": "taxi-base-22047",
+      "source_name_el": "47Η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Λάρισα – Έδρα 47",
+        "display_name_en": "Larissa – Seat 47",
+        "display_name_latin": "Larissa – Edra 47"
+      },
+      "after": {
+        "display_name_el": "Λάρισα · 47η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Larissa · Taxi unit 47",
+        "display_name_latin": "Larissa · Monada E.D.CH. 47"
+      }
+    },
+    {
+      "code": "taxi-base-23001",
+      "source_name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 1",
+        "display_name_en": "Karditsa – Seat 1",
+        "display_name_latin": "Karditsa – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 1",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-23003",
+      "source_name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 3",
+        "display_name_en": "Karditsa – Seat 3",
+        "display_name_latin": "Karditsa – Edra 3"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 3η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 3",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 3"
+      }
+    },
+    {
+      "code": "taxi-base-23004",
+      "source_name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 4",
+        "display_name_en": "Karditsa – Seat 4",
+        "display_name_latin": "Karditsa – Edra 4"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 4η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 4",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 4"
+      }
+    },
+    {
+      "code": "taxi-base-23005",
+      "source_name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 5",
+        "display_name_en": "Karditsa – Seat 5",
+        "display_name_latin": "Karditsa – Edra 5"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 5",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-23006",
+      "source_name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 6",
+        "display_name_en": "Karditsa – Seat 6",
+        "display_name_latin": "Karditsa – Edra 6"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 6η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 6",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 6"
+      }
+    },
+    {
+      "code": "taxi-base-23007",
+      "source_name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 7",
+        "display_name_en": "Karditsa – Seat 7",
+        "display_name_latin": "Karditsa – Edra 7"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 7η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 7",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 7"
+      }
+    },
+    {
+      "code": "taxi-base-23008",
+      "source_name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 8",
+        "display_name_en": "Karditsa – Seat 8",
+        "display_name_latin": "Karditsa – Edra 8"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 8η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 8",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 8"
+      }
+    },
+    {
+      "code": "taxi-base-23009",
+      "source_name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 9",
+        "display_name_en": "Karditsa – Seat 9",
+        "display_name_latin": "Karditsa – Edra 9"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 9η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 9",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 9"
+      }
+    },
+    {
+      "code": "taxi-base-23010",
+      "source_name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 10",
+        "display_name_en": "Karditsa – Seat 10",
+        "display_name_latin": "Karditsa – Edra 10"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 10η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 10",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 10"
+      }
+    },
+    {
+      "code": "taxi-base-23011",
+      "source_name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 11",
+        "display_name_en": "Karditsa – Seat 11",
+        "display_name_latin": "Karditsa – Edra 11"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 11η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 11",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 11"
+      }
+    },
+    {
+      "code": "taxi-base-23014",
+      "source_name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 14",
+        "display_name_en": "Karditsa – Seat 14",
+        "display_name_latin": "Karditsa – Edra 14"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 14η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 14",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 14"
+      }
+    },
+    {
+      "code": "taxi-base-23016",
+      "source_name_el": "16η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 16",
+        "display_name_en": "Karditsa – Seat 16",
+        "display_name_latin": "Karditsa – Edra 16"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 16η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 16",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 16"
+      }
+    },
+    {
+      "code": "taxi-base-23017",
+      "source_name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 17",
+        "display_name_en": "Karditsa – Seat 17",
+        "display_name_latin": "Karditsa – Edra 17"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 17η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 17",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 17"
+      }
+    },
+    {
+      "code": "taxi-base-23018",
+      "source_name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 18",
+        "display_name_en": "Karditsa – Seat 18",
+        "display_name_latin": "Karditsa – Edra 18"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 18η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 18",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 18"
+      }
+    },
+    {
+      "code": "taxi-base-23019",
+      "source_name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 19",
+        "display_name_en": "Karditsa – Seat 19",
+        "display_name_latin": "Karditsa – Edra 19"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 19η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 19",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 19"
+      }
+    },
+    {
+      "code": "taxi-base-23020",
+      "source_name_el": "20η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 20",
+        "display_name_en": "Karditsa – Seat 20",
+        "display_name_latin": "Karditsa – Edra 20"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 20η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 20",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 20"
+      }
+    },
+    {
+      "code": "taxi-base-23021",
+      "source_name_el": "21η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 21",
+        "display_name_en": "Karditsa – Seat 21",
+        "display_name_latin": "Karditsa – Edra 21"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 21η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 21",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 21"
+      }
+    },
+    {
+      "code": "taxi-base-23022",
+      "source_name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 22",
+        "display_name_en": "Karditsa – Seat 22",
+        "display_name_latin": "Karditsa – Edra 22"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 22η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 22",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 22"
+      }
+    },
+    {
+      "code": "taxi-base-23023",
+      "source_name_el": "23η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 23",
+        "display_name_en": "Karditsa – Seat 23",
+        "display_name_latin": "Karditsa – Edra 23"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 23η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 23",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 23"
+      }
+    },
+    {
+      "code": "taxi-base-23024",
+      "source_name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 24",
+        "display_name_en": "Karditsa – Seat 24",
+        "display_name_latin": "Karditsa – Edra 24"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 24η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 24",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 24"
+      }
+    },
+    {
+      "code": "taxi-base-23025",
+      "source_name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 25",
+        "display_name_en": "Karditsa – Seat 25",
+        "display_name_latin": "Karditsa – Edra 25"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 25η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 25",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 25"
+      }
+    },
+    {
+      "code": "taxi-base-23026",
+      "source_name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 26",
+        "display_name_en": "Karditsa – Seat 26",
+        "display_name_latin": "Karditsa – Edra 26"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 26η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 26",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 26"
+      }
+    },
+    {
+      "code": "taxi-base-23027",
+      "source_name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 27",
+        "display_name_en": "Karditsa – Seat 27",
+        "display_name_latin": "Karditsa – Edra 27"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 27η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 27",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 27"
+      }
+    },
+    {
+      "code": "taxi-base-23028",
+      "source_name_el": "28η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 28",
+        "display_name_en": "Karditsa – Seat 28",
+        "display_name_latin": "Karditsa – Edra 28"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 28η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 28",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 28"
+      }
+    },
+    {
+      "code": "taxi-base-23029",
+      "source_name_el": "29η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ:",
+      "before": {
+        "display_name_el": "Καρδίτσα – Έδρα 29",
+        "display_name_en": "Karditsa – Seat 29",
+        "display_name_latin": "Karditsa – Edra 29"
+      },
+      "after": {
+        "display_name_el": "Καρδίτσα · 29η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Karditsa · Taxi unit 29",
+        "display_name_latin": "Karditsa · Monada E.D.CH. 29"
+      }
+    },
+    {
+      "code": "taxi-base-24001",
+      "source_name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 1",
+        "display_name_en": "Magnesia – Seat 1",
+        "display_name_latin": "Magnissia – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 1",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-24002",
+      "source_name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 2",
+        "display_name_en": "Magnesia – Seat 2",
+        "display_name_latin": "Magnissia – Edra 2"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 2η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 2",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 2"
+      }
+    },
+    {
+      "code": "taxi-base-24003",
+      "source_name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 3",
+        "display_name_en": "Magnesia – Seat 3",
+        "display_name_latin": "Magnissia – Edra 3"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 3η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 3",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 3"
+      }
+    },
+    {
+      "code": "taxi-base-24004",
+      "source_name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 4",
+        "display_name_en": "Magnesia – Seat 4",
+        "display_name_latin": "Magnissia – Edra 4"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 4η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 4",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 4"
+      }
+    },
+    {
+      "code": "taxi-base-24005",
+      "source_name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 5",
+        "display_name_en": "Magnesia – Seat 5",
+        "display_name_latin": "Magnissia – Edra 5"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 5",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-24006",
+      "source_name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 6",
+        "display_name_en": "Magnesia – Seat 6",
+        "display_name_latin": "Magnissia – Edra 6"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 6η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 6",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 6"
+      }
+    },
+    {
+      "code": "taxi-base-24007",
+      "source_name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 7",
+        "display_name_en": "Magnesia – Seat 7",
+        "display_name_latin": "Magnissia – Edra 7"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 7η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 7",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 7"
+      }
+    },
+    {
+      "code": "taxi-base-24008",
+      "source_name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 8",
+        "display_name_en": "Magnesia – Seat 8",
+        "display_name_latin": "Magnissia – Edra 8"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 8η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 8",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 8"
+      }
+    },
+    {
+      "code": "taxi-base-24009",
+      "source_name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 9",
+        "display_name_en": "Magnesia – Seat 9",
+        "display_name_latin": "Magnissia – Edra 9"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 9η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 9",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 9"
+      }
+    },
+    {
+      "code": "taxi-base-24014",
+      "source_name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 14",
+        "display_name_en": "Magnesia – Seat 14",
+        "display_name_latin": "Magnissia – Edra 14"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 14η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 14",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 14"
+      }
+    },
+    {
+      "code": "taxi-base-24015",
+      "source_name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Μαγνησία – Έδρα 15",
+        "display_name_en": "Magnesia – Seat 15",
+        "display_name_latin": "Magnissia – Edra 15"
+      },
+      "after": {
+        "display_name_el": "Μαγνησία · 15η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Magnesia · Taxi unit 15",
+        "display_name_latin": "Magnissia · Monada E.D.CH. 15"
+      }
+    },
+    {
+      "code": "taxi-base-25011",
+      "source_name_el": "11η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ Ε.Δ.Χ.",
+      "before": {
+        "display_name_el": "Σποράδες – Έδρα 11",
+        "display_name_en": "Sporades – Seat 11",
+        "display_name_latin": "Sporades – Edra 11"
+      },
+      "after": {
+        "display_name_el": "Σποράδες · 11η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Sporades · Taxi unit 11",
+        "display_name_latin": "Sporades · Monada E.D.CH. 11"
+      }
+    },
+    {
+      "code": "taxi-base-26001",
+      "source_name_el": "1η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 1",
+        "display_name_en": "Trikala – Seat 1",
+        "display_name_latin": "Trikala – Edra 1"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 1η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 1",
+        "display_name_latin": "Trikala · Monada E.D.CH. 1"
+      }
+    },
+    {
+      "code": "taxi-base-26002",
+      "source_name_el": "2η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 2",
+        "display_name_en": "Trikala – Seat 2",
+        "display_name_latin": "Trikala – Edra 2"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 2η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 2",
+        "display_name_latin": "Trikala · Monada E.D.CH. 2"
+      }
+    },
+    {
+      "code": "taxi-base-26003",
+      "source_name_el": "3η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 3",
+        "display_name_en": "Trikala – Seat 3",
+        "display_name_latin": "Trikala – Edra 3"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 3η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 3",
+        "display_name_latin": "Trikala · Monada E.D.CH. 3"
+      }
+    },
+    {
+      "code": "taxi-base-26004",
+      "source_name_el": "4η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 4",
+        "display_name_en": "Trikala – Seat 4",
+        "display_name_latin": "Trikala – Edra 4"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 4η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 4",
+        "display_name_latin": "Trikala · Monada E.D.CH. 4"
+      }
+    },
+    {
+      "code": "taxi-base-26005",
+      "source_name_el": "5η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 5",
+        "display_name_en": "Trikala – Seat 5",
+        "display_name_latin": "Trikala – Edra 5"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 5η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 5",
+        "display_name_latin": "Trikala · Monada E.D.CH. 5"
+      }
+    },
+    {
+      "code": "taxi-base-26006",
+      "source_name_el": "6η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 6",
+        "display_name_en": "Trikala – Seat 6",
+        "display_name_latin": "Trikala – Edra 6"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 6η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 6",
+        "display_name_latin": "Trikala · Monada E.D.CH. 6"
+      }
+    },
+    {
+      "code": "taxi-base-26007",
+      "source_name_el": "7η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 7",
+        "display_name_en": "Trikala – Seat 7",
+        "display_name_latin": "Trikala – Edra 7"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 7η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 7",
+        "display_name_latin": "Trikala · Monada E.D.CH. 7"
+      }
+    },
+    {
+      "code": "taxi-base-26008",
+      "source_name_el": "8η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 8",
+        "display_name_en": "Trikala – Seat 8",
+        "display_name_latin": "Trikala – Edra 8"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 8η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 8",
+        "display_name_latin": "Trikala · Monada E.D.CH. 8"
+      }
+    },
+    {
+      "code": "taxi-base-26009",
+      "source_name_el": "9η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 9",
+        "display_name_en": "Trikala – Seat 9",
+        "display_name_latin": "Trikala – Edra 9"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 9η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 9",
+        "display_name_latin": "Trikala · Monada E.D.CH. 9"
+      }
+    },
+    {
+      "code": "taxi-base-26010",
+      "source_name_el": "10η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 10",
+        "display_name_en": "Trikala – Seat 10",
+        "display_name_latin": "Trikala – Edra 10"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 10η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 10",
+        "display_name_latin": "Trikala · Monada E.D.CH. 10"
+      }
+    },
+    {
+      "code": "taxi-base-26012",
+      "source_name_el": "12η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 12",
+        "display_name_en": "Trikala – Seat 12",
+        "display_name_latin": "Trikala – Edra 12"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 12η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 12",
+        "display_name_latin": "Trikala · Monada E.D.CH. 12"
+      }
+    },
+    {
+      "code": "taxi-base-26013",
+      "source_name_el": "13η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 13",
+        "display_name_en": "Trikala – Seat 13",
+        "display_name_latin": "Trikala – Edra 13"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 13η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 13",
+        "display_name_latin": "Trikala · Monada E.D.CH. 13"
+      }
+    },
+    {
+      "code": "taxi-base-26014",
+      "source_name_el": "14η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 14",
+        "display_name_en": "Trikala – Seat 14",
+        "display_name_latin": "Trikala – Edra 14"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 14η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 14",
+        "display_name_latin": "Trikala · Monada E.D.CH. 14"
+      }
+    },
+    {
+      "code": "taxi-base-26015",
+      "source_name_el": "15η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 15",
+        "display_name_en": "Trikala – Seat 15",
+        "display_name_latin": "Trikala – Edra 15"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 15η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 15",
+        "display_name_latin": "Trikala · Monada E.D.CH. 15"
+      }
+    },
+    {
+      "code": "taxi-base-26017",
+      "source_name_el": "17η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 17",
+        "display_name_en": "Trikala – Seat 17",
+        "display_name_latin": "Trikala – Edra 17"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 17η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 17",
+        "display_name_latin": "Trikala · Monada E.D.CH. 17"
+      }
+    },
+    {
+      "code": "taxi-base-26018",
+      "source_name_el": "18η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 18",
+        "display_name_en": "Trikala – Seat 18",
+        "display_name_latin": "Trikala – Edra 18"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 18η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 18",
+        "display_name_latin": "Trikala · Monada E.D.CH. 18"
+      }
+    },
+    {
+      "code": "taxi-base-26019",
+      "source_name_el": "19η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 19",
+        "display_name_en": "Trikala – Seat 19",
+        "display_name_latin": "Trikala – Edra 19"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 19η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 19",
+        "display_name_latin": "Trikala · Monada E.D.CH. 19"
+      }
+    },
+    {
+      "code": "taxi-base-26021",
+      "source_name_el": "21η ΔΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 21",
+        "display_name_en": "Trikala – Seat 21",
+        "display_name_latin": "Trikala – Edra 21"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 21η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 21",
+        "display_name_latin": "Trikala · Monada E.D.CH. 21"
+      }
+    },
+    {
+      "code": "taxi-base-26022",
+      "source_name_el": "22η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 22",
+        "display_name_en": "Trikala – Seat 22",
+        "display_name_latin": "Trikala – Edra 22"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 22η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 22",
+        "display_name_latin": "Trikala · Monada E.D.CH. 22"
+      }
+    },
+    {
+      "code": "taxi-base-26024",
+      "source_name_el": "24η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 24",
+        "display_name_en": "Trikala – Seat 24",
+        "display_name_latin": "Trikala – Edra 24"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 24η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 24",
+        "display_name_latin": "Trikala · Monada E.D.CH. 24"
+      }
+    },
+    {
+      "code": "taxi-base-26025",
+      "source_name_el": "25η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 25",
+        "display_name_en": "Trikala – Seat 25",
+        "display_name_latin": "Trikala – Edra 25"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 25η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 25",
+        "display_name_latin": "Trikala · Monada E.D.CH. 25"
+      }
+    },
+    {
+      "code": "taxi-base-26026",
+      "source_name_el": "26η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 26",
+        "display_name_en": "Trikala – Seat 26",
+        "display_name_latin": "Trikala – Edra 26"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 26η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 26",
+        "display_name_latin": "Trikala · Monada E.D.CH. 26"
+      }
+    },
+    {
+      "code": "taxi-base-26027",
+      "source_name_el": "27η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 27",
+        "display_name_en": "Trikala – Seat 27",
+        "display_name_latin": "Trikala – Edra 27"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 27η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 27",
+        "display_name_latin": "Trikala · Monada E.D.CH. 27"
+      }
+    },
+    {
+      "code": "taxi-base-26030",
+      "source_name_el": "30η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 30",
+        "display_name_en": "Trikala – Seat 30",
+        "display_name_latin": "Trikala – Edra 30"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 30η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 30",
+        "display_name_latin": "Trikala · Monada E.D.CH. 30"
+      }
+    },
+    {
+      "code": "taxi-base-26031",
+      "source_name_el": "31η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 31",
+        "display_name_en": "Trikala – Seat 31",
+        "display_name_latin": "Trikala – Edra 31"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 31η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 31",
+        "display_name_latin": "Trikala · Monada E.D.CH. 31"
+      }
+    },
+    {
+      "code": "taxi-base-26032",
+      "source_name_el": "32η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 32",
+        "display_name_en": "Trikala – Seat 32",
+        "display_name_latin": "Trikala – Edra 32"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 32η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 32",
+        "display_name_latin": "Trikala · Monada E.D.CH. 32"
+      }
+    },
+    {
+      "code": "taxi-base-26033",
+      "source_name_el": "33η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 33",
+        "display_name_en": "Trikala – Seat 33",
+        "display_name_latin": "Trikala – Edra 33"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 33η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 33",
+        "display_name_latin": "Trikala · Monada E.D.CH. 33"
+      }
+    },
+    {
+      "code": "taxi-base-26035",
+      "source_name_el": "35η ΔΙΟΙΚΗΤΙΚΗ ΜΟΝΑΔΑ ΕΔΧ (ΤΑΧΙ)",
+      "before": {
+        "display_name_el": "Τρίκαλα – Έδρα 35",
+        "display_name_en": "Trikala – Seat 35",
+        "display_name_latin": "Trikala – Edra 35"
+      },
+      "after": {
+        "display_name_el": "Τρίκαλα · 35η μονάδα Ε.Δ.Χ.",
+        "display_name_en": "Trikala · Taxi unit 35",
+        "display_name_latin": "Trikala · Monada E.D.CH. 35"
+      }
+    }
+  ]
+}

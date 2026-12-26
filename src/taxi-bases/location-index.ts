@@ -131,8 +131,8 @@ export class LocationIndex {
             terms: [
               ...new Set(
                 Object.values(names).flatMap((n) => [
-                  normalizeLocation(n),
-                  latinLocation(n),
+                  normalizeLocation(placeLabel(n)),
+                  latinLocation(placeLabel(n)),
                 ]),
               ),
             ],
@@ -231,12 +231,28 @@ export class LocationIndex {
       });
     }
     if (node.kind === 'seat') {
-      const units = new Set<string>();
-      for (const id of node.settlements)
-        for (let p = this.nodes.get(id)?.parent; p; p = p.parent)
-          if (p.kind === 'regional_unit')
-            units.add(placeLabel(name(p.names, lang)));
-      context.push(...units);
+      const units = [...this.nodes.values()].filter(
+        (p) =>
+          p.kind === 'regional_unit' &&
+          [...node.seats].some((code) => p.seats.has(code)),
+      );
+      context.push(
+        ...units.map((p) =>
+          lang === 'el'
+            ? 'Περιφερειακή ενότητα: ' + placeLabel(name(p.names, lang))
+            : 'Regional unit: ' + placeLabel(name(p.names, lang)),
+        ),
+      );
+      const regions = [
+        ...new Set(units.map((p) => p.parent).filter((p): p is Node => !!p)),
+      ];
+      context.push(
+        ...regions.map((p) =>
+          lang === 'el'
+            ? 'Περιφέρεια: ' + placeLabel(name(p.names, lang))
+            : 'Region: ' + placeLabel(name(p.names, lang)),
+        ),
+      );
     }
     return {
       id: node.id,
@@ -257,7 +273,7 @@ export class LocationIndex {
       parents,
     };
   }
-  search(q: string, lang: Language) {
+  search(q: string, lang: Language, purpose: 'search' | 'seat' = 'search') {
     const queries = [
       ...new Set([normalizeLocation(q), latinLocation(q)]),
     ].filter((v) => v.length >= 2);
@@ -265,7 +281,12 @@ export class LocationIndex {
     const matches = [...this.nodes.values()]
       .map((node) => {
         let score = 0;
-        for (const term of node.terms)
+        for (const term of node.terms.filter(
+          (term) =>
+            !['περιφερεια', 'perifereia', 'region', 'regional unit'].includes(
+              term,
+            ),
+        ))
           for (const query of queries) {
             if (term === query) score = Math.max(score, 100);
             else if (term.startsWith(query)) score = Math.max(score, 80);
@@ -289,12 +310,54 @@ export class LocationIndex {
       if (place) group.places.set(place.id, place);
       groups.set(node.id, group);
     };
+    const isArea = (node: Node) =>
+      ['region', 'regional_unit', 'municipality'].includes(node.kind);
+    const hasAncestor = (node: Node, ancestor: Node) => {
+      for (let p = node.parent; p; p = p.parent)
+        if (p.id === ancestor.id) return true;
+      return false;
+    };
+    // A city/community match takes precedence over its same-named municipality.
+    const areaMatches = matches.filter(
+      ({ node }) =>
+        isArea(node) &&
+        (node.kind !== 'municipality' ||
+          !matches.some(
+            ({ node: child }) =>
+              ['settlement', 'community'].includes(child.kind) &&
+              hasAncestor(child, node),
+          )),
+    );
+    // A matched region subsumes its provinces. Homonyms outside it remain distinct.
+    const areas = areaMatches.filter(
+      ({ node }) =>
+        !areaMatches.some(({ node: parent }) => hasAncestor(node, parent)),
+    );
+    const covered = (node: Node) =>
+      areas.some(({ node: area }) =>
+        node.kind === 'seat'
+          ? [...node.seats].every((code) => area.seats.has(code))
+          : hasAncestor(node, area),
+      );
     for (const { node, score } of matches) {
+      if (purpose === 'search' && (isArea(node) || covered(node))) {
+        if (areas.some(({ node: area }) => area.id === node.id))
+          add(node, score);
+        continue;
+      }
+      if (
+        purpose === 'search' &&
+        node.kind === 'municipality' &&
+        !areaMatches.some(({ node: area }) => area.id === node.id)
+      )
+        continue;
       if (node.kind === 'seat') add(node, score);
       else {
-        for (const code of node.seats)
-          add(this.seatNodes.get(code)!, score, node);
-        // Never silently turn missing territorial coverage into an assignment.
+        for (const code of node.seats) {
+          const seat = this.seatNodes.get(code)!;
+          if (purpose !== 'search' || !covered(seat)) add(seat, score, node);
+        }
+        // Missing and split assignments remain visible rather than being inferred.
         if (
           !node.seats.size ||
           [...node.settlements].some((id) => !this.nodes.get(id)!.seats.size)
@@ -302,41 +365,130 @@ export class LocationIndex {
           add(node, score);
       }
     }
-    return [...groups.values()]
-      .sort((a, b) => b.score - a.score || a.node.id.localeCompare(b.node.id))
-      .slice(0, 7)
-      .map(({ node, places }) => {
-        const view = this.view(node, lang);
-        const matchedPlaces = [...places.values()].map((place) => ({
-          ...this.view(place, lang),
-          split: place.kind === 'community' && place.seats.size > 1,
-        }));
-        const specificPlaces = matchedPlaces.filter(
+    const ordered = [...groups.values()].sort(
+      (a, b) => b.score - a.score || a.node.id.localeCompare(b.node.id),
+    );
+    const selected =
+      purpose === 'seat' && areas.length
+        ? [
+            ...ordered.filter(({ node }) => covered(node)),
+            ...ordered.filter(({ node }) => !covered(node)).slice(0, 7),
+          ].slice(0, 50)
+        : [
+            ...ordered.filter(({ node }) => isArea(node)),
+            ...ordered.filter(({ node }) => !isArea(node)),
+          ].slice(0, 7);
+    // Keep homonyms grouped geographically, without interleaving provinces.
+    const groupKeys = new Map<string, number>();
+    const geographyKey = (node: Node) => {
+      if (isArea(node)) return node.id;
+      if (node.kind === 'seat')
+        return [...this.nodes.values()]
+          .filter(
+            (p) =>
+              p.kind === 'regional_unit' &&
+              [...node.seats].some((code) => p.seats.has(code)),
+          )
+          .map((p) => p.id)
+          .sort()
+          .join('|');
+      for (let p = node.parent; p; p = p.parent)
+        if (p.kind === 'regional_unit') return p.id;
+      return node.id;
+    };
+    const keys = new Map(
+      selected.map(({ node }) => [node.id, geographyKey(node)]),
+    );
+    for (const key of keys.values())
+      if (!groupKeys.has(key)) groupKeys.set(key, groupKeys.size);
+    selected.sort(
+      (a, b) =>
+        groupKeys.get(keys.get(a.node.id)!)! -
+        groupKeys.get(keys.get(b.node.id)!)!,
+    );
+    return selected.map(({ node, places }) => {
+      const view = this.view(node, lang);
+      const matchedPlaces = [...places.values()].map((place) => ({
+        ...this.view(place, lang),
+        split: place.kind === 'community' && place.seats.size > 1,
+      }));
+      const specificPlaces = matchedPlaces.filter(
+        (place) =>
+          !matchedPlaces.some((other) =>
+            other.parents.some((p) => p.id === place.id),
+          ),
+      );
+      const labels = specificPlaces
+        .slice(0, 3)
+        .map(
           (place) =>
-            !matchedPlaces.some((other) =>
-              other.parents.some((p) => p.id === place.id),
-            ),
+            `${place.name} · ${place.context}${
+              place.split
+                ? lang === 'el'
+                  ? ' (κοινότητα με περισσότερες έδρες ταξί)'
+                  : ' (community with multiple taxi seats)'
+                : ''
+            }`,
         );
-        const labels = specificPlaces
-          .slice(0, 3)
-          .map(
-            (place) =>
-              `${place.name} · ${place.context}${
-                place.split
-                  ? lang === 'el'
-                    ? ' (κοινότητα με περισσότερες έδρες ταξί)'
-                    : ' (community with multiple taxi seats)'
-                  : ''
-              }`,
-          );
-        const context =
-          node.kind === 'seat'
-            ? labels.length
-              ? `${lang === 'el' ? 'Αντιστοίχιση τοποθεσίας' : 'Matching location'}: ${[...new Set(labels)].join('; ')}${specificPlaces.length > 3 ? ` (+${specificPlaces.length - 3})` : ''}`
-              : view.context
-            : `${lang === 'el' ? 'Η αντιστοίχιση με έδρα δεν έχει ολοκληρωθεί' : 'Taxi-seat assignment incomplete'} · ${view.context}`;
-        return { ...view, context, matchedPlaces };
-      });
+      let context =
+        node.kind === 'seat'
+          ? labels.length
+            ? `${lang === 'el' ? 'Αντιστοίχιση τοποθεσίας' : 'Matching location'}: ${[...new Set(labels)].join('; ')}${specificPlaces.length > 3 ? ` (+${specificPlaces.length - 3})` : ''}`
+            : view.context
+          : `${lang === 'el' ? 'Η αντιστοίχιση με έδρα δεν έχει ολοκληρωθεί' : 'Taxi-seat assignment incomplete'} · ${view.context}`;
+      if (node.kind === 'seat') {
+        const locality =
+          specificPlaces.find((p) => p.kind === 'settlement') ??
+          specificPlaces.find((p) => p.kind === 'community');
+        const code = [...node.seats][0];
+        const others =
+          locality && purpose === 'search'
+            ? [
+                ...new Set(
+                  this.territories(code, lang)!.communities.flatMap((c) =>
+                    (c.settlements.length ? c.settlements : [c.community])
+                      .filter(
+                        (p) =>
+                          p.id !== locality?.id &&
+                          normalizeLocation(p.name) !==
+                            normalizeLocation(locality?.name ?? ''),
+                      )
+                      .map((p) => p.name),
+                  ),
+                ),
+              ]
+            : [];
+        const chain = locality?.parents ?? [];
+        const ambiguous =
+          locality && this.nodes.get(locality.id)!.seats.size > 1;
+        const province = chain.find((p) => p.kind === 'regional_unit');
+        const region = chain.find((p) => p.kind === 'region');
+        if (province && region)
+          context =
+            lang === 'el'
+              ? `Περιφερειακή ενότητα: ${province.name} · Περιφέρεια: ${region.name}`
+              : `Regional unit: ${province.name} · Region: ${region.name}`;
+        return {
+          ...view,
+          context,
+          matchedPlaces,
+          suggestionLabel: locality
+            ? lang === 'el'
+              ? `${locality.name} — ${ambiguous ? 'σχετική έδρα' : 'ανήκει στην έδρα'} ${view.name}`
+              : `${locality.name} — ${ambiguous ? 'associated taxi seat' : 'belongs to taxi seat'} ${view.name}`
+            : view.name,
+          otherPlaces: others,
+        };
+      }
+      if (purpose === 'search' && isArea(node)) context = view.context;
+      return {
+        ...view,
+        context,
+        matchedPlaces,
+        suggestionLabel: undefined,
+        otherPlaces: undefined,
+      };
+    });
   }
   areas(parent: string | undefined, lang: Language) {
     return [...this.nodes.values()]

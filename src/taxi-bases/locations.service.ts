@@ -71,8 +71,12 @@ export class LocationsService {
         });
     return this.loading;
   }
-  async search(q: string, lang: Language) {
-    return (await this.index()).search(q, lang);
+  async search(
+    q: string,
+    lang: Language,
+    purpose: 'search' | 'seat' = 'search',
+  ) {
+    return (await this.index()).search(q, lang, purpose);
   }
   async areas(parent: string | undefined, lang: Language) {
     return (await this.index()).areas(parent, lang);

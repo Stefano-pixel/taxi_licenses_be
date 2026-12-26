@@ -7,7 +7,7 @@
   "authorization": "Explicit approval of all 3180 national-naming proposals, including the three manual display-name decisions; apply only after isolated migration, population, API and test checks pass.",
   "bases": 3180,
   "dataset": "data/taxi-bases/display-names/national.json",
-  "dataset_sha256": "ac0f7fc2a24fc35eded39246d9003d6cc7ecf2f31a31ddeb0bdb64db9ae4ea40",
+  "dataset_sha256": "b6d6e566f8d25e9773471c3a8c1ed5528553ba9755df1402e52938cb7429980f",
   "approved_review_bundle": "data/taxi-bases/reports/review-bundle-national-naming.zip",
   "approved_review_bundle_sha256": "6ab3b830f7418a4b1306dcfd72c2420d3d655301ef9b3507800c557293f37414",
   "approved_proposals": "data/taxi-bases/reports/national-taxi-base-naming-proposals.json",
@@ -70,5 +70,9 @@
     "taxi-base-39105: the original official heading is truncated. The approved display name does not repair or replace that source heading.",
     "All existing territorial and regulatory reservations remain unchanged."
   ],
-  "runtime_source": "taxi_bases columns only; this dataset is a population artifact, not a runtime catalog"
+  "runtime_source": "taxi_bases columns only; this dataset is a population artifact, not a runtime catalog",
+  "amendment": "data/taxi-bases/display-names/xanthi-amendment.json",
+  "amendment_sha256": "eb48658862e4be68cba3e2c27276ac19da311d41b63f4badaf99050b6f6c4f78",
+  "national_amendment": "data/taxi-bases/display-names/national-abbreviation-amendment.json",
+  "national_amendment_sha256": "8ca5a2426ef217c669a9e541b11d049a70bcd867ba8cb786eada97af34122649"
 }
